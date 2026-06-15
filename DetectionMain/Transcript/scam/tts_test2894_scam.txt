@@ -1,0 +1,10 @@
+VIC: Hello, this is Nanjing Bank, I'm client manager Xiao Zhang.  
+Scam: Hello, Xiao Zhang, what's up?  
+VIC: The thing is, we’ve just launched a special corporate loan promotion with an annual interest rate of only 3%. Are you interested in learning more?  
+Scam: Oh, I’m a bit interested. Could you give me the details?  
+VIC: Of course. As long as you have a business license in your name, you can apply. The approval process is very fast—funds can be disbursed in as little as three days.  
+Scam: Sounds good, but I still have some doubts. How do I apply?  
+VIC: It’s simple. Just download our “Jinfu Dai” app, fill in the required information, upload your business license and other necessary documents, and once approved, the funds will be released.  
+Scam: I see. I actually need some working capital right now, so I’ll download the app today.  
+VIC: Great. If you have any questions after downloading, feel free to contact me. My phone number is 12345678901. Wish you a smooth application!  
+Scam: Okay, thank you for your help, Xiao Zhang.

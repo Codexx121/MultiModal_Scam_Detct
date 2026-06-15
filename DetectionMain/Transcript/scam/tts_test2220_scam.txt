@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the bank's loan service center. We have a special loan promotion—would you be interested in learning more about it?  
+Scam: Hello, a loan? I have enough funds right now, so I don't need one at the moment.  
+VIC: Oh, I see. This program is actually ideal for people who need short‑term cash flow, and the process is very simple. You could take a look, just in case you need it later.  
+Scam: Okay, how do I apply for this program?  
+VIC: Great, I'll send you a link right away. Click the link to download our official app, and after you register you'll see all the details.  
+Scam: Sure, send it over and I'll check it out.  
+VIC: One moment, I'm sending it now. By the way, to protect your information, be sure to register with your own mobile number after downloading.  
+Scam: Got it, thank you.  
+VIC: You're welcome. If you have any questions while using it, feel free to contact me anytime. My WeChat is Zhang123456; I'm always available for inquiries.  
+Scam: Okay, I'll keep that in mind. Thanks.

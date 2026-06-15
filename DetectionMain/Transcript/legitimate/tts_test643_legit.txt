@@ -1,0 +1,10 @@
+VIC: Hello, I'm from the community property management. I'd like to confirm your water and electricity repair appointment. Is 9 a.m. tomorrow morning okay?
+Scam: Hello, that's fine. 9 a.m. works, but I might get home a bit later, around 10 o'clock.
+VIC: Okay, I'll wait for you until 10. If you come back earlier, just let me know.
+Scam: Sure, thanks. I'll try to be back earlier. By the way, do I need to prepare any tools for the repair?
+VIC: No, we’ll bring all the tools. You just need to make sure the power switch at home is on so we can check it.
+Scam: Got it, just keep the power switch on. Okay, I’ll pay attention to that.
+VIC: Exactly, just keep the power on and leave everything else to us. Any other questions?
+Scam: No, that's all. Thanks for your help.
+VIC: No trouble, that's our job. See you tomorrow.
+Scam: See you tomorrow, thanks.

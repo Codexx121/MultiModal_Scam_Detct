@@ -1,0 +1,10 @@
+VIC: Hello, good afternoon, this is Xiao Wang, a loan officer from XX Bank. Is this a convenient time to talk?  
+Scam: Sure, go ahead. What’s up?  
+VIC: We have a special loan program for premium customers with an ultra‑low interest rate—just 2.8‰. Do you have any short‑term financing needs right now?  
+Scam: I’m a bit interested, but how do I know you’re legitimate?  
+VIC: Rest assured, we’re a reputable bank. To see the details, you can scan the QR code I sent and download our official app, which contains full loan information and the application process.  
+Scam: I see. I’ll give it a try, but I’ve heard there are many fake apps out there. How can I be sure yours is real?  
+VIC: After you scan, you’ll see that our app is officially certified. You can also search for our name in the app store and download it directly, which is even safer.  
+Scam: Okay, I’ll try it.  
+VIC: Great! If you have any questions, feel free to contact me anytime. My phone number is 12345678901. Enjoy the service!  
+Scam: Thanks, goodbye.

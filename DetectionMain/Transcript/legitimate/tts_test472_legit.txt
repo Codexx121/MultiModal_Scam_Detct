@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I’d like to ask how to use your electric vehicle charging stations.  
+Scam: Hi, Xiao Li. We have detailed instructions here. First download our app, register, and you’ll be able to see the locations of charging stations and the operation guide.  
+VIC: I downloaded it, but I can’t find any nearby charging stations.  
+Scam: On the app’s home page tap “Find Charging Stations,” then allow location permissions, and it will display the stations near you.  
+VIC: Okay, I’ll try that. One more question—what’s the price for charging?  
+Scam: Our charging rate is one yuan per kilowatt‑hour, and we offer various packages, such as “charge 100, get 20 free.”  
+VIC: Do I need to reserve a charging spot in advance?  
+Scam: No reservation is required, but we recommend checking the availability of spots during peak hours to avoid arriving when none are free.  
+VIC: Got it, thanks for your help. I’ll give it a try now.  
+Scam: You’re welcome. If you encounter any issues during use, feel free to contact our customer service. Have a great experience!

@@ -1,0 +1,14 @@
+VIC: Hello, how are you?
+Scam: Hi, I'm doing pretty well, how about you?
+VIC: I'm doing alright too. By the way, are you free tonight?
+Scam: I'm free, what's up?
+VIC: I'd like to invite you out for dinner and catch up on recent things.
+Scam: Sure, where should we eat?
+VIC: I heard there's a new Italian restaurant that's gotten good reviews. Want to give it a try?
+Scam: Alright, what's the name of that restaurant?
+VIC: It's called Happy Times. Do you know how to get there?
+Scam: Not really, let me check the map. Do you know the exact address?
+VIC: The address is 100 Happiness Road. Go ahead and look it up.
+Scam: Okay, I'll check. What time works?
+VIC: How about six-thirty?
+Scam: Six-thirty works. See you then.

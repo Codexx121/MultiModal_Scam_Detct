@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from SuDa Express Customer Service. One of your packages was accidentally lost during transit. As an apology, we have decided to offer you a full refund. Are you available to discuss this now?  
+Scam: Oh, really? How did you get my information?  
+VIC: We retrieved your order details from our system. To verify your identity, could you please provide your name and phone number so we can process the compensation?  
+Scam: Alright, my name is Li Ming, and my phone number is 13812345678.  
+VIC: Thank you, Mr. Li. I’ve noted that. To expedite the compensation, you can click the link we’ll send you via SMS and fill in the required details. This will allow us to transfer the funds to your account more quickly.  
+Scam: Okay, will you send me a text message?  
+VIC: Yes, we’ll send the SMS right away. Please keep an eye out for it. If you have any questions, feel free to contact me at 15912345678.  
+Scam: Alright, I’ll check the message later.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to reach out. Have a pleasant day, goodbye.  
+Scam: Thank you, goodbye.

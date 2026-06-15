@@ -1,0 +1,10 @@
+VIC: Hello, I'm at Yue Ding Hui. Can you drive a bit further forward?
+Scam: Yue Ding Hui? I see Yè Dǐng Huì. Is that the same place?
+VIC: Yes, Yè Dǐng Huì is here too. You haven't reached my spot yet.
+Scam: I'm walking around the area. Did I take the wrong route?
+VIC: No, keep going forward. When you get to the Run Rental House, you'll see me.
+Scam: Run Rental House? My current location is the Mooncake spot. Is that here?
+VIC: No, you still need to go forward. When you reach the intersection of Run Rental House, you'll be right.
+Scam: Okay, I see Run Rental House. I think I've arrived.
+VIC: Right, I'm waiting for you at this intersection. Why haven't I seen your car?
+Scam: Let me check. Maybe I'm not at the exact spot yet. I'll drive a bit further.

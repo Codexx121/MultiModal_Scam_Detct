@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of XX Bank. I'm customer service representative Xiao Li. We have detected unusual activity on your account, and for the safety of your funds we need you to cooperate with an identity verification. Are you available now?
+
+Scam: Oh, Xiao Li, you say there's unusual activity on my account? That's serious. I'm fine at the moment—can you help me resolve this?
+
+VIC: Of course, we will make sure your account is secure. To verify your identity, please provide your name and ID number so we can process this quickly.
+
+Scam: Okay, I understand. But I've never encountered this before; is this something you do often? I'm a bit worried.
+
+VIC: Rest assured, this is our bank's standard security procedure. Recently we found several accounts were compromised by criminals, so we have tightened security measures. Your account may have been flagged for abnormal operations, but we need to verify the details further. Could you tell me your name and ID number right now?
+
+Scam: Oh, I see. Then I’ll trust you. My name is Zhang Wei, and my ID number is 123456789012345678. Can you investigate this as soon as possible? I'm really concerned.

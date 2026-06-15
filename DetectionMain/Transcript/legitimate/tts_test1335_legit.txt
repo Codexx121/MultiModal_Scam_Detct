@@ -1,0 +1,17 @@
+VIC: Hello, this is customer service for the food delivery platform. You've been ordering from us quite frequently lately, and we'd love to hear any suggestions you might have about our service.
+
+Scam: Hello, hmm, I think you have a pretty good selection of food, but sometimes the delivery is a bit slow.
+
+VIC: Thank you so much for your feedback, and we'll do our best to improve our delivery speed. Also, we've recently launched some new dishes that you might want to try, like Spicy Hot Pot and our Signature Roast Duck.
+
+Scam: Oh, really? That sounds pretty good, I can give them a try next time.
+
+VIC: Great! If you have any questions or need any help, feel free to contact our customer service anytime. Also, we have a promotion going on right now — if you place an order of 100 yuan or more, you get 20 yuan off. It's a really great deal.
+
+Scam: That sounds nice. I was actually thinking about ordering delivery tonight, so I'll give it a try.
+
+VIC: Awesome! You can place your order directly through our app and pick whatever dishes you like. If you run into any issues, just let me have a word. Enjoy your meal!
+
+Scam: Thanks, I will. Bye.
+
+VIC: You're welcome. Contact us anytime if you have any questions. Bye.

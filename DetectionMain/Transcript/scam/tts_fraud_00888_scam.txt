@@ -1,0 +1,11 @@
+VIC: Hello, this is the XX Bank Customer Service Center, I'm customer service representative Li Ming. We have noticed that there may be abnormal transactions on your account, and for the safety of your funds we need you to cooperate with us for verification. May I ask if now is a convenient time?
+
+Scam: Hello, Li Ming. I have indeed noticed some irregularities with my account recently, could you please look into it for me? However, I need to confirm something—could you tell me my account number? That way I can be sure it's you handling my account.
+
+VIC: To ensure the security of your information, we do not provide full account numbers over the phone. You can give me the last four digits of your account, and I’ll use that to verify. Is that okay?
+
+Scam: Oh, I see. The last four digits of my account are 1234. But I’ve been hearing a lot in the news about scammers posing as bank representatives, so I’m still a bit worried. Could you tell me through which channel you reached me?
+
+VIC: I understand your concern; that’s completely normal. I’m contacting you via the phone number you have on file with the bank system. To further confirm, could you provide your name and the last four digits of your ID number? That will allow me to cross‑check your information more accurately. We only request such details when necessary to protect your account.
+
+Scam: Well, my name is Zhang Jianguo, and the last four digits of my ID are 5678. Still, I’m a bit uneasy—there are so many scammers these days. How about this: I’ll go to the bank in person later to ask, that would be safer. Thank you for reaching out; I’ll hang up now.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have any air conditioners suitable for home use.
+Scam: Of course, do you need a wall‑mounted or a floor‑standing unit?
+VIC: Wall‑mounted, mainly looking for something energy‑saving.
+Scam: We have a variable‑frequency model that's very energy‑efficient and quiet, perfect for a household.
+VIC: How much does it cost?
+Scam: This unit is priced at 3,500 yuan, and there's a promotion if you buy now.
+VIC: What about the installation fee?
+Scam: Installation is 200 yuan, but if you place the order now we can waive the installation fee.
+VIC: Okay, I'll think it over and get back to you if I decide to purchase.
+Scam: Sure, take your time. If you have any questions, feel free to contact me. Have a great day.

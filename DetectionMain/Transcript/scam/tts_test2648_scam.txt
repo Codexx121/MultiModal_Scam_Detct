@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, this is me.  
+VIC: Good morning, Mr. Li. I'm from the Credit Department at China Overseas Bank. I understand you're launching new business ventures. We have a credit loan specifically for small and micro enterprises, with limits ranging from 100,000 to 500,000 yuan and very favorable interest rates.  
+Scam: Oh, really?  
+VIC: Yes, to support the development of small and micro enterprises, we have launched this product. May I ask if you have any current funding needs?  
+Scam: Not at the moment, but I can learn more.  
+VIC: Great. May I add you on WeChat? If you need anything later, you can contact me directly, and I can prepare some materials for you in advance.  
+Scam: Sure, go ahead.  
+VIC: Excellent. My WeChat ID is the same as my phone number. Please add me shortly. My surname is Liu; feel free to reach out if you have any questions.  
+Scam: Okay, thank you.

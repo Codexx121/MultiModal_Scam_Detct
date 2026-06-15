@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: I'd like to ask if your store has any sugar-free tea drinks?
+Scam: Yes, we have several sugar-free tea drinks here. Would you like to hear about them?
+VIC: Sure, could you recommend one for me?
+Scam: Of course. Our newest one is called Elegant Green Tea, made from natural green tea leaves with no added sugar. It has a refreshing taste and is very popular with our customers.
+VIC: That sounds nice. How much does this tea drink cost?
+Scam: Elegant Green Tea is thirty-five yuan per cup. If you'd like it iced or hot, we can adjust it for free.
+VIC: Can I come over now to buy one and try it?
+Scam: Of course. We're open right now. When you arrive, you can order directly at the counter.

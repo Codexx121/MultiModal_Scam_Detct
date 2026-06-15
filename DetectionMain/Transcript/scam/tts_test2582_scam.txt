@@ -1,0 +1,10 @@
+VIC: Hello, this is the client manager from Agricultural Bank of China Tianhe Branch. You can call me Manager Zhang.  
+Scam: Hello, Manager Zhang.  
+VIC: We recently launched a special loan program. For industrial and commercial clients, we can offer a cash loan of 500,000 yuan at a very favorable interest rate—just 0.02%.  
+Scam: Oh, really? I could use some funds right now.  
+VIC: That’s great—it’s exactly what you need. First, download our app and fill in some basic information; we’ll review it as soon as possible.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe. This is our official app—you can download it directly from this link: (no link provided, simulating a call scenario).  
+Scam: Okay, I’ll give it a try.  
+VIC: After downloading, you’ll find a quick loan application button on the home page. Once you fill in the details, we’ll contact you promptly.  
+Scam: Thank you, Manager Zhang.

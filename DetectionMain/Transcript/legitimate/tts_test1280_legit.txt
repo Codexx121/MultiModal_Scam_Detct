@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if your restaurant has vegetable fried rice?
+Scam: Yes, our vegetable fried rice is very popular here. It includes carrots, peas, and corn, and it tastes really good.
+VIC: What's the price?
+Scam: The vegetable fried rice is twenty-five yuan.
+VIC: Can I order it for delivery?
+Scam: Of course, you can choose takeaway service. We'll prepare it for you as soon as possible.
+VIC: How long will I have to wait?
+Scam: If you place the order now, it will take about thirty minutes to prepare.
+VIC: Okay, I'll come by to pick it up later.
+Scam: Sure, just come to the front counter and say you're picking up a takeaway order.

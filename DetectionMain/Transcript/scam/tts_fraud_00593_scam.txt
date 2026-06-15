@@ -1,0 +1,6 @@
+VIC: Hello, I'm a customer service representative from an international courier company. Your package encountered some issues during customs inspection, and a small fee is required for release. May I ask if you can handle this now?  
+Scam: Oh, really? I did purchase some items recently, but I don't recall ordering from abroad. Maybe a friend sent them. How much is the fee?  
+VIC: The fee is $50, covering customs clearance and processing costs. If you don't take care of it, the package may be returned or destroyed. To ensure smooth delivery, I recommend you handle it as soon as possible. You can pay with a credit card or PayPal.  
+Scam: Okay, I understand. $50 isn’t much; my friend certainly won’t mind. I’ll get ready to pay right away. Could you tell me the exact payment procedure?  
+VIC: Certainly. You just need to provide your name, address, and credit card information, and we can process the payment directly. Are you using Visa or MasterCard? Rest assured, our payment system is highly encrypted and very secure.  
+Scam: Oh, I see... I don’t usually use credit cards. Can I use Alipay instead? Also, which courier company are you from? I need to confirm with my friend.

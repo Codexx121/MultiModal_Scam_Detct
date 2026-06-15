@@ -1,0 +1,10 @@
+VIC: Hello, are you looking for a nearby barbershop?
+Scam: Yeah, yes, I'd like to book a haircut for tomorrow morning.
+VIC: Sure, we have several barbers here. Do you have any specific preferences? For example, the barber's style or the kind of haircut you'd like.
+Scam: I'd like a clean, short cut. Could you recommend a barber for me?
+VIC: Of course. Our barber Xiao Li is really good at cutting clean, short styles — he does excellent work.
+Scam: That's great, I'll book an appointment with Xiao Li then.
+VIC: Sure, Xiao Li has an opening at 10 a.m. tomorrow. Does that time work for you?
+Scam: Ten o'clock works. I'll take that slot.
+VIC: Alright, your appointment is all set. Make sure to come on time tomorrow. Feel free to reach out if you need anything else.
+Scam: Got it, thanks. See you tomorrow.

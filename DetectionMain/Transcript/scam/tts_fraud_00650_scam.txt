@@ -1,0 +1,3 @@
+VIC: Dear customer, hello. This is the bank's security department. We have detected abnormal transactions in your account and need to verify your identity immediately. May I ask if you are available to take this call?
+
+Scam: Hello, this is Lao Li. I just heard you say that my bank account has abnormal transactions, which sounds pretty serious. I need to understand the details. Can you tell me exactly what’s going on? I’m still a bit cautious, so you need to convince me first that you’re really from the bank.

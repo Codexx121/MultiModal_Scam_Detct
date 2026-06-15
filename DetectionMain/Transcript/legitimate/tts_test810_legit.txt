@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you, hello.  
+VIC: Hello, I'm a customer service representative from an e‑commerce platform. Your shopping points are about to expire—did you know that?  
+Scam: Points expiring? I'm not really sure, can you explain?  
+VIC: Of course. You currently have 268,000 points in your account, which can be used on our platform to offset nearly ¥4,000 worth of purchases. However, if you don’t use them before midnight tonight, they will be cleared.  
+Scam: Oh, I see. I hadn’t noticed that before. How do I use the points now?  
+VIC: Just open the text message we sent you, click the link to enter our mall, choose the items you like, and select “use points” at checkout.  
+Scam: Okay, what can I buy with those points?  
+VIC: You can redeem points for a variety of goods—such as cigarettes and alcohol, daily necessities, mobile phones and electronics, home appliances, furniture, etc. Many items can be fully redeemed with points or have a portion of the price deducted.  
+Scam: Sounds good, I’ll check it out right away. Thanks for the heads‑up.  
+VIC: You’re welcome. If you encounter any problems while using them, feel free to contact me. Happy shopping!

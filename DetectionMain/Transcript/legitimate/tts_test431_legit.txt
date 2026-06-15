@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you offer hair services here.
+Scam: Yes, we have a variety of hair services, including haircuts, coloring, perming, and more.
+VIC: I'd like to book a haircut. How long does it usually take?
+Scam: A haircut typically takes about forty minutes. If you add any other services, it may take longer.
+VIC: Okay, I'm free next Saturday. Can I book for that day?
+Scam: Sure. On Saturday we have openings from 9 a.m. to 11 a.m. and from 2 p.m. to 6 p.m. Which time works for you?
+VIC: I'm available between 2 p.m. and 4 p.m., so let's book it for 3 p.m.
+Scam: Got it. I've scheduled you for 3 p.m. on Saturday. Please arrive ten minutes early.
+VIC: Great, thanks. See you then.
+Scam: You're welcome. See you then. Goodbye.

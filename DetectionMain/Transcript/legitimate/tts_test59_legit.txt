@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me clearly?  
+Scam: Yes, I can hear you perfectly. Who is this?  
+VIC: I'm Xiao Zhang. We met in the park last week—do you remember?  
+Scam: Oh, right, it's you. How have you been lately?  
+VIC: Not bad, work's been pretty busy. How about you?  
+Scam: Same here, work pressure is a bit high. By the way, are you free this weekend?  
+VIC: I should be. What do you have in mind?  
+Scam: Want to go hiking together and relax a bit?  
+VIC: Sure, hiking sounds great. What time were you thinking?  
+Scam: Let's set it for Saturday morning at 9 a.m. I'll pick you up, okay?  
+VIC: Okay, Saturday at 9 a.m. I'll be waiting.

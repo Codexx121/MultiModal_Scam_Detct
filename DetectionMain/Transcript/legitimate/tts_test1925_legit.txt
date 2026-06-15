@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I saw the rental listing for your community and would like to know more details.  
+Scam: Hello, Xiao Zhang, I'm the landlord. You can call me Lao Wang. How can I help you?  
+VIC: I'd like to know whether the rooms are single or shared.  
+Scam: We have both single rooms and shared rentals. Which do you prefer?  
+VIC: I think we need a shared rental. The three of us will live together, and we're all girls.  
+Scam: Okay, we have a three-bedroom, one-living-room unit that's perfect for three girls sharing.  
+VIC: How much is the rent? And how are utilities and internet charged?  
+Scam: The rent is 3,000 yuan per month, and water, electricity, and internet are split evenly based on actual usage.  
+VIC: Sounds good. Can we see the place?  
+Scam: Of course. When are you available? I can arrange a viewing for you.

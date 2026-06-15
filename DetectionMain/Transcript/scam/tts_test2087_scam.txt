@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Hua. There's an issue with your package. I'm a customer service representative and need your cooperation to resolve it.  
+Scam: What’s the problem? My package?  
+VIC: Your package was unfortunately lost during transit, and we need some information from you to process the compensation.  
+Scam: Okay, what information do you need?  
+VIC: We need your name, phone number, and bank card number so we can transfer the compensation directly to your account.  
+Scam: I see. After I provide the information, how long will it take to receive the compensation?  
+VIC: Usually we complete the process within one business day, but to speed things up you can click this link to download our official app. Submitting the information through the app will be faster.  
+Scam: Alright, I’ll download it right away.  
+VIC: Great, follow the prompts after downloading. If you have any questions, feel free to contact me at any time.  
+Scam: Thanks, I’ll take care of it as soon as possible.

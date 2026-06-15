@@ -1,0 +1,11 @@
+VIC: Hello, I'd like to ask, do you have any new styles of athletic shoes here?
+Scam: Hello, yes, we just got a new shipment of athletic shoes recently. What color are you looking for?
+VIC: I'd like white ones and black ones.
+Scam: Sure, we have both white and black. What size do you need?
+VIC: Size 39, do you have that?
+Scam: We do have size 39, but the black ones in size 39 only have two pairs left. If you want them, you'll need to come soon.
+VIC: Then can I come by this afternoon?
+Scam: Sure, we're open until 4 PM this afternoon. You can call ahead before coming to make sure we're still here, so you don't make a wasted trip.
+VIC: Okay, I'll do that. Thank you.
+Scam: You're welcome. We look forward to seeing you. Goodbye.
+VIC: Goodbye.

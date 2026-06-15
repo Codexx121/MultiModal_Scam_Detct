@@ -1,0 +1,13 @@
+VIC: Hello, this is Green Leaf Home Services, I'm customer service representative Xiao Li. You recently inquired about cleaning services on our website; could you tell me what specific needs you have?  
+Scam: Hello, I saw that you offer deep cleaning services, and I'd like to know the details of that service.  
+VIC: Sure, our deep cleaning includes kitchen exhaust hood cleaning, bathroom disinfection, window cleaning, etc., and it's especially suitable for homes that haven't been cleaned for a long time.  
+Scam: Sounds good. How is the service scheduled?  
+VIC: We offer flexible scheduling; you can choose a morning or afternoon slot. The typical service duration is three hours, and we can extend the time for larger homes.  
+Scam: How is the pricing calculated?  
+VIC: Our rate is 100 yuan per hour, with a minimum of three hours. Any time beyond that is charged at 50 yuan per half hour.  
+Scam: When can I make a reservation?  
+VIC: If it's convenient for you, just tell me the date you’d like the service, and I’ll arrange it.  
+Scam: How about next Saturday morning?  
+VIC: We still have openings on Saturday morning. I’ll book it for you, and a staff member will contact you beforehand to confirm the exact address and time.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact us. Have a great day, goodbye.

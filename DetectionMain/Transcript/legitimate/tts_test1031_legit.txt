@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, where are you?
+VIC: I'm waiting for you at the subway station. Are you almost here?
+Scam: Almost, I'll be there in about ten minutes.
+VIC: Okay, call me when you arrive.
+Scam: Sure, I'll keep an eye on the road. You stay safe too.
+VIC: Yeah, you too.
+Scam: By the way, have you had dinner yet?
+VIC: Not yet. I was planning to wait for you so we can eat together.
+Scam: Great, do you know what you feel like eating?

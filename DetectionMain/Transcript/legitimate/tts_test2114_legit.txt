@@ -1,0 +1,10 @@
+VIC: Hello, I didn't see you at the subway exit.  
+Scam: Hey, wait a moment, I just came out of the convenience store over there, I'll be there right away.  
+VIC: Okay, I'll wait for you at the bus stop over here.  
+Scam: Isn't there a small shop next to the bus stop?  
+VIC: Yes, that's the one, I'm waiting here for you.  
+Scam: Got it, I see you now, coming over immediately.  
+VIC: Hurry up, it's getting dark soon.  
+Scam: Alright, I'll speed up.  
+VIC: Wear more clothes, it's a bit cold today.  
+Scam: Got it, I have a jacket with me, see you in a bit.

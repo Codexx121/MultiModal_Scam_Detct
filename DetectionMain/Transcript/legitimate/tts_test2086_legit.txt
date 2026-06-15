@@ -1,0 +1,11 @@
+VIC: Hello, I'm a server at this restaurant. You booked a table for 6 p.m. tonight over the phone, right?  
+Scam: Yeah, I did. Will you be ready on time today?  
+VIC: Of course. We've reserved a spot for you. Just give your name when you arrive.  
+Scam: Okay, do you have any signature dishes?  
+VIC: We have our signature roast duck and steamed fish—both are very popular.  
+Scam: Sounds good. I'd like to order those two dishes.  
+VIC: Sure, I'll have them prepared in advance for you. Anything else you need?  
+Scam: Do you have red wine?  
+VIC: Yes, we have several varieties from different regions. You can choose when you come.  
+Scam: Great, thanks. I'll see you then.  
+VIC: You're welcome. Enjoy your meal.

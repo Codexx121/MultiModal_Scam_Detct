@@ -1,0 +1,10 @@
+VIC: Hello, my friend said your hot pot is delicious, I'd like to book a table.  
+Scam: Hello, pleased to serve you. What time would you like to book?  
+VIC: Is 6:30 p.m. okay?  
+Scam: Yes, we still have a spot at 6:30. How many people?  
+VIC: Four people, thank you.  
+Scam: Alright, a table for four has been reserved. Do you have any special requests, such as a private room?  
+VIC: No private room, but a quieter spot would be better.  
+Scam: Understood, we’ll try to arrange a quieter area for you. May I have your name and contact details?  
+VIC: My name is Li Hua, phone number 13456789.  
+Scam: Thank you, Mr. Li. We’ve recorded your information. We’ll call you in advance to confirm. Looking forward to your visit!

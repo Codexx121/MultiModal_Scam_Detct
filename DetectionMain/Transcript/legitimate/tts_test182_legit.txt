@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from Xiao Ming Ride-hailing Platform. You just booked a car to the airport, right?
+Scam: Oh, yes, I booked a car.
+VIC: Okay, may I ask where your pickup location is?
+Scam: I'm at the downtown train station, and I'll be ready in about ten minutes.
+VIC: Got it, I'll notify the driver to arrive promptly. Could you provide your contact phone number, please?
+Scam: Sure, my number is 130123456.
+VIC: All right, I've recorded it. You should wait about fifteen minutes, and the driver will arrive.
+Scam: Okay, thank you.
+VIC: You're welcome. If anything changes, the driver will contact you in advance. Have a smooth trip.
+Scam: Thanks, goodbye.

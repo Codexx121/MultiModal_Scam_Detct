@@ -1,0 +1,10 @@
+VIC: Hello, have you arrived at the gate of the community?  
+Scam: I'm almost there. Are you waiting for me at the gate?  
+VIC: Yes, I'm already here. Hurry up, I'm waiting on this side.  
+Scam: Okay, I'll be there right away. Please wait a moment.  
+VIC: Sure, but hurry—it's windy outside and I'm a bit cold.  
+Scam: Got it, I'll try to be quick.  
+VIC: Which intersection is faster for you to come in from?  
+Scam: I'm coming from the main road, it should be quicker.  
+VIC: The main road is busy, be careful—safety first.  
+Scam: Will do. Just wait a few more minutes.

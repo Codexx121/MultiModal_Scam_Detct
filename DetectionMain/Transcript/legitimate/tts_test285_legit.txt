@@ -1,0 +1,15 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: I’d like to find out if you have any beginner‑friendly yoga classes here.  
+Scam: Yes, we offer a yoga program specifically designed for beginners, which will help you gradually adapt to the poses.  
+VIC: How are the class times scheduled?  
+Scam: Typically, classes run on Monday, Wednesday, and Friday from 10:00 a.m. to 11:30 a.m., and in the afternoon from 4:00 p.m. to 5:30 p.m.  
+VIC: Okay, do I need to book in advance?  
+Scam: Yes, to guarantee a spot we recommend calling to reserve a day ahead.  
+VIC: What’s the cost?  
+Scam: A single session costs 80 yuan. If you purchase a monthly pass it’s more economical—1,200 yuan for unlimited sessions.  
+VIC: The monthly pass sounds good; I’ll think about it. By the way, do you provide yoga mats?  
+Scam: Yes, we provide mats, but if you have a preferred one you can bring it yourself.  
+VIC: Okay, thanks for the detailed answers.  
+Scam: You’re welcome. If you have any questions, feel free to ask anytime. We look forward to having you join us. Goodbye.  
+VIC: Goodbye.

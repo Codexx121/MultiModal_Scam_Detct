@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li. Are you still hiring waiters at your restaurant?
+Scam: Hello, Xiao Li, yes, we're still hiring. When would you be available to come in for an interview?
+VIC: Would tomorrow at 2 PM work?
+Scam: Sure, come by at 2 PM tomorrow. Remember to bring the documents you'll need for the interview.
+VIC: Okay, I'll have everything ready. By the way, what type of cuisine does your restaurant mainly serve?
+Scam: We mainly serve Sichuan and Hunan cuisine, which tends to be on the spicier side. Can you handle spicy food?
+VIC: It's okay, I can't handle very spicy food, but I can adapt.
+Scam: That's good. Our working hours are from 10 AM to 10 PM, with a two-hour break in between.
+VIC: Is the workload heavy?
+Scam: It gets busier during peak season, but we arrange work and rest reasonably, so we won't overwork you.
+VIC: Okay, thanks for understanding. See you tomorrow.
+Scam: Okay, see you tomorrow. Be safe on your way.

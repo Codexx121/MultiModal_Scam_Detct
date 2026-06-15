@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, do you have any new movie tickets for sale?
+Scam: Yes, we have tickets for the latest releases. Which movie are you interested in?
+VIC: I'd like to see "Interstellar." Could you tell me what showtimes are available?
+Scam: "Interstellar" currently has showtimes at 2 PM and 7 PM. Which time would you prefer?
+VIC: I'd like the 7 PM showing. Can I book two tickets?
+Scam: Of course. There are still plenty of seats available for the 7 PM showing. I'll book two for you. What information do you need to provide to confirm the booking?
+VIC: My phone number is 138-0013-8000. Please use that number for confirmation.
+Scam: Alright, I've noted it down. Your two tickets for "Interstellar" have been successfully booked for 7 PM. Remember to arrive at the cinema 15 minutes early to pick up your tickets.
+VIC: Okay, thank you for your help.
+Scam: You're welcome. Enjoy the movie. Goodbye!

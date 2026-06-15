@@ -1,0 +1,10 @@
+VIC: Hello, you're heading to the train station, right?
+Scam: Yeah, that's right. I'm planning to go to the train station. Could you pick me up?
+VIC: Sure, just confirm the order first and I'll be on my way.
+Scam: Okay, I'll confirm it right now. How long will it take you to get here?
+VIC: I'm about three kilometers away, so roughly ten minutes.
+Scam: That's quick. I've already confirmed on my end; give me a call when you arrive.
+VIC: Got it. Where's the pickup spot?
+Scam: Right at the entrance of the residential complex. When you get here, just honk and I'll come out.
+VIC: Will do. I'll honk when I arrive to let you know, and drive safely.
+Scam: Thanks, you too—drive safely.

@@ -1,0 +1,13 @@
+VIC: Hello?
+Scam: Hello, are you Xiao Li?
+VIC: Yes, that's me. What can I help you with?
+Scam: I'm Xiao Zhang from the barbershop downstairs. You booked a haircut for tomorrow at 10 a.m.; just confirming if that time works for you.
+VIC: Oh, tomorrow at 10 a.m. works fine, no problem.
+Scam: Great, I'll schedule it. See you tomorrow.
+VIC: Okay, see you tomorrow.
+Scam: By the way, do you have any special requests, like a particular style or coloring?
+VIC: I’d like a short cut, not too short—just something fresh.
+Scam: Got it, I’ll let the barber know. Just come by tomorrow.
+VIC: Okay, thanks.
+Scam: You’re welcome. If you have any questions, feel free to contact me. Bye.
+VIC: Bye.

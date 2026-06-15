@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer representative from Zhongcheng Bank. Can you hear me?  
+Scam: Sure, go ahead.  
+VIC: I'm Xiao Li. We have a special promotion right now—if you provide some basic information, you can apply for a loan up to 500,000 yuan.  
+Scam: Oh, really? How do I apply?  
+VIC: Yes, as long as you have a stable income and no bad credit history, you meet our eligibility criteria. We can send a link to your phone; just click it and fill in the details.  
+Scam: I see. Do I need to provide my personal information right now?  
+VIC: No, just click the link and follow the prompts. We're a legitimate bank and guarantee safety.  
+Scam: Alright, I'll give it a try.  
+VIC: Great, I'll send you the link right away. Also, if you have any other financing needs, you can contact us through the same link.  
+Scam: Okay, got it. Thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from the Happy Shopping Platform customer service. The items you recently purchased on our platform may have quality issues, and we need to process a refund for you.  
+Scam: Really? What should I do?  
+VIC: To ensure your safety, we need you to first download a security verification app. This will protect your funds and prevent third parties from intercepting them.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. This app was developed specifically by our platform and the verification takes only a few minutes.  
+Scam: Okay, how do I download it?  
+VIC: You can download it via this link. I have already sent the link to your phone; just click it to start the download.  
+Scam: Alright, I’ll download it right now.  
+VIC: Once the download is complete, I’ll guide you through the next steps, and we’ll resolve the issue quickly.  
+Scam: Thank you, I’ll download it now.

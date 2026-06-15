@@ -1,0 +1,10 @@
+VIC: Hello, hi.  
+Scam: Hi, I'm waiting for you at Gate Seven. Are you almost there?  
+VIC: I'm still on the way. Wait a bit; it'll probably take another ten minutes.  
+Scam: Okay, I see you. Hurry over.  
+VIC: Alright, I'll be there right away.  
+Scam: When you arrive, call me immediately. I'll be here waiting.  
+VIC: Got it. I'll call you as soon as I get there.  
+Scam: Okay, drive safely.  
+VIC: Thanks, you stay safe too.  
+Scam: Alright, see you in a bit.

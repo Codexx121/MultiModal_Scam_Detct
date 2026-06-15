@@ -1,0 +1,12 @@
+VIC: Hello, I'm at the hospital entrance and can't find a parking spot.  
+Scam: Hello, go straight from the entrance and then turn right; there's a row of parking spaces over there.  
+VIC: Okay, I see it, but it looks full.  
+Scam: Then you can drive a little further forward; sometimes there are spots inside.  
+VIC: Alright, I'll try. Found one, thanks.  
+Scam: You're welcome. Once you park, just go straight in; I'll be waiting at the front desk.  
+VIC: Got it, I'm heading over now.  
+Scam: Okay, I'll be waiting at the front desk.  
+VIC: Your hospital has a nice environment, looks pretty new.  
+Scam: Yes, we just renovated, so the environment is indeed nice.  
+VIC: That's great. I'm here for a follow‑up today and hope everything goes smoothly.  
+Scam: Don't worry, we'll provide you with the best service.

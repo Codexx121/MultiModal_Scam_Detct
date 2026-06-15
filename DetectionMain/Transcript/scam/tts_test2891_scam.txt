@@ -1,0 +1,10 @@
+VIC: Hello, this is Tencent Financial Customer Service. I'm customer service representative Li Ming. We found that you have an unresolved order that needs your assistance.
+Scam: What order?
+VIC: There's an issue with one of your purchase orders. The merchant says they need to process a refund for you, but they require some information to verify your identity.
+Scam: Oh, what do I need to do?
+VIC: Just click the link we sent you, fill in the required information, and the refund will be processed smoothly.
+Scam: Okay, I'll take care of it right away.
+VIC: The link has been sent to your phone; please check it. If you encounter any problems during the process, you can contact me at any time.
+Scam: I got the text message; I'll fill it out now.
+VIC: Great, thank you for your cooperation. If you have any questions, you can call our customer service hotline at any time.
+Scam: Okay, thank you.

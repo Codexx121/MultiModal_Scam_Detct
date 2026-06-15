@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Liu, a client manager from Hangzhou Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we’ve just launched a special loan product with low thresholds and fast disbursement. I wonder if you’d be interested in learning more about it?  
+Scam: Oh, my cash flow is okay at the moment, but you can give me a brief overview.  
+VIC: Sure. This product is aimed at small‑and‑medium business owners and individual merchants. The interest rate is very favorable, and the paperwork is simple.  
+Scam: Sounds good. How do I apply?  
+VIC: Just download our bank’s official app and follow the prompts.  
+Scam: Download an app? That doesn’t feel very safe.  
+VIC: No worries, our app is certified secure by the authorities, and there’s a new‑user gift package available for download right now.  
+Scam: Alright, I’ll think about it.  
+VIC: Okay, if you have any questions, feel free to contact me. My phone number is 133‑1234‑5678. I hope our service can be of help to you.

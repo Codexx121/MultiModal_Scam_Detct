@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaomei, customer service representative at Food Plaza. Have you dined with us recently?
+Scam: Hello, I haven't been there recently. What's up?
+VIC: We have a newly launched summer special set meal. Would you like to learn more about it?
+Scam: Sure, what do you recommend?
+VIC: We recommend a seafood platter with a refreshing salad and iced drinks. It's perfect for summer.
+Scam: Sounds good. How about the price?
+VIC: The original price is 150 yuan, but now it's only 120 yuan, and we're also giving away a small dessert.
+Scam: When can I come?
+VIC: Our daily business hours are from 11 a.m. to 9 p.m. You can come anytime.
+Scam: Okay, I'll come tomorrow at noon. Remember to save me a seat.
+VIC: Alright, see you tomorrow at noon. We look forward to your visit.

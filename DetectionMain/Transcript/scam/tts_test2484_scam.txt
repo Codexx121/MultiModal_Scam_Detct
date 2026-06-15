@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Tianheng Technology. I'm customer service representative Xiao Li. We noticed that you recently purchased a phone on our platform, but you haven't confirmed receipt yet. Is there any issue?  
+Scam: Oh, really? I did buy a phone, but there's no problem. I've already received it and it's fine.  
+VIC: That's great, but our system shows you haven't completed the final confirmation. If you don't confirm, there might be a deduction issue. Could you please confirm it?  
+Scam: I see. How do I confirm?  
+VIC: It's very simple. Just click the link in the text message we sent you and follow the prompts to complete the confirmation.  
+Scam: Okay, I'll do it right now.  
+VIC: If you encounter any problems during the process, feel free to contact me. My phone number is 0760-1385-423, and you can also add me on WeChat—the WeChat ID is the same as the phone number.  
+Scam: Can I add you on WeChat?  
+VIC: Of course. Once you add me, I can help you resolve any issues more conveniently.  
+Scam: Alright, I'll add you on WeChat.

@@ -1,0 +1,10 @@
+VIC: Hello, hello, can you hear me?  
+Scam: Yeah, I hear you. What's up?  
+VIC: Hi, I'm a customer‑service manager from SpeedLoan Finance. Do you currently need any cash flow assistance?  
+Scam: Not right now, but I'm planning to remodel my house soon, so I might need a loan.  
+VIC: Great, we actually have a low‑interest loan product that's perfect for someone in your situation. You just need to provide some basic personal information and we can process it for you.  
+Scam: How do I apply?  
+VIC: It's very simple. Just click this link, fill in the required details, and a dedicated representative will contact you.  
+Scam: Sure, I'll give it a try.  
+VIC: Okay, here's the link: (simulated call, actually a voice description) http://example.com/loan. Click it and follow the prompts.  
+Scam: Got it, thanks.

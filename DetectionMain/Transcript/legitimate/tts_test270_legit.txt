@@ -1,0 +1,12 @@
+VIC: Hello, are you open yet?  
+Scam: Hello, we are open now. How can we help you?  
+VIC: I'd like to know about today's special offers.  
+Scam: Today our special item is summer sandals—originally 150 yuan, now only 100 yuan.  
+VIC: Oh, I'm quite interested. Do you have size 36?  
+Scam: Yes, we have size 36 in stock. If you need them, you can come by and try them on.  
+VIC: Okay, I'll be at your store in about half an hour.  
+Scam: Great, we'll be waiting for you in the store.  
+VIC: How do I get to your store?  
+Scam: Exit XinTiandi Mall, walk north along Silk Road Global Phase II for about 500 meters, and our store will be on the right.  
+VIC: Got it, thanks. See you then.  
+Scam: You're welcome. See you then.

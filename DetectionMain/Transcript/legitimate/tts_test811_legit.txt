@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I’d like to ask if you’re still offering massage services?  
+Scam: Yes, we are. Are you looking to book an appointment?  
+VIC: Yes, I’d like to book a neck and shoulder massage. I’ve been working too hard lately.  
+Scam: Sure, we offer a variety of massages, including neck and shoulder. Which day would you like to book?  
+VIC: Would tomorrow at 4 p.m. work?  
+Scam: Tomorrow at 4 p.m. is available. Do you need to pay a deposit in advance?  
+VIC: Do I need to pay a deposit? How much?  
+Scam: The deposit is 50 yuan, payable via WeChat Pay.  
+VIC: Okay, I’ll pay it right away.  
+Scam: Once we receive the deposit, we’ll confirm the appointment. See you tomorrow.  
+VIC: Thank you. Goodbye.  
+Scam: Goodbye.

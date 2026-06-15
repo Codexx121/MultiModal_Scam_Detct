@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a client manager from Huaxia Bank. Do you have any recent cash flow needs?  
+Scam: Hello, Mr. Wang. I do have a bit of a need, but my loan limit at the bank has already been exhausted.  
+VIC: That’s fine. We now have a special green channel for premium clients that allows quick approval. All you need to do is provide some basic information, and we can apply for you.  
+Scam: Is that really possible? What do I need to do?  
+VIC: Of course. Just download our official app and fill in the relevant details, and we’ll process it quickly for you.  
+Scam: Okay, how do I download your app?  
+VIC: You can scan the QR code I’ll send you to download it, or simply click the link I’ll send—very convenient.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! I’ll send the QR code and link to your phone. Please keep an eye out.  
+Scam: Thank you, Mr. Wang.

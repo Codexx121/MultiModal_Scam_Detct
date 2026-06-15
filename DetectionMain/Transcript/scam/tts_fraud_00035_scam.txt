@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of XYZ Bank. We have detected unusual activity on your account, and for the safety of your funds, we need you to cooperate with us for identity verification. Is now a convenient time for you?  
+Scam: Hello, I’m available now. Is there a problem with my account?  
+VIC: Your account recently had a large transfer, and we suspect it may be fraudulent. To ensure your funds are safe, we need to verify some information. Have you recently made a large transfer?  
+Scam: I haven’t made any large transfers; that’s really strange. What do I need to do to confirm this?  
+VIC: Okay, to confirm whether this is fraud, we need you to provide your ID number and the last four digits of your bank card so we can verify. Can you give me that information?  
+Scam: Sure, my ID number is… (pause) hold on, I need to get my ID. Can you wait a moment?  
+VIC: Of course, please confirm as soon as possible. Time is tight because this suspicious transaction could complete at any moment, and we want to resolve it quickly to protect your funds.  
+Scam: Okay, I’ll get it right away. You’ve really helped me a lot, thank you. I’ll be back immediately.  
+VIC: Alright, we’ll be here waiting for you. Please return as soon as possible, and we’ll handle the issue immediately. Thank you for your cooperation.  
+Scam: Okay, I’ll be back right away. Thank you for your help.  
+VIC: Okay, we’ll be here waiting for you. Please return as soon as possible, and we’ll handle the issue immediately. Thank you for your cooperation.

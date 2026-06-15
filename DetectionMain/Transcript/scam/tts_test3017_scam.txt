@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm Manager Zhang from Rural Commercial Bank. We have a very good loan product—do you have any financing needs?
+Scam: A loan? I'm not planning on that right now.
+VIC: Oh, I see. Have you heard about the investment plan we just launched? It offers stable returns with low risk.
+Scam: Investment? I'm not very familiar—how does it work?
+VIC: It's simple. Just download our bank's official app, register, and you'll see all the details and can purchase directly.
+Scam: Download the app? Is it safe?
+VIC: Absolutely. We're a reputable bank, so you can trust it. Plus, new users get a welcome package, which is a great deal.
+Scam: Alright, I'll give it a try.
+VIC: Great, I'll send you the link now. Just follow the instructions, and feel free to contact me if you have any questions.
+Scam: Okay, thanks.

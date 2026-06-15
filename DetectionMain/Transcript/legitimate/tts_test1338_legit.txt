@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: Your food delivery has arrived. Where are you?
+Scam: I'm still at the office working overtime. Just leave it at the front desk — I'll come down to get it in a bit.
+VIC: Sure, I'll leave it at the front desk. Remember to come pick it up.
+Scam: Okay, thanks. I appreciate it.
+VIC: No problem, it's my job.
+Scam: By the way, my colleague also ordered food. Could you see if you can deliver it together?
+VIC: Sure, no problem. I'll bring it over to him in a moment.
+Scam: That's great. Sorry for the trouble, and thanks again.
+VIC: No worries. We're here to serve everyone.

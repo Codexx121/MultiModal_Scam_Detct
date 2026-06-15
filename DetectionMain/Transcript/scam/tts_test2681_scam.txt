@@ -1,0 +1,11 @@
+VIC: Hello, this is SpeedLoan Financial Customer Service Center, I'm customer service representative Xiao Li.  
+Scam: Hello, what does SpeedLoan Financial do?  
+VIC: We provide fast loan services, no collateral, quick approval, and same‑day disbursement.  
+Scam: Sounds good, I actually need some cash flow right now.  
+VIC: Great, to help you get the loan faster we’ll need you to provide some personal information first.  
+Scam: Okay, what information do you need?  
+VIC: Your ID number, bank account details, and a verification code, which we’ll send to you via SMS.  
+Scam: What’s the verification code for?  
+VIC: The code is used to verify your identity and ensure the security of your information. Once you receive it, tell me and we can move to the next step.  
+Scam: Alright, I’ll wait for the text.  
+VIC: Once you get the code, just let me know and we’ll process your loan application as quickly as possible.

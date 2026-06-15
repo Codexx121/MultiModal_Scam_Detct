@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager from the Rural Commercial Bank.  
+Scam: Hi, what's going on?  
+VIC: We recently launched a high-quality loan service. For valued clients, we offer a five‑year standby fund with interest first, principal later. Do you have any upcoming funding needs?  
+Scam: Oh, I do have a bit of cash‑flow trouble lately. Can you explain in more detail?  
+VIC: Of course. This loan product is very convenient—no collateral, fast disbursement. You just need to download our app, register an account, and fill in the required information, and we can provide the service.  
+Scam: Download the app? How exactly do I do that?  
+VIC: Yes, just click this link to download our app. After registering, a specialist will guide you through the next steps.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I've already sent the link to your phone. After downloading, remember to contact me—I can help you get approved quickly.  
+Scam: Okay, thanks for your help.

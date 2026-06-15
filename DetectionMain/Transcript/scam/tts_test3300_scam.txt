@@ -1,0 +1,12 @@
+VIC: Hello, may I speak with Li Ming?
+Scam: Yes, who is this?
+VIC: I'm a customer service representative from JD Finance. Our records show you have an outstanding loan on our platform, and I'd like to discuss your repayment plan.
+Scam: Oh, I see. I'm a bit short on cash lately.
+VIC: I understand. We’ve recently introduced a new repayment option that can extend the term and ease your payment burden.
+Scam: How does it work?
+VIC: You can download our latest app and adjust your repayment plan directly through it—it's very simple.
+Scam: Okay, I’ll download it and take a look.
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact our support. By the way, to make future communication easier, could you add me on WeChat?
+Scam: WeChat? Alright, tell me your ID.
+VIC: My WeChat ID is jingdongjinrong123. Add me as a friend and I can help you with any issues you encounter.
+Scam: Sure, I’ll add you.

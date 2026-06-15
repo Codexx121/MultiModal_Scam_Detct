@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank, employee number 200505. You previously inquired about our loan services, and now we have a new loan product with a very low monthly interest rate that would be perfect for you.  
+Scam: Oh, really? What conditions do you require for the loan?  
+VIC: As long as you have a stable source of income and a good credit history, you can apply. Plus, we’re offering a special promotion today—if you apply today, you’ll receive an additional interest discount.  
+Scam: Sounds good, but I’m not very familiar with these loan products. How do I apply?  
+VIC: It’s very simple. I’ll send you a link that contains an application form. Just fill it out and submit it.  
+Scam: A link? Aren’t you a phone service? How do you send me a link?  
+VIC: We do it this way for your convenience. We’ll send you a link via text message so you can fill out the details directly on your phone—fast and easy.  
+Scam: What if I’m not able to do it right now?  
+VIC: You can do it later, but please note that this offer ends today. It’s not available after that. If you need, I can send you the link right away.  
+Scam: Okay, send it then. I’ll take a look.  
+VIC: Sure, I’ll send it to you now. Also, if you have any questions, feel free to call our customer service hotline or add my WeChat; I’m available to help anytime.  
+Scam: Okay, thank you.

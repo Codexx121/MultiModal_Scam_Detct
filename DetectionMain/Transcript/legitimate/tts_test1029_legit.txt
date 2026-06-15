@@ -1,0 +1,10 @@
+VIC: Hello, this is Huahua Hair Salon, Xiao Wang speaking. You booked a haircut appointment with us for Friday afternoon. I'm calling to confirm if you can still make it.
+Scam: Hello, I'm Xiao Li. Let me check my schedule. Friday afternoon should be fine.
+VIC: Great, let's confirm the time then. It's 3 PM, correct?
+Scam: Yes, that's right, 3 PM.
+VIC: Perfect. We'll have everything ready for you at 3 PM on Friday. Just a heads up, if there's any change in your schedule, please let us know at least two hours in advance.
+Scam: Got it, I'll keep that in mind. Thanks for the reminder.
+VIC: You're welcome. If you have any other requests, like a specific hairstyle design, feel free to let me know in advance.
+Scam: I'd like a simple short haircut, nothing too complicated.
+VIC: Understood, we'll design it according to your preferences. If there's anything you're not satisfied with, you can let us know at any time during the haircut.
+Scam: Okay, thanks. See you on Friday then.

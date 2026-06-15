@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Where are you?  
+VIC: I'm near the mall. How about you?  
+Scam: I'm at home. Is there something you need?  
+VIC: I want to buy a new phone case. Do you have any shop recommendations?  
+Scam: Sure. Last time I got one at that electronics store on the third floor—good quality and a reasonable price.  
+VIC: That's great, I'll go check it out right away.  
+Scam: Okay, don't forget to see if they have any promotions.  
+VIC: Yeah, will do. Thanks for the suggestion.  
+Scam: You're welcome. Let me know if you find something good.

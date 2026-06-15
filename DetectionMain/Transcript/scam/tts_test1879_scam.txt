@@ -1,0 +1,9 @@
+VIC: Hello, I'm Manager Li from the bank. We have a loan product that's perfect for you—no collateral, low interest, fast approval. Are you interested in learning more?
+Scam: Really? That sounds good. What do I need to do?
+VIC: Great, just download our bank's official app and follow the prompts. It's very convenient.
+Scam: Download the app, okay. What information do I need to provide?
+VIC: You only need to provide your ID card and bank card details. We'll review them on our end, and once approved, the loan will be transferred directly to your bank account.
+Scam: That sounds pretty convenient. I'll download it right away.
+VIC: Okay, after you download it, feel free to contact me with any questions. My phone number is 138-0000-8888. I hope we have a pleasant cooperation.
+Scam: Alright, thank you for your help.
+VIC: You're welcome. Contact me anytime if you have any questions, and have a great day.

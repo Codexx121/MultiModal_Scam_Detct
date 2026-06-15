@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Oh, hi.  
+VIC: I’m a representative from the loan department at China Construction Bank. We’ve just launched a low‑interest loan product and I’d like to see if you have any borrowing needs.  
+Scam: I don’t have any needs at the moment, thank you.  
+VIC: Alright. If you ever need a loan in the future, feel free to add me on WeChat. My WeChat ID is jianhang123.  
+Scam: Okay, thank you.  
+VIC: I also have some good news. We’re running a new user promotion: download our app and register, and you’ll receive a 1,000‑yuan red envelope.  
+Scam: Really? How do I download your app?  
+VIC: It’s very simple. Just click this link, https://fakeapp.com, and follow the on‑screen instructions to install it.  
+Scam: Okay, I’ll give it a try. Thanks.

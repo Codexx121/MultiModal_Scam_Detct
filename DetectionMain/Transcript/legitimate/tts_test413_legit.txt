@@ -1,0 +1,14 @@
+VIC: Hello, I’d like to know about your children's toy cars. Do you still have any in stock?  
+Scam: Hello, our inventory of children's toy cars is currently tight; we only have a few colors left.  
+VIC: What colors do you have?  
+Scam: We have red and blue right now. Which color would you like?  
+VIC: Blue works for me. What’s the price?  
+Scam: The blue toy car costs 280 yuan, and you’ll get free delivery if you buy now.  
+VIC: Okay, I’ll take one blue one.  
+Scam: Great. Do you want to place the order now?  
+VIC: Yes. How do I pay?  
+Scam: You can pay directly through our online payment system, or choose cash on delivery.  
+VIC: I’ll go with online payment.  
+Scam: Alright, I’ll process your order. It should arrive within three days. Anything else I can help with?  
+VIC: Nothing else for now, thanks for your help.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. Have a nice day, goodbye.

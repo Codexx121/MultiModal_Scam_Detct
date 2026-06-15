@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Xiaoxiao?  
+Scam: Yes, who is this?  
+VIC: I'm Manager Zhang, a client manager at HSBC. We noticed you applied for our credit card a month ago but haven't activated it yet, and we wanted to see if you encountered any issues.  
+Scam: Oh, that's right. I've been busy lately and haven't had a chance to deal with it.  
+VIC: I understand. To make it easier for you, we can complete the activation with a simple online verification. You can click this link to go directly to our secure page and proceed.  
+Scam: Okay, how do I know the link is safe?  
+VIC: Our links are encrypted, so you can rest assured. Also, to verify our identity, I can send you a verification code via SMS. Once you receive it, just tell me the code, and that will confirm who we are.  
+Scam: Alright, I'll give it a try.  
+VIC: Great, just a moment. I'll send you the SMS right away. Please watch for the message and let me know the code when you get it.  
+Scam: Okay, I'm waiting.

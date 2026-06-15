@@ -1,0 +1,9 @@
+VIC: Hello, this is customer service from the e‑commerce platform. I’m calling to remind you that you have over 78,000 points in your account, and they will expire at midnight tonight.  
+Scam: Oh, really? I had no idea I had that many points.  
+VIC: Those points were earned from your previous purchases on our platform. You can redeem them for a wide range of products—electronics, household items, and more—at great value.  
+Scam: I see. How do I go about redeeming them?  
+VIC: Simply log in to our platform, go to your personal center, and select the points mall. There you’ll see all the items available for redemption.  
+Scam: Got it. I’ll check it out in a bit. Thanks for the heads‑up.  
+VIC: You’re welcome. If you run into any issues while using the service, feel free to contact our support at any time. Happy shopping!  
+Scam: Thanks. Goodbye.  
+VIC: Goodbye.

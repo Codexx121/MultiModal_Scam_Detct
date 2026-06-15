@@ -1,0 +1,10 @@
+VIC: Hello, this is a waiter from XYZ Restaurant. You booked a table for 6 p.m. tonight—just checking in with you.  
+Scam: Oh, okay. I remember, thanks for the reminder.  
+VIC: No problem. We’ve also prepared the steak you ordered last time. Would you like to confirm that?  
+Scam: Yeah, the steak last time was really good. Let’s stick with that again.  
+VIC: Great, I’ll confirm that for you. Also, we’ve just launched a new dessert—would you like to try it?  
+Scam: Sounds good, let’s add the new dessert this time.  
+VIC: All set, I’ve noted it. See you at 6 p.m. tonight; hope you’ll enjoy our new dessert.  
+Scam: Okay, thanks. See you tonight.  
+VIC: No problem. See you tonight.  
+Scam: Yeah, drive safe.

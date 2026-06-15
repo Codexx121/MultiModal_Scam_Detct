@@ -1,0 +1,10 @@
+VIC: Hello, hi, this is Xiao Li. I ordered a Kung Pao Chicken from your restaurant — why hasn't it been delivered yet?
+Scam: Hello, Xiao Li, this is your delivery driver. I'm on the way right now, but I've run into a bit of traffic. It should take about ten more minutes.
+VIC: Oh, I see. Sorry to trouble you — I have a meeting soon, so could you hurry a bit?
+Scam: Sure, I'll try my best to get there as fast as possible. I'm really sorry for the inconvenience.
+VIC: No problem. Please be safe on the road, and just give me a call when you arrive.
+Scam: Got it, I will. Thanks again for your understanding. Your phone number on file is 33667788, right?
+VIC: Yes, that's the number.
+Scam: Alright, I'll give you a call when I arrive. Thanks again for your patience.
+VIC: Okay, drive safely.
+Scam: Will do. Goodbye.

@@ -1,0 +1,8 @@
+VIC: Hello, I'm at the entrance of your neighborhood. Could you come out and help me pick up a package?
+Scam: Hello, I'm not home right now. Could you leave it at the property management office? I'll pick it up later.
+VIC: Sure, what time does the property management office close?
+Scam: It closes at 8 PM. When would be a convenient time for you to come by?
+VIC: Then I'll come pick it up around 6 PM, is that okay?
+Scam: 6 PM works. When you arrive, make sure to call me so I can confirm.
+VIC: Got it, I'll contact you then. Thanks.
+Scam: You're welcome. Be safe on the road.

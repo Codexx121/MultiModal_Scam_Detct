@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Ping An Bank, my name is Li Hua.
+Scam: Hello, what can I help you with?
+VIC: We noticed you’ve been looking for loan information recently. We have an unsecured loan product with low interest and fast approval.
+Scam: Oh, I see. I’ve actually been needing some funds lately.
+VIC: Great, I have an exclusive link for you. Click it and fill out the information, and you can apply quickly.
+Scam: Okay, I’ll give it a try.
+VIC: By the way, if you encounter any issues during the process, you can add me on WeChat and I’ll assist you promptly.
+Scam: Sure, thanks.
+VIC: You’re welcome. My WeChat ID is LH123456; please add a note that it’s for loan consultation.
+Scam: Okay, I’ll add you right away.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the bank customer service center. We have detected abnormal login activity on your account and need to verify your identity immediately to ensure account security. Have you logged into your bank account recently?
+
+Scam: I have logged in recently, but I used my own devices and passwords, so there shouldn't be any problem, right? What exactly did you find as abnormal?
+
+VIC: We apologize for the inconvenience. We found multiple login attempts from an unknown IP address. For your financial safety, we need to conduct identity verification right away. Please provide your name and ID card number so we can proceed with further verification.
+
+Scam: Wait, how can I be sure you are a bank employee? Can you give me your employee number and name? Also, I'm going to hang up now and call the bank's customer service line directly to confirm this matter.
+
+VIC: Thank you for your cooperation. Because you have shown some caution, we are unable to continue with the identity verification at this time. We recommend that you immediately change your account password and monitor account activity. If any other suspicious activity occurs, we will contact you again. Have a pleasant day!
+
+Scam: Okay, thanks for the reminder. I'll be careful. Goodbye.

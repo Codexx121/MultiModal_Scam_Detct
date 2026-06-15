@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I was wondering what your special dishes are this week?
+Scam: This week we have our signature roast duck and spicy stir-fry pot, both are very popular. Would you like to give them a try?
+VIC: That sounds great. I'm planning to come by on Saturday. What time do you open?
+Scam: We open at 11 AM and close at 9 PM. We're open on weekends too.
+VIC: Got it. I'll arrive around 2 PM. Do I need to make a reservation in advance?
+Scam: For 2 PM, I'd recommend booking ahead. Weekends tend to be quite busy, so a reservation will guarantee you a table.
+VIC: Alright, can I reserve a table for four people?
+Scam: Of course, I've booked it for you. Just give your name when you arrive.
+VIC: That's great, thanks. By the way, do you have outdoor seating?
+Scam: Yes, we have a dedicated outdoor air-conditioned area. It's very comfortable.
+VIC: That's wonderful. We'll sit there then. Thanks for your help.
+Scam: You're welcome. We look forward to seeing you. Feel free to reach out anytime if you have any questions.

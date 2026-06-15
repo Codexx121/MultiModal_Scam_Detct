@@ -1,0 +1,2 @@
+VIC: Hello, I'm a customer service representative from your bank. We've recently noticed some unusual activity on your account, and to protect your funds we need you to cooperate with a simple identity verification. Are you available now?  
+Scam: Huh? My account has issues? (tone suddenly wary) Wait, how do I know you're really a bank representative? Do you have any proof? And banks usually don't call proactively to request identity verification, right?

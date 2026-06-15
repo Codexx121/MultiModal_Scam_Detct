@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Zhang. I'd like to ask about your fitness classes.  
+Scam: Hello, Xiao Zhang, I'm a customer service representative from the fitness club. How can I help you?  
+VIC: I'd like to know the difference between your monthly and quarterly passes.  
+Scam: The main differences are the duration and price. A monthly pass is suitable for short‑term trial, while a quarterly pass offers a better price and larger discounts.  
+VIC: What are the specific costs?  
+Scam: The monthly pass costs 300 yuan, and the quarterly pass costs 800 yuan.  
+VIC: That sounds good. Can I try a session first?  
+Scam: Of course, we offer a free trial class so you can experience it first.  
+VIC: Okay, when can I come for the trial?  
+Scam: You can come tomorrow at 4 p.m.; it's a quieter time, so the experience will be better.  
+VIC: Sure, I'll be there at 4 p.m. tomorrow. Thanks for your help.  
+Scam: You're welcome. We look forward to your visit. If you have any other questions, feel free to contact me.

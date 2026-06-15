@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Hmm, who are you?
+VIC: I'm Xiao Wang, a customer service specialist from Alibaba. We noticed that your store's traffic hasn't been great lately, and we wanted to see if you might need some help.
+Scam: Oh, what kind of help can you offer?
+VIC: We have a specialized optimization service for small and medium businesses that can boost your store's traffic and conversion rates. Right now there's a limited-time offer—you just need to click the link to take advantage.
+Scam: A link? How does it work?
+VIC: Yes, you simply click the link and follow the prompts. Our team will handle the professional optimization for you.
+Scam: Is that link safe?
+VIC: Absolutely safe. We're a legitimate company, and the link is provided through Alibaba's official channels, so you can trust it.
+Scam: Alright, I'll give it a try.
+VIC: Great! You're the best. If you have any questions, feel free to contact me. Wishing you great business success!

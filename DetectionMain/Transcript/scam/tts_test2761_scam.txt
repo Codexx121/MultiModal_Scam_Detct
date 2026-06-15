@@ -1,0 +1,10 @@
+VIC: Hello, this is the Customer Service Center of Bank of China, I’m customer service manager Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we’ve noticed some abnormal activity on your account that may involve unsafe transactions. To protect your funds, we need you to cooperate with a simple verification.  
+Scam: Is this real? How do I cooperate with the verification?  
+VIC: Just follow the link I’ll send you, click it, and enter your bank card number and verification code. That will confirm your identity.  
+Scam: Okay, how do I know the link is safe?  
+VIC: Rest assured, we’re Bank of China, the link is absolutely safe, and we’ll guide you through the whole process to make sure there’s no problem.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, I’ll send you the link right away. Please check for it and let me know once you’ve completed the steps.  
+Scam: Got it, thanks.

@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hi, is this Xiao Li?
+VIC: Yes, that's me. Who are you?
+Scam: I'm Xiao Wang, remember? We had a meal together last time.
+VIC: Oh, I remember now. Hi, hi.
+Scam: How have you been lately?
+VIC: Not bad, just a bit busy with work. How about you?
+Scam: Same here, lots of projects recently, working overtime.
+VIC: That sounds tough. Are you free this weekend? How about we go have tea together?
+Scam: Sure, I should be free this weekend. What time?
+VIC: How about 2 p.m., at that old spot—you know the one?
+Scam: Got it, got it. See you then.
+VIC: Okay, see you then.
+Scam: Alright, see you weekend.
+VIC: Sure, see you weekend. Bye.
+Scam: Bye, see you.

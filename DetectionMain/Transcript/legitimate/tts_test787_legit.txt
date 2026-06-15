@@ -1,0 +1,12 @@
+VIC: Hey, hello, talk to me.  
+Scam: Hey, what are you saying?  
+VIC: Hey, did you book a ride?  
+Scam: I just tried to book a ride and it said the order failed, and now my phone can’t connect to the internet.  
+VIC: I’m already at the school entrance. Where are you?  
+Scam: I’m under the teaching building; I still can’t connect to the internet to check the order status.  
+VIC: Try to see if you can get online. I’ll wait here.  
+Scam: Okay, I’ll give it a try.  
+VIC: Alright, let me know when you’re back.  
+Scam: I’m online now. Are you still at the school entrance?  
+VIC: Yes, I’m still here. Come out, I’ll wait for you.  
+Scam: Okay, I’ll be out in a moment.

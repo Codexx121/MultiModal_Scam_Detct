@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if your restaurant has a vegetarian menu?
+Scam: Hello, yes, we do. We have a variety of vegetarian dishes here. Which one would you like to know about?
+VIC: I'd like to know what your signature vegetarian dish is?
+Scam: Our signature vegetarian dish is the Three Fresh Delicacies, which includes mushrooms, mung bean sprouts, and carrots. It's very popular.
+VIC: That sounds great. What are your restaurant's business hours?
+Scam: Our restaurant is open from 11 a.m. to 9 p.m., and on weekends we extend to 10 p.m.
+VIC: Okay, I'll come by around 6 p.m. tomorrow evening. Do I need to make a reservation in advance?
+Scam: To ensure you have a seat, I'd recommend making a reservation. I can help you book a table for four, if that works?
+VIC: Sure, please book a table for four.
+Scam: Alright, I've reserved a table for four at 6 p.m. tomorrow evening. If you have any other requests, feel free to contact us anytime.
+VIC: Great, thanks. See you then.
+Scam: You're welcome. See you then, and have a wonderful day.

@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hello, I made a reservation at your restaurant and would like to confirm it.
+VIC: Hello, when did you make the reservation?
+Scam: I booked it around 10 a.m. this morning, under the name Li Hua.
+VIC: Let me check. Mr. Li Hua, your reservation is confirmed for a table at 7 p.m. tonight, correct?
+Scam: Yes, I’ll be there at seven. Do you have parking available?
+VIC: Yes, there’s a free parking lot right next to the restaurant; just drive over.
+Scam: Great, I’ll arrive around 6:30, a bit early.
+VIC: Okay, we’ll have everything ready for you at 6:30. When you get here, just tell the front desk your name and I’ll show you to your seat.
+Scam: Thank you for your help, see you then.
+VIC: You’re welcome. We look forward to your visit—see you soon.

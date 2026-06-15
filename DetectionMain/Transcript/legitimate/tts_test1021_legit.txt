@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I just moved into this neighborhood and I'm not very familiar with the area yet. Could you tell me how to get to the nearest supermarket?
+Scam: Oh, you can exit through the west gate of the community, walk straight for about five hundred meters, then turn right. You'll see a large red sign — that's the one.
+VIC: Great, thank you. Also, I was wondering if there are any good restaurants around here, preferably ones that serve hometown-style food.
+Scam: There are quite a few good restaurants in this area. If you like Sichuan cuisine, you could try "Spicy Paradise" — the flavors are very authentic.
+VIC: Now that you mention it, I'm getting a bit hungry. How far is Spicy Paradise roughly?
+Scam: Not far at all. After you come out of the supermarket, head north for about three hundred meters and you'll be there.
+VIC: Perfect, I'll go try it today then. By the way, is this a good time to go?
+Scam: This is a great time to go. They usually open at eleven-thirty, so it won't be too crowded.
+VIC: Great, thank you so much for your help — you've really been a huge help.
+Scam: You're welcome. Feel free to come find me anytime if you have any questions. I hope you enjoy living here.

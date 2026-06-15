@@ -1,0 +1,15 @@
+VIC: Hello, may I ask if this is a car rental service?  
+Scam: Oh, hello, yes, I'd like to learn more about renting a car.  
+VIC: Sure, what type of vehicle are you interested in? We have three options: economy, comfort, and luxury.  
+Scam: Hmm, I'm planning to rent a comfort model, mainly for a weekend trip.  
+VIC: Got it, the comfort model is great for short trips. Do you have a driver's license?  
+Scam: I do, I just got my license not long ago, about a month ago.  
+VIC: No problem, new drivers can rent too, but there is a new-driver fee.  
+Scam: How much is the new-driver fee?  
+VIC: It's a one-time charge of 200 yuan. Also, a deposit of 5,000 yuan is required when you rent.  
+Scam: Oh, how do I pay the deposit? Can I use WeChat?  
+VIC: Yes, WeChat Pay works. If your WeChat credit score isn’t high enough, you might need to use Alipay.  
+Scam: Okay, got it. Do I need to make a reservation in advance?  
+VIC: Yes, we recommend booking ahead so we can have a car ready for you.  
+Scam: All right, I plan to rent a car this weekend and will get in touch then. Thanks!  
+VIC: You're welcome. Feel free to contact us with any questions. Have a great weekend!

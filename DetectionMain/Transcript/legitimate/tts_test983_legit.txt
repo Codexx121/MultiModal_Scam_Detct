@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hmm, hi
+VIC: I'm the barber you booked before. Can you come tomorrow morning?
+Scam: Sure, what time?
+VIC: Is 9 o’clock okay?
+Scam: 9 o’clock works, but you might have to wait a bit; there's another client before you.
+VIC: No problem, I'll come at 9:30 then, that should be just right.
+Scam: Okay, see you at 9:30.
+VIC: By the way, I want to change my hairstyle this time. Do you have any suggestions?
+Scam: Your previous style suited you well. This time you could try something a bit shorter with some layers—it’ll look younger.
+VIC: I'll go with your advice; you decide then.
+Scam: Got it, see you tomorrow.

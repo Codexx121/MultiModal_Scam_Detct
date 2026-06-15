@@ -1,0 +1,10 @@
+VIC: Hello, are you still open?
+Scam: Hello, we are still open. How can I help you?
+VIC: I'd like to know about your signature dishes and how much they cost.
+Scam: Our signature dishes include braised pork belly, steamed fish, and kung pao chicken. The prices are very reasonable, around thirty to fifty yuan per dish.
+VIC: Sounds great. I'd like to make a reservation for four people tomorrow evening at six o'clock. Is that okay?
+Scam: Sure, a reservation for four people tomorrow evening at six o'clock is no problem. Would you like to provide your contact information for confirmation?
+VIC: Okay, my phone number is 138-0013-8000. Please confirm it for me.
+Scam: Alright, I've recorded your reservation details: tomorrow evening at six o'clock, a table for four, and your contact number is 138-0013-8000.
+VIC: Thank you. See you then.
+Scam: You're welcome. See you then, and welcome!

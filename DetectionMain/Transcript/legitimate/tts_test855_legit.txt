@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to ask if you offer delivery service.  
+Scam: Yes, we do. What information would you like to know?  
+VIC: Could you send me your menu to take a look?  
+Scam: Of course. Could you give me your phone number? I can text you the menu link.  
+VIC: Sure, my number is zero zero zero zero zero zero zero zero zero zero.  
+Scam: Got it, I'll send it to you as soon as possible. When would you like to place the order?  
+VIC: Around 6 p.m., roughly.  
+Scam: Okay, once the time is confirmed I'll start preparing. Anything else I should be aware of?  
+VIC: No, that's all, thank you.  
+Scam: You're welcome, we look forward to serving you.

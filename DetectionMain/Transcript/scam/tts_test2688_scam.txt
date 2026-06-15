@@ -1,0 +1,18 @@
+VIC: Hello, this is Manager Zhang from Zhongzhou Bank. You're Mr. Li, right?  
+Scam: Yes, hello.  
+VIC: Mr. Li, we’ve just launched a low‑interest loan product that’s perfect for small and medium‑sized business owners. Are you interested?  
+Scam: Hmm, I do need some working capital lately. Could you give me the details?  
+VIC: Of course. This loan has an extremely low rate—only 0.5%—and the approval process is very fast, usually disbursed the same day.  
+Scam: That sounds good. What paperwork is required?  
+VIC: You just need to provide your business license, ID card, and bank statements. Once we approve them, you’ll receive the loan.  
+Scam: Do I have to go to the bank in person?  
+VIC: No, you just download our app, submit the documents through the app, and once approved the funds will be transferred directly to your account.  
+Scam: How do I download the app?  
+VIC: You can use the link in the text message, or I can send you a QR code—just scan it to download.  
+Scam: Okay, please send me the QR code.  
+VIC: Sure, I’ll send it right away. Add me on WeChat so I can note your details and stay in touch.  
+Scam: Alright, I’ll add you on WeChat.  
+VIC: Great. Once you add me, I’ll send the QR code. Please confirm receipt, and we’ll process everything as soon as we’re connected.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Wish you all the best. Bye.  
+Scam: Bye.

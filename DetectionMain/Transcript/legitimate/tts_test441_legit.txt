@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I was wondering if you have any attractions suitable for children here?
+Scam: Yes, we have an indoor play area specifically designed for kids—safe and fun.
+VIC: That’s great. Do I need to make a reservation if I bring my child?
+Scam: No reservation is needed, but it can get busy on weekends. We suggest arriving early to avoid the line.
+VIC: Thanks for the tip. Also, is there a place to eat over there?
+Scam: Yes, there’s a small restaurant inside the play area that offers a variety of fast food and kids’ meals. The flavors are good and it’s very convenient.
+VIC: That’s very convenient. We’re planning to go this weekend. What time does it open?
+Scam: The play area and the restaurant open at 9 a.m. and close at 6 p.m. You can come at a time that suits you.
+VIC: Thanks for your help. See you on the weekend!
+Scam: You’re welcome. See you then, and have a great time!

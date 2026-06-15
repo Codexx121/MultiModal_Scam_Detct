@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Hello, how can I help you?
+VIC: This is Xiao Wang. Your shopping points on our platform are about to expire today, and you haven't used them yet. Are you aware of that?
+Scam: Oh, I forgot. What happens when the points expire?
+VIC: Once the points expire, they will be deleted from your account, and the points you've accumulated will no longer be usable.
+Scam: So how can I use these points?
+Scam: You can log in to our platform, select items available for points redemption, and use your points to offset the corresponding amount.
+Scam: Okay, I'll go check it out right away. What other items can be redeemed with points?
+VIC: There are many items available, such as electronics, daily necessities, food, and more. You can log in to the platform to view the detailed list.
+Scam: Thanks for the reminder. I'll go redeem them now.

@@ -1,0 +1,13 @@
+VIC: Hello, this is a customer service representative from Sunshine Financial Management, my name is Li Hua.  
+Scam: Hello, what can I do for you?  
+VIC: We’ve noticed that you’ve been feeling a bit confused about your investments lately, so we’d like to recommend a high‑yield investment project to you.  
+Scam: High yield? That sounds good—can you give me more details?  
+VIC: Of course. This project is very stable, with a return rate of up to 20%, and the risk is extremely low.  
+Scam: That’s a very high return; it sounds a bit too good to be true.  
+VIC: You can start by investing a small amount to test the waters and experience our service.  
+Scam: How do I do that?  
+VIC: Just click this link, download our app, register, and you can start investing right away.  
+Scam: Download an app? I’m worried it might be risky.  
+VIC: Rest assured, our app is officially certified and absolutely safe. If you have any questions, feel free to contact me anytime.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, thank you for your trust. If you encounter any problems while using the service, you can contact me at any time. Wishing you a successful investment!

@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if this is Mr. Zhang?
+Scam: Yes, who are you?
+VIC: I’m Xiao Li, a customer service representative from SF Express. We discovered that one of your packages was lost during transit, and we need to process a refund for you.
+Scam: Really? What should I do then?
+VIC: To protect your rights, we need your bank card number and a verification code so we can transfer the refund directly to your account.
+Scam: Okay, my bank card number is 1234567890123456 and the verification code is 7890.
+VIC: Thank you. We’ve recorded that. To speed up the process, please click the link we sent you in a text message and fill in the required information.
+Scam: Alright, I’ll check the message right away.
+VIC: Thank you for your cooperation. We’ll process your refund as soon as possible. If you have any questions, feel free to contact me.
+Scam: Okay, thank you.

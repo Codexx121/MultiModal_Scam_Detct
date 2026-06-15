@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. You're Xiao Li, right?
+Scam: Yeah, that's right, I'm Xiao Li. Hello, Xiao Wang.
+VIC: How have you been lately? I heard you changed jobs?
+Scam: Not bad, just pretty busy. Still getting used to it. How about you?
+VIC: I'm okay, just work can be stressful sometimes. By the way, which company is this new job at?
+Scam: At an internet company, doing technical support.
+VIC: Sounds pretty good. How's the pay?
+Scam: The pay is decent, better than my last job. Mainly I can learn a lot.
+VIC: That's great. We should get together sometime — it's been a while since we last met.
+Scam: Sure, I'll treat you to a meal. Just let me know in advance when you're free.

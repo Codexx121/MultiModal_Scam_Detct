@@ -1,0 +1,12 @@
+VIC: Hello, I'm waiting for you at the subway station exit. Are you almost here?
+Scam: I just got off the subway and am walking toward you. Can you see me?
+VIC: I see you. You're wearing blue, right?
+Scam: Yes, I'm wearing blue. What about you?
+VIC: I'm wearing a black jacket, standing on the right side of the exit. Come this way.
+Scam: Okay, I'll be right there.
+VIC: How was your day at work?
+Scam: Not bad, just a bit tired. How about you?
+VIC: Same here. We've been pretty busy with a project lately.
+Scam: Let's find a place to sit down and rest for a bit.
+VIC: Good idea. There's a café up ahead with a nice atmosphere. Let's go sit there.
+Scam: Sure, sounds good to you.

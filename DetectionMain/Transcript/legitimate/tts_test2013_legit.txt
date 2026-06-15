@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Have you arrived?  
+Scam: Not yet, just left the house. Are you almost there?  
+VIC: I'm almost there, about ten minutes left.  
+Scam: Okay, I'll come out as soon as you get here.  
+VIC: Sure, I'll call you when I arrive.  
+Scam: Alright, drive safely.  
+VIC: You too, see you in a bit.  
+Scam: See you soon.

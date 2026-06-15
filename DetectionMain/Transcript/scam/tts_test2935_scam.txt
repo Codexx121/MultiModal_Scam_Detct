@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Tian'an Express. One of your packages was returned due to an incomplete address, and we need you to provide the full address for re‑delivery.  
+Scam: Really? Why didn't I get any notice?  
+VIC: There may have been a system glitch. We now need you to give us the detailed address and your ID number so we can verify your identity.  
+Scam: Sure, my address is... and my ID number is...  
+VIC: Thank you for your cooperation. To ensure security, we also need a verification code, which we will send to your phone shortly.  
+Scam: Okay, I’ll wait.  
+VIC: The verification code has been sent; please check your messages.  
+Scam: Got it, the code is 123456.  
+VIC: Thanks for your cooperation. We will re‑dispatch the package within 24 hours. Also, we’ve just launched a membership promotion; members enjoy extra discounts. Are you interested?  
+Scam: Sounds good, how do I join?  
+VIC: Just click this link, register, and fill in the required information. The link is: http://example.com/member.  
+Scam: Okay, I’ll register right away. Thanks for your help.

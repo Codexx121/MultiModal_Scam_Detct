@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I'd like to book a table for 7 p.m. on Saturday.
+Scam: Hello, Mr. Xiao Wang. We still have availability at 7 p.m. on Saturday. How many people will be dining?
+VIC: Two, my friend and me.
+Scam: Alright, a table for two has been reserved for you. Please remember to arrive half an hour early.
+VIC: Okay, where is the restaurant located?
+Scam: We're across from the City Center Plaza. The exact address is No. 108 Xinjiekou Road.
+VIC: Got it, thank you. Do you have parking?
+Scam: Yes, we have a free underground parking lot. You can park there directly.
+VIC: Okay, see you Saturday.
+Scam: See you Saturday. We look forward to welcoming you. Goodbye.

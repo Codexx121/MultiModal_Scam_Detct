@@ -1,0 +1,3 @@
+VIC: Hello, I'm a customer service representative from XX Express. We discovered that there is an unexpected amount of cash in your package, but you need to pay a tax fee to claim it. Please provide your name and address so we can verify the information.  
+Scam: Hello, I'm Dr. Li. That sounds a bit odd—I haven't received any packages recently, and having cash inside a package is unheard of. How did you find out about this?  
+VIC: Hello, Dr. Li. Our system shows that this package was sent from overseas and does indeed contain cash, possibly sent by a former client or a friend of yours. To avoid any misunderstanding, we need to handle this promptly. Could you provide your ID number and bank account information? That way we can send you the tax bill directly.

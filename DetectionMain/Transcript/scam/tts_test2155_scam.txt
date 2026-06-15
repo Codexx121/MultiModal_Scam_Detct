@@ -1,0 +1,10 @@
+VIC: Hello, this is Suning Customer Service Center, I'm customer service representative Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that a recent order of yours may have an issue and need to handle it for you.  
+Scam: Oh, really? I did recently purchase a phone from you.  
+VIC: Yes, that order. We found that your phone might have been damaged during shipping, so we’d like to process a refund for you.  
+Scam: How do I get the refund?  
+VIC: Just click the link we sent you, fill in some required information, and we’ll return the money to your payment account.  
+Scam: Okay, I’ll do it in a moment.  
+VIC: Great, if you encounter any problems during the process, feel free to contact me. Here’s my WeChat; you can add me for easier follow‑up.  
+Scam: Sure, I’ll add you on WeChat.

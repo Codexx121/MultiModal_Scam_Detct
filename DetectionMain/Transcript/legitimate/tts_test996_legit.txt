@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I’m Xiao Xiang, the waiter at this shop. You booked a table with us earlier, right?  
+Scam: Yes, yes. I booked a table for tonight.  
+VIC: Great, let’s confirm the time. Is it 6 p.m.?  
+Scam: Yes, that’s right.  
+VIC: Perfect. We’ll reserve a seat for you. Also, we have some new dishes today—would you be interested in trying them?  
+Scam: New dishes? What do you recommend?  
+VIC: Our new specials are the Spicy Hot Pot and Steamed Sea Bass, both highly rated by customers.  
+Scam: They all sound good. I’ll try the Spicy Hot Pot then.  
+VIC: Excellent. I’ll recommend it to you. If you’d like to prepare ahead, feel free to call us half an hour early to confirm.  
+Scam: Thanks for the heads‑up. I’ll keep that in mind.  
+VIC: You’re welcome. Looking forward to your visit. Goodbye.  
+Scam: Goodbye.

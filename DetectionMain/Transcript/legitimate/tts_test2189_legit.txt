@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to book a table for tomorrow night, around six o’clock.  
+Scam: Sure, sir. How many people will be in your party?  
+VIC: Four.  
+Scam: We still have availability at six. Would you prefer an indoor or outdoor table?  
+VIC: Outdoor sounds good. Can we see the garden?  
+Scam: Yes, the outdoor tables face our garden, and the view is very pleasant.  
+VIC: Great, we'll take the outdoor spot. By the way, do you have child‑seat chairs?  
+Scam: We do. We'll have a child seat ready for you. Any other special requests?  
+VIC: No, that's all. Thanks. See you tomorrow.  
+Scam: Okay, see you tomorrow. We look forward to your visit and wish you a pleasant day.

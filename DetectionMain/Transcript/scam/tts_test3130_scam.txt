@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, who is this?
+VIC: I'm Li Ming, a client manager at Huaxia Bank. Do you have any cash flow needs lately?
+Scam: Oh, cash flow? I'm fine right now, nothing urgent.
+VIC: I see. We have a new product—low interest, unsecured, fast approval, very convenient. You might want to consider it.
+Scam: Sounds good, how do I apply?
+VIC: Just download our app, fill in some basic information, and you can apply quickly. I can send you a link; just click to download.
+Scam: Okay, send it to me.
+VIC: Sure, I'll send it to your phone right away. By the way, have you had any issues with lost packages recently?
+Scam: Lost packages? No, I haven't.
+VIC: Good to hear. But if that ever happens, remember to contact our customer service for fast claim processing.
+Scam: Got it, thanks for the heads‑up.

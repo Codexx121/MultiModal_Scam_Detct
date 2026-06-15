@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm Xiao Li. I'd like to ask about your restaurant's delivery service.
+Scam: Oh, Xiao Li. Our delivery service is quite good. What would you like to know?
+VIC: I'd like to know which areas you deliver to, and how long the delivery usually takes.
+Scam: We mainly deliver to the downtown area, and we also cover the surrounding neighborhoods. Delivery usually takes between thirty minutes to an hour after you place your order.
+VIC: Do you have any recommended dishes?
+Scam: Our signature dishes are spicy stir-fry hot pot and pickled fish. A lot of people love them.
+VIC: Sounds great, I'll place an order and give it a try. By the way, do you accept online payment?
+Scam: Yes, we accept Alipay, WeChat Pay, and cash on delivery as well.

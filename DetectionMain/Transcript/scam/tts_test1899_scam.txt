@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hello, I'm Xiao Li from Quick Loan Center. We’ve launched a very favorable loan program for users in Shenzhen—low interest rates, fast approval, and no collateral required.
+Scam: Oh, really? I’ve actually been needing some cash flow lately.
+VIC: Great, I can help you with that. Just provide some basic information and we can approve you quickly, with funds disbursed as soon as the same day.
+Scam: What do I need to do?
+VIC: First, download our official app, register, and fill in your personal details. We’ll conduct a preliminary review, and once approved, the money will be transferred directly to your bank card.
+Scam: Download the app—what’s it called?
+VIC: Our app is called “Quick Loan Bao.” You can search for “Quick Loan Bao” in the app store to download it.
+Scam: Okay, I’ll download it in a moment.
+VIC: Excellent. If you encounter any issues during download or use, feel free to contact me directly. Here’s my WeChat ID—can I add you?
+Scam: Sure, send me your WeChat ID.
+VIC: My WeChat ID is Liang9208. Please add a note with your name so I can identify you.
+Scam: Got it, I’ll add you right away.
+VIC: Perfect. If you have any questions, just reach out. Have a great day, goodbye.
+Scam: Thanks, goodbye.

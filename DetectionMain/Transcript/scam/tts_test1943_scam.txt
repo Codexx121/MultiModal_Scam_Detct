@@ -1,0 +1,10 @@
+VIC: Hello, may I speak to Wang Qiang?  
+Scam: Yes, who is this?  
+VIC: I'm Li Ming, a customer service representative from Alipay. We’ve detected some unusual activity on your account and need you to cooperate with a security verification.  
+Scam: Really? What should I do?  
+VIC: For the safety of your account, we need you to log in through a dedicated link to verify your identity.  
+Scam: Okay, how do I log in?  
+VIC: Just click the link and follow the prompts on the page.  
+Scam: Is the link safe?  
+VIC: Absolutely, it’s an internal link we use, completely safe.  
+Scam: Alright, I’ll do it right away. Thanks for the heads‑up.

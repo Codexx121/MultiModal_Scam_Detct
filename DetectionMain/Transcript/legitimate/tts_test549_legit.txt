@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hi, where are you?
+VIC: I'm at Exit 4 of the mall, what about you?
+Scam: I'm at Exit 3. It's a bit chaotic here—did you see the ride‑hailing pick‑up point?
+VIC: There's a sign that says the pick‑up point is on B1. Did you see it?
+Scam: I saw it, so it should be around here. But it's pretty crowded—are you sure it's here?
+VIC: I think so. There are a few parking spots; that must be the ride‑hailing pick‑up point.
+Scam: Got it, I'm coming over now. Hold on a sec, I'll be there soon.
+VIC: Okay, I'll wait here. Give me a call when you're on your way.
+Scam: Will do. See you in a bit. Thanks.
+VIC: You're welcome. See you soon.

@@ -1,0 +1,12 @@
+VIC: Hello, this is Li Ming. I inquired about that used computer at your store a few days ago. I was wondering if it's still available?
+Scam: Hello, yes, Li Ming, right? Yes, that used computer is still here. Are you interested?
+VIC: Yeah, I'm quite interested. Could you tell me the specific specs of this computer?
+Scam: This computer is an Apple. It has an Intel Core i5 processor, 8GB of RAM, a 256GB solid-state drive, a 13-inch screen, and it's about 90% new in condition.
+VIC: Sounds good. What about the price?
+Scam: As for the price, since it's a used unit, we're asking 3,500 yuan. That's a fairly reasonable price on the market.
+VIC: Hmm, that price is acceptable to me. I'm planning to come by tomorrow to take a look. What time do you open?
+Scam: We open at 9 AM and close at 7 PM. You can come by anytime.
+VIC: Alright, I'll come by around 10 AM tomorrow. Does that work?
+Scam: No problem, I'll be expecting you at 10 on the dot. If anything changes, make sure to call ahead and let me know.
+VIC: Okay, thanks. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

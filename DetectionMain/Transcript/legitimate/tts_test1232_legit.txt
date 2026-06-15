@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your haircut services.
+Scam: Hello, this is Happy Haircuts. You can ask any questions about haircuts.
+VIC: Do you offer any student discounts?
+Scam: Yes, students can enjoy a 10% discount with a valid student ID.
+VIC: Then can I book an appointment for tomorrow at 3:30 PM?
+Scam: Sure, tomorrow at 3:30 PM. I've noted it down for you.
+VIC: Do you have any hairstyles you'd especially recommend?
+Scam: Korean-style short hair has been really popular lately. A lot of young people have been going for this look. You might be interested in giving it a try.
+VIC: Alright, see you tomorrow then.
+Scam: Great, see you tomorrow. Just come straight in when you arrive.

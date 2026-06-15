@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Zhang. I'd like to ask what time you open for business?
+Scam: Hello, Xiao Zhang. We open at 9 a.m.
+VIC: Great. Would it be okay if I come by around 10 o'clock?
+Scam: Sure, 10 o'clock is perfect — it won't be too crowded.
+VIC: That's great. I also wanted to ask if you have parking available?
+Scam: Yes, we have a free parking lot. You can park right when you arrive.
+VIC: Wonderful, that puts my mind at ease. Also, I heard you have some new items — is that true?
+Scam: That's true. We've recently added some new items. You're welcome to come and try them.
+VIC: Great, I'll definitely check them out when I come. Thank you, see you then.
+Scam: You're welcome. See you then, and welcome.

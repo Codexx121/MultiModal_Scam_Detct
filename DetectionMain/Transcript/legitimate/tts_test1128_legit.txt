@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's signature dishes, if that's okay?
+Scam: Of course. We have many signature dishes, such as steamed fish, braised pork belly, and Kung Pao chicken. Do you have any flavor preferences?
+VIC: I'd like to try your steamed fish. I've heard it's quite good.
+Scam: That's right. Our steamed fish uses fresh fish paired with our secret seasoning, and the flavor is incredibly delicious.
+VIC: That sounds really great. Are you open today?
+Scam: We're open every day, from 11 a.m. to 9 p.m.
+VIC: I'd like to come by at 7 p.m. tonight. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance, especially on weekends and holidays when we tend to be quite busy. You can book by phone or through our website.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I just booked a car on your platform and I'd like to confirm the pickup location.
+Scam: Hello, Xiao Ming, this is customer service representative Xiao Zhang. In which city did you book the car?
+VIC: I booked it in Shanghai. The pickup location is a parking lot in Hongkou District.
+Scam: Alright, which specific parking lot in Hongkou District? Could you give me the detailed address?
+VIC: The address is the parking lot at No. 35 Jiangwan Town Road, Hongkou District.
+Scam: Alright, I've checked, and your pickup location is indeed the parking lot at No. 35 Jiangwan Town Road, Hongkou District. When do you plan to pick up the car?
+VIC: I plan to pick it up at 3 PM tomorrow.
+Scam: Got it, 3 PM tomorrow. We'll have the car ready for you. Do you need to arrive at the parking lot a few minutes early?
+VIC: No need, I'll just arrive on time.
+Scam: Alright, noted. If you have any questions, feel free to contact our customer service hotline at any time. Enjoy your ride!

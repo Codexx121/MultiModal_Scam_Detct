@@ -1,0 +1,9 @@
+VIC: Hello, where are you?
+Scam: Hello, I just got to the parking lot. Where are you?
+VIC: I'm waiting for you at the entrance of the parking lot. Are you on level B2?
+Scam: Yes, I'm on level B2, but there are several exits here. Do you know which one?
+VIC: See if there's an exit marked K4. I usually wait there.
+Scam: Okay, I see it. I'm heading to the K4 exit now. I'll be there in a few minutes.
+VIC: Alright, I'll wait here. Give me a call when you arrive.
+Scam: Sure, I'll call you when I'm close. See you in a bit.
+VIC: Okay, see you soon.

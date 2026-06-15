@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager from the Rural Commercial Bank. We have a special promotional credit loan—would you be interested in learning more?  
+Scam: Sure, tell me about it. What’s the deal?  
+VIC: The interest rate is exceptionally low—just 0.02%—and it’s unsecured and uncollateralized. As long as you have a stable job and income, you qualify.  
+Scam: Sounds good. How do I apply?  
+VIC: Great! Just download our bank’s official app, register an account, fill in a few basic details, and you can submit your application.  
+Scam: Download the app? How can I be sure it’s legitimate?  
+VIC: Rest assured, our app is released through official channels. You can find it in your phone’s app store by searching for our bank’s name and downloading the official icon—it's completely safe.  
+Scam: Okay, I’ll give it a try. Anything else I should watch out for?  
+VIC: Just provide accurate information during the application, then wait for approval. Once approved, the loan will be transferred directly to your bank card. If you have any questions, feel free to contact me anytime.  
+Scam: Thanks, I’ll download it right away.

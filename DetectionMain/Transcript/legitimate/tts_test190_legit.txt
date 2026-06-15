@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to ask about your haircut services. Can I make an appointment?  
+Scam: Of course, we have a variety of services. What time slot would you like to book?  
+VIC: Preferably around 3 p.m. tomorrow. Is that possible?  
+Scam: We have an opening at 3 p.m. tomorrow, but we’ll need a contact method to confirm the appointment.  
+VIC: Sure, my phone number is 135-523-234.  
+Scam: Got it, I’ve noted it down. We’ll call you beforehand to confirm.  
+VIC: Do you provide hair care products there?  
+Scam: Yes, we offer a full range of branded hair care products you can use with confidence.  
+VIC: Great, thank you for your service. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and have a great day.

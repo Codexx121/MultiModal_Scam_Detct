@@ -1,0 +1,10 @@
+VIC: Hey, are you here yet?
+Scam: Not yet, almost there. Wait for me at the entrance.
+VIC: Okay, we'll wait for you at the community gate.
+Scam: Got it. How many of you are there?
+VIC: There are three of us. Will that fit on your end?
+Scam: It'll fit, don't worry. My car has plenty of space.
+VIC: That's great. We also have a big bag of stuff with us.
+Scam: No problem. Just put the stuff in the back seat.
+VIC: Okay, thanks. We'll wait for you here.
+Scam: You're welcome. Be safe on the road. See you in a bit.

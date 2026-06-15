@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I took a client to see a house in our community that day, and he was quite interested.  
+Scam: Yeah, that house has good conditions.  
+VIC: I recommended a unit on the sixth floor, but he said he couldn’t see the key and wondered if the price could be lower.  
+Scam: Sure, I’ll confirm with the landlord how much discount is possible.  
+VIC: Okay, I’ll let the client know first; if the price is right, he’ll consider it.  
+Scam: Alright, talk to the client and let me know once you have an answer.  
+VIC: Sure, thanks. I’m going to hang up now; I’ll contact you if there’s any news.  
+Scam: Okay, take care. Feel free to reach out if anything comes up.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Wang, the customer service representative for the restaurant you inquired about earlier.  
+Scam: Oh, hello, I'd like to confirm the dinner time I booked last time.  
+VIC: Sure, let me check. You booked for 7 p.m. this Friday, right?  
+Scam: Yes, that's the time.  
+VIC: Confirmed. Your reservation is for Friday at 7 p.m. for four people.  
+Scam: Okay, what time would be best for me to arrive?  
+VIC: We recommend arriving fifteen minutes early so you have time to look over the menu and choose the dishes you like.  
+Scam: Got it. If I arrive early, can I wait at the restaurant?  
+VIC: Of course, we have a lounge area where early arrivals can wait.  
+Scam: Great, thank you for your help.  
+VIC: You're welcome. If you have any other questions, feel free to contact me. See you on Friday!

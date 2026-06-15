@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from Xiaomei Home Services. I'm calling to confirm the time for the housekeeping cleaning service you booked a few days ago.
+Scam: Sure, go ahead and confirm the time with me.
+VIC: You booked this Saturday from 10 AM to 12 PM, correct?
+Scam: Yes, that's the right time, but I'll have guests over that day. Could your cleaning staff start half an hour earlier, at 9:30?
+VIC: Of course, we can adjust the time for you. Would 9:30 AM work for you?
+Scam: That works. Thank you for making the change.
+VIC: You're welcome, it's our pleasure. Also, would you like us to bring our own cleaning tools, or do you have everything prepared at home?
+Scam: It would be best if you could bring a full set. We don't have all the cleaning tools at home.
+VIC: No problem, we'll make sure to bring all the necessary cleaning tools to ensure quality and efficiency. If you have any other requests, feel free to contact me anytime.
+Scam: Alright, thank you for your service.
+VIC: You're welcome. Have a great day, and see you on Saturday.

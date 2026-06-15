@@ -1,0 +1,11 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, this is Xiaozhou, a client manager from Huaxia Bank. We have a new loan product—no collateral, low interest rates, fast approval. Do you have any recent funding needs?  
+Scam: Oh, I do need some money right now. Can you give me more details?  
+VIC: Of course. This loan can go up to one million yuan. All you need is an ID verification and bank statements. Once approved, the funds can be disbursed the same day. We’re also running a promotion: the first 100 applicants can have part of the fee waived.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just download our official bank app, register, fill in the required information, and submit your application. A specialist will contact you for review.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great. The app is called “Huaxia Bank Finance.” After downloading, remember to register with this phone number.  
+Scam: Got it, thanks for your help.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. I hope our service can help you. Goodbye.

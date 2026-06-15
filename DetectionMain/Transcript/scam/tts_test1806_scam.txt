@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Wang?  
+Scam: Yes, speaking.  
+VIC: Mr. Wang, hello, I'm a customer manager from Huatai Bank. We’ve just launched a special loan product for premium clients, with a limit up to 500,000 and a very favorable interest rate. I wonder if you’d be interested in learning more?  
+Scam: My finances are fine right now; I don’t need a loan at the moment.  
+VIC: I see. Still, this is a rare opportunity. Our loan is zero collateral, zero guarantee, and the approval is extremely fast—apply today and get the funds the same day.  
+Scam: It does sound good, but I’d like to think it over first.  
+VIC: Mr. Wang, given your situation, we can give you a special link. Applying through that link comes with extra benefits. You just need to provide some basic information, and we’ll process it promptly.  
+Scam: How do you send me the link?  
+VIC: You can click the link in the text message I’m sending you, or I can send you a QR code—just scan it to go directly to the application page.  
+Scam: Alright, just send me the QR code.  
+VIC: Sure, Mr. Wang, I’ll send the QR code right away. Please check your messages; once you receive it, scan the code to start the application. If you have any questions, feel free to contact me. Have a great day, goodbye.

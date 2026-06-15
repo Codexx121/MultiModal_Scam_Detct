@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Happy Shopping Platform, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that you recently placed an order for a phone on our platform, but unfortunately there was an issue with your order.  
+Scam: Oh, really? What happened?  
+VIC: Your order was mistakenly flagged as a duplicate, when in fact you are eligible for our member discount price. To compensate you, we’ve decided to give you a special offer: just click the link, choose a new product, and you’ll get a 10% discount.  
+Scam: How do I do that?  
+VIC: You can click the link I’ll send you, go straight to the discount page, and pick the product you like. If it’s inconvenient for you, I can help you complete it over the phone.  
+Scam: Okay, can you send me the link?  
+VIC: Sure, I’ll send it right away. To ensure the security of your account, please first provide your mobile number so we can send the link.  
+Scam: My mobile number is 13000000000.

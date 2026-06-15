@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hi, I'm Xiao Zhang, customer service from the supermarket. I noticed that you still have some points in your account that haven't been redeemed. All remaining points will be cleared at midnight tonight. Are you aware of that?
+Scam: Yeah, I know.
+VIC: These points can be exchanged for a lot of great things, like household items, electronics, or food, for example. Think about what you'd like to redeem, and I can help you with the process.
+Scam: Okay, let me see what's available.
+VIC: Sure, just let me know what you're interested in, and I'll help you redeem it. Also, if you have any leftover points, I can help you apply to have them preserved so they won't be cleared.
+Scam: That's great. Let me see what's suitable.
+VIC: Alright, take your time choosing, and let me know when you've decided.
+Scam: Okay, thank you.

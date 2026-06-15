@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from Industrial and Commercial Bank of China. The loan you applied for with us has been approved. Do you have a moment?
+Scam: Oh, hello, I have time. How did the approval turn out?
+VIC: It’s approved. However, to ensure the loan’s security, we need you to pay a deposit of 5,000 yuan, transferred to this account: 622208123456789012.
+Scam: Ah, we still need to pay a deposit?
+VIC: Yes, that’s bank policy, but rest assured, the amount will be fully refunded after the loan is disbursed.
+Scam: I see. How can I verify that this account belongs to your bank?
+VIC: You can log onto our official website to check the account information, or come directly to a bank counter for verification.
+Scam: Okay, I’ll check.
+VIC: Great. After you’ve checked, if you have any questions, feel free to contact me. My phone number is 13812345678.
+Scam: Okay, thank you. I’ll get back to you after I’ve checked.

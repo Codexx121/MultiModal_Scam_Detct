@@ -1,0 +1,10 @@
+VIC: Hello, is your restaurant still open?
+Scam: Hello, we're still open. What time is it now?
+VIC: It's just past seven thirty. I'd like to make a reservation and come by around eight.
+Scam: Sure, we can hold a table for eight. How many people?
+VIC: Two people. Do you have a window seat available?
+Scam: Yes, we do. I'll reserve a window seat for you. Would you like to pre-order your dishes?
+VIC: No, we'll order when we arrive. By the way, do you have vegetarian dishes?
+Scam: Yes, we have many vegetarian options, such as stir-fried broccoli and dry-fried green beans. They're all very popular.
+VIC: Great, thanks. We'll decide when we get there.
+Scam: No problem. We look forward to seeing you then. Goodbye.

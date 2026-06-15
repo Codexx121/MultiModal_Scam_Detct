@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the courier company. Your package has arrived at a nearby pickup station.  
+Scam: Oh, really? Why didn't I receive a text notification?  
+VIC: It might be that your phone is blocking messages, or there was a network delay. You can call our customer service now to check manually.  
+Scam: Okay, what information do I need to provide?  
+VIC: You'll need to give us your phone number and either the sender’s name or the order number.  
+Scam: What if I forget the order number?  
+VIC: No problem. Just give us your phone number, and we can locate the package information using it.  
+Scam: I'll check right away. Thanks for the reminder.  
+VIC: You're welcome. If you have any questions, feel free to contact us. Have a great day.  
+Scam: Okay, goodbye.

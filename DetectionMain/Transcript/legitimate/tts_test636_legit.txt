@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, what service would you like to inquire about?
+VIC: I'd like to learn about your hair‑cutting services and how much they cost.
+Scam: Our basic haircut is 50 yuan. If you want a wash, blow‑dry, and style, that adds an extra 20 yuan.
+VIC: How far in advance do I need to book?
+Scam: Generally, booking a day ahead is best so we can fit you into a convenient slot.
+VIC: Okay, I’m planning to come this Saturday afternoon. Is that possible?
+Scam: Yes, we have openings Saturday afternoon. You can choose either 2 p.m. or 4 p.m.—which time works better for you?
+VIC: 4 p.m., then. Can I just come straight over at that time?
+Scam: Yes, just come in at that time. If anything changes, let us know in advance.

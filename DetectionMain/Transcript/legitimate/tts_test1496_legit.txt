@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I saw your driver job posting on a recruitment website and wanted to inquire about it
+Scam: Sure, feel free to ask any questions you have
+VIC: What are the specific requirements for this position?
+Scam: Mainly, you need more than five years of driving experience, no record of major traffic accidents, and preferably have served in the military
+VIC: Is the military service requirement a strict condition?
+Scam: Yes, it's a strict requirement, mainly due to the nature of the job
+VIC: What if I haven't served in the military but have other strengths, like having worked at a large state-owned enterprise with extensive business reception experience? Could that be considered?
+Scam: In that case, we'd need to discuss it further. Send over your resume first, and we'll review your specific situation
+VIC: Okay, I'll send it over right away. Thank you
+Scam: You're welcome. We'll contact you as soon as we receive your resume. Goodbye
+VIC: Okay, goodbye

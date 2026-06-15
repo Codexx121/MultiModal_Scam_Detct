@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Northeast Bank. Do you have any funding needs recently?  
+Scam: Hi, not at the moment.  
+VIC: We have a special credit loan program with very low monthly interest and fast disbursement, no collateral required.  
+Scam: Sounds good, but I still don't need it.  
+VIC: That's a pity. However, if you change your mind, you can add me on WeChat and contact me anytime.  
+Scam: Okay, what's your WeChat ID?  
+VIC: My WeChat is NortheastBank Xiao Liu. Add me, and feel free to ask any questions.  
+Scam: Sure, I'll add you.  
+VIC: Great! Feel free to reach out anytime if you have any questions. Have a nice day, goodbye.  
+Scam: Thank you, goodbye.

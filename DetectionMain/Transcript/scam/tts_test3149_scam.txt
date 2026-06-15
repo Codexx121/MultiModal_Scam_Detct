@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Agricultural Bank. We have a financial product with a very high return rate. Would you like to learn more about it?  
+Scam: Hello, I'd like to hear more. What is the return rate?  
+VIC: This product currently offers an annualized return of up to 10%, with very low risk—perfect for investing.  
+Scam: Sounds good, but I'm not familiar with this kind of product. What do I need to do?  
+VIC: It's very simple. Just download our official app, register an account, and you can start investing.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. It's an app launched by a reputable bank, so you can use it with confidence. To make it easier, I can send you a link for direct download.  
+Scam: Alright, just send me the link.  
+VIC: Sure, I'll send it right away. After you download it, if you have any questions, feel free to contact me and I'll help you out.  
+Scam: Thanks, I'll take a look.

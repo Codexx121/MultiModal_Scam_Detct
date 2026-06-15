@@ -1,0 +1,12 @@
+VIC: Hello, can you hear me clearly?
+Scam: I can hear you clearly. Hello, how can I help you?
+VIC: I'm Li Ming. My girlfriend said she wants to have hot pot today. Could you recommend a good hot pot restaurant for me?
+Scam: Of course. Which area are you in?
+VIC: We live in Chaoyang District.
+Scam: There are several good hot pot restaurants in Chaoyang District, such as Old Beijing Copper Pot and Spicy Space. Which flavor do you prefer?
+VIC: My girlfriend likes spicy food, so let's go to Spicy Space. Do you know how to get there?
+Scam: Sure. Exit from Chaoyangmen Subway Station, walk east along Jianguomenwai Street for about 500 meters, turn right at the intersection, and walk another 200 meters or so, and you'll see Spicy Space.
+VIC: Okay, I got it. What are the business hours for that restaurant?
+Scam: Spicy Space is open from 11 a.m. to 10 p.m. When are you planning to go?
+VIC: We're planning to go at 6 p.m. Do we need to make a reservation in advance?
+Scam: I'd recommend making a reservation in advance, especially on weekends when it gets quite busy. I can help you reserve a table for four. How does that sound?

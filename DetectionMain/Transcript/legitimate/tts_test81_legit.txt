@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hello
+VIC: May I ask if you are the customer service representative of that housekeeping company?
+Scam: Yes, I’m a customer service specialist. How can I help you?
+VIC: I’d like to book a cleaning service. Do you offer in‑home service?
+Scam: Of course, we provide on‑site cleaning. Which day would you like to schedule?
+VIC: How about next Friday afternoon?
+Scam: Next Friday afternoon works. What time would you like us to arrive?
+VIC: Around three o’clock, is that okay?
+Scam: That’s fine. I’ll book a cleaning for next Friday at 3 p.m. May I have your address and contact number?
+VIC: Sure, the address is Unit 402, Building 3, Lantian Community, and the phone number is 138‑0000‑0000.
+Scam: Got it. We’ll be there promptly at 3 p.m. next Friday. If anything changes, we’ll contact you in advance.
+VIC: Okay, thank you.
+Scam: You’re welcome. We look forward to serving you. Goodbye.
+VIC: Goodbye.

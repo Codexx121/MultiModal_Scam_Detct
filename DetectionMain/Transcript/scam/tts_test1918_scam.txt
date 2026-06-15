@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello, where is this?  
+VIC: Hi, this is the Credit Center of China Construction Bank. We’ve just launched a low‑threshold, collateral‑free business loan. Do you have any funding needs?  
+Scam: Oh, not at the moment, thanks.  
+VIC: I see. It’s worth knowing about it, especially since cash flow can be tricky sometimes. Our loan product is very flexible and doesn’t involve complicated paperwork—you might want to consider it.  
+Scam: I understand. Actually, I do have a bit of a cash‑flow need. How do I apply?  
+VIC: Great! Just click this link and fill in some basic information. Our client manager will get in touch with you as soon as possible.  
+Scam: Okay, I’ll give it a try. Is this link safe?  
+VIC: Absolutely safe. We’re a legitimate bank, so feel free to click. Also, to make it easier for you, I can send you a QR code that takes you straight to the application page.  
+Scam: Alright, I’ll wait for your QR code.

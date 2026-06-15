@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'm looking to get a new phone and heard you just got a fresh batch of models. I'd like some information.  
+Scam: Hello, Xiao Zhang, this is Xiao Li from the store. Yes, we just received a new shipment of phones. Do you have any specific requirements?  
+VIC: Well, I mainly want a phone with great camera performance and long battery life, with a budget of around three thousand yuan.  
+Scam: Sure, based on your needs we have a very cost-effective phone with excellent camera quality and a large battery that can last up to two days. It's priced at 2,999 yuan.  
+VIC: That sounds good. Do you have it in stock?  
+Scam: Yes, we have stock, but the quantity is limited. If you're interested, you should come by soon to pick one out.  
+VIC: Okay, I'm free this weekend and would like to come to the store. Are you open on weekends?  
+Scam: We're open as usual on weekends, from 9 a.m. to 9 p.m. When would be convenient for you to come?  
+VIC: How about around 3 p.m. on Saturday?  
+Scam: That works. We'll be waiting for you at the store at 3 p.m. on Saturday and can give you a detailed introduction to the phone.

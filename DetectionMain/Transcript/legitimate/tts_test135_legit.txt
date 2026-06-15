@@ -1,0 +1,10 @@
+VIC: Hello, your takeaway order has arrived. I've left it at the entrance of the residential complex.
+Scam: Alright, thank you.
+VIC: No problem. Remember to come down and pick it up.
+Scam: Okay, I'll be right down.
+VIC: You ordered two rice dishes with toppings and one portion of sweet and sour spare ribs, correct?
+Scam: That's right, that's everything.
+VIC: Okay, so the total comes to thirty yuan. Remember to bring cash when you come down.
+Scam: Alright, I got it.
+VIC: Wait for me at the entrance of the residential complex. I'll keep an eye on it for you.
+Scam: Okay, thanks, I appreciate it.

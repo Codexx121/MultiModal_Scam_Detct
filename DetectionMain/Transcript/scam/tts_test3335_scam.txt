@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a Tmall customer service representative. We found that the phone of a certain brand you recently purchased on our Tmall platform was unfortunately lost during shipping. We’re very sorry. We need to process a refund for you now; is that convenient for you?  
+Scam: Oh, really? What should I do, and when will I receive the refund?  
+VIC: To speed up the refund, we need you to provide your bank card number and verification code, and we will transfer the money directly back to your bank account. Also, to verify your identity, you’ll need to click the link we send you and complete the authentication.  
+Scam: Okay, how can I be sure this is real?  
+VIC: You can check with our official customer service phone line, but to avoid delaying your refund I suggest you follow the steps I’ve given first; that will resolve it faster.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, I’ll send you the verification code and link right away. Please watch for them and follow the instructions.  
+Scam: Okay, I’ll wait a moment.  
+VIC: Sure, just a moment. I’ve already sent them. Once you receive them, follow the steps, and if you have any issues, feel free to contact me.  
+Scam: Got the text message; I’ll proceed now.

@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to inquire about your appointment service.  
+Scam: Hello, welcome to inquire. I am a customer service representative. How can I help you?  
+VIC: I’d like to book a haircut. Is there any availability tomorrow afternoon?  
+Scam: Sure, let me check. Tomorrow afternoon’s schedule… Hmm, there’s a slot from 3 to 4 pm. Is that okay?  
+VIC: 3 to 4 pm works for me.  
+Scam: Great, I’ll book that time for you. May I have your name and phone number?  
+VIC: My surname is Zhang, and my phone number is 1 3 7 0 0 0 0 0 0 0.  
+Scam: Thank you, Mr. Zhang. Your haircut is scheduled for tomorrow at 3 pm. Please arrive on time.  
+VIC: Thank you. One more question—can I wait for a friend here after my haircut?  
+Scam: Of course. We have a lounge area where you can wait. If you’d like coffee or tea, it’s free of charge.  
+VIC: That’s great, thanks for your help.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. We look forward to seeing you. Goodbye!

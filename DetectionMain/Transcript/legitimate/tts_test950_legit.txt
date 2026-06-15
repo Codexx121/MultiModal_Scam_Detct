@@ -1,0 +1,12 @@
+VIC: Hello, I'm the person who called you yesterday. I'd like to inquire about your housekeeping services today.  
+Scam: Hello, I'm a customer service representative for the housekeeping service. How can I help you?  
+VIC: I'd like to know about your cleaning service and how the pricing works.  
+Scam: Our cleaning service is charged by the hour—50 yuan per hour. If it exceeds three hours, the additional time is charged at 40 yuan per hour.  
+VIC: What if it's a one-time deep cleaning? Is there a discount?  
+Scam: For a deep cleaning, we assess the situation first and then give you a reasonable quote. You can schedule a time for our staff to come and evaluate.  
+VIC: Okay, can I schedule the evaluation for tomorrow at 10 a.m.?  
+Scam: Sure, tomorrow at 10 a.m. we'll send a staff member. Please provide an address so we can arrive on time.  
+VIC: The address is No. 108, Xingfu Community. Remember to bring your tools.  
+Scam: Got it, No. 108, Xingfu Community. We'll be there promptly. Is there anything you need to prepare in advance?  
+VIC: Nothing special, just a deep clean of the living room and bedrooms.  
+Scam: Understood, see you tomorrow.

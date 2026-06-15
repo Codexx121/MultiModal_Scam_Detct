@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from Rural Commercial Bank. Your small loan application has been approved, and we now need you to cooperate with the next steps.  
+Scam: Oh, really? What do I need to do?  
+VIC: To ensure the safe disbursement of your loan, we need you to pay a security deposit first. This deposit will be fully refunded after the loan is issued.  
+Scam: That sounds inconvenient. How much is the deposit?  
+VIC: The deposit is 3,000 yuan. You just need to transfer it via Alipay or WeChat to the account we provide, and once the transfer is done you can proceed to the next step immediately.  
+Scam: Okay, how can I be sure this account belongs to your bank?  
+VIC: Rest assured, we are a legitimate bank. This account is dedicated to loan security deposits. You can start by transferring a small amount, say 300 yuan, and once we confirm receipt, you can safely transfer the remaining balance.  
+Scam: Alright, I'll give it a try.  
+VIC: Great, here are our account details. Once we receive the transfer, we will process your loan application right away.  
+Scam: Okay, I'm sending it now.

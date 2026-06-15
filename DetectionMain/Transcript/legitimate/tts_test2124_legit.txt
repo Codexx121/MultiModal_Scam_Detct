@@ -1,0 +1,14 @@
+VIC: Hello, this is Blue Sky Housekeeping. How can we help you?  
+Scam: Hi, I'd like to book your cleaning service, if possible.  
+VIC: Of course. What time do you need the service?  
+Scam: Preferably this weekend. Is Saturday morning okay?  
+VIC: Saturday morning works fine. We usually start at 9 a.m. Does that time suit you?  
+Scam: 9 a.m. is fine. How far in advance do I need to book?  
+VIC: You can book right now. We'll confirm the exact time and the cleaner's details a day in advance.  
+Scam: Okay, what information do you need from me?  
+VIC: Please provide your name, contact number, exact address, and the areas you want cleaned along with any special requests.  
+Scam: My name is Zhang Ming, phone number is 138‑001‑3800, address is Unit 402, Building 12, Happy Community.  
+VIC: Got it, Mr. Zhang. We've recorded your details. Our cleaner will arrive promptly at 9 a.m. on Saturday. If anything changes, we'll contact you before Friday.  
+Scam: Great, thank you. Looking forward to Saturday's service.  
+VIC: You're welcome, Mr. Zhang. Thank you for your trust. Have a wonderful day. Goodbye.  
+Scam: Goodbye.

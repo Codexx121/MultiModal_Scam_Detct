@@ -1,0 +1,9 @@
+VIC: Hello.
+Scam: Hi, where are you?
+VIC: I'm near the subway exit. Come from that direction, go straight, and turn left at the second intersection. That's it.
+Scam: Got it, I'm leaving now. How many minutes will it take?
+VIC: If you're driving, about ten minutes or so. It might take a bit longer if you hit red lights.
+Scam: Understood. The traffic here is okay, so I should be able to get there on time.
+VIC: That's good. I'll wait for you here. Call me when you arrive.
+Scam: Sure, drive safely.
+VIC: You too, be careful on the road.

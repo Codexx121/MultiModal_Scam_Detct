@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hey, hi
+VIC: I just saw a phone on your website and wanted to ask about the details
+Scam: Sure, which phone did you see?
+VIC: The new smartphone, silver one, I don’t remember the model number
+Scam: Oh, you mean our latest silver smartphone. It has high specs, large memory and a high‑definition camera
+VIC: How much does this phone cost?
+Scam: It’s priced at 3,500 yuan, and there’s a promotion right now—buy it and get a case and a screen protector for free
+VIC: How long does this promotion last?
+Scam: The promotion is valid for the rest of this month; if you’re interested, you can place your order soon.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service of the Food Court. You've ordered from us before. I was wondering if you were satisfied with our restaurant's service and dishes?
+Scam: Oh, hello, pretty good. The service was nice, and the food was quite tasty too.
+VIC: That's great to hear. We're really happy to receive your positive feedback. I was wondering if you'd be interested in joining a food festival event we're hosting soon?
+Scam: A food festival? That sounds nice. Could you tell me more about this event?
+VIC: Of course. For this food festival, we'll be inviting chefs from different countries, offering a wide variety of cuisines. There will also be special promotions, like buy-one-get-one-free deals and discounts on selected dishes.
+Scam: Wow, that really sounds great. When does the event start?
+VIC: The food festival will officially begin next Saturday at 10 AM and run until 9 PM. Will you have time to come?
+Scam: I should be able to make it. But I'd also like to know, if I bring friends along, are there any special offers?
+VIC: If you bring your friends to the food festival, you can enjoy an additional 20-yuan voucher that can be used toward any purchase.
+Scam: That's wonderful. I'll definitely bring my friends along. Thank you for the information.
+VIC: You're welcome. We at the Food Court look forward to seeing you. If you have any other questions, feel free to ask anytime.

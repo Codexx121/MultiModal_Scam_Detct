@@ -1,0 +1,10 @@
+VIC: Hello, I just placed an order for delivery at your restaurant. Could you tell me approximately how long it will take to arrive?
+Scam: Hello, we've received your order. It should take about thirty minutes to deliver. Please wait patiently.
+VIC: Sure. My address is Unit 1, Building 3, Sunshine Residential Complex. Please make sure the delivery person pays attention to that.
+Scam: Got it, Unit 1, Building 3, Sunshine Residential Complex. We'll deliver on time. Is there anything else you'd like us to note?
+VIC: Oh, I have a cat at home. When the delivery person arrives, could they knock on the door and wait for me to open it? Please don't ring the doorbell.
+Scam: Of course, we'll be very careful not to disturb your little cat. The delivery person will knock gently and wait for you to open the door.
+VIC: Thank you so much. I'll wait by the door. If there are any issues, feel free to call me.
+Scam: Alright, we have your phone number on file. If anything comes up, we'll contact you right away. Please rest assured, and we'll arrange your order right away.
+VIC: Great, thank you for your help. I'm looking forward to the delicious food.
+Scam: Don't worry, we'll definitely make sure you're satisfied. Goodbye!

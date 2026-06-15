@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a loan officer from the bank. We’ve recently launched a special loan product with a very low interest rate. I’d like to know if you have any financing needs.  
+Scam: I don’t need anything right now, thank you.  
+VIC: Oh, I see. Could I add you on WeChat? Sometimes the bank has internal promotions, and I can notify you right away—it’s quite a deal.  
+Scam: Alright, give me your WeChat ID.  
+VIC: Sure, my WeChat is abc123. Add me as a friend and I’ll let you know about any promotions promptly.  
+Scam: Okay, I’ll add you.  
+VIC: Great, and there’s a small perk: after you add me, download our bank’s app through the link I recommend and you’ll receive a 100‑yuan new‑user red packet.  
+Scam: That sounds okay, I’ll give it a try.  
+VIC: Excellent, the link is http://example.com/app. After downloading, be sure to register using my referral code: 123456.  
+Scam: Got it, I’ll check it out. Thanks.

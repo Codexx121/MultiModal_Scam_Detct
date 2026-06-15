@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Industrial and Commercial Bank. I have an important message to share with you.  
+Scam: Hi, what’s going on?  
+VIC: We’ve identified a potential investment opportunity for you. It’s a very good chance with high returns.  
+Scam: Investment? What’s the deal?  
+VIC: It’s an internal investment project—very safe and the returns are stable. All you need to do is click the link, fill in some information, and you’re set.  
+Scam: A link? How do I know it’s safe?  
+VIC: This is our official link—absolutely secure. You can start with a small amount to test it out; the returns are substantial.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! Click this link: 【link】 and follow the prompts. If you have any questions, feel free to contact me.  
+Scam: Thanks, I’ll give it a shot.

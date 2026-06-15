@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your beauty services.  
+Scam: Hello, I'm a service consultant at the salon. How can I help you?  
+VIC: I'd like to know about facial treatment options and roughly how much they cost.  
+Scam: We have several facial packages. The basic treatment is 200 yuan per session and includes cleansing, exfoliation, a mask, and massage. The premium treatment is 500 yuan and adds deep cleansing and special care.  
+VIC: Sounds good. How do I schedule an appointment?  
+Scam: If you could give me an approximate time, I can check our availability.  
+VIC: Is this weekend possible?  
+Scam: This weekend, we have an opening at 3 p.m. on Saturday. Does that work for you?  
+VIC: Yes, let's book Saturday at 3 p.m.  
+Scam: Great, I've scheduled you for Saturday at 3 p.m. Please arrive ten minutes early. See you then!

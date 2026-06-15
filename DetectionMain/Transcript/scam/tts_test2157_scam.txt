@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from the Credit Center of China Construction Bank. Is your name Wang Ming?  
+Scam: Yes, what can I do for you?  
+VIC: We’ve noticed that your business license may have expired, which could affect your normal operations.  
+Scam: What business license? I have no idea.  
+VIC: The business license is titled “Wang Ming Stone Market,” located at Slot 46 in the Jindingyuan Daze Stone Market.  
+Scam: When was this license issued? I have no recollection of it.  
+VIC: It was registered a few years ago using your ID card; it was processed through the market’s unified registration system.  
+Scam: The market has been closed for several years—how do I deal with this license?  
+VIC: You need to address it promptly, or you may incur fines. We can provide a convenient solution: just download our official app and follow the instructions.  
+Scam: Download the app? How do I do that?  
+VIC: It’s simple. Scan this QR code to download our app, register, and then follow the prompts to resolve the issue.  
+Scam: Okay, I’ll give it a try.

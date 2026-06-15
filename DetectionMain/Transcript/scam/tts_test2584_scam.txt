@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?
+Scam: Hello, this is Li Hua. May I ask who you are?
+VIC: Hi, I'm a client manager from Guangxin Bank. My name is Zhang Wei. We have a financial product that is especially suitable for you—high returns and very low risk. Would you be interested in learning more?
+Scam: Oh, really? I have been looking to invest some money lately. Could you give me a detailed introduction?
+VIC: Of course. This product mainly invests in a conservative fund with an annualized return of over 10%. I have a link that you can open to see all the details. Is that convenient for you?
+Scam: Okay, how do I open the link?
+VIC: Just open your phone’s browser and enter this URL. I’ll send you a text right away; once you receive it, you’ll see the link.
+Scam: Alright, I’ll check it out shortly.
+VIC: The text has been sent. Please keep an eye out. If you have any questions, feel free to contact me. My number is 400-123-456.
+Scam: Thank you. I’ll look at it as soon as possible.

@@ -1,0 +1,20 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I saw that your store is hiring customer service representatives, is that right?
+Scam: Yes, we are indeed hiring customer service reps.
+VIC: I used to work as a customer service agent on an e‑commerce platform, but that was a few years ago.
+Scam: Do you have any relevant work experience you can share?
+VIC: Mainly handling customer inquiries and complaints, and also taking care of after‑sales services such as returns and exchanges.
+Scam: Sounds good. What salary are you expecting for this position?
+VIC: I just left my last job and haven’t really thought about salary yet.
+Scam: I understand. You could look into the market rates first and then give us a rough expectation.
+VIC: Okay, I’ll check. What are your working hours like?
+Scam: We operate on a shift system, eight hours a day, with two days off per week.
+VIC: I see. That sounds reasonable. What should I prepare for the interview?
+Scam: Bring your resume and ID card; we’ll arrange a brief interview.
+VIC: Thanks. When can I come in for the interview?
+Scam: You can pick any day from the next few days; we’ll confirm with you in advance.
+VIC: Let’s set it for the day after tomorrow afternoon, is that okay?
+Scam: Sure, we’ll schedule it for 2 p.m. the day after tomorrow. See you then.
+VIC: Okay, see you then. Goodbye.
+Scam: Goodbye.

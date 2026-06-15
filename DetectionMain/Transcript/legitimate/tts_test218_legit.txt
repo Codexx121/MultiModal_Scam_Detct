@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know your store's return and exchange policy.
+Scam: Of course. Our policy allows returns or exchanges within seven days of receipt, provided the original packaging is intact and undamaged.
+VIC: What if the product has a quality issue?
+Scam: If there's a quality problem, we will verify it and then offer a free replacement or refund.
+VIC: Okay, what documentation do I need to provide?
+Scam: You need to provide proof of purchase, such as the order number, and photos of the product so we can verify the situation.
+VIC: Got it. One more question: who bears the return shipping cost?
+Scam: If the return is due to a product quality issue, we cover the shipping; otherwise, the cost is yours.
+VIC: Alright, thank you for the answers. That's all.
+Scam: You're welcome. If you have any other questions, feel free to ask. Have a great day!

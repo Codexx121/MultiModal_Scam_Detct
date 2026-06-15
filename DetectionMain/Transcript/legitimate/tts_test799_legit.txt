@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'd like to inquire about the smart watch you have in store.  
+Scam: Hello, I'm customer service Xiao Zhang. The smart watch is a best‑selling product for us. Do you have any specific questions?  
+VIC: I'd like to know how long the battery lasts and what the water‑resistance rating is.  
+Scam: The battery lasts about two days, and it has a 5 ATM water‑resistance rating, so you can wear it while swimming.  
+VIC: What sport modes does this watch support?  
+Scam: It supports running, swimming, cycling and a total of ten sport modes, making it great for fitness enthusiasts.  
+VIC: Sounds good. I also want to know if it's in stock and what the price is.  
+Scam: We have it in stock now, priced at 2,800 CNY. If you place an order now, you can enjoy a 5% discount.  
+VIC: Okay, I'll place the order. Thank you for your patient answers.  
+Scam: You're welcome. If you have any other questions, feel free to reach out. Happy shopping!

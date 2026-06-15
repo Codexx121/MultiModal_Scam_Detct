@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I recently bought a computer on your platform, but it seems to have some issues.  
+Scam: Hi, I'm customer service Xiao Wang. Could you tell me what the specific problem is?  
+VIC: The computer sometimes blue screens for no reason. After restarting, it works fine, but after a while it blue screens again.  
+Scam: That sounds like either system instability or a hardware issue. Let's take a look.  
+VIC: What do I need to do?  
+Scam: You can download the latest driver updates from our official website, or bring it directly to our service center for inspection.  
+VIC: I'll check the website first to see if that solves it; if not, I'll go to the service center.  
+Scam: Sure, the website has detailed tutorials. If you still have problems, feel free to contact us anytime.  
+VIC: Okay, thanks for your help.  
+Scam: You're welcome. If you have any questions, feel free to reach out. Goodbye.

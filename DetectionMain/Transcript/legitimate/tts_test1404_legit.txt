@@ -1,0 +1,10 @@
+VIC: Hey, are you here yet?
+Scam: Not yet, I hit a bit of traffic on the way.
+VIC: Oh, which intersection are you at?
+Scam: I'm right at the third intersection. There are too many cars ahead, can't move at all.
+VIC: I'll wait for you at the third intersection then. Call me when you see me.
+Scam: Sure, what are you wearing? So I can spot you.
+VIC: I'm wearing a blue jacket today. Just call me when you see me.
+Scam: Got it, blue jacket. I'll call you as soon as I spot you.
+VIC: Alright, drive safe, don't rush.
+Scam: Will do, be safe on the road. See you in a bit.

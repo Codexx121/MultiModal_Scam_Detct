@@ -1,0 +1,11 @@
+VIC: Hello, this is Blue Sky Housekeeping Services. I'm customer service Xiaozhang. I'd like to inquire about your cleaning services.  
+Scam: Hi, Xiaozhang. I do need someone to help clean my house. What are your service hours?  
+VIC: We offer service from Monday to Sunday, 8 a.m. to 6 p.m. You can choose a time that suits you.  
+Scam: What about the price?  
+VIC: We charge based on the size of the house, roughly 15 yuan per square meter. If there are special cleaning needs, it may be a bit more expensive.  
+Scam: My house is about 100 square meters and there's nothing particularly difficult to clean.  
+VIC: In that case, the cleaning fee would be about 1,500 yuan.  
+Scam: That sounds reasonable. Do you offer one-time services or regular ones?  
+VIC: We have both options. You can choose based on your needs. If you opt for regular service, we also offer a discount.  
+Scam: Okay, I'll think about it and contact you if I need it. Thank you.  
+VIC: You're welcome. We look forward to your call. Have a pleasant day. Goodbye.

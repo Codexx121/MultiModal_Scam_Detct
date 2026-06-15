@@ -1,0 +1,13 @@
+VIC: Hello, this is the customer service manager from Bank of China Finance. Do you currently have any cash flow needs?  
+Scam: Hello, I don't have that need at the moment.  
+VIC: Oh, I see. However, we have a special loan promotion right now—no collateral, low interest, fast approval. Would you consider it?  
+Scam: I've applied for loans before, but the approvals always get rejected.  
+VIC: Our program is very lenient; as long as you can provide proof of stable income, such as pay slips or social security records, you’ll basically get approved.  
+Scam: How do you charge for this?  
+VIC: We don’t charge any upfront fees. We just need some basic information from you, and we’ll get back to you within one business day.  
+Scam: What information do I need to provide?  
+VIC: Mainly your name, ID number, mobile number, and your income proof. You can click the link I’m sending you and fill in the relevant details.  
+Scam: Okay, I’ll give it a try.  
+VIC: Sure, here’s the link. Click it, fill out the information, and submit. We’ll process it as quickly as possible on our end.  
+Scam: Thank you.  
+VIC: You’re welcome. If you have any other questions, feel free to contact me. Wish you all the best.

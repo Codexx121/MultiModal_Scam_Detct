@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Zhang. I'm nearby your house. The bookcase you ordered has arrived. Could you come down to pick it up?
+
+Scam: Hi, Xiao Zhang. I'm a bit busy right now. Could you leave it at the door for me?
+
+VIC: Sure. Is your door a keypad lock? I need the code to leave it there.
+
+Scam: Yes, it's a keypad lock. The code is a six-digit number. Hold on, I'll text it to you.
+
+VIC: Okay, I'll wait for your text.
+
+Scam: I've already sent it. Take a look.
+
+VIC: Got it, thanks. I'll just leave it at the door. Remember to bring it in tonight.
+
+Scam: Alright, thanks. I'll be careful tonight.
+
+VIC: No problem. If you have any questions, just let me know.
+
+Scam: Okay, thanks again. Goodbye.

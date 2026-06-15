@@ -1,0 +1,9 @@
+VIC: Hello, this is Happy Restaurant. I'm calling to confirm the time for your dinner reservation. Is now a good time?
+Scam: Oh, right, that's the restaurant I booked. I made the reservation last night. What time did you say it was?
+VIC: Your reservation is for 7:30 tonight, for two people, correct?
+Scam: That's right, it's just the two of us, but we might arrive a little late, probably around 8 o'clock.
+VIC: No problem at all. We'll hold your table until 8. Do you have any special requests, such as seating preferences or dietary restrictions?
+Scam: We'd like a window seat, and my friend doesn't eat seafood.
+VIC: Understood. We'll arrange a window seat for you and take note of the menu choices. Is there anything else I can help with?
+Scam: No, that's all. Thank you for your service. See you then.
+VIC: You're welcome. See you then, and enjoy your meal. Goodbye.

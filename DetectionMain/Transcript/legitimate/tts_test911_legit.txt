@@ -1,0 +1,10 @@
+VIC: Hello, are you Xiao Liu?  
+Scam: Yes, hello, who is this?  
+VIC: It's Lao Wang. We met at the basketball court last week, remember?  
+Scam: Oh, I remember now. You played quite well.  
+VIC: Thanks, you too. How about playing together this weekend if you're free?  
+Scam: Sure, what time?  
+VIC: 3 p.m., same old spot?  
+Scam: Okay, no problem.  
+VIC: See you then, and don't forget to bring water.  
+Scam: Don't worry, I won't forget. See you weekend!

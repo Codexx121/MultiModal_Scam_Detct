@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food court. You previously booked a table on our platform—will you be able to come tonight?  
+Scam: Hi, I should be able to tonight. What time exactly?  
+VIC: We suggest arriving around 6:30 pm so you can avoid the peak crowd and enjoy a quieter dining experience.  
+Scam: Okay, I’ll try to be on time.  
+VIC: Great, we’ve reserved a spot for you. By the way, do you have any special dietary requests?  
+Scam: My friend doesn’t like spicy food—please avoid anything hot.  
+VIC: Got it, we’ll keep that in mind. Also, we’re running a seafood special today—would you like to try it?  
+Scam: That sounds good; let’s order a few seafood dishes.  
+VIC: Sure thing, we’ve got everything ready for you. See you tonight!  
+Scam: See you tonight, thank you.

@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Did you just call me?  
+Scam: Yes, I'm a loan officer from a certain commercial bank. Do you have any need for a business loan?  
+VIC: How did you get my phone number?  
+Scam: We have relevant customer data. We saw that your company meets our loan criteria, so we reached out to see if you might be interested.  
+VIC: What are the loan conditions?  
+Scam: Our loan terms are very flexible. As long as you provide some basic company information, we can approve quickly, and the interest rate is very low.  
+VIC: How can I be sure you are a legitimate bank?  
+Scam: You can search for our bank name online, or come directly to our branch. Our address is No. ___, ___ Road, ___ District, ___ City.  
+VIC: If I'm not available right now, could I add you on WeChat and we can contact later if needed?  
+Scam: Of course. Add me on WeChat. My WeChat ID ends with 1234; feel free to contact me anytime.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the express logistics customer service representative. May I ask if you are Zhang Ming?  
+Scam: Yes, what is it about?  
+VIC: You have a package with us, but due to an address issue it cannot be delivered properly at the moment.  
+Scam: What should we do?  
+VIC: To ensure the safety of your package, we need you to provide some information to verify your identity.  
+Scam: What information do you need?  
+VIC: Please give us the last six digits of your ID number and your bank card number, so we can secure the package.  
+Scam: That doesn't seem right; I'm worried about the risk.  
+VIC: Don't worry, this is our standard procedure and we will protect your personal data. Also, for convenience, you can click the link we provide to complete the verification online.  
+Scam: Okay, I'll give it a try.

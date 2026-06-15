@@ -1,0 +1,11 @@
+VIC: Hello, is this Boss Zhang?  
+Scam: Who are you?  
+VIC: I'm a customer service specialist from JD Finance. We have a special promotion for small and micro enterprises and would like to learn about your needs.  
+Scam: How did you get my information?  
+VIC: We obtained your details during our business outreach. Rest assured, we keep client information strictly confidential. Do you have any recent cash‑flow needs?  
+Scam: I do have a bit of cash‑flow need, but I'm not familiar with your promotion.  
+VIC: No problem, I'll add you on WeChat and send you a detailed brochure so you can review it.  
+Scam: Add me on WeChat? Is that safe?  
+VIC: Don't worry, we're a legitimate financial institution. After you add me, I'll send you my work ID and the promotion link. You can check the link first, and any questions can be directed to me.  
+Scam: Alright, my WeChat is zhangsan123, add me.  
+VIC: Okay, I'll add you right away, just a moment.

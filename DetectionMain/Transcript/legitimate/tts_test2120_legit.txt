@@ -1,0 +1,16 @@
+VIC: Hello  
+Scam: Hello there  
+VIC: About that car rental—can I get a deposit waiver?  
+Scam: Yes, we offer credit‑based deposit waivers through WeChat and Alipay.  
+VIC: How many points do I need to qualify?  
+Scam: You need a WeChat credit score of at least 650, and an Alipay score of at least 600.  
+VIC: Got it, I’ll try it in a bit.  
+Scam: Sure, just do it directly on your phone.  
+VIC: When I made a reservation yesterday, why wasn’t that option available?  
+Scam: It could be that your credit score didn’t meet the threshold, or you hadn’t activated the service at that time.  
+VIC: Can I check it now on Alipay or the app?  
+Scam: Yes, we recommend checking in our app—it’s more convenient.  
+VIC: Okay, thanks.  
+Scam: You’re welcome. If you have any other questions, feel free to contact me.  
+VIC: Will do, bye.  
+Scam: Bye.

@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm Xiao Liu from the property management office. We're currently conducting our annual safety inspection and would like to check the water and electricity situation at your place. If it's convenient, we can schedule a time to come by and do the inspection.
+Scam: Sure, that sounds great. We've actually had some leaking issues at home recently. Let me check when would be a good time.
+VIC: How about tomorrow morning or afternoon? Which time works better for you?
+Scam: How about 2 PM tomorrow?
+VIC: Great, let's set it for 2 PM tomorrow. We'll be there on time. Also, there are quite a few community activities going on recently. If you're interested, you're welcome to join.
+Scam: What kind of activities are they?
+VIC: Mainly some health lectures, free medical checkups, and a handicraft exhibition. They're great for families.
+Scam: That sounds nice. I'll bring my family along to check it out. Thanks for letting me know.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from JD Finance customer service.  
+Scam: Hello, what can I do for you?  
+VIC: We’ve detected an overdue record on your JD White Credit. It needs to be resolved quickly, or it could affect your credit history.  
+Scam: Oh, really? I’ve been a bit busy lately and might have forgotten.  
+VIC: Yes, but don’t worry—I can help you sort this out. I’ll need your bank card number and a verification code so we can process it for you.  
+Scam: Okay, how do I provide that?  
+VIC: Just click the link I’ll send you and fill in the required information. We’ll handle it immediately.  
+Scam: Alright, I’ll do it right away.  
+VIC: Once you click the link, follow the prompts and it’s all set. If you run into any issues, feel free to contact me.  
+Scam: Thanks, I’ll take care of it now.

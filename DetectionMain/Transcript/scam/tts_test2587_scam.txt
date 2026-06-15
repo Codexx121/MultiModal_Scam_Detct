@@ -1,0 +1,13 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, I'm Manager Li from Huaxia Bank. We noticed you’ve been looking for loan information recently, so I’m giving you a call.  
+Scam: Oh, really? I do have that need.  
+VIC: Great, we have a special loan offer—no collateral, low interest, fast approval—perfect for your situation.  
+Scam: Sounds good. What do I need to do?  
+VIC: It’s very simple. Just download our official app, fill in some basic information, and our professional staff will review it.  
+Scam: Download the app? Do I find it in the app store?  
+VIC: Yes, but to ensure security, I can send you a link. Clicking the link to download is safer and quicker.  
+Scam: Send a link? I’d rather go to the app store myself; that feels safer.  
+VIC: That works, but be aware there are many counterfeit apps. Downloading through my link is the safest way. Here’s what we’ll do: I’ll send you a verification code; just enter it, and you’ll be sure you’re getting our official app.  
+Scam: Alright, I’ll give it a try.  
+VIC: Okay, just a moment. The verification code has been sent to your phone. Please enter it as soon as you receive it, and we’ll be ready to serve you.

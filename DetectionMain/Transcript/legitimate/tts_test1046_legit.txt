@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hi.
+VIC: I'd like to ask if you're accepting new restaurant servers?
+Scam: Yes, we're currently hiring servers.
+VIC: What are the working hours like?
+Scam: We have two shifts here. The morning shift is from 9 AM to 5 PM, and the evening shift is from 5 PM to midnight.
+VIC: Oh, I see. What about the pay?
+Scam: The base salary is 3,000 yuan per month, plus commissions and a full-attendance bonus. If you do well, you can earn between 4,000 and 5,000 a month.
+VIC: That sounds pretty good. What documents do I need to prepare?
+Scam: You'll need to bring your ID card and a health certificate when you come for the interview.
+VIC: Alright, thank you for the information. I'll come in for the interview as soon as possible.
+Scam: You're welcome. We look forward to seeing you. Good luck with your interview.

@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I saw a smartwatch on your website and I'd like to know more about it.
+Scam: Sure, this smartwatch is our latest model. It supports health monitoring, message notifications, and other features.
+VIC: What's the price of this watch?
+Scam: The smartwatch is nine hundred and ninety-nine yuan, and there's a promotional discount if you buy it now.
+VIC: Oh, there's a promotion? Could you tell me more about it?
+Scam: Yes, if you purchase this watch now, you can enjoy a spend-threshold discount — spend one thousand yuan and get one hundred yuan off. You'll also have a chance to win a sports wristband worth one hundred and fifty yuan.
+VIC: That sounds good. What about the battery life of this watch?
+Scam: The watch can last about five days on a full charge. If you use GPS frequently or connect to Bluetooth often, the battery life will be a bit shorter.
+VIC: Alright, thanks for the detailed introduction. I'll think about it.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. We hope our product brings you convenience. Goodbye!

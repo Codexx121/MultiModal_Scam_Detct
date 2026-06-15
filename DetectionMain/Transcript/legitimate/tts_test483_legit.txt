@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I saw that your store has a new electric vehicle, and I’d like to learn more about it.
+Scam: Sure. Our new electric vehicle can travel up to 300 kilometers on a full charge, and its battery capacity is 60 kWh.
+VIC: How long does it take to charge?
+Scam: In fast‑charge mode, it takes about an hour to go from 0 % to 80 %. Slow charging takes six to eight hours.
+VIC: Does this model have any special features?
+Scam: It comes with an intelligent navigation system, supports remote control via a smartphone, and has an automatic parking feature.
+VIC: Sounds good. What’s the price?
+Scam: The vehicle sells for 210,000 yuan, and there are still some discounts available if you buy now.
+VIC: Okay, I’ll think about it. Thanks for the detailed introduction.
+Scam: You’re welcome. If you have any questions, feel free to ask anytime.

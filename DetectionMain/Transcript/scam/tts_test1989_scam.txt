@@ -1,0 +1,10 @@
+VIC: Hello, this is bank customer service. My name is Li Hua. I see that you previously applied for a loan with us, but it seems the final review step hasn't been completed yet. Do you need any help?  
+Scam: Oh, really? I did apply before, but I haven't been paying much attention to it.  
+VIC: I see. To speed up the process, you can click this link to complete the remaining steps. I will send the link to your phone.  
+Scam: Okay, I'll wait for your text message now.  
+VIC: Sure, the text will be sent to your phone shortly. Also, if you have any questions, you can contact me directly. This is my personal WeChat ID; after adding me as a friend, you can ask me anything at any time.  
+Scam: Okay, thanks for your help.  
+VIC: You're welcome—this is part of our service. After you add me on WeChat, if you need to download our loan app, I can also provide you with the latest download link, which is safer.  
+Scam: Alright, I'll add you on WeChat.  
+VIC: Great! Once you add me, I’ll send you all the information you need.  
+Scam: Okay, thank you.

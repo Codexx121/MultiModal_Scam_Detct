@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, hi. How can I help you today?
+VIC: I was wondering if you have any new sneakers you'd recommend?
+Scam: Yes, we recently launched a new pair of sneakers. They're lightweight and comfortable, perfect for everyday wear. Would you like to know more about the specific styles?
+VIC: Sure. What colors are available for this pair?
+Scam: This sneaker comes in three colors: black, white, and gray. You can choose whichever you prefer.
+VIC: What's the price?
+Scam: These sneakers are priced at four hundred and ninety-nine yuan, and we're currently offering a ten percent discount.
+VIC: If I place an order, how long will it take to arrive?
+Scam: Once we ship, it usually takes three to five business days for delivery. The exact time may vary depending on your location.
+VIC: Alright, I'll go ahead and place my order then. Thank you.
+Scam: You're welcome. If you have any questions, feel free to contact our customer service anytime. Happy shopping!

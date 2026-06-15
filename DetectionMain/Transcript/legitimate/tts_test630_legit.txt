@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Li. I bought a phone case from your store, but I still haven't received it. Can you help me check it?
+
+Scam: Hello, Xiao Li. I’m customer service Xiao Zhang. Could you please provide your order number?
+
+VIC: Sure, my order number is 123456789.
+
+Scam: Okay, let me look it up. Please hold on.
+
+VIC: Thank you.
+
+Scam: I found it. Your order has been shipped via SF Express, and it should arrive within three days.
+
+VIC: Why haven’t I received any shipping information yet?
+
+Scam: The tracking information might be a bit delayed. You can log in to our platform now, go to the order details page, and check the latest status.
+
+VIC: Alright, I’ll check right away. Thanks for your help.
+
+Scam: You’re welcome. If you have any other questions, feel free to contact me. Have a great day!

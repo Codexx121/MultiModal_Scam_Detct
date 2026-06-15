@@ -1,0 +1,12 @@
+VIC: Hello, I'm Manager Li, a client manager at Beijing Bank.  
+Scam: Hello, where are you from?  
+VIC: I'm with Beijing Bank. I saw that you previously had a loan record, and we now have a new loan product that would be perfect for you.  
+Scam: Oh, a loan product? I don't need one.  
+VIC: Don't reject it so quickly. This product has a very low interest rate and fast approval. If you need cash flow right now, it could be just what you need.  
+Scam: What do I need to do?  
+VIC: Just download our bank's official app, register an account, and fill in some basic information. After we review it, we'll get in touch with you.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our bank's app goes through strict vetting, so you can download it with confidence.  
+Scam: Okay, I'll give it a try.  
+VIC: Great. If you encounter any issues after downloading, feel free to contact me. Here's my WeChat ID—add me.  
+Scam: Sure, I'll add you.

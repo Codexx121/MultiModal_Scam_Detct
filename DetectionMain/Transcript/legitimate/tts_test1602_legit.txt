@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Yeah.
+VIC: Are you still considering selling that house in the Garden Community?
+Scam: I am, and there have been a few potential buyers looking at it recently.
+VIC: Is the price still over 800,000?
+Scam: Yes, but it's negotiable, depending on the buyer's sincerity.
+VIC: Alright, I have a client who's quite interested. He'd like to view the house over the weekend.
+Scam: The weekend works. Which day specifically?
+VIC: Would Saturday at 2 PM be convenient?
+Scam: Sure, I'll have everything ready by then.
+VIC: Great, I'll bring the client over on Saturday. If it's a good fit, he'll make an offer.
+Scam: Sounds good. Looking forward to working together. See you then.
+VIC: Alright, see you Saturday. Thanks.
+Scam: You're welcome. Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I just placed a food delivery order and would like to check the order status. Could you help me look it up?
+Scam: Hello, Xiao Zhang. I'm customer service representative Xiao Wang. Sure, go ahead and give me your order number, and I'll check it for you right away.
+VIC: Okay, my order number is 1234567. Thank you.
+Scam: Alright, hold on a moment while I look it up... Yes, your order has already been prepared and is expected to arrive at your door in about thirty minutes.
+VIC: That's great news. Thanks for your help.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions.
+VIC: By the way, if I'm not home by then, could you have the delivery person leave the food at the property management office?
+Scam: Sure, you can add a note in the order remarks section with your request. The delivery rider will follow your instructions when they see it.
+VIC: Okay, I'll go add a note right now. Thanks again.
+Scam: Alright, enjoy your meal. Goodbye.

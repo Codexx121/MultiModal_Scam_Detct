@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: This is Xiao Zhang. Is that Xiao Li on your end?
+Scam: Yes, that's me. Xiao Zhang, what can I do for you?
+VIC: I saw that your store has a new pair of sneakers. I'd like to inquire about them.
+Scam: Sure, Xiao Zhang. Which specific pair are you interested in?
+VIC: The blue one. It looks really nice in the pictures.
+Scam: That blue sneaker is one of our bestsellers right now. It's high quality and very comfortable to wear.
+VIC: What's the price?
+Scam: The original price is 599 yuan, but we have a promotion right now — 20% off, so it's only 479 yuan.
+VIC: Hmm, can I come by the store today to take a look?
+Scam: Of course. Our store is open from 10 a.m. to 9 p.m. When works for you?
+VIC: Can I come by around 3:30 this afternoon?
+Scam: Absolutely. I'll be at the store waiting for you.
+VIC: Great, thanks. See you this afternoon.
+Scam: Sounds good. See you this afternoon. Feel free to reach out if you need anything.

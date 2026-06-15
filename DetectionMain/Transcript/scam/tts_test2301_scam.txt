@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm a customer service representative from XYZ Bank. We noticed that you've recently been searching online for loan information.
+Scam: Yes, my finances have been a bit tight lately.
+VIC: I understand. Our bank currently has a special loan program—no collateral, low interest rates, and fast approval. Would you be interested in learning more?
+Scam: Sure, how can I find out?
+VIC: Great. To make it easy for you to get the details, I'll send you a link. Click the link to download our dedicated app, which contains full loan information and the application process.
+Scam: Okay, how will I receive the link?
+VIC: I'll send the link to your phone via SMS. Please wait a moment; you should receive it shortly.
+Scam: Okay, I'll wait.
+VIC: Once you get it, be sure to download the app and fill out the information as soon as possible. If you have any questions, feel free to contact me.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang from the points mall customer service. We noticed you have a substantial amount of points in your account.  
+Scam: Oh, hi. What's going on?  
+VIC: Your points are about to expire, so I wanted to remind you to use them soon.  
+Scam: Really? I had no idea.  
+VIC: Yes, you can redeem your points for a variety of useful items.  
+Scam: What can I get?  
+VIC: For example, everyday household goods, electronics, and even travel packages.  
+Scam: Sounds good. How do I redeem them?  
+VIC: Just log into our website, choose the items you like, and redeem them directly with your points.  
+Scam: Okay, I'll check it out in a bit. Thanks for the heads‑up!  
+VIC: You're welcome. If you have any other questions, feel free to contact me.

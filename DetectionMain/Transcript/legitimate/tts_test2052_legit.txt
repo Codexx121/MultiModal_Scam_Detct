@@ -1,0 +1,18 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I saw your housekeeping services online and wanted to learn more.  
+Scam: Sure, we offer cleaning, moving, appliance repair, and other services. Which one do you need?  
+VIC: I’d like to book a home cleaning. How soon can it be scheduled?  
+Scam: We usually take appointments two to three days in advance. Which day would you prefer?  
+VIC: Is this Saturday possible?  
+Scam: Saturday works. Morning or afternoon?  
+VIC: Afternoon, what time?  
+Scam: How about 2 p.m.?  
+VIC: 2 p.m. is fine. How long will it take?  
+Scam: Based on your home’s size and the cleaning scope, it’ll take about three to four hours.  
+VIC: Okay, how is the price calculated?  
+Scam: Our rate is 100 yuan per hour, so four hours would be 400 yuan.  
+VIC: Got it. Do I need to pay in advance?  
+Scam: You can pay a deposit beforehand, or pay on site after the service is completed.  
+VIC: I’ll choose to pay on site.  
+Scam: Great, we’ll arrive promptly at 2 p.m. this Saturday. If anything changes, we’ll contact you in advance.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the Loan Center at Xinghua Bank. I’m your loan advisor, Xiao Li. May I ask if you are Mr. Zhang?  
+Scam: Yes, that’s me. What’s going on?  
+VIC: Mr. Zhang, we have a low‑interest loan product specifically designed for salaried workers. It’s fast to approve, has a high limit, and is perfect for a valued client like you.  
+Scam: That sounds good, but I’m not very familiar with loans.  
+VIC: No problem—I can explain everything in detail. This product is completely unsecured; you only need to provide your ID card and proof of income, and the funds can be disbursed on the same day.  
+Scam: That does sound convenient. I do need some cash flow right now.  
+VIC: I understand, Mr. Zhang. To make it easier for you, you can first download our app and submit your application through it. The process is very simple.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is certified by the state, so you can use it with confidence. After you download it, I’ll send you a link that will take you straight to the application page.  
+Scam: Okay, I’ll give it a try.

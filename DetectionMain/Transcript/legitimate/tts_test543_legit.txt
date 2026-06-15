@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaomei, the customer service representative from our restaurant.  
+Scam: Hello, how can I help you?  
+VIC: We noticed you dined with us before and mentioned that the food tasted good. We’d like to ask if you’re interested in trying our new menu.  
+Scam: The new menu sounds great—what new dishes are there?  
+VIC: We’ve just added Spicy Chili Crab, Garlic Ribs, and Steamed Sea Bass, plus a few new desserts like Mango Mousse and Durian Mille‑feuille.  
+Scam: That sounds wonderful; I’d like to try the Spicy Chili Crab and the Mango Mousse.  
+VIC: Sure, I’ll reserve a table for two. When would you like to come?  
+Scam: How about this weekend?  
+VIC: Which day this weekend? We have openings on both Saturday and Sunday evenings.  
+Scam: Then Saturday night.  
+VIC: Got it, I’ll book you a table for Saturday evening. We look forward to your visit.

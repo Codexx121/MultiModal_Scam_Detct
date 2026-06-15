@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Hello, who is this?  
+VIC: Hi, this is Xiao Li from Alipay customer service.  
+Scam: Oh, hello. What can I do for you?  
+VIC: We’ve detected an unusual transaction on your account and need your cooperation to resolve it.  
+Scam: Really? I haven’t used Alipay much lately.  
+VIC: To prevent your account from being frozen, we need you to provide some information and follow our instructions.  
+Scam: What should I do?  
+VIC: First, click the link I sent you, log into your Alipay account, and then follow the prompts on the page.  
+Scam: Okay, I’ll try it.  
+VIC: Go ahead and open the link; I’ll wait for your reply.  
+Scam: The link is already open. What’s next?  
+VIC: Enter your bank card number and verification code as prompted on the page, and we’ll be able to resolve the issue.  
+Scam: Alright, I’ll give it a try.

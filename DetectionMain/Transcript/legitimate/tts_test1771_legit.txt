@@ -1,0 +1,8 @@
+VIC: Hello, this is the City Beauty and Hair Salon. I'd like to make an appointment for a haircut. Is that okay?
+Scam: Hello, sure. What time would you like to book?
+VIC: I'm thinking this Saturday afternoon, around 3:30 PM. Would that work?
+Scam: Sure, Saturday at 3:30 PM. We can arrange that for you. Could you please leave your name and contact number?
+VIC: My name is Li Ming, and my phone number is 13800138000.
+Scam: Alright, Mr. Li Ming, your appointment is all set for Saturday at 3:30 PM. Please make sure to come on time.
+VIC: Great, thank you. See you Saturday.
+Scam: You're welcome. See you Saturday. Have a wonderful day.

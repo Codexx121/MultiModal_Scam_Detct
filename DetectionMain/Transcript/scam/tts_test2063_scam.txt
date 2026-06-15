@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Liu?  
+Scam: Hello, I’m Mr. Liu. Who are you?  
+VIC: Good day, Mr. Liu. I’m Xiao Wang, a client manager from Huaxia Bank. We noticed that your tech company recently needs cash flow, so we’ve prepared a low‑interest startup loan of 500,000 yuan for you. Would you be interested?  
+Scam: Oh, really? I do need some funds right now, but I’m not very familiar with bank loans.  
+VIC: Don’t worry, Mr. Liu. The loan process is very simple—just provide some basic information, and once approved the funds can be transferred the same day. We also have a dedicated app for you to monitor the loan status at any time.  
+Scam: That sounds good. How do I download the app?  
+VIC: Just click this link to download our official app directly: [fictional link]. Go ahead and download it now; I’ll be waiting on this side.  
+Scam: Okay, I’ll download it right away.  
+VIC: Excellent, Mr. Liu. After the download, open the app, enter your phone number and the verification code, and you can start the loan application. If you encounter any issues, feel free to contact me.  
+Scam: Thank you very much, Mr. Xiao Wang.

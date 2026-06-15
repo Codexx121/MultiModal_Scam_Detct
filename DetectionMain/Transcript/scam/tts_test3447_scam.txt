@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Express Logistics. You have a package that needs to be confirmed for delivery, but we found some issues with your information in the system and need your assistance to resolve it.  
+Scam: What’s the problem?  
+VIC: Your phone number may be incorrect. We need you to provide a correct phone number to ensure the package can be delivered smoothly.  
+Scam: Alright, my number is zero zero zero zero zero zero zero zero zero zero.  
+VIC: Got it, we’ve recorded your phone number. Also, to ensure the safety of your package, we need you to click a link to verify your identity.  
+Scam: A link? How do you send it to me?  
+VIC: You can add our customer service WeChat; we’ll send you the link via WeChat. Add us on WeChat?  
+Scam: Sure, let’s add.  
+VIC: Great, our WeChat ID is ExpressCustomerService1. Let me know once you’ve added it and we’ll handle your package issue right away.  
+Scam: Okay, I’ll add it now.

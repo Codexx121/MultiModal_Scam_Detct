@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming. I saw on your website that you have second-hand bicycles for sale, and I'd like to ask a few questions.  
+Scam: Hello, Li Ming, this is customer service representative Xiao Zhang. We do have second-hand bicycles for sale. What information would you like to know?  
+VIC: I'd like to know what brands the bicycles are and what the prices are.  
+Scam: We have several different brands, such as Giant and Merida. Prices range from 500 to 1,500 yuan. You can see the specific brands and models on the detail pages of our website.  
+VIC: I saw a Giant bike listed at 1,200 yuan. Does that price include shipping?  
+Scam: That price does not include shipping. If you need delivery, the shipping fee is calculated based on distance, roughly between 50 and 100 yuan.  
+VIC: Oh, I see. Do you support cash on delivery?  
+Scam: We do support cash on delivery, but you need to pay a 30-yuan deposit first to ensure you will receive the goods.  
+VIC: Okay, I'll pay the deposit first. How do I pay the deposit?  
+Scam: You can pay via WeChat or Alipay by scanning a QR code. I can send you a payment link—does that work for you?

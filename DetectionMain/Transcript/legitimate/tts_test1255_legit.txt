@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the subway station exit and I can't find the exact location of your store.
+Scam: Hello, when you come out, turn left. When you see the first traffic light, turn left. Our store will be on your right-hand side, and the sign is very noticeable.
+VIC: Okay, I can see the traffic light. After I turn, how far do I need to walk?
+Scam: About three hundred meters. You'll see a blue billboard, and our store is right next to it.
+VIC: Okay, I got it. What time does your store close?
+Scam: Our business hours are from 9 AM to 10 PM. You're coming early, so no need to worry.
+VIC: That's great, I'm on my way. By the way, does your store have a parking lot?
+Scam: Yes, there's a free parking lot behind our store. You can see it when you go in through the side entrance.
+VIC: That's wonderful, thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to call me anytime. Stay safe on the road.

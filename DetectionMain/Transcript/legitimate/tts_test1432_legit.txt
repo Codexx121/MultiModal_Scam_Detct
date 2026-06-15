@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'd like to ask if your restaurant has any available seats.
+Scam: Hello, Xiao Ming. I'm Xiao Zhang, a waiter here. We do have some available seats. What time will you be coming?
+VIC: Around 7 PM, for two people.
+Scam: Sure, 7 PM for two people. I'll reserve a window seat for you. How does that sound?
+VIC: Great, a window seat sounds nice. Thank you.
+Scam: You're welcome. When you arrive, just give your name, Xiao Ming, and I'll arrange your seating.
+VIC: Okay, thank you. By the way, do you have any recommended dishes?
+Scam: Our restaurant's signature dishes are braised pork belly, steamed fish, and stir-fried seasonal vegetables. They're all very popular. You should give them a try.
+VIC: Sounds good, I'll consider it. See you then.
+Scam: Great, we look forward to your visit. See you then.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Huahua Convenience Store. How can I help you?
+Scam: Hello, I'd like to know if your store has fresh fruit.
+VIC: Yes, we have fresh apples, bananas, oranges, and watermelons.
+Scam: How much are the apples per pound?
+VIC: Apples are five yuan per pound. It's the peak season right now, so the quality is excellent.
+Scam: Oh, I'd like to buy five pounds. Do you offer delivery?
+VIC: Yes, of course. Just give me your address and we can arrange delivery.
+Scam: Sure. The address is Unit 3, Room 402, Sunshine Residential Complex.
+VIC: Got it. We'll arrange delivery as soon as possible — it should arrive within about thirty minutes.
+Scam: Great, thank you. See you shortly.

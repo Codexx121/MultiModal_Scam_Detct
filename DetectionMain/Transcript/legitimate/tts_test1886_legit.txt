@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: Yes, I can hear you. Hello.  
+VIC: Hello, I'm a customer service representative from the Food Court. You previously placed an order for a birthday cake with us, and I’d like to confirm whether you need to change the delivery time.  
+Scam: Oh, right, I did order a cake, but could you deliver it tomorrow at 4 p.m. instead? Something came up at home today.  
+VIC: Tomorrow at 4 p.m. is fine; I’ll adjust the order for you. Also, do you need to reconfirm the cake style and flavor?  
+Scam: The style is the one I sent a picture of before, and the flavor is chocolate. By the way, could the decorative candle holder on top be changed to pink?  
+VIC: No problem, we have pink decorative candle holders, so that’s fine. Anything else you’d like to specify?  
+Scam: No, that’s everything. Thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact us. The cake will be delivered on time. Happy birthday!  
+Scam: Thanks, goodbye.

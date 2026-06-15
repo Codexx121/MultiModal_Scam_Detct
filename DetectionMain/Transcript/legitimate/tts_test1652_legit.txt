@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Li?
+Scam: Hello, this is Xiao Li. Who's calling?
+VIC: I'm your neighbor, Xiao Wang. I'm looking to rent a place recently, and I heard you have a property available?
+Scam: Yes, I have a three-bedroom, one-living-room apartment in Chunhua Community. Are you interested?
+VIC: Sounds good. What's the monthly rent for this place?
+Scam: The monthly rent is 2,500 yuan, including property management fees and internet.
+VIC: Can you give me a discount? I'm planning to rent for a year.
+Scam: If you rent for a year, I can offer a discount of 2,300 yuan per month.
+VIC: Can I move in right away?
+Scam: Yes, you can move in immediately, but you'll need to pay one month's rent as a deposit in advance.
+VIC: Alright, I'll come by this weekend to take a look and we can discuss the details then.
+Scam: No problem, I'll be home this weekend. Feel free to come by anytime.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Ming Restaurant. How can I help you?  
+Scam: Hello, I'd like to reserve a table for 6 p.m. tomorrow night, if possible.  
+VIC: Of course, how many people will be in your party?  
+Scam: Four of us.  
+VIC: Got it, a table for four at 6 p.m. tomorrow. No problem. Do you have any special requests, such as a window seat or a quiet private room?  
+Scam: A window seat would be best, nice view.  
+VIC: Understood, I'll do my best to arrange a seat near the window. May I have your name and contact details to confirm the reservation?  
+Scam: My name is Xiao Hua, phone number 13800138000.  
+VIC: Thank you, Mr. Xiao Hua. Your reservation is recorded: tomorrow at 6 p.m., Xiao Ming Restaurant, four people, window seat. We'll have everything ready for you.  
+Scam: Thanks, see you then.  
+VIC: You're welcome, we look forward to your visit. Goodbye.

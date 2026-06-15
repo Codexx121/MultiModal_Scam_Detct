@@ -1,0 +1,12 @@
+VIC: Hello, can you hear me?  
+Scam: Hello, can you hear me? Hello, how can I help you?  
+VIC: I'm Xiao Ming. I'm looking to buy a computer soon and wanted to ask if you have any configurations suitable for students.  
+Scam: Yes, Xiao Ming. We have a student-friendly computer with a good setup, suitable for everyday study and entertainment, and it offers great value for money.  
+VIC: How much does this computer cost?  
+Scam: The original price is 6,800 yuan, but there's a promotion right now that gives a 300-yuan discount.  
+VIC: Can the discounted price be lowered a bit more?  
+Scam: Xiao Ming, that's already the lowest price, but if you decide to buy now I can throw in a computer bag worth 200 yuan.  
+VIC: Okay, how do I claim this discount?  
+Scam: Just enter this promo code on our official website: XIAOMING200, and you'll get the discount.  
+VIC: Great, thanks for your help. I'll take a look.  
+Scam: You're welcome. If you have any other questions, feel free to ask. Happy shopping!

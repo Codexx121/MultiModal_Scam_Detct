@@ -1,0 +1,11 @@
+VIC: Hello, is this Li Hua?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from Industrial and Commercial Bank of China. We noticed you have a recent loan need and wanted to see if you're interested in our low‑interest loan products.  
+Scam: Oh, I see. I actually do need some cash flow right now.  
+VIC: Great, our loan rates are very favorable, approval is fast, and disbursement is quick. You just need to provide some basic personal information and we can apply for you.  
+Scam: Sounds good. What do I need to prepare?  
+VIC: Just download our bank's official app, fill out the application form, and upload a few required document photos.  
+Scam: Download the app? What's it called?  
+VIC: The app is called “ICBC Quick Loan”; you can search that name in the app store to download it.  
+Scam: Okay, got it. I'll give it a try. Thanks for the recommendation.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Good luck with your application!

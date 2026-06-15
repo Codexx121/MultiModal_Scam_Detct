@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Quick Express. Your package has arrived at the local distribution center, and I’d like to confirm your delivery address and phone number.  
+Scam: Sure, my delivery address is Building 3, Unit 2, Chenguang Community, and the phone number is 138-001-3800.  
+VIC: Got it, confirmed. Your package will be delivered tomorrow morning. If there are any special circumstances, we’ll contact you in advance.  
+Scam: Okay, thank you. I have another question: I haven’t seen any parcel lockers nearby lately. Will your courier deliver directly to my doorstep?  
+VIC: Yes, typically if the recipient is home we deliver straight to the door. If not, we’ll contact the recipient to confirm whether to leave it outside the door or at a designated spot.  
+Scam: That’s great. I might not be home tomorrow morning—could you leave it at the door for me?  
+VIC: Absolutely, we’ll follow your request. If anything changes, we’ll let you know promptly.  
+Scam: Thank you so much. Parcel lockers have indeed become scarce lately, which adds extra hassle for you.  
+VIC: You’re welcome, that’s what we’re here for. If you need any other assistance, feel free to reach out.  
+Scam: Okay, thanks again. See you tomorrow.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'd like to ask if your restaurant has any available tables; we'll be about five people.
+Scam: Hello, Xiao Ming, I'm waiter Xiao Wang. We still have tables available. When are you planning to come?
+VIC: We'll probably arrive around 4:30 p.m. I'm not sure if there will still be a table then.
+Scam: 4:30 p.m. should be fine. Our guests usually linger a bit after eating, so you might want to make a reservation to be safe.
+VIC: That sounds great. We'll book for 4:30, but we might be a little late. Is that okay?
+Scam: Of course, you can arrive a bit later; we'll hold the table for you.
+VIC: Thank you so much. We should be there around 6 p.m.; if we arrive earlier, we'll call you first.
+Scam: Okay, just contact us anytime and we'll have everything ready. Also, would you like a specific type of seat, like a window seat?
+VIC: A window seat would be ideal; we like to enjoy the view outside.
+Scam: Got it, I'll arrange a window seat for you. I hope you and your friends have a pleasant dining experience. Goodbye!

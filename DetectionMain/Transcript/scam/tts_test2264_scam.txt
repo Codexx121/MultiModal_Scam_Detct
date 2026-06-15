@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the loan service center of Huaxia Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we’ve just launched a special credit loan program—no collateral, no guarantee, fast approval, quick disbursement. I was wondering if you have any financing needs?  
+Scam: Oh, I don’t need a loan right now.  
+VIC: Understood, but this opportunity is rare—interest as low as 0.3%, and the process is very simple. You just need to download our bank’s official app, fill in some basic information, and you can apply.  
+Scam: Download the app? How does that work?  
+VIC: Yes, you can search “Huaxia Bank Loan” in your mobile app store, download it, register an account, and follow the prompts to fill in your details. The application can be completed quickly.  
+Scam: Sounds convenient, but I’m still a bit worried about security.  
+VIC: Rest assured, we’re a legitimate bank, and all procedures are conducted under bank supervision, so it’s very safe. If you’re uneasy, you can register first, look at the page information, and if you’re not satisfied you can exit at any time.  
+Scam: Okay, I’ll give it a try.

@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. I saw an electric scooter in your store that seems perfect for me, and I'd like to learn more about it.  
+Scam: Hello, Mr. Li. Which model are you interested in?  
+VIC: The one that rents for 249 a month—it looks pretty simple.  
+Scam: Yes, that’s our minimalist model, great for everyday use and very convenient.  
+VIC: How far can this electric scooter travel on a single charge?  
+Scam: It has a range of about 50 kilometers, plenty for daily commuting.  
+VIC: If I need to replace the battery, will there be an extra charge?  
+Scam: Yes, battery replacement costs 16 yuan, though the battery typically lasts about a year.  
+VIC: Okay, can I come by this weekend to test drive it?  
+Scam: Absolutely. Our shop is open on weekends, so feel free to drop by anytime.  
+VIC: Thanks for your help. See you this weekend.  
+Scam: You're welcome. See you then, and have a great day.

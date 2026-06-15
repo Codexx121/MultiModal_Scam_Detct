@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, who is this?  
+VIC: Hi, I'm Xiao Li. I saw the rental listing on your website and wanted to ask—what floor is the apartment on?  
+Scam: The apartment is on the third floor.  
+VIC: Oh, third floor. How much is the rent?  
+Scam: The rent is 2,500 yuan per month.  
+VIC: Hmm, that price is reasonable. When can I come to view the place?  
+Scam: You can come anytime; my schedule is pretty flexible.  
+VIC: Okay, would 3 p.m. tomorrow afternoon work for me?  
+Scam: Sure, 3 p.m. tomorrow. I'll be here waiting for you.

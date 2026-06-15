@@ -1,0 +1,10 @@
+VIC: Hello, this is Tianyu Express Customer Service Center. I'm customer service representative Li Hua. Your package has encountered some issues and we need your cooperation to resolve them.  
+Scam: Hello, what's wrong with my package?  
+VIC: Your package was accidentally damaged during transit. To protect your rights, we need you to go through a simple procedure with us.  
+Scam: What should I do?  
+VIC: Please click the link we sent you and fill in the required information. We will assign a specialist to handle your case and ensure you receive the appropriate compensation.  
+Scam: Okay, how do I know this is real?  
+VIC: You can check the official link in the text message we sent; it contains our customer service phone number and official information. You can contact us at any time to verify its authenticity.  
+Scam: Alright, I'll take a look.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to call our customer service line. Have a great day, goodbye.  
+Scam: Thank you, goodbye.

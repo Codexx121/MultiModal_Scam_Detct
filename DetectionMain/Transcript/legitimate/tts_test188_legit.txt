@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm Xiao Li. I'm looking at apartments and saw your listing. I'd like to know more details.
+Scam: Hello, Xiao Li, I'm Zhang Hua, the landlord. Which community's apartment are you interested in?
+VIC: I'd like information on a three‑bedroom unit in Yangguang Garden, Chaoyang District.
+Scam: Sure, the three‑bedroom in Yangguang Garden is about 120 sqm, north‑south facing with great natural light, on the third floor of a six‑story building.
+VIC: How much is the rent?
+Scam: The rent is 6,500 yuan per month, with a one‑month deposit and payment every three months. Utilities—water, electricity, gas—are paid by the tenant.
+VIC: What about transportation and amenities around the place?
+Scam: The complex has very convenient transport, close to Metro Line 5 and several bus routes. Nearby there are large supermarkets, a hospital, and schools—everything you need.
+VIC: Sounds good. Can I schedule a time to view the apartment?
+Scam: Of course, when are you available?
+VIC: How about around 3 p.m. this Sunday afternoon?
+Scam: Sunday at 3 p.m. works. I'll be home; just give me a call before you come.
+VIC: Great, see you Sunday afternoon. Thanks for your help.
+Scam: You're welcome, see you Sunday afternoon.

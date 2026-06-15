@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to ask if your store has any vegetarian dishes.
+Scam: Yes, we have a variety of vegetarian options, such as stir‑fry seasonal vegetables and tofu stir‑fry. Do you have any special flavor preferences?
+VIC: No special requests, just something light.
+Scam: Alright, I’d recommend trying our stir‑fry seasonal vegetables and tofu stir‑fry—they’re both light and tasty.
+VIC: Sounds good. What time do you open?
+Scam: We open at 10 a.m. and stay open until 9 p.m.
+VIC: Okay, I’ll come around noon. Is that fine?
+Scam: Of course, noon is perfect. I’ll have a spot ready for you.

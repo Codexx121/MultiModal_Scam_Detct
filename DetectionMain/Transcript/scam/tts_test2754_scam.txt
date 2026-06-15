@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang from AliExpress customer service. There's an issue with your order and we need your cooperation to resolve it.  
+Scam: What’s the problem?  
+VIC: Your order was lost during delivery. To compensate you, we need some information to process a refund.  
+Scam: What information do you need from me?  
+VIC: Just provide your bank card number and verification code, and we’ll complete the refund within one business day.  
+Scam: Okay, how should I provide that information?  
+VIC: You can click this link and fill in the details; we’ll handle it as soon as possible.  
+Scam: A link? How do I know it’s safe?  
+VIC: Don’t worry, it’s the official AliExpress link—completely safe. If you’re still uneasy, you can first download our official app; using the app is more secure.  
+Scam: Alright, I’ll download the app and give it a try.

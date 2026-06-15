@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Beijing Bank. I’m customer service specialist Xiao Li.  
+Scam: Hello, what can I do for you?  
+VIC: We’ve detected some unusual activity on your account recently. To protect your funds, we need you to cooperate with an identity verification.  
+Scam: Oh, really? What do I need to do?  
+VIC: First, could you tell me the date and amount of your most recent transaction? That will help us confirm your identity faster.  
+Scam: Sure, my last transaction was last Friday, and the amount was 1,500 yuan.  
+VIC: Got it, that’s confirmed. Next, to further verify your identity, we need the last four digits of your bank card.  
+Scam: Uh… okay, the last four digits are 1234.  
+VIC: Thank you for your cooperation. To ensure your account’s safety, we recommend you change your password immediately. We’ll also send you a text message with a verification code; once you receive it, let me know so we can confirm further.  
+Scam: Okay, I understand.

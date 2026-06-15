@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the UnionPay Credit Department. The loan you applied for on our platform has been approved.  
+Scam: Oh, really? Why haven't I received any notification?  
+VIC: It might be a setting issue on your phone that prevented the SMS from arriving. Are you available now? I can help you complete the disbursement process quickly.  
+Scam: Okay, what do I need to do?  
+VIC: Just download the official UnionPay Credit app, register and log in, and follow the prompts.  
+Scam: Alright, I'll download it right away.  
+VIC: After downloading, don’t rush to start the process. Add my WeChat first, and I can give you detailed instructions.  
+Scam: What’s your WeChat ID?  
+VIC: My WeChat is yinliandai666. Add me, and I’ll send you the operation guide immediately.  
+Scam: Okay, I’ll add you now.

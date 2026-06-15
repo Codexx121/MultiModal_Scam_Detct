@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Wang. I’d like to confirm the haircut appointment I booked last time.  
+Scam: Hello, Mr. Wang. You booked a haircut for tomorrow afternoon at 2 p.m., right?  
+VIC: Yes, that’s right—tomorrow at 2 p.m. I just got a reminder text and want to make sure the slot is still available.  
+Scam: No problem, your appointment is still on and we’ll hold that time for you.  
+VIC: Great, thank you. How early should I arrive?  
+Scam: We recommend arriving ten minutes early so we have enough time to prepare.  
+VIC: Got it. If something comes up and I need to change the time, what should I do?  
+Scam: If you need to reschedule, please let us know at least two hours in advance and we’ll do our best to accommodate you.  
+VIC: Okay, I’ll note that. Also, I forgot to ask—who will be my barber?  
+Scam: Your barber is Master Li. He has ten years of experience and is excellent at his craft.  
+VIC: That’s wonderful, thank you for your help. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and have a great day.

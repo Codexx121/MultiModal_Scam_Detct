@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any backpacks suitable for outdoor travel.
+Scam: Yes, we carry several brands that are great for outdoor activities. Which model are you interested in?
+VIC: I saw online that there's a brand called Mountain Adventure. Do you have it?
+Scam: We do have Mountain Adventure. It comes in several series, such as a lightweight line for short trips and a rugged line for extended outdoor expeditions.
+VIC: If I want to go on a longer trip, which series should I choose?
+Scam: For long trips, I recommend the rugged series. It's not only durable but also has a large capacity, so you can pack more gear.
+VIC: Okay, what's the price for that series?
+Scam: The rugged series ranges from 200 to 500 yuan, depending on the specific model and features you select.

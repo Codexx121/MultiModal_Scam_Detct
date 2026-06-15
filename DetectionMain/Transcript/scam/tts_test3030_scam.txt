@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li from Tianxing Technology's customer service, handling online shopping issues.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that a product you recently purchased on our platform may have encountered some problems. To protect your rights, we need to assist you with it.  
+Scam: Oh, really? I did buy a few things recently, but I haven't noticed any issues.  
+VIC: Our system may have detected an anomaly. To ensure the safety of your account, we need your cooperation.  
+Scam: What do I need to do?  
+VIC: Please click this link and log into your account; we’ll run a check for you.  
+Scam: A link? How do I know if it's safe?  
+VIC: Rest assured, it's our official link and completely safe. For your convenience, I’ve already sent the link to your phone, with detailed steps in the text message.  
+Scam: Okay, I’ll check the message.  
+VIC: Great, take a look, and if you have any questions, feel free to contact me.  
+Scam: I got the text, I’ll proceed right away.  
+VIC: Excellent, let me know if you need any help. Have a pleasant experience.

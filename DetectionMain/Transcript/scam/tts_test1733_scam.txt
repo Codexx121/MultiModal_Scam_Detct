@@ -1,0 +1,18 @@
+VIC: Hello, is this Miss Zhang?  
+Scam: Yes, who is this?  
+VIC: I'm Manager Li from Huatai Bank. I saw that you recently applied for a loan with us and would like to understand your situation better.  
+Scam: Oh, the loan was not approved.  
+VIC: I see. Could you tell me why it was rejected?  
+Scam: They said my income is insufficient and I don't own a car or a house.  
+VIC: I understand. We actually have a new loan product that’s specifically designed for customers with lower incomes.  
+Scam: Really? What are the requirements?  
+VIC: As long as your credit report is clean and you’re under 60 years old, you can apply.  
+Scam: What if my credit report has issues?  
+VIC: If the problems are minor, we can help resolve them. You just need to provide some basic documents.  
+Scam: What documents do I need to provide?  
+VIC: ID card, salary slips, and a credit report. If you have other sources of income, you can provide those as well.  
+Scam: I’ll give it a try. What’s the interest rate?  
+VIC: The rate is around 5%, depending on your credit situation. If you’d like, I can send you a link to fill out the information. Once we review it, we’ll get back to you as soon as possible.  
+Scam: Okay, send it to me.  
+VIC: Sure, I’ll send it right away. Please fill it out quickly, and feel free to contact me if you have any questions.  
+Scam: Thank you.

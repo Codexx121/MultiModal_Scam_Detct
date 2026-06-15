@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'd like to ask if you still have a position for a cold dish chef?
+Scam: Yes, we do. Have you worked with cold dishes before?
+VIC: Yes, I have. I worked at a small restaurant making cold dishes.
+Scam: That works. Our offer here is a base salary of 4,500 plus commission, with four days off per month.
+VIC: Sounds good. Where is the workplace?
+Scam: The workplace is in a small alley near Tiantan Road. Transportation is quite convenient.
+VIC: Do I need to schedule an interview in advance?
+Scam: You can come directly for the interview. Just bring your ID and health certificate.
+VIC: Okay. Can I come tomorrow afternoon?
+Scam: Tomorrow afternoon between 3 and 5 PM works. Please be on time.
+VIC: Thank you. I'll be there on time. Goodbye.
+Scam: You're welcome. Goodbye.

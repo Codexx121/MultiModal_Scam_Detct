@@ -1,0 +1,10 @@
+VIC: Hello, I'm Zhang Wei, a customer service manager from China Construction Bank.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed you have a recent need for cash flow, and we have a low‑interest loan product with a limit up to 500,000, no collateral required, and fast approval.  
+Scam: Really? That sounds good.  
+VIC: Yes, to make the application easier, you can click the link I’m sending you, download our official app, and fill in the required information.  
+Scam: Okay, how can I be sure this is real?  
+VIC: You can check our credentials within the app, or call our customer service line directly to verify. The number is 400‑123‑345.  
+Scam: Then I’ll give it a try.  
+VIC: Great, I’ll send you the link right away. Once you receive it, please click to download as soon as possible. If you have any questions, you can contact me.  
+Scam: Thanks, I’ll take a look.

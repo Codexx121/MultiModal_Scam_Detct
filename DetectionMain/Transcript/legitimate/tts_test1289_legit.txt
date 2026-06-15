@@ -1,0 +1,14 @@
+VIC: Hello, I've been eyeing an apartment in your complex recently and wanted to ask a few questions.
+Scam: Hello, feel free to ask and I'll do my best to help.
+VIC: Can the wall by the balcony window of that unit be knocked down?
+Scam: That wall is a load-bearing wall, so it can't be removed. However, the windows can be modified without compromising structural safety.
+VIC: Oh, I see. What about the partition walls on either side of the living room?
+Scam: The partition walls on both sides of the living room are non-load-bearing walls, so they can be removed. However, you'll need approval from the property management before doing so.
+VIC: Got it, thanks. If I want to renovate the balcony, would I need to go through your property management?
+Scam: Yes, balcony renovations require an application to the property management. They'll send a professional to inspect the area and provide recommendations.
+VIC: Alright. I'm planning to come by for a viewing soon — are there staff members on duty on weekends?
+Scam: Yes, we have staff on duty on weekends as well. You can come by directly, or you can book an appointment in advance and we'll arrange a viewing time for you.
+VIC: That's great. I'm planning to come this weekend — could you book an appointment for me?
+Scam: Sure, I've noted it down. Someone will be here to assist you this weekend. If you have any other questions, feel free to reach out anytime.
+VIC: Great, thanks for your help. See you this weekend then.
+Scam: You're welcome. See you this weekend, and have a safe trip!

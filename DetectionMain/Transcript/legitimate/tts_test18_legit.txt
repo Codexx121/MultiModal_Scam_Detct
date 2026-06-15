@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me over there?  
+Scam: I can hear you, your voice is a bit low.  
+VIC: Okay, I'll turn up the volume here. Do you have time this afternoon?  
+Scam: I have time, what's up?  
+VIC: I'd like to invite you to see the new movie together; I heard it's pretty good.  
+Scam: Sure, what time?  
+VIC: How about the 3 p.m. showing?  
+Scam: That works. Let's meet at the cinema entrance at 3.  
+VIC: Great, see you then. You can hang up first; I still have something to take care of.  
+Scam: Okay, stay safe on the way.

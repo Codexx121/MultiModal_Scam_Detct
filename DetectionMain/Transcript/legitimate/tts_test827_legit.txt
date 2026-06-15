@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: Hello, yes, I can hear you.  
+VIC: I'm a customer service representative from the food platform. I saw that you placed a delivery order on our platform yesterday and wanted to know if you were satisfied with the service.  
+Scam: It was okay, just the delivery was a bit late; everything else was fine.  
+VIC: Thank you very much for your feedback. We will definitely try to improve delivery times. Also, if you order again next time, we can offer you some perks, like waiving the delivery fee or giving you a small gift.  
+Scam: That sounds good, I'll keep it in mind for my next order.  
+VIC: Great! Also, we have a new promotion: if you place more than five orders within a month, you'll receive a 50‑yuan coupon.  
+Scam: Sounds nice, I'll think about it.  
+VIC: Thanks again for your support. If you have any questions or suggestions, feel free to contact us anytime.  
+Scam: Okay, thank you.

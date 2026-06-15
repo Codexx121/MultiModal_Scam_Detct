@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Tianan Express. Recently, one of your packages was mishandled by our company, and we need to reconfirm your delivery information.  
+Scam: Really? I have been waiting for a package recently.  
+VIC: Yes, to avoid causing you unnecessary trouble, we need your cooperation to complete a simple verification.  
+Scam: Okay, what do I need to do?  
+VIC: You need to click the link we sent you and enter your name and phone number so we can confirm your details.  
+Scam: Will you send me a text message?  
+VIC: Yes, we will send you a text message right away. Please keep an eye out for it.  
+Scam: Okay, I'll wait.  
+VIC: Also, if you encounter any problems, feel free to contact me at any time. My phone number is 13800138000.  
+Scam: Okay, thank you.

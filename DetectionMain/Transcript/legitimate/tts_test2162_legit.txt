@@ -1,0 +1,12 @@
+VIC: Hello, are you Xiao Wang?  
+Scam: Hello, I am. How can I help you?  
+VIC: I saw your store's advertisement and wanted to learn about your promotion.  
+Scam: Sure, this week we have a buy‑one‑get‑one‑free deal, mainly for the new summer T‑shirts.  
+VIC: Oh, I see. What material are the T‑shirts made of?  
+Scam: Our T‑shirts are made of pure cotton, very breathable and comfortable, perfect for summer.  
+VIC: How much do they cost?  
+Scam: The regular price is 200 yuan per shirt, but with the BOGO offer it's effectively only 100 yuan each.  
+VIC: Sounds good. Can I come to the store to take a look?  
+Scam: Of course, our shop is at Starlight Plaza in the city center, open from 10 a.m. to 9 p.m.  
+VIC: Great, thanks for the info. I’ll stop by this weekend.  
+Scam: You’re welcome. We look forward to your visit—have a wonderful day!

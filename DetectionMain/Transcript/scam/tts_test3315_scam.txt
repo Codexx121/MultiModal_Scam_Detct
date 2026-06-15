@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, who are you?
+VIC: I'm Xiao Wang from JD Finance. We noticed your recent shopping activity on our platform and would like to offer you a special service.
+Scam: What service?
+VIC: We have a special credit limit increase program that can boost your credit limit, so you can enjoy more discounts when you shop.
+Scam: Really? How does it work?
+VIC: It's very simple. Just click this link and follow the prompts.
+Scam: A link? How do you send it to me?
+VIC: You can add me on WeChat, and I'll send the link to you right away. That’s more convenient.
+Scam: Okay, I'll add you on WeChat then.
+VIC: Great! My WeChat ID is jdjinrong123. Let me know once you add me, and I'll send the link immediately.
+Scam: Okay, I'll add you now.

@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hey, I'm Xiao Zhang, a customer service representative from Hengxin Bank. I'd like to confirm whether you have any short‑term financing needs at the moment.  
+Scam: Oh, not right now. Does your bank have anything special?  
+VIC: We've launched a new loan service—no collateral, no guarantee, fast approval, low interest—perfect for short‑term cash flow.  
+Scam: Sounds good, but I've seen a lot of ads like this before; they're all scams.  
+VIC: I understand your concerns, but we are a legitimate bank, so you can trust us. To make it easier for you to learn more, I'll add you on WeChat and send you the details. How does that sound?  
+Scam: Alright, send it to me on WeChat and I'll take a look.  
+VIC: Great, my WeChat ID is XiaoZhang_FinancialAdvisor. Once you add me, I'll send you the information. I also have a dedicated link for online application—very simple process.  
+Scam: Okay, I'll check it out.

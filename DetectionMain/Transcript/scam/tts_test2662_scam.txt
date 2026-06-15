@@ -1,0 +1,16 @@
+VIC: Hello, is this Boss Li?  
+Scam: Yes, it's me. Who are you?  
+VIC: I'm the customer‑service manager at Huayin Credit, handling loan services for small and medium‑sized enterprises. I wanted to ask if you have any financing needs right now.  
+Scam: Not at the moment, but what are your loan terms?  
+VIC: Our loans are very flexible, low‑interest, fast approval, no collateral required—just some basic documents.  
+Scam: What documents do you need?  
+VIC: It's simple: just your ID card, business license, and bank card. We'll submit the application in our system and usually approve it the same day.  
+Scam: Sounds good, but I'm not familiar with this. What do I need to do?  
+VIC: Very easy. Just download the Huayin Credit app, register an account, upload the required documents, and leave the rest to us.  
+Scam: Okay, how do I download your app?  
+VIC: You can search for Huayin Credit in your phone’s app store and download the official app. If that's inconvenient, I can send you a link that lets you download it directly.  
+Scam: Then just send me the link; I don’t have an app store on my phone.  
+VIC: Sure, I’ll send it right away. Add me on WeChat and I’ll send the link there. My WeChat ID is: ABCD123456.  
+Scam: Okay, I’ll add you on WeChat.  
+VIC: Great. Once you’ve added me, I’ll send the link immediately. If you have any questions, feel free to contact me anytime. Rest assured, our service is completely safe and reliable.  
+Scam: Thanks.

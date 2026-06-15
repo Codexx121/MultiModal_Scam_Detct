@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from the rookie post station. Your package has arrived and needs to be picked up.
+Scam: Okay, when can I go pick it up?
+VIC: Our post station is open from 8 AM to 9 PM. You can come at a time that's convenient for you.
+Scam: Can I come around 4 PM?
+VIC: Of course, 4 PM is perfect. We'll keep your package safe for you.
+Scam: Alright, so I can just go directly then?
+VIC: Yes, just come in and find the staff, and give them the last four digits of your phone number.
+Scam: Okay, thanks for the reminder.
+VIC: You're welcome. If you have any questions, feel free to contact us anytime. Have a great day.
+Scam: Okay, goodbye.

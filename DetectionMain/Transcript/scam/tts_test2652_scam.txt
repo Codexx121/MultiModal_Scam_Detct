@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service representative from SomeShop. One of your packages was lost during transit, and to compensate you, we need to issue a refund.  
+Scam: Really? What should I do?  
+VIC: Yes, to make the process easier, you need to download our dedicated app, which will speed up the refund procedure.  
+Scam: Okay, how do I download it?  
+VIC: You can search for “SomeShop Customer Service Assistant” in your phone’s app store, install it, open it, enter your order number, and follow the prompts.  
+Scam: Got it, I’ll download it right now.  
+VIC: Great, after installing, contact me immediately and I’ll guide you through the next steps.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any other questions, feel free to reach out. Have a nice day.  
+Scam: Alright, goodbye.

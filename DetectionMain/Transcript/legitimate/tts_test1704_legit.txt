@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hi, who are you looking for?
+VIC: I'm customer service from a food delivery platform. I'd like to confirm your order details.
+Scam: Oh, okay, go ahead.
+VIC: You just placed an order for a beef fried rice and a portion of sweet and sour spare ribs, correct?
+Scam: Yes, that's right.
+VIC: Okay, your address is Room 402, Unit 3, Building 2, Xingfu Residential Complex, right?
+Scam: That's correct.
+VIC: It should take about thirty minutes to deliver. Will you be available to receive it?
+Scam: Sure, I'll be home in a bit.

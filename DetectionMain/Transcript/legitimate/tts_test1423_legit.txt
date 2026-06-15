@@ -1,0 +1,14 @@
+VIC: Hello, this is Hua Xiang Flower Shop. How can I help you?
+Scam: Hello, I'd like to order a bouquet of flowers for a friend tomorrow.
+VIC: Sure, what type of flowers would you like? We have roses, lilies, carnations, and many other options.
+Scam: I'd like a bouquet of red roses. How many stems would I need?
+VIC: A bouquet of red roses usually comes with nine, eleven, or thirteen stems. Which would you prefer?
+Scam: Eleven stems, please. How much would that be?
+VIC: Eleven red roses cost one hundred and twenty yuan. What time would you like them delivered?
+Scam: Could you deliver them around ten o'clock tomorrow morning?
+VIC: Of course. Would you like to leave the sender's name and a message?
+Scam: The name is Xiao Ming, and the message is "Happy Birthday, and may our friendship last forever."
+VIC: Alright, I'll note that down for you. Is there anything else I can help you with?
+Scam: No, that's all. Thank you.
+VIC: You're welcome. Happy birthday to your friend, and feel free to contact us anytime if you need anything else. Goodbye.
+Scam: Goodbye.

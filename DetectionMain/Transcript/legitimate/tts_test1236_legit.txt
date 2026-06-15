@@ -1,0 +1,13 @@
+VIC: Hello, hi there.
+Scam: Hi, what kind of place is this?
+VIC: We're Happy Supermarket. You previously bought a bag of hamster bedding here, and now we're out of that bedding.
+Scam: Can I switch to wood shavings instead?
+VIC: Sure, but wood shavings are a bit more expensive, so you'd need to pay a small price difference.
+Scam: How much is the price difference?
+VIC: The wood shavings are nineteen yuan per pack.
+Scam: Do you still have cages?
+VIC: We still have cages. Would you like to buy one as well?
+Scam: Hmm, what about the cotton quilt?
+VIC: We have the cotton quilt too. It's eight yuan. But if you order through Meituan, the wood shavings come with a discount, so it might be cheaper.
+Scam: Okay, I'll check on Meituan. Thanks for your help.
+VIC: You're welcome. Feel free to contact us anytime if you have any questions. Happy shopping!

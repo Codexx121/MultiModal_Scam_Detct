@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager at the Agricultural Bank of China Tianhe Branch. We’ve recently launched a special loan product with a very low interest rate. Would you like to hear more about it?  
+Scam: Oh, a loan, I’m actually a bit short on cash right now. Could you give me the details?  
+VIC: Of course. This loan requires no collateral and is approved quickly, making it perfect for you. You just need to provide some personal information, and we can estimate your loan amount. You can click the link I’m sending you, fill in the details, and a specialist will contact you afterward.  
+Scam: How do I know that link is safe?  
+VIC: Rest assured, the Agricultural Bank’s link is completely safe. To make it easier for you, I have a QR code; just scan it and fill out the information directly—much more convenient.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great. If you have any questions after scanning, feel free to contact me at any time. Also, to speed up approval, we’ll need a bank statement and proof of income.  
+Scam: Can I send you those documents?  
+VIC: Absolutely. Send the documents to my WeChat; my ID is zhang123456. Add me and I’ll guide you through the process.  
+Scam: Okay, I’ll add you on WeChat, thanks.

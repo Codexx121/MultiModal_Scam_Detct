@@ -1,0 +1,9 @@
+VIC: Hello, this is a customer service representative from Xitao International Mall. We found a quality issue with the product you purchased on our platform and need to process a refund for you.  
+Scam: Oh, really? What do I need to do?  
+VIC: Yes, to protect your rights, you need to download our official app first and handle the refund through the app.  
+Scam: Okay, how do I download your app?  
+VIC: You can click the link I sent you to download the app directly. After downloading, register and log in, then contact customer service and we’ll process the refund.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great, after you’ve downloaded it, remember to contact customer service promptly. If you have any questions, feel free to reach out to us.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Your satisfaction is our motivation. Have a great day, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Have you arrived at the train station?
+Scam: Yes, I'm waiting for you at the exit.
+VIC: Okay, I'm driving over. Wait for me a moment.
+Scam: Sure, I can see your location. You're almost here, right?
+VIC: Yeah, almost there. Stand on the right side of the exit so I can find you easily.
+Scam: Okay, I got it. I'm wearing black clothes, so you'll recognize me easily.
+VIC: Right, I'm wearing black too. What color are you wearing?
+Scam: I'm wearing a blue top. Call me when you arrive.

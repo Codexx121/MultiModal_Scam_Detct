@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Li from the property management office. I'm calling to confirm the time for your water and electricity maintenance appointment. Is that okay?
+Scam: Hello, Xiao Li, thanks for calling. Let me see, would tomorrow afternoon work?
+VIC: Tomorrow afternoon works. What time exactly?
+Scam: How about around 3 o'clock?
+VIC: 3 o'clock is fine. I'll come by around 3 tomorrow. Will someone be home?
+Scam: Yes, I'll be home tomorrow.
+VIC: Great, I've noted it down. If anything changes, I'll contact you in advance.
+Scam: Okay, thank you.
+VIC: You're welcome. Is there anything you need to prepare beforehand? Like cutting off the power, for example.
+Scam: Oh, do I need to cut off the power in advance?
+VIC: Yes, for safety reasons, it's best to cut off the power before the maintenance.
+Scam: Okay, I'll make sure to prepare everything in advance tomorrow.
+VIC: Great, see you tomorrow then.
+Scam: Okay, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Who's this?
+VIC: Hi, I'm Xiao Zhang from the Credit Department of CITIC Bank. I have some good news to share with you.
+Scam: What good news?
+VIC: Our bank has just launched a 500,000 yuan standby fund service—no collateral, low interest rates, fast approval. If you need financing, you might consider it.
+Scam: Is it real? How do I apply?
+VIC: You just need to provide some basic information. We have staff dedicated to reviewing applications, and once approved, the funds will be transferred quickly.
+Scam: What documents do I need to prepare?
+VIC: Just your ID, bank statements, and business license. If it's convenient, you can add me on WeChat and I'll send you the application form.
+Scam: Okay, what's your WeChat ID?
+VIC: My WeChat ID is zhangxiaokejing. Add me as a friend and I'll send you the detailed materials. Fill them out as instructed, and we'll process it as soon as possible.
+Scam: Alright, I'll add you.

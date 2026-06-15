@@ -1,0 +1,19 @@
+VIC: Hello, this is a JD customer service representative. You recently had an issue with an order that needs our assistance.
+
+Scam: Oh, really? I did make a purchase recently. What’s the problem?
+
+VIC: Your order was lost during delivery. To compensate for your loss, we need to process a refund for you.
+
+Scam: That’s terrible. How do we handle it?
+
+VIC: To make it quick and easy, you can click the link we sent and fill out the required information. We’ll process the refund within 24 hours.
+
+Scam: How can I be sure that link is safe?
+
+VIC: The link is sent through our official channel, so you can trust it. If you’re still uneasy, you can download our official app and handle it through the app instead.
+
+Scam: I’ll download the app then; it’s safer that way.
+
+VIC: Once you’ve downloaded the app, contact our online chat support and they’ll guide you through the next steps.
+
+Scam: Okay, thanks for your help.

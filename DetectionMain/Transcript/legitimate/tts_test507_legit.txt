@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to know what your signature dishes are and what’s on special today.
+Scam: Our signature dishes are braised pork and steamed fish. Today’s special is Kung Pao chicken, and it’s very affordable.
+VIC: Sounds good. How much is a serving of Kung Pao chicken?
+Scam: Today’s special Kung Pao chicken is only 35 yuan per serving.
+VIC: I’d like to book a table for four, around 7 p.m. that evening.
+Scam: Sure, a table for four has been reserved for you. See you at 7 p.m. When you arrive, just give us your name.
+VIC: Okay, thanks. Do I need to pay a deposit in advance?
+Scam: No, you can just order when you come. We hope you have a pleasant dining experience.

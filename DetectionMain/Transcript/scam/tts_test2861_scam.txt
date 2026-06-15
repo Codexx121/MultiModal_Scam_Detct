@@ -1,0 +1,13 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, who are you?
+VIC: I’m Manager Zhang from Zhongtian Investment. We’ve noticed you’ve been looking for investment opportunities lately, and we have a high‑yield product that’s perfect for you.
+Scam: Oh really? What exactly is your product?
+VIC: It’s an investment in high‑growth tech companies, with an annual return of up to 15% and very low risk.
+Scam: Sounds good, but how do I invest?
+VIC: It’s very simple—you just need to download our investment app and follow the instructions.
+Scam: Download an app? Can I trust you?
+VIC: Of course. Our company is a nationally certified, legitimate investment institution, so you can rest assured. Plus, you’ll get a special new‑user discount if you register now.
+Scam: Alright, I’ll give it a try. What’s the app called?
+VIC: The app is called “Wealth Express.” You can find it in the app store. After downloading, enter the referral code 123456 to receive the new‑user discount.
+Scam: Okay, I’ll try it. Thanks for the recommendation.
+VIC: You’re welcome. If you have any questions, feel free to contact me. Happy investing!

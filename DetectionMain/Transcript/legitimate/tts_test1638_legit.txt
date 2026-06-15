@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. Is this the taxi service?
+Scam: Hello, yes, I need to book a car.
+VIC: Sure, where is your current location?
+Scam: I'm at a small park near my home, something like City Oasis Park.
+VIC: City Oasis Park, okay, let me check. Where is your destination?
+Scam: I need to go to Sunshine Plaza in the city center.
+VIC: Sunshine Plaza, okay. It should take about fifteen minutes by car. What time would you like to leave?
+Scam: In about twenty minutes, would that be okay?
+VIC: That works. I'll arrange a car for you right away. The driver will call you to confirm when the car arrives.
+Scam: Okay, thank you.

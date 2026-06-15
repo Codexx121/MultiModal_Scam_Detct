@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is Xiao Li, a customer service manager from XYZ Bank. We need to confirm a loan application you have.  
+Scam: Oh, a loan application? I haven’t applied for any loan recently.  
+VIC: It’s possible that your credit record is so good that our bank proactively offered you a credit line. All you need to do is download our app, fill in some basic information, and you can get the loan quickly.  
+Scam: I see. Is that app safe?  
+VIC: Absolutely safe. We’re a legitimate bank and the app is official. You can scan this QR code to download it—very convenient.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. If you run into any problems after downloading, feel free to contact me. Here’s my WeChat; add me so we can keep in touch.  
+Scam: Sure, I’ll add you on WeChat. Thank you.

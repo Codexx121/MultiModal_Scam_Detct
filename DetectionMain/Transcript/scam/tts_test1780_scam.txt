@@ -1,0 +1,14 @@
+VIC: Hello, this is Manager Wang. You previously purchased an item on our platform, and we have a promotion I'd like to confirm with you.  
+Scam: Okay, what is the promotion?  
+VIC: We’re running a cashback offer—just click this link and you’ll receive a 10% rebate.  
+Scam: Oh, how do I do that?  
+VIC: It’s very simple. I’ll send a link to your phone; just click it and follow the prompts.  
+Scam: Okay, I’ll check it out later.  
+VIC: Great. Once you receive the text, act quickly—spots are limited.  
+Scam: Got it, thanks.  
+VIC: No problem. Also, we have a special investment project with very high returns. If you’re interested, I can give you more details.  
+Scam: Investment? What’s it about?  
+VIC: It’s an internal project with very stable returns—an annualized yield of up to 15%. If you’re interested, I can send you a detailed introduction.  
+Scam: Sounds good, send it over.  
+VIC: Sure, I’ll send it right away. Read it carefully when you receive it, and feel free to contact me with any questions.  
+Scam: Okay, thanks.

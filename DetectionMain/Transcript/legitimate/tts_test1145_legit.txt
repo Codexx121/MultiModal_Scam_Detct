@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Yeah.
+VIC: Hi, I'm Xiao Li. You booked a housekeeping service earlier, and I'm calling to confirm the service time.
+Scam: Hi, Xiao Li. I believe it's tomorrow at 3 PM, right?
+VIC: That's right, tomorrow at 3 PM. Just to confirm, the service address is Building 2, Unit 3, Xingfu Residential Complex, correct?
+Scam: Yes, that's Building 2, Unit 3, Xingfu Residential Complex.
+VIC: Great. I'll arrive 15 minutes early tomorrow to see if there's anything that needs to be prepared.
+Scam: Sure, I'll have the areas ready for cleaning.
+VIC: Thanks for your cooperation. If there are any changes, I'll contact you in advance.
+Scam: Alright, thank you, Xiao Li. See you tomorrow.
+VIC: See you tomorrow. Goodbye.

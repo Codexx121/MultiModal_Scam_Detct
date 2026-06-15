@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: This is Xiao Wang. I booked a massage at your place. Is tomorrow at 3 PM okay?
+Scam: Hello, Xiao Wang. Tomorrow at 3 PM works fine. Would you like me to confirm your booking details?
+VIC: Sure. I booked a full-body massage for one hour. Please remind me.
+Scam: Alright, I've noted it down. We'll call you in advance tomorrow to confirm.
+VIC: Does your place have any promotions going on?
+Scam: Yes, we have a member's day promotion this week. First-time customers can enjoy a 20% discount.
+VIC: Sounds good. I'll come by tomorrow and give it a try. Thanks.
+Scam: You're welcome. We look forward to your visit. Have a great day.

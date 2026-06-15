@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a loan advisor from Industrial and Commercial Bank. We have a new loan program with very favorable rates—would you like to learn more?  
+Scam: Hi, I'm not really interested in a loan.  
+VIC: I see, that's a pity. But this promotion is really strong; you can enjoy an annual interest rate as low as 4% with just a few basic details, and the approval is fast. Would you consider it?  
+Scam: Sounds reasonable. What do I need to do?  
+VIC: Great! Just click this link and fill out a short application form. A dedicated client manager will then contact you.  
+Scam: Okay, I'll take a look.  
+VIC: Excellent. Here’s the link: http://example.com/loan_apply. You can apply directly there. If you have any questions, feel free to contact me at 12345678901.  
+Scam: Thanks for the recommendation.  
+VIC: You're welcome. I hope our service can help you. If you're interested in other financial products, feel free to reach out anytime. Have a great day—goodbye!  
+Scam: Thank you, goodbye.

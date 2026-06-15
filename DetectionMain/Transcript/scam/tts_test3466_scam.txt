@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Wang, your delivery customer service representative. I found that one of your packages was lost during transit.  
+Scam: Is that really true?  
+VIC: Yes, it is. We can process a refund for you, but we need some information.  
+Scam: What information do you need?  
+VIC: We need your name, phone number, bank card number, and a verification code. We will transfer the refund to your bank card within 24 hours.  
+Scam: That's a lot of trouble. Can it be handled directly in the app?  
+VIC: Sure. You can download our official app, log in, select the refund function, and fill in the required details. We’ll process it as soon as possible.  
+Scam: Okay, I’ll try it.  
+VIC: I’ve sent you the download link via text message. Once you receive it, just click to download.  
+Scam: I got the text. I’ll download it right away.  
+VIC: After downloading, log in immediately and fill in the information. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

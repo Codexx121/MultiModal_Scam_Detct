@@ -1,0 +1,7 @@
+VIC: Hello, I'm your bank customer service representative, Li Hua. We have detected unusual activity on your account and need you to cooperate with a security verification. Are you available now?  
+Scam: Hello, Li Hua. I have indeed received some strange messages recently, so there may actually be unusual activity. I'm available now; can you tell me what I need to do?  
+VIC: Okay, thank you for your cooperation. To ensure the security of your account, I need you to provide your ID number and the last four digits of your bank card. This will allow us to further verify your identity.  
+Scam: Alright, I understand. My ID number is 37010219990101010, and the last four digits of my bank card are 1234. Is that okay?  
+VIC: Thank you for your cooperation. We have recorded the information you provided and will proceed with addressing your account security issue. Please keep your phone reachable; we may contact you again. Goodbye.  
+
+Scam: Okay, thank you for your help. I will keep my phone reachable. Goodbye.

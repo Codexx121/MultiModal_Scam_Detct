@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: Are you near that library?
+Scam: Yes, I just came out of the library and I'm walking toward the bus stop.
+VIC: Oh, so are you standing under the bus stop sign now?
+Scam: Not yet. I just got to the roadside, waiting for the pedestrian crossing light to turn green.
+VIC: Okay, after you cross the crosswalk, turn right. There's a small park there. I'll wait for you there.
+Scam: Okay, I know that place. I'll be there soon.
+VIC: Alright, be careful. I'll wait for you at the park entrance.
+Scam: Mm, okay. See you in a moment.

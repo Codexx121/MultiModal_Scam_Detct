@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have vegetarian hot pot here?
+Scam: Hello, we do offer vegetarian hot pot. What information would you like to know?
+VIC: I'd like to know the price of the vegetarian hot pot and what the main ingredients are.
+Scam: The vegetarian hot pot is sixty-eight yuan per person. The main ingredients include tofu, various vegetables, mushrooms, and tofu skin, among others.
+VIC: That sounds good. Do you still have available seats right now?
+Scam: We do have seats available, but I'd recommend making a reservation in advance to ensure you get a spot.
+VIC: I'm planning to come by at six tonight. Can I make a reservation?
+Scam: Of course. I'll help you make a reservation. May I have your name?
+VIC: My name is Li Ming.
+Scam: Alright, Mr. Li Ming, your reservation has been confirmed. See you at six this evening.

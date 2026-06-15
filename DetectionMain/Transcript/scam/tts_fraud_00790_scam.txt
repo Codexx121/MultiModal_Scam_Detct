@@ -1,0 +1,3 @@
+VIC: Hello, I am your bank customer service representative. I have just discovered that your account may have been subject to suspicious activity. For your safety, we need to take immediate action. Are you available to speak now?  
+Scam: Oh, hello! I was just cooking in the kitchen, but I can listen to you now. You say my account has suspicious activity? What’s going on?  
+VIC: Thank you very much for your cooperation. We have just received several large transfer requests originating from your account that appear highly suspicious. To protect your funds, we need to verify some information as soon as possible. Have you recently made any large transfers?

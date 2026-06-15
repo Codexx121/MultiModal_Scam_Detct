@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, hi. What can I help you with?
+VIC: Hmm, I'd like to ask about your restaurant's opening hours.
+Scam: Our restaurant is open from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+VIC: Okay, what are your specialty dishes?
+Scam: Our recommended specialties are Spicy Hot Pot, Pickled Cabbage Fish, and Beef Fried Rice—all very popular.
+VIC: Sounds great. I'd like to book a table for the weekend, is that possible?
+Scam: Of course. Weekends are usually busy, so we suggest you book in advance.
+VIC: Alright, I plan to come around 7 p.m. on Saturday and reserve a table for four.
+Scam: Got it—Saturday at 7 p.m., a table for four. I’ll reserve it for you. Please confirm your phone number so we can contact you if needed.
+VIC: Sure, my number is 13800138000.
+Scam: Okay, noted. When you come on Saturday, please arrive ten minutes early. If you have any questions, feel free to contact us.
+VIC: Thank you for your help. See you on Saturday!
+Scam: See you Saturday, and have a wonderful day!

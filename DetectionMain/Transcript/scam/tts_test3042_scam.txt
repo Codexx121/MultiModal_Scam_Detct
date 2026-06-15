@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Zhongxing Bank. We have a special loan promotion right now—no collateral required and the process is very simple. Would you like to hear more about it?  
+Scam: A loan, huh? I'm a bit short on cash at the moment. Could you give me the details?  
+VIC: Of course. This program is perfect for you. Just provide your ID and bank card information, and you can apply immediately. To make it easier, I have a link for you—just click it and follow the steps to fill in your information.  
+Scam: A link? How do I know it's safe?  
+VIC: Rest assured, we're a legitimate bank and the link is completely safe. After you click, a representative will be online to guide you through the whole process. Any other questions?  
+Scam: Alright, I'll give it a try.  
+VIC: Great, click the link and let me know once you’ve done it. Also, add me on WeChat so you can contact me directly with any issues—it's more convenient.  
+Scam: Sure, send me your WeChat.  
+VIC: Okay, just a moment, I’ll send it right away. After you add me, please note your name so I can find you easily.  
+Scam: Got it, I’ll wait for your WeChat.

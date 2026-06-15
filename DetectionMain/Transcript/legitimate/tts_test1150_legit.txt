@@ -1,0 +1,11 @@
+VIC: Hello, I'm at the entrance.
+Scam: Okay, are you here?
+VIC: Yes, I'm here. Are you in Building 16?
+Scam: Yes, Building 16, first floor. Come on in.
+VIC: Okay, I'll drive right in then.
+Scam: Mm, once you're in, turn right and stop when you see the main gate.
+VIC: Got it, turn right and stop at the main gate. Understood.
+Scam: Yes, once you've parked, just leave the stuff at the entrance.
+VIC: So I just leave it at the entrance and don't need to wait for a signature?
+Scam: That's right, no need to wait. Just leave it, take a photo, and upload it.
+VIC: Okay, I'll head over now.

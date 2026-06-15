@@ -1,0 +1,12 @@
+VIC: Hello, I'm the one who just placed a takeout order at your store. I'd like to check on the status of my order.
+Scam: Hello, I'm a customer service representative. What's your order number? I'll look it up for you.
+VIC: My order number is 1234567.
+Scam: Okay, please hold on a moment while I check.
+VIC: Okay, thank you.
+Scam: I found it. Your order has been prepared and the rider is on the way. It's expected to arrive within thirty minutes.
+VIC: That's great, thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to contact us anytime.
+VIC: Okay, I see. By the way, does your store have any new promotions or discounts?
+Scam: Yes, we recently launched a promotion where you get twenty off for every hundred spent, and we also have a new product tasting event. You can follow our official account for more details.
+VIC: Okay, I'll follow it. Thanks for letting me know.
+Scam: You're welcome. Enjoy your meal.

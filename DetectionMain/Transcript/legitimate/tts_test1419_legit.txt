@@ -1,0 +1,12 @@
+VIC: Hello, is this City Flower Shop?
+Scam: Hello, yes, this is City Flower Shop. How can I help you?
+VIC: I'd like to order a birthday flower basket for a friend. Do you have any recommendations?
+Scam: Of course. We have several different flower baskets, such as rose baskets, lily baskets, and mixed flower baskets. What colors or styles does your friend prefer?
+VIC: My friend prefers something fresh and natural-looking, nothing too bright in color. Do you have any suggestions?
+Scam: We have a fresh-style basket mainly in white and light pink, which is perfect for gifting. It includes white roses, light pink carnations, and some greenery. It's very beautiful.
+VIC: That sounds great. Can I order this basket? And how does the delivery scheduling work?
+Scam: Of course. This basket is two hundred yuan. For delivery, we can deliver it at a time you specify, for example, the morning of your friend's birthday.
+VIC: Great, I'll order this basket then. My friend's address is Unit 1, Building 3, Sunshine Residential Community. Can you ensure it arrives on time?
+Scam: Yes, we'll make sure it's delivered at the time you specify. Please provide a contact phone number so we can reach you for confirmation.
+VIC: Sure, the contact number is 13800138000. Thank you for your service.
+Scam: You're welcome. Thank you for your order, and we'll deliver it on time. If you have any questions, feel free to contact us. Happy birthday to your friend!

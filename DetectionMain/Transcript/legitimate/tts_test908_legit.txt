@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hi, hello. How can I help you?
+VIC: I'd like to inquire about your restaurant's take‑out service, is that possible?
+Scam: Of course! We have a wide variety of dishes. Do you have any special requests?
+VIC: I saw your signature beef noodle soup. How much is one bowl?
+Scam: The signature beef noodle soup is 30 yuan per bowl. It's generous in portion and very popular with customers.
+VIC: I plan to come over on Saturday at 6 p.m. Can I reserve in advance?
+Scam: Sure, I’ll reserve a table for two on Saturday at 6 p.m. Is that okay?
+VIC: Okay, thanks. If I arrive early, will there be any issues?
+Scam: No problem. If you arrive early you can wait in the lounge area, and we’ll seat you as soon as possible.
+VIC: Great, see you on Saturday. Thanks for your help!
+Scam: You’re welcome. See you Saturday! Have a great day!

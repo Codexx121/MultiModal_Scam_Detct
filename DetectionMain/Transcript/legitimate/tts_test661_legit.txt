@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Wang. I'd like to inquire about your delivery service.  
+Scam: Hello, I'm customer service Xiao Li. How can I help you?  
+VIC: I'd like to know what your delivery area and times are.  
+Scam: Currently our delivery area covers the downtown district. Delivery usually takes between thirty minutes and an hour after placing an order, depending on real‑time order volume.  
+VIC: What if I'm on the edge of the downtown area—will you still deliver?  
+Scam: Yes, as long as you’re within our delivery zone, we’ll do our best to serve you.  
+VIC: Okay, I’d like to order a beef fried rice. Do you have that?  
+Scam: Yes, our beef fried rice is very popular. Would you like to place the order now?  
+VIC: Yes, I need a beef fried rice and also a sweet‑and‑sour pork ribs.  
+Scam: Your order has been recorded. It should arrive in about forty minutes. Anything else I can help with?  
+VIC: No, that’s all. Thank you.  
+Scam: You’re welcome. Enjoy your meal. Goodbye.

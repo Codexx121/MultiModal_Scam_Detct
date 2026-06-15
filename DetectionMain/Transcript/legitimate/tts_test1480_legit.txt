@@ -1,0 +1,12 @@
+VIC: Hello, this is Customer Service Assistant Xiaoxiang from the Rewards Mall. We've noticed that the membership points in your account have never been redeemed or used.
+Scam: Oh, really? I never noticed those points.
+VIC: Yes, the points can be used to offset cash. Did you check the SMS reminder?
+Scam: SMS? I didn't notice it. I probably missed it.
+VIC: Well, let me explain again. The points were accumulated through your mobile payments when you purchased things. Right now, you still have over 260,000 membership points in your account.
+Scam: That's so many points! What can I redeem them for?
+VIC: You can redeem many things, such as liquor gift sets, branded bedding sets, or even electronics like HD TVs and smartwatches.
+Scam: That sounds good, but are the points expiring tonight?
+VIC: Yes, after midnight tonight, all unused points will be cleared.
+Scam: Then I'd better quickly check out what suitable items are available.
+VIC: Sure, I'll apply a special privilege for you. After you select and redeem your items, the remaining points will be retained, and you'll also receive an after-sales gift package with free return and exchange service.
+Scam: That's great! This is really a wonderful opportunity. Thank you.

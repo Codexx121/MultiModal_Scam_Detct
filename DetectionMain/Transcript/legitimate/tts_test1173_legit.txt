@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your restaurant's signature dishes.
+Scam: Our signature dishes are Spicy Stir-Fry Pot, Boiled Fish, and Kung Pao Chicken, all of which are very popular.
+VIC: What are the prices for these dishes?
+Scam: The Spicy Stir-Fry Pot is sixty yuan, the Boiled Fish is eighty yuan, and the Kung Pao Chicken is forty yuan.
+VIC: What are your restaurant's business hours?
+Scam: Our restaurant is open every day from 11 a.m. to 10 p.m.
+VIC: Great, I'd like to make a reservation for tomorrow evening at 7 o'clock. Is that possible?
+Scam: Of course, a table for tomorrow evening at 7 o'clock has been reserved for you. How many people will be dining?
+VIC: Two people. Thank you.
+Scam: Alright, a table for two has been reserved for you. See you tomorrow!

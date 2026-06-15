@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li. I consulted about the Mo Nuan 03 car at your store last time, and now I'd like to get some more information.  
+Scam: Hello, Xiao Li, I'm a sales consultant from Xiao Hong Motors. I'm happy to assist you. What information would you like to know?  
+VIC: I'd like to know the latest promotion policies for this model, as well as the loan interest rates.  
+Scam: Right now we have an 888 kWh electricity card giveaway and a sound system package worth 4,000 yuan; both offers end at the end of this month. For financing, we partner with several banks, and the lowest rate can be as low as 4.5%.  
+VIC: Oh, I see. What documents do I need to prepare to apply for a loan?  
+Scam: You’ll need your ID card, driver’s license, bank statements, and proof of income. If you have a property deed or vehicle title, you can provide those too; it helps speed up approval.  
+VIC: Okay, when would be a good time for me to come to the store for a detailed discussion?  
+Scam: If it’s convenient for you, we have a loan consultant available tomorrow at 3 p.m. to give you a thorough explanation. Does that time work for you?  
+VIC: Tomorrow at 3 p.m. works. Should I just come directly then?  
+Scam: Yes, just come by, and I’ll have everything prepared for you in advance. See you tomorrow.  
+VIC: Great, thank you for your help. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and have a great day.

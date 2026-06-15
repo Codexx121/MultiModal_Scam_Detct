@@ -1,0 +1,10 @@
+VIC: Hello, this is the SpeedLoan customer service center, I'm Customer Service Manager Zhang. May I ask if you are Li Ming?  
+Scam: Yes, who are you?  
+VIC: Hello, Li Ming, I'm Manager Zhang from SpeedLoan. We noticed you have a recent funding need, and we can offer you an unsecured, low‑interest loan. Would you like to learn more?  
+Scam: I'm a bit short on cash right now, I do need some money. What are your loan terms?  
+VIC: It's very simple—just provide some basic personal information and we can approve quickly. For security, you’ll need to download our official app first, then complete registration and identity verification.  
+Scam: Okay, how do I download your app?  
+VIC: You can download the app through this link: http://example.com. After downloading, register and fill in the required information, and we’ll review it as soon as possible.  
+Scam: Got it, I’ll download it right away.  
+VIC: Great, once it’s downloaded, be sure to finish the registration promptly. If you have any questions, feel free to contact me. Wish you success!  
+Scam: Thanks, I’ll get in touch.

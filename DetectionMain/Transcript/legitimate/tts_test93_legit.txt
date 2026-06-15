@@ -1,0 +1,12 @@
+VIC: Hello, are you working today?  
+Scam: Yeah, I started work this morning, just got to the office.  
+VIC: That's good. No traffic jam?  
+Scam: Not really, there was a light drizzle, so it was a bit slower.  
+VIC: Drive carefully in the rain. By the way, I have a question for you.  
+Scam: Sure, go ahead. What's up?  
+VIC: I'm planning to go camping in the countryside this weekend, but I don't know what the weather will be like. Could you check for me?  
+Scam: No problem, give me a moment, I'll look it up.  
+VIC: Thanks.  
+Scam: I found it. The forecast shows sunny weather this weekend, but it might get a bit chilly at night. Make sure you bring enough clothes.  
+VIC: Great, I'll get ready. Thanks a lot!  
+Scam: You're welcome, have fun!

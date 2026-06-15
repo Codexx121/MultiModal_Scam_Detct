@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. How is the trench coat you recently bought from our store? Is it comfortable to wear?  
+Scam: Oh, Xiao Wang, hello. It's pretty good, just a bit small. I'm thinking of getting a different size.  
+VIC: That's unfortunate. How about this: you send the coat back, and we'll exchange it for a size larger?  
+Scam: Sure, but will the return shipping be covered by you or do I have to pay?  
+VIC: No need to worry. This time the shipping for the return and exchange is on us. Just send the coat back with the exchange form, clearly indicating the size you want.  
+Scam: That's great, I'll prepare to send it back right away. By the way, how long does the exchange usually take?  
+VIC: Typically, once we receive the item, we complete the exchange within two business days and ship it out as soon as possible. You should receive the new coat within a week.  
+Scam: Okay, that puts my mind at ease. Thank you for your help.  
+VIC: You're welcome, that's what we're here for. If you have any other questions, feel free to contact me anytime.  
+Scam: Alright, thanks, goodbye.

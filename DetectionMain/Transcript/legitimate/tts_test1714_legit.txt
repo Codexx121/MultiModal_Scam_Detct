@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Wang, a sales consultant at Anyang XPeng Motors.
+Scam: Hello, which dealership are you from?
+VIC: I'm from Anyang XPeng Motors. I was wondering if you might have some time to come check out our new models?
+Scam: I've been pretty busy with work lately. What new models do you have?
+VIC: We've recently launched the new G6 and G9, with significant upgrades in both performance and design. Feel free to come by and take a look when you have time.
+Scam: When will the new models arrive at the dealership?
+VIC: We're still waiting for the manufacturer's notification on the exact arrival date, but you're welcome to come in and check out the current models and take a test drive.
+Scam: I'm actually quite interested in the current models too. I'm free this weekend — can I schedule a test drive?
+VIC: Of course. I can book you a test drive for Saturday at 10 AM. Would that work for you?
+Scam: Sure, that works. Thank you.
+VIC: You're welcome. See you Saturday, and drive safely.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua. I'm looking to buy a new phone recently, and I heard your store just got a new batch. Could you tell me about them?
+Scam: Hello, Li Hua. I'm Xiao Zhang, customer service from the Electronics Mall. We do have quite a few new arrivals. Which brand are you interested in?
+VIC: I'd like to check out Huawei. Didn't they just release a new model?
+Scam: Yes, the new Huawei phones have already arrived. The main features include a faster processor, larger storage capacity, and a brand-new camera system.
+VIC: Sounds good. What about the pricing?
+Scam: This phone comes in several configurations, ranging from 3,500 to 7,000 yuan, depending on the configuration you choose.
+VIC: I'm free this weekend. Can I come by to take a look in person?
+Scam: Of course. We also have a promotion this weekend with extra discounts. I'll reserve one for you. What time would be convenient for you to come?
+VIC: I can probably make it around 3 PM. Would that work?
+Scam: 3 PM works perfectly. See you then. If you have any other questions, feel free to reach out anytime. Goodbye.

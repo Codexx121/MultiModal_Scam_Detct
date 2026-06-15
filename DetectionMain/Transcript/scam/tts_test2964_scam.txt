@@ -1,0 +1,10 @@
+VIC: Hello, are you Zhang Hua?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from a courier company. One of your packages was lost during transit, and our company has decided to compensate you.  
+Scam: Really? What should I do?  
+VIC: Here's the thing: to process this quickly, we need you to provide some personal information, including your bank card number and verification code, so we can transfer the compensation directly to your account.  
+Scam: Okay, what do I need to do?  
+VIC: Just click the link we send you and follow the instructions to fill in the information.  
+Scam: Alright, I'll wait for the link you send.  
+VIC: Sure, the link will be sent to your phone shortly. Once you receive it, handle it as soon as possible so the compensation can be credited quickly.  
+Scam: Okay, thank you.

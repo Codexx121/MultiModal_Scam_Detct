@@ -1,0 +1,10 @@
+VIC: Hello, I can't find your location at the entrance of People's Park. Can you tell me how to get there?  
+Scam: Hmm, just go straight along the road from the park entrance. When you see the first traffic light, turn left, then keep going until the second intersection and turn right. You'll see our building.  
+VIC: Okay, does your building have a noticeable sign?  
+Scam: Yes, we have a large blue sign with the company name on it, and a row of glass doors—it's easy to spot.  
+VIC: Got it. How long will it take me to get there?  
+Scam: If you follow the route I described, it should take about ten minutes.  
+VIC: Alright, I'm leaving now. I'll call you when I arrive.  
+Scam: Be careful on the way. We'll be waiting for you at the company.  
+VIC: Thank you, goodbye.  
+Scam: Goodbye.

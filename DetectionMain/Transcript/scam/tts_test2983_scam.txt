@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from JD Finance. We’ve recently launched a low‑interest loan program for premium customers. Would you be interested in learning more?  
+Scam: Low‑interest loan? How do I apply?  
+VIC: It’s very simple. Just download our official app, register an account, and you’ll see the loan options. Fill in the required information and you can apply.  
+Scam: Is this app safe?  
+VIC: Absolutely safe. We’re a legitimate financial institution, and all transactions are completed within our official app, with no risk.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. If you encounter any issues while downloading or registering, feel free to contact me. My phone number is 13800138000.  
+Scam: Thanks, I’ll get in touch.

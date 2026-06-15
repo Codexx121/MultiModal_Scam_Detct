@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello?
+VIC: I saw your rental listing on 58.com—it's a tea house, right?
+Scam: Yes, that's right. We converted an old hotel into a tea house.
+VIC: Oh, I see. How much is the rent?
+Scam: It's 400 yuan per room per month, nine rooms in total.
+VIC: 400 yuan a room, so that's 3,600 yuan a month, right?
+Scam: Yes, 3,600 yuan total per month.
+VIC: Are there any requirements for the interior?
+Scam: The place is a bit dated, so you'll need to do the finishing work yourself, but there's no transfer fee.
+VIC: Got it. I'll check my schedule and come by if it works out.
+Scam: Sure, you can drop by anytime. Just let me know if you need anything.

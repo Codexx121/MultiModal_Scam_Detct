@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I ordered a delivery from your store, why hasn't it arrived yet?
+Scam: Hello, Xiao Zhang, I'm the delivery guy Xiao Li. Your order is on the way; there might be some traffic, so it's a bit delayed.
+VIC: Oh, I see. How much longer do you think it will take?
+Scam: About ten more minutes. I'll get it to you as soon as possible, don't worry.
+VIC: Okay, thank you. I'll be waiting.
+Scam: You're welcome. If you have any issues, feel free to contact me. Enjoy your meal.
+VIC: When I get to the gate of the complex, could you give me a call?
+Scam: Sure, I'll call you ahead of time to confirm a convenient spot for delivery.
+VIC: Alright, I'll wait for your call.
+Scam: Okay, take care on the way. Goodbye.

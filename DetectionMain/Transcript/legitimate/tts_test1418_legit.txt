@@ -1,0 +1,7 @@
+VIC: Hello, I'm waiting for you at the old bookstore on that street corner. Are you almost here?
+Scam: Hi, I just got out of the subway station. I should be there in about ten minutes.
+VIC: Alright, I'll wait for you here. You know there's a small café next to the old bookstore, right? Shall we go sit there?
+Scam: Sure, I know that place. It has a nice atmosphere. Let's go there.
+VIC: That's great. Send me a message when you arrive, and I'll grab a spot first.
+Scam: No problem, I'll let you know as soon as I get there. Be careful on the way. See you in a bit.
+VIC: Alright, see you soon.

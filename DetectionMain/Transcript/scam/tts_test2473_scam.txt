@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank. We have a special promotion and would like to invite you to participate.  
+Scam: Hi, what is the promotion?  
+VIC: We recently launched a high‑yield investment product with an annual return of up to 15%, which is very cost‑effective.  
+Scam: Sounds good, but won't such a high return come with high risk?  
+VIC: Rest assured, this product has undergone strict risk assessment and carries almost no risk. If you’re willing to invest, I can set up a dedicated investment account for you.  
+Scam: How do I do that?  
+VIC: It’s very simple. Just click the link I’ll send you, download our investment app, and register following the prompts. Then you can start investing.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! I’ll send you the link right away. By the way, to ensure your account’s security, you’ll need to provide a verification code that will be sent to your phone. Let me know when you receive it.  
+Scam: Sure, I’ll let you know shortly.

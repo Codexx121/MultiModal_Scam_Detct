@@ -1,0 +1,10 @@
+VIC: Hello, this is Shenzhen Bank, I'm client manager Xiao Li.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we noticed your shop has some cash‑flow needs recently. Our bank offers a loan product specifically for small‑micro business owners, with a very favorable rate—just 0.29%. Are you interested in learning more?  
+Scam: Oh, let me see. How does it work?  
+VIC: Sure, you just need to download our bank’s app, register an account, and fill in the required information. Once approved, the funds can be disbursed quickly.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. We’re a legitimate bank, and the app is released through official channels. To make it easier for you, I can send you a link—just click to download, it’s very convenient.  
+Scam: Alright, send it to me.  
+VIC: Okay, I’ll send the link to the number you just answered. Please check it. Also, if you have any questions, feel free to contact me.  
+Scam: Got it, thank you.

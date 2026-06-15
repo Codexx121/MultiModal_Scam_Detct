@@ -1,0 +1,11 @@
+VIC: Hello, I'm a client manager at a certain bank. We recently launched a special loan promotion—would you be interested in learning more?  
+Scam: A loan? I do have some funding needs right now. Could you tell me the details?  
+VIC: Certainly. Our loan is unsecured, with interest as low as 0.2%, fast approval, and quick disbursement—perfect for someone in your situation.  
+Scam: Sounds good, but I've run into many issues when applying for loans at other banks. Is your process complicated?  
+VIC: Our process is very simple. You just need to provide some basic personal information, and after a quick review, the funds can be released promptly.  
+Scam: What do I need to prepare?  
+VIC: Just have your ID card and income proof ready, then add me on WeChat. We'll continue the communication and submit documents via WeChat.  
+Scam: WeChat? How do I know you're real?  
+VIC: You can look up my employee number to verify, and I'll also send you my work credentials through WeChat to ensure safety.  
+Scam: Alright, I'll add you on WeChat, but tell me your employee number first.  
+VIC: Sure, my employee number is 12345. After you add me on WeChat, I'll send you my work credentials and we can continue the detailed discussion.

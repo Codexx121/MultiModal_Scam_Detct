@@ -1,0 +1,12 @@
+VIC: Hello, this is customer service from Alibaba Global Express. I am customer service specialist Xiao Li.  
+Scam: Hello.  
+VIC: The system shows that the item you recently purchased on our platform has an issue, and we need to process a refund for you.  
+Scam: Really? What should I do?  
+VIC: To ensure your refund goes smoothly, you need to first download our official app, which will make the process faster.  
+Scam: Okay, I’ll download the app.  
+VIC: After downloading, open the app, enter your order number and phone number, then click confirm.  
+Scam: Okay, I’ll do that.  
+VIC: Great. Next, you will receive a verification code. After entering the code, the system will automatically process the refund.  
+Scam: I received the code and have entered it.  
+VIC: Thank you very much for your cooperation. Your refund will be completed within 24 hours. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

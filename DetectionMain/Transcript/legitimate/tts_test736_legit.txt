@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: Hey, I just got to the bus stop, it's still a bit far.
+VIC: Which bus stop is it?
+Scam: It's the one near the park, you remember?
+VIC: Yeah, the one with the little park behind it.
+Scam: Right, right, that's the place.
+VIC: How long will it take you to get there?
+Scam: Probably another ten minutes or so.
+VIC: Okay, I'll wait for you here.
+Scam: Got it, stay safe on the way, see you in a bit.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the customer service department at Taobao. You recently had an issue with an order that needs to be resolved.  
+Scam: Oh, really? What’s the problem?  
+VIC: Your order was delayed during delivery. To compensate you, we’re ready to issue a refund. Could you add me on WeChat so I can handle it?  
+Scam: Add WeChat? Can't we just deal with it here?  
+VIC: It’s faster that way, and WeChat has step‑by‑step instructions that make it all one step.  
+Scam: Alright, I’ll add you on WeChat.  
+VIC: Great. My WeChat ID is Xiao Li Customer Service. After you add me, please note your order number so I can quickly locate your information.  
+Scam: Okay, I’ll add you right away.  
+VIC: Excellent. Once you’ve added me, we’ll process your refund immediately.  
+Scam: Thanks, I’ll add you now.

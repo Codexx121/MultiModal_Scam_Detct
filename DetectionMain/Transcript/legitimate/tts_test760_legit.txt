@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to ask about the specialty dishes at your restaurant.  
+Scam: Hello, we have many specialty dishes, such as braised pork, sour cabbage fish, and Kung Pao chicken. Do you have any particular preference?  
+VIC: I prefer spicy food. Is your Kung Pao chicken spicy?  
+Scam: Kung Pao chicken is one of our signature dishes. It’s moderately spicy and very popular. If you’d like it spicier, we can adjust it.  
+VIC: That’s great. I’d also like to know your opening hours.  
+Scam: Our restaurant is open every day from 11:00 a.m. to 9:00 p.m., and on weekends we stay open until 10:00 p.m.  
+VIC: Okay, I plan to come on the weekend. Do I need to book in advance?  
+Scam: Weekends are busy, so we recommend booking ahead to guarantee a table. Just let me know the exact time and number of people, and I’ll make the reservation for you.  
+VIC: I’d like to book for Saturday evening at 7 p.m., two people. Is that possible?  
+Scam: Yes, Saturday at 7 p.m. for two people is confirmed. Just come by when you’re ready.  
+VIC: Thank you. See you on Saturday.  
+Scam: You’re welcome. See you Saturday, looking forward to your visit. Goodbye.

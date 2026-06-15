@@ -1,0 +1,10 @@
+VIC: Hello, this is the personal loan department of Happy Bank. I'm Manager Zhang.  
+Scam: Hello, what's going on?  
+VIC: We noticed that you've been looking for loan services recently. We have a product that's perfect for you—zero collateral, low interest rate, and fast approval.  
+Scam: Oh, that sounds attractive. How do I apply?  
+VIC: Great! Just download our official app, fill in some basic information, and submit it. We'll review it as soon as possible.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. Our app is officially certified. You can find it by searching “Happy Bank” in the app store.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. If you run into any problems during the download, feel free to contact me. My number is 400-123-345.  
+Scam: Thank you, I'll get in touch.

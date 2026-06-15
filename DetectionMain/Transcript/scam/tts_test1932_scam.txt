@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from LeGou Mall. Are you Zhang Hua?
+Scam: Yes, who are you?
+VIC: I’m Xiao Li, a customer service specialist at LeGou Mall. Your order has encountered some issues that need your help to resolve.
+Scam: What’s the problem?
+VIC: Your order ran into an anomaly during payment. The system shows the payment was not successful, but the funds may have already been deducted.
+Scam: What should I do then?
+VIC: To protect your rights, we need you to log in to our dedicated processing page. You can click this link.
+Scam: Okay, let me check it out.
+VIC: Please handle it as soon as possible. The link will expire in two hours. If you have any other questions, feel free to contact me.
+Scam: Got it, thank you.

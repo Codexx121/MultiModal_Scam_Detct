@@ -1,0 +1,10 @@
+VIC: Hello, I'm Zhang San.  
+Scam: Hello, Zhang San, this is customer service Xiao Li. How can I help you?  
+VIC: I'd like to learn about your newest smartphone, especially the blue one.  
+Scam: Of course. The blue smartphone is our new flagship model, equipped with the latest processor, a very strong battery life, and a high‑definition camera.  
+VIC: Sounds good. What’s the price?  
+Scam: It’s priced at 3,999 yuan, and purchasing now includes a one‑year screen protection service.  
+VIC: Oh, do you have it in stock?  
+Scam: Yes, we have plenty in inventory, and you can place an order right away.  
+VIC: Okay, I’d like to buy one. How do I pay?  
+Scam: You can pay directly through our online payment system, or choose cash on delivery—very convenient.

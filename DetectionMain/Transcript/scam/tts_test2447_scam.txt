@@ -1,0 +1,10 @@
+VIC: Hello, this is Ping An Financial Customer Service Center. I'm customer service manager Li Ming. We’ve recently launched a special loan promotion with simple procedures and fast disbursement. I was wondering if you have any financing needs?
+Scam: Ah, not at the moment, thank you.
+VIC: I see. I can reserve a spot for you, so if you need it in the future you can contact us directly. Applying now also comes with an extra discount.
+Scam: Okay, thank you.
+VIC: You’re welcome. To make it easier for us to reach you later, could you leave your WeChat ID?
+Scam: Sure, my WeChat ID is peter123456.
+VIC: Got it, I’ve recorded it. Besides the loan service, we also have an investment product that’s been yielding great returns lately. Would you like to learn more?
+Scam: Investment product? Sounds good, how do I get involved?
+VIC: Just download our official app, register, and you can purchase it. I have an invitation code for you; entering it gives you a first‑investment discount. The code is 12345678.
+Scam: Okay, I’ll download it right away. Thanks for the recommendation.

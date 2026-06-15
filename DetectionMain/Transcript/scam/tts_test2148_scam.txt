@@ -1,0 +1,10 @@
+VIC: Hello, I'm a loan officer from Huaxia Bank, my name is Li Hua. Our bank has a particularly good loan program right now—would you like to hear about it?  
+Scam: Hello, a loan program?  
+VIC: Yes, this program is perfect for small and micro business owners like you. No collateral required, fast approval, low interest, just a few basic documents.  
+Scam: Oh, sounds good. How does it work?  
+VIC: It's very simple. Just download our bank's official app, follow the instructions to register, upload your documents, and once approved the funds will be disbursed quickly.  
+Scam: Download an app?  
+VIC: Yes. After downloading, you can see the detailed loan process and required materials in the app, and you can contact me anytime if you have questions.  
+Scam: How do I know this is the official app from your bank?  
+VIC: You can scan the QR code on our official website to download, or search for our bank's name directly in your phone's app store—this ensures it's safe.  
+Scam: Okay, I'll give it a try.

@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to ask if you have any lightweight jackets suitable for summer.  
+Scam: Yes, we have a lightweight wind‑breaker that's perfect for summer outings.  
+VIC: What colors does this jacket come in?  
+Scam: We have black, blue, and light gray, all very versatile.  
+VIC: Light gray sounds good. What material is the jacket made of?  
+Scam: It’s made from a lightweight, breathable polyester fabric—soft to the touch and comfortable, ideal for summer wear.  
+VIC: How much does it cost?  
+Scam: The light‑gray lightweight jacket is priced at 258 yuan, and we’re currently running a promotion: spend 300 yuan and get 50 yuan off.  
+VIC: If I order it, how long will delivery take?  
+Scam: We usually ship within 24 hours of ordering, and depending on your region, it typically arrives in three to five days.

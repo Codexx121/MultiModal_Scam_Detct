@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any set meals for two people?
+Scam: Yes, we have a set meal for two, which includes an appetizer, a main course, and dessert. It's perfect for two people dining together.
+VIC: That sounds great. How much does it cost?
+Scam: The set meal for two costs two hundred and eighty yuan, and it includes our restaurant's signature dishes.
+VIC: Okay, I'm planning to come on Saturday evening. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance. Saturday evenings are quite busy, and a reservation will ensure you have a table.
+VIC: Then I'd like to book a table for seven-thirty on Saturday evening. Is that okay?
+Scam: Sure, I've made the reservation for you. Seven-thirty on Saturday evening. We'll have a table ready for you.

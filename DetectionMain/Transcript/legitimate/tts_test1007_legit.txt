@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service from the Food Court. You've ordered from us before, and we'd like to know how satisfied you are with our dishes.
+Scam: Oh, hello, it's okay, pretty tasty.
+VIC: That's great! Do you have time to come try our newly launched dishes recently?
+Scam: New dishes? What do you recommend?
+VIC: We've just launched a seafood platter and black pepper beef fillet, both of which have received great feedback from our customers.
+Scam: Sounds good, I'll come by this weekend to give them a try.
+VIC: Great! If you come on the weekend, you can call ahead to make a reservation, so you can start dining as soon as you arrive.
+Scam: Sure, I'll call ahead. What's your phone number?
+VIC: Our reservation hotline is 555-0000. You can dial this number directly.
+Scam: Okay, thanks. See you this weekend.
+VIC: See you this weekend, hope you'll love our new dishes. Goodbye!

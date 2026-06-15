@@ -1,0 +1,12 @@
+VIC: Hello, I'm Manager Zhang from the Credit Department of Industrial and Commercial Bank.
+Scam: Hello, Manager Zhang.
+VIC: We currently have a low‑interest loan product that's ideal for individuals and small businesses.
+Scam: Really? I actually need some working capital right now.
+VIC: Yes, our loan product is very flexible, with fast approval and quick disbursement.
+Scam: So what do I need to do?
+VIC: Just download our official app, fill in the required information, and you can apply quickly.
+Scam: Okay, where can I download this app?
+VIC: You can click this link to download our app directly.
+Scam: Alright, I'll download it right away.
+VIC: Thank you very much. If you have any questions, feel free to contact me anytime.
+Scam: Thank you, Manager Zhang.

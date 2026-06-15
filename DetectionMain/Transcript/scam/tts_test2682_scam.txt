@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the Bank of China Credit Center. Are you available to talk right now?  
+Scam: Yes, I can talk now. What's up?  
+VIC: We have a special loan product with a great promotion. Would you like to hear more about it?  
+Scam: A loan? I'm short on cash right now, so I don't really need one.  
+VIC: This product is very flexible, with low interest rates and fast approval. You can borrow up to one million, which might help with any temporary cash needs you have.  
+Scam: Sounds good. How do I apply?  
+VIC: Just download our official app, fill in the required information, and we'll review it as soon as possible.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. We're a legitimate bank, and the app has security certification. To make it easier for you, I can send you a link—just click it to download directly.  
+Scam: Alright, send it to me.

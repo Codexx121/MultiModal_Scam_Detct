@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, do you have children's bicycles here?
+Scam: Hello, we do have children's bicycles. Which model would you like to know about?
+VIC: The kind that's suitable for a five-year-old, preferably in blue.
+Scam: We have several blue children's bicycles that are all suitable for five-year-olds. Would you be able to come by for a test ride?
+VIC: Sure, but I'm only free this afternoon. Are you open in the afternoon?
+Scam: We're open from three to six in the afternoon. You can pick a time that works for you.
+VIC: Then I'll probably come around four o'clock, is that okay?
+Scam: Four o'clock works. See you then.
+VIC: Great, thanks. Goodbye.
+Scam: You're welcome. Goodbye.

@@ -1,0 +1,7 @@
+VIC: Hello, I am Li Ming, a security consultant from your bank. We have detected abnormal activity on your account, and to protect your funds, we need to take immediate action. May I speak with you now?
+
+Scam: Oh, hello Consultant Li. I have indeed received a few bank notification texts recently, are they about my account? I’m quite available right now, please go ahead.
+
+VIC: Yes, we have noticed someone attempting to transfer a large amount of money from your account to an unknown account. To prevent any loss of your assets, we need you to provide some information to verify your identity. Could you tell me your full name and date of birth so we can confirm it’s you handling this issue?
+
+Scam: Alright, that does sound serious. My full name is Zhang Xiaodong, and my date of birth is May 15, 1993. Please help me investigate this as soon as possible; I truly haven’t made any large transactions recently.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hmm, hello
+VIC: I'd like to ask if you have any apartments suitable for two people?
+Scam: Yes, we have one-bedroom, one-living-room units that are perfect for two.
+VIC: How much is the rent per month?
+Scam: The one-bedroom, one-living-room unit is 3,000 yuan per month, including water, electricity, and internet.
+VIC: I saw online that the surrounding environment of this community is nice. Is that true?
+Scam: Yes, the environment here is great, close to a park, and there are many convenience stores and restaurants nearby.
+VIC: That's great. I'm currently job hunting and wanted to know if there's a bus stop near the apartment?
+Scam: There is. Turn left as you exit and walk two minutes to a bus stop that goes straight to downtown.
+VIC: That sounds really convenient. Can I come over now to see the place?
+Scam: Sure, come over now. I'll be waiting at the entrance of the community.

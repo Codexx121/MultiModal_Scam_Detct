@@ -1,0 +1,3 @@
+VIC: Hello, this is the Express Logistics Customer Service Center. We have found that your package may contain prohibited items and need your cooperation to resolve the issue; otherwise, the package may be seized. Please provide your name and contact information so we can record it for processing.
+
+Scam: Hello, my name is Zhang Laosan. You say there is a problem with my package—what exactly is going on? I did recently send some local specialties to relatives; could that be the reason? Can you give me more details so I can cooperate? But first, you need to tell me how you obtained my information.

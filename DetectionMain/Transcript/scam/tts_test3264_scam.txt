@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm a customer service representative from CITIC Bank. I saw that you previously inquired about loan services with us, and we now have a new loan product with a very low interest rate. Are you interested in learning more?
+Scam: Oh, really? I actually need some cash flow right now.
+VIC: Yes, this product is perfect for you. You can first download our app; after registering, you'll be able to see the detailed loan plan.
+Scam: Download the app? Is it safe?
+VIC: Absolutely safe. Our app is official, and after downloading, a dedicated customer service agent will guide you through the process. You just need to provide some basic information, and we can assess your loan amount.
+Scam: Okay, how do I download it?
+VIC: You can search for “CITIC Bank Loan” in your phone’s app store and download our official app. After downloading, remember to register with your mobile number; a verification code will be sent to your phone, and you can log in by entering that code.
+Scam: Got it, I'll download it right away. Thanks.
+VIC: You're welcome. If you have any questions, feel free to contact me. My phone number is 13812345678. Enjoy using our service!

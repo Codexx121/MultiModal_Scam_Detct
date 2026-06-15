@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Li from the customer service of a certain platform. The product you purchased from us has a quality issue, and we need to process a refund for you.  
+Scam: Oh, really? How do I go about getting the refund?  
+VIC: Here's the thing—so we can handle it quickly, you need to download our official app first and complete the refund through the app.  
+Scam: Okay, how do I download this app?  
+VIC: You can search for our name in your phone's app store and download it directly. After installing, register an account with your phone number, then contact our online customer service; they’ll guide you through the refund process.  
+Scam: Alright, I’ll download it right away.  
+VIC: Great, once it’s installed, be sure to contact our customer service immediately. If you have any questions, you can also call me directly.  
+Scam: Okay, thank you for your help.  
+VIC: You’re welcome, that’s my job. Feel free to reach out anytime, and I wish you all the best.

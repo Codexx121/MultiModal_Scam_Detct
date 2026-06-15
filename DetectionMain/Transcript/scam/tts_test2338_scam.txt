@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, this is customer service from Dongguan Business Bank. You’re Manager Zhang, right?
+Scam: Yes, that’s me. What’s up?
+VIC: We’ve noticed your company has a recent cash‑flow need. We have an unsecured loan product with a very low interest rate. Would you be interested in learning more?
+Scam: How does it work?
+VIC: It’s very simple. Just download our official app, register an account, and follow the prompts to submit the required documents.
+Scam: Download the app? Is it safe?
+VIC: Absolutely safe. Our app is officially certified, so you can use it with confidence.
+Scam: I’ll give it a try then.
+VIC: Great. If you have any questions, feel free to contact me anytime. Here’s my contact info—let’s add each other on WeChat for easier communication.
+Scam: Sure, I’ll add you on WeChat.

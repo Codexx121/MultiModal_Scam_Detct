@@ -1,0 +1,12 @@
+VIC: Hello, this is the online customer service of Bank of China. I'm customer service manager Zhang Wei.  
+Scam: Hello, how can you help me?  
+VIC: We have found some abnormal activity on your account, which may indicate that it has been compromised. To ensure the safety of your funds, we need you to cooperate with us for a security verification.  
+Scam: Really? What do I need to do?  
+VIC: First, you need to provide your ID card number and bank card number so we can verify the information.  
+Scam: Okay, my ID card number is 123456789012345678, and my bank card number is 6222020000000000000.  
+VIC: Thank you for your cooperation. I will now send a verification code to your phone. Please check it and tell me the code.  
+Scam: Okay, I received it. The verification code is 123456.  
+VIC: Thank you very much. The security verification is complete. To further ensure the safety of your funds, we recommend that you transfer the money to our secure account.  
+Scam: Okay, what is the account number of the secure account?  
+VIC: The secure account number is 6222020000000000001. Please transfer the funds to this account as soon as possible to ensure your money is safe.  
+Scam: Okay, I will transfer it right away. Thank you for your help.

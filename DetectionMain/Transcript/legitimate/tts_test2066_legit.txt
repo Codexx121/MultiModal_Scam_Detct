@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'm on the B2 level of your mall and can't find the exit. Could you point me in the right direction?
+Scam: Of course. Are you in Zone H right now?
+VIC: Yes, I'm in Zone H, but I can't find a way to the ground floor.
+Scam: Follow the signs in Zone H to the elevators, take an elevator up to the first floor, and you'll see a clear exit sign there.
+VIC: Got it. Which direction is the elevator?
+Scam: Keep walking forward in Zone H; after about three minutes you'll see the elevator, and the entrance is clearly marked.
+VIC: Okay, thanks for your help.
+Scam: You're welcome. If you have any other questions, feel free to contact me. Have a smooth journey.

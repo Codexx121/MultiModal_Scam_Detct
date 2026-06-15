@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to book dinner for tomorrow. Is your restaurant still open?
+Scam: Of course it is. We’re open until 10 p.m. every day.
+VIC: Great! I’d like a table for four around 7:30 p.m.
+Scam: Sure, a 7:30 p.m. reservation has been made for you. Any special requests?
+VIC: A private room would be even better—we’re having a family gathering.
+Scam: Understood. We’ll do our best to arrange a quiet private room for you. Do you need any special dishes prepared?
+VIC: My mom doesn’t like spicy food, so please keep the chili to a minimum.
+Scam: Got it—we’ll pay special attention to that. Anything else we should know?
+VIC: That’s all, thank you.
+Scam: You’re welcome. We look forward to your visit. Have a great day.

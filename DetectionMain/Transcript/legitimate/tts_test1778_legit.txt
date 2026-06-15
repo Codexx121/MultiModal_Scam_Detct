@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hi, I'm Li Ming. You called me yesterday saying three guys want to rent my place.
+Scam: Yes, yes, I'm Xiao Zhang from the real estate agency. I did contact you yesterday.
+VIC: Right, I've thought about it and have a few conditions to discuss. First, they can move in early, but the lease officially starts March 1st.
+Scam: Okay, that's fine.
+VIC: Then about the agency fee—since it's a short-term lease, I'd like you to offer a discount. For example, if we calculate it as a six months' lease, could the agency fee be just one month's rent?
+Scam: That's something our company can consider, but we'd need to confirm with the tenants.
+VIC: Okay, good. Also, for those few days they move in early, I'll only charge utilities—no property management fees.
+Scam: Got it, that's a fair condition too.
+VIC: Finally, the deposit is still two months' rent. If they stay the full six months, the deposit is fully refunded; if not, they forfeit it.
+Scam: Alright, I've noted all these conditions. I'll discuss them with the tenants, and if they agree, I'll bring them to view the place.
+VIC: Great, thanks. I might be on a plane this afternoon, so if you can't reach me, just send a text.
+Scam: Sure, no problem. I'll wait for their reply and then get back to you.
+VIC: Okay, thanks. Let's leave it at that—I'll wait to hear from you.
+Scam: Alright, goodbye.

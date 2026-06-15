@@ -1,0 +1,5 @@
+VIC: Hello, I am an agent from the police. Your family is with us right now. They are in trouble and need your help. Please calm down and listen to me.  
+Scam: Huh? What happened to my family? What trouble are they in? (tensely) Wait, you say you’re a police agent? What proof do you have? How do I know you’re not a fraud?  
+VIC: I understand your suspicion, but the situation is urgent. Your daughter is right next to me now; she is safe, but we need you to cooperate immediately. (lowers voice) She was almost abducted just now, but we stopped it in time.  
+Scam: (tone shifts to calm but wary) Wait, my family knows I’m unemployed; how could there be an abduction? And the police usually don’t contact relatives directly like this, right? I remember they have to show ID and documents first.  
+VIC: I understand your concerns, but this is a special case and we don’t have time to follow the usual procedure. I’m at the scene right now, and your daughter is right beside me. If you don’t believe me, I can have her say a few words to you, but time is tight—we need to act immediately.

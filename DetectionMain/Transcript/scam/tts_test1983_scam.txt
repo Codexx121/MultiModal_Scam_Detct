@@ -1,0 +1,11 @@
+VIC: Hello, this is the Happiness Bank Credit Card Center. I'm Customer Service Manager Xiao Liu. Are you Mr. Li?  
+Scam: Yes, I am. Hello, what's up?  
+VIC: Mr. Li, we’ve noticed that your credit card usage has been excellent. To thank you for your support of our bank, we’d like to recommend a high-limit credit card for you. It offers a higher credit limit and a variety of promotional benefits.  
+Scam: Oh, that sounds good. What specific benefits are there?  
+VIC: This card gives you exclusive discounts at hundreds of merchants nationwide, access to airport lounge services, and most importantly, a first‑year annual fee waiver if you apply now.  
+Scam: What are the application requirements?  
+VIC: The requirements are very simple. Just provide an income statement, and once approved, we’ll mail you the new card.  
+Scam: What do I need to do? Can I apply online directly?  
+VIC: Yes. Just click this link, fill out the required information, and our staff will process your application as soon as possible.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact me. Have a great day, goodbye.

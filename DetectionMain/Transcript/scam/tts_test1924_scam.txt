@@ -1,0 +1,10 @@
+VIC: Hello, hi there
+Scam: Hmm, hello
+VIC: Hello, I'm a client manager at Agricultural Bank of China, Tianhe Branch. We have a loan product that's perfect for you, with a credit line of 500,000. Are you interested in learning more?
+Scam: Oh, I do have some funding needs recently. Could you give me the details?
+VIC: Of course. This loan product is specially launched for premium customers—no collateral, no guarantee, and the fastest same‑day disbursement. You just need to provide some basic information, and we can give you a pre‑approval.
+Scam: Sounds good. What do I need to do?
+VIC: You can click the link I’m sending you and fill in some basic details. We’ll assign a dedicated specialist to assist you.
+Scam: Okay, I’ll give it a try.
+VIC: Great, I’ll send you the link right away. Also, to ensure your information’s security, you may receive a verification code—please be sure to enter it on the page.
+Scam: Got it, thanks.

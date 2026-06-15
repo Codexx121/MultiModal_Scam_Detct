@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Are you guys hiring?
+Scam: Yes, we are hiring.
+VIC: What kind of positions?
+Scam: Mainly mechanical processing, like CNC programming, mold making, that sort of thing.
+VIC: Do you need welders?
+Scam: No welders needed. It's mainly mold and mechanical work.
+VIC: What's the pay like?
+Scam: It depends on your experience and skills. Generally speaking, the monthly salary is around five to eight thousand.
+VIC: Can I send over my resume first?
+Scam: Sure, send your resume to me on WeChat. Add me on WeChat — the number is the same as my phone number.

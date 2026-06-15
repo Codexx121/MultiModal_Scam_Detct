@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I just made a reservation at your restaurant and will arrive around 7 p.m. Could you confirm the reservation details?
+Scam: Hello, Mr. Xiao Li, we have your reservation on record for 7 p.m., correct?
+VIC: Yes, that's the time. Please confirm the table number and the number of guests.
+Scam: Sure, you have table 4, which seats four people. If anything changes, we’ll contact you in advance.
+VIC: Great, thank you. One more question: do you offer free parking?
+Scam: Yes, we have a parking lot behind the restaurant. Reserved guests can park for free; just let the security guard know you’re coming from our restaurant.
+VIC: Got it, I’ll keep that in mind. What dishes do you recommend?
+Scam: Our signature dishes are steamed sea bass, braised pork, and dry‑pot bullfrog—very popular. You can choose according to your taste.
+VIC: They all sound great; I’ll try them. Thanks for the detailed introduction.
+Scam: You’re welcome. If you need anything else, feel free to ask. We look forward to your visit.

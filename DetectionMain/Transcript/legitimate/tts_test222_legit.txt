@@ -1,0 +1,10 @@
+VIC: Hello, I ordered delivery from your store, why hasn't it arrived yet?
+Scam: Hello, I'm a customer service representative from the delivery platform. Could you please provide your order number?
+VIC: Sure, my order number is 1234567.
+Scam: Got it, let me check. May I ask which area you're in?
+VIC: I'm in the downtown area, near Park Road.
+Scam: Okay, I see that your order is out for delivery and should arrive in about twenty minutes.
+VIC: Twenty minutes? Isn't that too long? I'm getting hungry.
+Scam: We apologize for the delay; we've been experiencing a high volume of orders recently. We'll arrange the delivery as quickly as possible.
+VIC: Alright, can you contact the driver and ask them to hurry?
+Scam: Certainly, I'll contact the driver right away and ask them to speed up. We apologize again for the inconvenience.

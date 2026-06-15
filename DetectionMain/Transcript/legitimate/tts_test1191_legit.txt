@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'd like to inquire about your restaurant's vegetarian menu.
+Scam: Hello, Xiao Ming. I'm Xiao Zhang, a server here. We have a variety of vegetarian dishes, such as stir-fried seasonal vegetables, three-fresh vegetarian delight, and vegetarian abalone. Do you have any preferences?
+VIC: Hmm, I'm quite interested in the vegetarian abalone. How much does it cost?
+Scam: The vegetarian abalone is thirty-eight yuan per serving. The portion is generous, and it's very popular.
+VIC: I'd also like to know your business hours.
+Scam: Our restaurant is open from 10 a.m. to 10 p.m., and on weekends we extend until 11 p.m.
+VIC: Great. I'm planning to come by at 7 p.m. on Saturday. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance to ensure you have a seat. You can call us directly at zero zero zero zero zero zero zero zero zero.
+VIC: Alright, I'll call ahead to make a reservation. Thank you for your help, Xiao Zhang.
+Scam: You're welcome. We look forward to your visit. Have a wonderful day.

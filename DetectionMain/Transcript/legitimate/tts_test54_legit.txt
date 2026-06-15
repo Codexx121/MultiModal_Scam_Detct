@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm Xiao Hua, customer service representative from Happy Flower Shop. We noticed the bouquet you ordered earlier and wanted to ask if you're satisfied with it after receiving it.
+Scam: Oh, I'm quite satisfied; the flowers are fresh.
+VIC: That's wonderful. We always strive to provide the best service. By the way, are you aware that we have a promotion this week?
+Scam: No, what's the promotion?
+VIC: Yes, any bouquet ordered within this week gets a 10% discount, plus a chance to receive free exquisite packaging.
+Scam: Sounds good; I’ve actually been thinking about ordering another bouquet for a friend.
+VIC: That's great. Would you like me to place the order for you now?
+Scam: Sure, thank you.

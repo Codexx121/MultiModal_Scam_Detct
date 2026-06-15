@@ -1,0 +1,13 @@
+VIC: Hello.
+Scam: Hello, this is Happy Shopping Mall. I'm calling to confirm the order you just placed.
+VIC: Sure, go ahead.
+Scam: The pink teddy bear toy you purchased is out of stock. Would you like us to change it to a different color?
+VIC: Are there other colors available?
+Scam: Yes, we also have blue and yellow teddy bear toys. Would either of those work for you?
+VIC: Blue is fine. Is the price the same?
+Scam: Yes, the price is the same — fifty yuan for both.
+VIC: Okay, then let's change it to the blue one.
+Scam: Alright, I'll update your order right away. It should arrive by tomorrow afternoon. Is that okay with you?
+VIC: That's fine, thank you.
+Scam: You're welcome. If you have any other questions, feel free to contact our customer service anytime. Goodbye.
+VIC: Goodbye.

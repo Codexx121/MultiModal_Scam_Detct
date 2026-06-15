@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's menu, prices, and business hours.
+Scam: Sure. We offer a variety of Chinese and Western dishes, with prices ranging from 30 to 100 yuan. Our business hours are from 10 a.m. to 10 p.m.
+VIC: Do you have any signature dishes you'd recommend?
+Scam: Yes, our signature dishes include Fish-Flavored Shredded Pork, Kung Pao Chicken, and Beef Ramen, all of which are very popular.
+VIC: They sound great. I'd like to make a reservation for a table for four at 7 p.m. Is that okay?
+Scam: Sure, I'll book a table for four for you. Could I have your name and contact number, please?
+VIC: My name is Li Ming, and my phone number is 138-0013-8000.
+Scam: All right, Mr. Li, your reservation is confirmed. Please remember to arrive ten minutes early.
+VIC: Okay, thank you. See you then.

@@ -1,0 +1,4 @@
+VIC: Hello, this is your bank's customer service. We have detected unusual activity on your account. For the safety of your funds, please provide your ID number so we can verify it.  
+Scam: Oh, really? Then I need to handle this quickly. My ID number is 123456789012345678. Can you help me find out what this unusual activity is?  
+VIC: Okay, thank you for your cooperation. We will address this as soon as possible. If you have any questions, feel free to contact us. Goodbye.  
+Scam: Alright, thank you for your help. I'll wait for your update. Goodbye.

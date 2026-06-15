@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from an e‑commerce platform. Your accumulated shopping points will be reset at midnight tonight—did you know that?  
+Scam: Oh, really? I hadn't noticed. What can the points be used for?  
+VIC: You can redeem them for items like electronics, home goods, and they can also offset part of your cash payment.  
+Scam: How can I check my points?  
+VIC: Just open our app; there’s a points reminder on the home screen. Please log in and take a look.  
+Scam: Okay, I’ll check right away.  
+VIC: Sure, if you have any questions, feel free to contact me.  
+Scam: Thanks, I’ll look into it and get back to you later.  
+VIC: You’re welcome, we’re always here to help.  
+Scam: Alright, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiaoming. I reserved a cake at your store yesterday and wanted to confirm the pickup time.
+Scam: Hello, Xiaoming. Did you reserve it for pickup today?
+VIC: Yes, today. I reserved it for 3 PM.
+Scam: Sure, 3 PM works. We'll have the cake ready ahead of time.
+VIC: Can I pick it up at 2 PM instead? I'm in a bit of a hurry.
+Scam: That's fine too. Just come by at 2 PM and give your name to pick up the cake.
+VIC: Great, thanks. The cake is strawberry-flavored, right?
+Scam: That's right. You reserved the strawberry one, with some cream lace decorations.
+VIC: Perfect, my wife will love it. Who should I look for when I get to the store?
+Scam: Just tell the front desk your reservation name when you arrive, and they'll take you to get the cake.
+VIC: Okay, thanks for your help. See you then.
+Scam: You're welcome. See you then. Happy birthday to your wife.

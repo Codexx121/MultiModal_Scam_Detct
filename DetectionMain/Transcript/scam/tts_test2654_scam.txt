@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello.
+VIC: I'm a customer service representative from the Tianhe branch of Agricultural Bank. You previously applied for a credit card with us, and there's a special promotion you can join. Are you interested?
+Scam: Oh, what promotion?
+VIC: We have a credit limit increase program. Just click the link and fill in the required information, and your credit limit can be raised quickly.
+Scam: Really? How do you send me the link?
+VIC: Sure, just wait a moment and I'll send it to your phone. Once you receive it, click the link as soon as possible—the slots are limited.
+Scam: Okay, I'll check it in a bit.
+VIC: Remember to click it right away when you get it, so you don't miss this chance. Also, do you have any funding needs lately? We have low‑interest loan products available.
+Scam: A loan, I'll think about it.
+VIC: Alright, take your time. If you need anything, feel free to contact me. My phone number is 12345678901.
+Scam: Okay, thanks.

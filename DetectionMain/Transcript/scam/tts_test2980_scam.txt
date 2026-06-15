@@ -1,0 +1,19 @@
+VIC: Hello, I'm Xiao Li, a customer service representative from Tianhai City Yintong Bank. Have you recently applied for a loan online?
+
+Scam: Oh, really? I haven't applied for any loan.
+
+VIC: It might have been applied for by a friend of yours. Our records show a loan application for 100,000 yuan. Could you confirm this?
+
+Scam: That can't be right. I have no idea about this.
+
+VIC: Okay, it could be a system error. But for your safety, I recommend downloading our bank's official app to verify your account security.
+
+Scam: Download an app? Is that really necessary?
+
+VIC: Absolutely necessary. It ensures your personal information won't be leaked and lets you enjoy our bank's preferential services.
+
+Scam: Alright, tell me how to download it.
+
+VIC: Sure. Open your phone's app store, search for 'Yintong Bank', download and install it, then register and log in. Enter the verification code, and you can view your account information.
+
+Scam: Okay, I'll give it a try.

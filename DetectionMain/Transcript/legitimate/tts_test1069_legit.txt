@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Wang. What can I do for you?
+Scam: Hello, Xiao Wang. I'm Xiao Li. I'd like to inquire about your housekeeping services.
+VIC: Sure, Xiao Li. What specific type of service would you like to know about?
+Scam: I'd like to learn about your cleaning services, especially the deep cleaning.
+VIC: Our deep cleaning service covers a thorough cleaning of the kitchen, bathroom, windows, and more. The service time can be scheduled by appointment, and the cost depends on the size of the house and the difficulty of the cleaning.
+Scam: What are your service hours?
+VIC: We generally operate from 9 a.m. to 6 p.m., and we also provide services on weekends. You can choose a time slot that works for you.
+Scam: How much does it cost approximately?
+VIC: Generally, for a house under 100 square meters, the deep cleaning fee is 200 yuan. For anything over 100 square meters, an additional 50 yuan is charged for every extra 10 square meters.
+Scam: Okay, I'd like to book an appointment for next Monday. Is that possible?
+VIC: Sure, we have availability next Monday. I'll arrange an experienced cleaner for you. Do you have any other requests?
+Scam: Nothing else for now. Thank you for your patience. See you then.
+VIC: You're welcome. See you then. Have a great day.

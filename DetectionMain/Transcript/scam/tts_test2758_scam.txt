@@ -1,0 +1,12 @@
+VIC: Hello, this is Manager Wang, a loan officer from Industrial and Commercial Bank. Do you have any cash flow needs recently?  
+Scam: Oh, hello. I don't have any plans for that at the moment.  
+VIC: Well, we have a special loan program with an interest rate as low as 0.02% per year, and the procedures are very simple. Would you be interested in learning more?  
+Scam: That interest rate is so low? It sounds pretty good, but I'm still not sure. Could you explain in more detail?  
+VIC: Of course. This loan is specifically designed for small business owners and sole proprietors. All you need to provide is some basic information, and we can approve it quickly, with fast disbursement.  
+Scam: What documents do I need to provide?  
+VIC: Just provide a copy of your ID, a copy of your business license, and your bank statements for the past year. We can start the review from there.  
+Scam: Sounds good. How do I apply?  
+VIC: If it's convenient, you can add me on WeChat. I can send you the detailed application materials and answer any questions you have at any time.  
+Scam: Okay, what's your WeChat ID?  
+VIC: My WeChat ID is 123456789. Add me as a friend, I'm Manager Wang. Please note your name when you add me so I can recognize you.  
+Scam: Okay, I'll add you right away.

@@ -1,0 +1,10 @@
+VIC: Hello, can I still make a haircut appointment?
+Scam: Hello, yes you can. What time would you like to book?
+VIC: I'm planning for around 3 p.m. tomorrow. Is that okay?
+Scam: 3 p.m. tomorrow works. Is this your first time with us?
+VIC: Yes, it's my first time.
+Scam: Great, we have a new‑customer discount for first‑timers.
+VIC: Sounds good. How early should I arrive?
+Scam: Arriving about ten minutes early is fine, so you can fill out some necessary information.
+VIC: Okay, I'll be there at 2:50 p.m. tomorrow. Thank you.
+Scam: You're welcome. We look forward to your visit. See you tomorrow.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the community's water and electricity maintenance service. Regarding the pipe issue you reported, we've already scheduled a technician to come by.  
+Scam: Oh, okay, thank you. When roughly will the technician arrive?  
+VIC: The technician is expected to arrive within half an hour. Please keep your phone reachable.  
+Scam: Alright, I'll wait. If anything changes, will you let me know in advance?  
+VIC: Yes, if there are any changes, we'll contact you immediately.  
+Scam: That's good. We've been using water a lot at home lately, hoping it can be resolved quickly.  
+VIC: We understand your needs; the technician will handle it as soon as possible to ensure it doesn't disrupt your daily life.  
+Scam: Thank you for your service.  
+VIC: You're welcome, that's what we're here for. If you have any other issues, feel free to contact us anytime.  
+Scam: Okay, thanks again, goodbye.  
+VIC: Goodbye, have a great day.

@@ -1,0 +1,16 @@
+VIC: Hello, may I ask if I can book a housekeeping service here?  
+Scam: Yes, what service would you like to book?  
+VIC: I'd like to schedule a cleaning service; the house is a bit messy.  
+Scam: Sure, we have a professional cleaning team. When would you like to book it?  
+VIC: Preferably this weekend—would Saturday morning work?  
+Scam: Saturday morning is fine. What time would be convenient for you?  
+VIC: Around nine o'clock, is that okay?  
+Scam: Nine o'clock works. We'll contact you beforehand to confirm the details. Also, how many hours of cleaning do you think you'll need?  
+VIC: Probably three to four hours, there are a lot of things in the house.  
+Scam: Got it, we'll assign an appropriate team. The cleaning fee is charged by the hour. Do you need to pay a deposit?  
+VIC: Do I need to pay a deposit? How much would it be?  
+Scam: The deposit is 30% of the total service cost; the remaining amount will be settled after the service based on actual time. Does that work for you?  
+VIC: That's fine. How do I pay the deposit?  
+Scam: You can pay the deposit via our WeChat mini‑program or Alipay. After payment, we'll send you a confirmation.  
+VIC: Okay, I'll pay the deposit right away. Thank you for your help.  
+Scam: You're welcome. If you have any questions, feel free to contact us. We look forward to providing you with quality service.

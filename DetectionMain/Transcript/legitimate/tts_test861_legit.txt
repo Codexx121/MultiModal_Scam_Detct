@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I just moved near here and I'm not familiar with the area. Can you help me?  
+Scam: Hello, of course. What would you like to know?  
+VIC: I'd like to find out where the nearest supermarket is, and if there are any good restaurants nearby.  
+Scam: For the supermarket, just go straight down this road and turn left at the third intersection. As for restaurants, I recommend trying Li Ji Noodle House; their noodles are especially tasty.  
+VIC: Great, thanks for the recommendation. Which direction is Li Ji Noodle House?  
+Scam: Li Ji Noodle House is right across from the supermarket, very noticeable—you'll definitely find it.  
+VIC: That's very convenient. One more question: are there any good events or exhibitions happening lately?  
+Scam: This weekend there's a craft exhibition at the Cultural Square in downtown. You should check it out; it's pretty interesting.  
+VIC: Sounds good. I plan to go. Thank you for such a detailed answer; you've really helped me a lot.  
+Scam: You're welcome. If you need anything else, just let me know. I hope you enjoy living here.

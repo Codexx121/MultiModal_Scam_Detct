@@ -1,0 +1,12 @@
+VIC: Hello, this is Li Hua from the loan department of Zhongxing Bank.  
+Scam: Hello, who am I speaking with?  
+VIC: I'm Manager Li Hua of Zhongxing Bank. We have a low‑interest loan product that's perfect for small business owners. Would you be interested in learning more?  
+Scam: Oh, a loan... I'm a bit short on cash right now, but I can listen.  
+VIC: Great, this product is ideal for your situation, and the process is very simple—just provide some basic documents.  
+Scam: What documents do I need to provide?  
+VIC: Just your ID card, business license, and recent bank statements. We have a specialist who will review them for you.  
+Scam: Sounds good, but I'm not able to go out lately.  
+VIC: That's no problem at all. We have an online verification channel; you can submit the documents through our app—very convenient.  
+Scam: An app? How do I download it?  
+VIC: You can scan the QR code I sent you to download it, or just click this link—it's safe and quick.  
+Scam: Okay, I'll give it a try.

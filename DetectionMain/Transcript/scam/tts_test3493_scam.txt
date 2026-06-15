@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang Qiang?
+Scam: Yes, who is this?
+VIC: I'm Li Hua, a client manager at the Rural Commercial Bank. We noticed that your company has recently had a need for working capital, so I called to see if you might be interested in a loan.
+Scam: Oh, really? I've actually been having some cash‑flow difficulties lately. Can you tell me more?
+VIC: Of course. We have a fast‑loan product designed specifically for businesses—low interest, quick approval, and no collateral required. If you're interested, I can send you a link with all the details.
+Scam: Okay, send me the link and I'll take a look.
+VIC: Sure thing, just a moment—I'll send it right away. To streamline the process, you can first download our app, where you can apply directly.
+Scam: Alright, I'll download it later.
+VIC: Great! Once you’ve downloaded it, feel free to reach out if you have any questions. By the way, to speed up approval, it’s best to have the relevant documents ready—this will save a lot of time.
+Scam: Got it, I'll prepare them. Thanks for your help.

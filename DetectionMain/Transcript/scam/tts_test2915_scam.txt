@@ -1,0 +1,15 @@
+VIC: Hello, this is Xiao Li, a loan advisor from Zhongxing Bank.  
+Scam: Hello, Mr. Li.  
+VIC: We’ve noticed that you might have a cash‑flow need recently, so we’ve prepared a no‑collateral loan product just for you.  
+Scam: Oh, really? No collateral?  
+VIC: Yes, as long as you provide a business license and ID proof, you can apply for up to 500,000 yuan in working capital.  
+Scam: Sounds good, but what about the interest?  
+VIC: The interest is very low—down to 0.8% at the minimum—and you won’t accrue interest when you don’t use the loan.  
+Scam: How do I apply?  
+VIC: It’s very simple; just click this link and fill in the required information to complete the application.  
+Scam: A link? I’m not able to browse the internet right now.  
+VIC: When it’s convenient for you, you can download our app—it’s easier to use there.  
+Scam: An app? What’s it called?  
+VIC: Our app is called “Zhongxing Loan”; you can search for it in the app store and download it.  
+Scam: Okay, I’ll give it a try. Thank you, Mr. Li.  
+VIC: You’re welcome. If you have any questions, feel free to contact me anytime. Wishing you all the best.

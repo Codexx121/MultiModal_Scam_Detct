@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, yes, who am I speaking with?  
+VIC: I'm a client manager at Agricultural Bank. We have a special investment product with high returns and low risk. Do you have any investment needs at the moment?  
+Scam: Actually, I've been thinking about investing lately. Could you tell me more?  
+VIC: Certainly. This product is our bank's newest offering, with an annualized return of up to 15%, and it guarantees both principal and interest—very safe. You just need to download our investment app and complete real‑name verification to purchase.  
+Scam: Sounds good. How do I download the app?  
+VIC: You can search for “Jin Yuanbao Investment” in your phone’s app store, or I can send you a direct download link. Just click it to install.  
+Scam: Okay, please send me the link.  
+VIC: Sure, I'll send it right away. Once you receive it, download it promptly, and here's a tip: after installing, bind your bank card first; it will make purchasing the product much easier.  
+Scam: Got it, thanks for the reminder.

@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your haircut services. Can I make an appointment?
+Scam: Of course. We offer a variety of haircut services. Are you looking to book a men's or women's haircut?
+VIC: Men's. Do you have any recommended barbers?
+Scam: We have several experienced barbers here, such as Master Li and Master Wang, both of whom have received high praise from customers. Do you have any specific preferences?
+VIC: My hair is a bit long, and I'd like to have it cut shorter. Nothing too much like a student hairstyle—something more natural.
+Scam: Sure. Master Li specializes in natural-looking styles. You can book an appointment with him. When would be a convenient time for you?
+VIC: I'm free this weekend. Would Saturday at 3 PM work?
+Scam: Saturday at 3 PM works. Master Li is available at that time. I'll book the appointment for you.
+VIC: Great, thank you.
+Scam: You're welcome. See you on Saturday. If anything changes, please contact me in advance.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Rural Commercial Bank. We’ve recently launched a low-interest loan product, and I’d like to know if you have any need for it.  
+Scam: Oh, a loan? I’m fairly well-funded right now, so I don’t need one at the moment.  
+VIC: That’s great, but if any of your friends or family need one, feel free to have them contact me—I can offer some preferential terms.  
+Scam: Hmm, let me think about it. What are the requirements for your loan?  
+VIC: This product determines the loan amount and interest rate based on the customer’s credit rating. As long as you have a stable income and good credit, the application process is very simple and fast.  
+Scam: Sounds good. How do I apply?  
+VIC: You can click the link I sent you directly, or download our official app to apply; it contains the detailed application steps.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent. If you have any questions, you can contact me anytime—I’ll be there to assist you throughout the process.  
+Scam: Thank you, Xiao Zhang.

@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li. I bought a pair of sneakers from your store before and wanted to ask about how to take care of them.
+Scam: Hello, Xiao Li. I'm happy to help you. For our store's sneakers, the main care tips are to keep them dry, avoid prolonged sun exposure, and wipe them regularly with a soft cloth.
+VIC: Oh, I see. What should I do if there are stains on the shoe surface?
+Scam: If there are stains, you can gently wipe them with a damp cloth using clean water, but don't soak them in water to avoid damaging the shoes.
+VIC: Got it. What if I want to buy the same style in a different color? Do you have any in stock?
+Scam: Sure, we have several colors available. If it's convenient, you can come to the store to check them out, or let me know which color you like and I can check the inventory for you.
+VIC: I'll come by when I have time. What's your store's exact address?
+Scam: Our store is on the third floor of City Square. It's easily accessible by public transport, with a bus stop nearby, or you can take a taxi directly here.
+VIC: Great, thanks for your help. If I come by, what are your business hours?
+Scam: Our store is open from 10 AM to 9 PM. You can come by at any time during those hours.
+VIC: Alright, I'll probably come by around 3 PM. See you then.
+Scam: Sounds good, see you in the afternoon. Looking forward to your visit.

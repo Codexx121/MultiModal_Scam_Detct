@@ -1,0 +1,12 @@
+VIC: Hello, I'm Zhang San. I'd like to inquire about your computer repair service.  
+Scam: Hello, Zhang San, I'm customer service representative Xiao Li. Which aspects of the computer repair service would you like to know about?  
+VIC: I want to know the scope of your service. For example, my computer was purchased abroad—can you repair it?  
+Scam: Yes, we offer comprehensive computer repair services. Regardless of brand or purchase region, we can provide professional repairs.  
+VIC: That's great. My computer has been booting very slowly lately, and sometimes it restarts automatically. Can you fix that?  
+Scam: Absolutely. Your situation could be due to a software issue or hardware failure. Our technicians will conduct a detailed inspection and provide a solution.  
+VIC: Do I need to make an appointment?  
+Scam: Yes, to ensure service quality and efficiency, we require an advance appointment. You can choose a convenient time, and we will arrive promptly.  
+VIC: Okay, I'm available tomorrow afternoon, around 3 p.m. Is that okay?  
+Scam: That works. We'll be there at 3 p.m. tomorrow. Please have the computer ready for repair, and we'll see you then.  
+VIC: Great, thank you. See you tomorrow.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a nice day, goodbye.

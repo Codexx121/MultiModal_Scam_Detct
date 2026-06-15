@@ -1,0 +1,10 @@
+{
+  "total_files": 2407,
+  "scam_count": 1158,
+  "legitimate_count": 1249,
+  "average_duration_sec": 0.0,
+  "median_duration_sec": 0.0,
+  "max_duration_sec": 0.0,
+  "min_duration_sec": 0.0,
+  "std_duration_sec": 0.0
+}

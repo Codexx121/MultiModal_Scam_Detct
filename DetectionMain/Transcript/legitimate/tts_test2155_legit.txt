@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm right next to this location.
+VIC: You're at this spot? I didn't see you.
+Scam: I just got out of the convenience store over there, keep walking a bit further.
+VIC: Oh, I see you now. There's a small clinic next to you, right?
+Scam: Yes, that's the one.
+VIC: Then let's meet right here.
+Scam: Okay, I just arrived too, wait for you.
+VIC: Hold on a second, I'll be there in a moment.
+Scam: Okay, drive safely.

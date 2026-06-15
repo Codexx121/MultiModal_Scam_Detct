@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hi
+VIC: I'm Xiao Li. I heard your beef noodle soup is quite famous. I'd like to ask about the price and portion size.
+Scam: Hi, Xiao Li. Our beef noodle soup is very generous in portion, and it's twenty yuan a bowl. The beef is carefully selected and stewed until it's very tender.
+VIC: Sounds good. What are your business hours?
+Scam: We're open from 7 a.m. to 9 p.m., and on weekends we extend to 10 p.m.
+VIC: Great, I'd like to come by and try it on the weekend. Also, do you offer delivery?
+Scam: Yes, we partner with several delivery platforms, so you can order directly through them.
+VIC: That's great. I might be busy on the weekend, so I'll just order delivery.
+Scam: Sure. When you place your order, just leave a note and we'll prioritize it.

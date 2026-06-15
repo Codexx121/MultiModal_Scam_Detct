@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hi, I'm doing well, and you?
+VIC: I'm doing okay too. The weather has gotten cooler recently. How's it over there?
+Scam: Yeah, it really has gotten much cooler. I've already started wearing a sweater here.
+VIC: Make sure you keep warm and don't catch a cold.
+Scam: Sure, thanks for the reminder. By the way, have you gone out anywhere recently?
+VIC: Work has been pretty busy lately, so I haven't had time to go out. How about you? Any places you'd recommend?
+Scam: I went to West Lake last week. The scenery is really beautiful. You should check it out if you have time.
+VIC: Hearing you talk about it, I'm already tempted. I'll see if I have time on the weekend.
+Scam: That's great. I hope you'll love it when you go.

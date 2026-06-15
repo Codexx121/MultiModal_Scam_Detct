@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Are you free tonight? I heard a new restaurant just opened, the reviews are good. Want to go try it together?
+Scam: Sure, I heard about it too and was thinking of checking it out. Do you know the exact address?
+VIC: It's right next to the shopping center we usually go to. Walk along the main road, turn right at the first traffic light, and you'll see it.
+Scam: Oh, I know the place; I'm pretty familiar with it. What time should we go?
+VIC: Let's aim for around 6:30 p.m.; it won't be too crowded then and the atmosphere will be nice.
+Scam: Okay, 6:30 p.m., see you there. Should we call ahead to reserve a table?
+VIC: Yeah, it's better to book to avoid waiting. I'll call right now and ask.
+Scam: Sounds good, go ahead and make the reservation. See you at 6:30!

@@ -1,0 +1,9 @@
+VIC: Hey, have you reached the subway station yet?
+Scam: Not yet, I just walked out of the office building. It'll take a few more minutes.
+VIC: Okay, remember to turn left when you come out, go straight all the way, then turn right, and you'll see the subway station entrance.
+Scam: Got it, thanks for the heads up. I've got my phone map running too, so I won't get lost.
+VIC: Good. The subway station is crowded, so stay safe.
+Scam: Okay, I will. How about you, how's it going on your end?
+VIC: I'm already at the entrance of the neighborhood. I'll call you once you get to the subway station.
+Scam: Alright, see you in a bit. Be careful on the road.
+VIC: Okay, see you soon.

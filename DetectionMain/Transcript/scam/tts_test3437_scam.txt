@@ -1,0 +1,8 @@
+VIC: Hello, this is the Citic Bank Loan Service Center. I'm Manager Zhang. We have a low-interest loan product for premium customers. Would you be interested in learning more?  
+Scam: I don't need a loan, thank you.  
+VIC: This product not only has low interest, but also has a very simple process—no collateral required. Just provide some basic information and you can get approved quickly.  
+Scam: I really don't need it. Stop calling me.  
+VIC: That's a pity. But if you change your mind, you can call this number to contact us, or simply click the link we sent you to download our app for easier operation.  
+Scam: I won't click any links or download the app.  
+VIC: Alright, I won't bother you further. But if you ever run into cash flow issues, remember we are a great option. Have a pleasant day, goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,8 @@
+VIC: Hello, the weather is pretty good today. How's it over there?  
+Scam: Hmm, it's the same here—sunny and bright. I’m planning to go out for a walk.  
+VIC: That sounds nice. Where are you thinking of going?  
+Scam: I’d like to stroll around the park and look at the flowers. What about you? Got time to join me?  
+VIC: Sure, I was just looking for someone to go out with. What time should we meet at the park entrance?  
+Scam: Two o’clock should be fine; it won’t be too sunny.  
+VIC: Alright, let’s meet at the park entrance—no meeting, no cancellation.  
+Scam: Got it, see you then.

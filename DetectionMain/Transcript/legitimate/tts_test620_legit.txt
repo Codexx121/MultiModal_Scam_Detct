@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Hello, I can hear you. What's up?
+VIC: I'm a customer service representative from a food delivery platform. I noticed you frequently order through our service, and I’d like to know if you have any suggestions or feedback about our service today.
+Scam: Oh, your service is pretty good, the delivery is fast, and I have no particular complaints.
+VIC: That’s great to hear, thank you for your recognition. If you have a moment, could you leave us a positive review on the platform?
+Scam: Sure, I’ll go leave a review in a bit.
+VIC: Thank you very much! I have one more small question: what do you think of our newly launched membership service?
+Scam: Membership service? I haven’t tried it yet. Could you tell me specifically what benefits it offers?
+VIC: Of course. The membership service lets you enjoy free delivery twice a month, plus additional points rewards. Those points can be exchanged for various coupons on the platform.
+Scam: That sounds pretty good. I’ll think about it. Thanks for the introduction.

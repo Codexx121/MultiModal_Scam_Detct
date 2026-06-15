@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Yeah.
+VIC: I'd like to ask, do you have two entrances here?
+Scam: Yes, one is next to the main road, and the other is in the alley.
+VIC: How do I know which entrance is the right one?
+Scam: If you come from the main road, you'll see a big sign with our store name on it — that's the right one.
+VIC: Oh, I see. What about the entrance in the alley?
+Scam: The alley entrance is a bit hidden, but there's a red light at the door, very noticeable at night.
+VIC: Okay, got it. Thanks for your help.
+Scam: You're welcome. Feel free to contact me if you have any other questions.

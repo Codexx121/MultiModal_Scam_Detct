@@ -1,0 +1,19 @@
+VIC: Hello, this is the customer service department of XX Bank. Your loan application has passed the initial review. Would you be available to hear about the next steps?
+
+Scam: Sure, go ahead. I'm listening.
+
+VIC: Great. To speed up the loan process, we need you to download our bank’s dedicated app and submit some personal information through it. Is that okay?
+
+Scam: Download the app? Sure, how do I do that?
+
+VIC: You can simply click the link I’ll send you, follow the prompts to download and install the app, then log in and fill out the required details. That way we can process your loan quickly.
+
+Scam: Okay, I’ll give it a try.
+
+VIC: Alright, just hold on a moment. I’ll send you a text message right now with the link. Please click it as soon as you receive it.
+
+Scam: I got the text. I’ll download it right away.
+
+VIC: Excellent. Once you’ve installed the app, feel free to contact me if you run into any issues. Have a great day, goodbye.
+
+Scam: Thank you, goodbye.

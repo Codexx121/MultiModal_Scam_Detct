@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, you previously purchased a piece of clothing from our online store, and we’ve now discovered some issues that we need to confirm with you.
+Scam: Oh, what kind of issue?
+VIC: Well, your order may have encountered some technical problems, and we need your cooperation to resolve it.
+Scam: What do you need me to do?
+VIC: Just click the link we sent you and follow the instructions on the page; that will fix it.
+Scam: Okay, I’ll check it out in a moment.
+VIC: Also, to protect your rights, we need you to provide your bank card information so we can verify it.
+Scam: Bank card information? That doesn’t seem right.
+VIC: Rest assured, we’re a legitimate e‑commerce platform; it’s only to ensure the safety of your funds.
+Scam: Fine, I’ll send it to you in a bit.
+VIC: Thank you very much for your cooperation. We’ll process it as soon as possible. If you have any questions, feel free to contact us.
+Scam: Okay, thanks.
+VIC: You’re welcome. Have a great day, goodbye.
+Scam: Goodbye.

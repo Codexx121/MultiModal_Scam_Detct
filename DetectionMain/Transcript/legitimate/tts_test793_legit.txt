@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello, how can I help you?  
+VIC: Hi, I saw your rental listing on 58.com and would like to ask a few questions.  
+Scam: Sure, what would you like to know?  
+VIC: I’d like to know the exact location of the property and how much the rent is.  
+Scam: The house is in Sunshine Community, and the rent is 2,500 yuan per month, with utilities—water, electricity, gas, and internet—charged separately.  
+VIC: Oh, how many bedrooms and living rooms does it have?  
+Scam: It’s a one-bedroom, one‑living‑room layout with a private bathroom.  
+VIC: Is the area well connected by public transport?  
+Scam: Yes, it’s quite convenient. There’s a bus stop nearby, and the subway station is about a ten‑minute walk away.  
+VIC: Great, can I come to see the place?  
+Scam: Absolutely. When would be a good time for you? I’m free all weekend.  
+VIC: Would Saturday at 3 p.m. work?  
+Scam: That works. I’ll be waiting for you at 3 p.m. on Saturday.

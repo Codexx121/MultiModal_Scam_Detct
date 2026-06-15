@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'd like to ask, do you have spicy hot pot here?
+Scam: Yes, we have spicy hot pot, and many other snacks as well. What would you like to eat?
+VIC: Is your spicy hot pot priced per skewer or per serving?
+Scam: Our spicy hot pot is priced per skewer. You can choose your favorite ingredients, one yuan per skewer.
+VIC: Okay, then I'd like ten skewers. Can you add some chili?
+Scam: Sure, adding chili is free. Would you like to add some soup base? We have pickled fish soup, tomato soup, and others.
+VIC: I'll have the pickled fish soup then. It sounds good.
+Scam: Alright, one pickled fish soup and ten skewers of spicy hot pot. Anything else you need?
+VIC: Nothing else for now. What time do you close?
+Scam: We're open until ten PM. You can come by now, it's still early, take your time eating.
+VIC: Okay, thanks. See you in a bit.
+Scam: You're welcome. See you soon.

@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?  
+Scam: Yes, I’m Li Hua. Who are you?  
+VIC: Li Hua, I’m Xiao Wang, a client manager at Huaxing Bank. We currently have a special loan program—no collateral, fast approval, low interest—perfect for a business owner like you.  
+Scam: Oh, my cash flow is fine right now; I don’t need a loan at the moment.  
+VIC: I understand, but bank rates are really low right now. If you miss this window, you might not get such a deal later. Plus, if you plan to expand, it’s always good to have funds ready in advance.  
+Scam: I see, I’ll think about it.  
+VIC: Great, I’ll send you a link. Click it and fill in some basic information, and our client manager will get in touch with you promptly.  
+Scam: Okay, send it over.  
+VIC: I’ve sent the link to your phone; please check it. If you have any questions, feel free to contact me.  
+Scam: Alright, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Shenzhen Bank. Have you encountered any cash flow issues recently?  
+Scam: Hello, I haven't had any cash flow problems for now, but could I hear your suggestion?  
+VIC: Of course. Our bank currently has a very favorable loan program—no collateral, low interest, fast approval—perfect for your situation.  
+Scam: Sounds good, but I've dealt with scammers before. Could you give me more details?  
+VIC: I understand your concerns. This program is genuine. You can scan the QR code I sent you to download our official app, which contains detailed information and the application process.  
+Scam: Okay, I'll give it a try. Is the app safe?  
+VIC: Absolutely safe. Our bank's app has passed strict reviews. After you download it, you can explore it first, and you can contact me with any questions.  
+Scam: Alright, I'll try it. If I have any issues, how can I reach you?  
+VIC: You can add me on WeChat; the ID is sz_banker. Feel free to contact me anytime, and I'll assist you.  
+Scam: Thank you for your help; I will get in touch.

@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Tiancheng City Commercial Bank. We have a special loan promotion right now—would you be interested in learning more about it?  
+Scam: Oh, a loan, actually I’ve been having some cash flow issues lately. Could you tell me the details?  
+VIC: Of course. Our loan product is unsecured, unguaranteed, with fast approval and disbursement, and the interest rate is very low. You only need to provide some basic information, and we can process it quickly for you.  
+Scam: Sounds good. How do I apply?  
+VIC: Just download our bank’s official app, fill in the required information, and submit it for review. Our account manager will contact you promptly to guide you through the next steps.  
+Scam: Okay, what’s the name of the app?  
+VIC: Our app is called “Tiancheng Finance.” You can search for it in your mobile app store. After downloading, be sure to use the invitation code TCSY123 to enjoy additional benefits.  
+Scam: Got it, I’ll download it right away. Thank you.  
+VIC: You’re welcome. If you encounter any issues during download or use, feel free to contact me. My phone number is 13800138000. Wish you all the best, goodbye.  
+Scam: Okay, goodbye.

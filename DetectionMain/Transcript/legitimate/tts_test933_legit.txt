@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. I'd like to inquire about the new Ti Garden listings at your place.  
+Scam: Hi, I'm landlord Xiao Wang. How can I help you?  
+VIC: Yesterday I showed the property to a client. They were quite satisfied with the house, but they have some questions about the payment method.  
+Scam: Sure, go ahead. I'll do my best to answer.  
+VIC: The client wants to rent for a year, but they're asking if they can put down one month’s rent and pay the rest in three-month installments, so the pressure is lower.  
+Scam: That’s fine. A one-month deposit with quarterly payments is acceptable; it benefits everyone.  
+VIC: Great, I'll let the client know. But if we need to sign a contract, I’ll need your contact details so the client can reach you directly.  
+Scam: Sure, just give them my number. It’s 13812345678.  
+VIC: Thank you. I’ll reply to the client as soon as possible. If there are any issues, the client will contact you directly.  
+Scam: Okay, no problem. I hope this cooperation goes smoothly.  
+VIC: Thank you, we’ll do our best to cooperate. Goodbye.  
+Scam: Goodbye, best wishes.

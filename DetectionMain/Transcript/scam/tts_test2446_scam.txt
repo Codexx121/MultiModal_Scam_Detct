@@ -1,0 +1,12 @@
+VIC: Hello, this is Tianbao Technology, I'm customer service representative Xiao Wang. Have you made a purchase on our platform recently?  
+Scam: Oh, hi, I bought a phone case, what's up?  
+VIC: Hmm, we found that there may be an issue with your order and need your cooperation to resolve it.  
+Scam: What kind of issue?  
+VIC: Your order might have been mistakenly entered into one of our promotional events, but the promotion has now ended, so we need you to help cancel the discount.  
+Scam: What should I do?  
+VIC: Just click the link we send you and follow the instructions.  
+Scam: Okay, I'll take a look in a moment.  
+VIC: All right, to make it easier for you, we'll send you a text message with a link. Please check it and handle it as soon as possible.  
+Scam: Got it, I'll wait for the message.  
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact our customer service.  
+Scam: Okay, thanks.

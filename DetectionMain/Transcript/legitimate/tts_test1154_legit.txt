@@ -1,0 +1,16 @@
+VIC: Hello, hi there.
+Scam: Hello, hi there.
+VIC: I saw that you're hiring. Are you still hiring now?
+Scam: Oh, hi, yes, we're still hiring.
+VIC: What kind of work is it mainly?
+Scam: It's mainly the processing of metal parts, which requires some technical skills.
+VIC: Is the work schedule a regular day shift?
+Scam: Yes, it's a regular day shift.
+VIC: Could you tell me about the salary and benefits?
+Scam: There's no base salary; it's all piece-rate pay.
+VIC: How much is it per piece?
+Scam: Different products have different rates. You can come to the factory to discuss the details in person.
+VIC: If I have time, can I come visit your factory?
+Scam: Of course. When would be convenient for you? We're available on weekdays.
+VIC: I'm free tomorrow at 3 PM. Would that work?
+Scam: That works. Tomorrow at 3 PM. Remember to bring your ID and resume.

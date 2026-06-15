@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'd like to inquire about your taxi service.
+Scam: Sure, go ahead, what do you need help with?
+VIC: I'd like to go from People's Square to the airport. Do you have a car available?
+Scam: Yes, we have a car available right now. How soon would you like to depart?
+VIC: I'd like to leave in about half an hour, is that okay?
+Scam: That's fine. I'll arrange a car for you, and it should arrive at People's Square in about twenty minutes.
+VIC: Okay, how much would the fare be?
+Scam: From People's Square to the airport, it would be about a hundred and twenty yuan.
+VIC: Okay, do I need to pay in advance?
+Scam: You can pay in advance or pay after you get in the car, whichever is more convenient for you.
+VIC: I'll choose to pay after I get in the car, thank you.
+Scam: Alright, I'll arrange it for you then. Feel free to contact me if you have any questions. Have a safe trip.
+VIC: Okay, thanks, goodbye.
+Scam: Goodbye.

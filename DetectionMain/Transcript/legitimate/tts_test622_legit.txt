@@ -1,0 +1,10 @@
+VIC: Hello, I ordered takeout from your store, why hasn't it arrived yet?  
+Scam: Hello, sorry for the wait. There's a bit of traffic right now, but the delivery person is on the way. Please hold on a moment.  
+VIC: Okay, how much longer will it take?  
+Scam: We expect it to arrive in about twenty minutes. If it takes longer than that, we will contact you.  
+VIC: Alright, I'll wait. If anything changes, let me know in advance.  
+Scam: Sure, we’ll keep you updated. We apologize for the inconvenience.  
+VIC: Okay, how much is the delivery fee?  
+Scam: The delivery fee is six yuan, and it’s already included in the total order price.  
+VIC: Got it, thanks.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Enjoy your meal.

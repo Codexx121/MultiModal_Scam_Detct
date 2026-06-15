@@ -1,0 +1,12 @@
+VIC: Hello, hi.  
+Scam: Hello, how can I help you?  
+VIC: I’d like to ask if your restaurant has a vegetarian menu?  
+Scam: Yes, we do. We have a dedicated vegetarian menu, plus many other specialty dishes to choose from.  
+VIC: When does your restaurant open?  
+Scam: We open every day at 11 a.m. and stay open until 9 p.m.  
+VIC: Okay, I’m planning to come on Saturday noon. Do I need to book in advance?  
+Scam: It’s best to book ahead, especially on weekends when we’re busier.  
+VIC: Then I’d like to reserve a table for two at 12:00.  
+Scam: Sure, I’ve booked that time for you. Please bring your reservation confirmation when you arrive.  
+VIC: Thank you for your help.  
+Scam: You’re welcome. We look forward to your visit.

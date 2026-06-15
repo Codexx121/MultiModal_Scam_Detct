@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from China Construction Bank. We have a special loan program that I'd like to tell you about—would you be interested in learning more?  
+Scam: Hi, a loan program? I do have a bit of a need right now. Could you give me the details?  
+VIC: Sure. This loan is specifically designed for small and medium-sized enterprises—no collateral required, low interest rates, and a fast approval process. All you need to do is download our app, fill out the required information, and you can apply quickly.  
+Scam: Download an app? What’s the name of your app?  
+VIC: Our app is called “QingSongDai.” You can find it in the phone’s app store by searching for that name—very convenient.  
+Scam: Okay, I’ll give it a try. What do I need to do after downloading?  
+VIC: After downloading, open the app, register an account, then fill in your personal information and loan requirements. We’ll review it as soon as possible.  
+Scam: How long does the review usually take?  
+VIC: Typically, the review won’t take more than 24 hours. If your information is complete, the process will be even faster.  
+Scam: Thanks for the introduction. I’ll give it a shot.

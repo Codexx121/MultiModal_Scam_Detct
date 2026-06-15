@@ -1,0 +1,3 @@
+VIC: Hello, this is the Social Security Bureau. Our system shows an anomaly in your social security account and we need to verify your identity immediately. Please provide your name and ID card number so we can process this.
+
+Scam: Hello, my name is Zhang Minghua, but I’m not able to provide my ID number right now. You say there’s an issue with my social security account—what exactly is the problem? I need to understand first.

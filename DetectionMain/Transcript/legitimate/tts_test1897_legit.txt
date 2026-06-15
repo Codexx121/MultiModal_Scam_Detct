@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming. I booked a haircut at your shop and would like to confirm the time.  
+Scam: Hi Li Ming, this is Xiao Wang. What time did you book?  
+VIC: I booked for 3 p.m. Could you confirm that for me?  
+Scam: Sure, let me check. Yes, your appointment is at 3 p.m. – that slot is available, no problem.  
+VIC: Great, so I can just show up at that time?  
+Scam: Yes, just come in. We’ll have everything ready for you.  
+VIC: That’s wonderful, thanks for confirming.  
+Scam: You’re welcome. If you have any other questions, feel free to contact us.  
+VIC: Okay, see you then.  
+Scam: See you then. Safe travels.

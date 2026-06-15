@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from the Rural Commercial Bank. I'm calling today to recommend a very good loan product for you.  
+Scam: Oh, a loan product?  
+VIC: Yes, this loan has an extremely low interest rate—just two cents—and the paperwork is simple with fast approval.  
+Scam: Two cents? Sounds good, but I'm a bit tight on cash right now.  
+VIC: No problem. This loan is designed to help you with cash flow. All you need to do is download our app, fill in some basic information, and you can apply quickly.  
+Scam: Download the app?  
+VIC: Yes, once you have the app, you can handle the loan process more conveniently. If downloading isn’t convenient for you, I can send you a link, and you can complete the process directly in your browser.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! I'll send the link to your phone right away. Just click the link and follow the prompts to finish the application.  
+Scam: Okay, thanks.

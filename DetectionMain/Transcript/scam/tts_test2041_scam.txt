@@ -1,0 +1,10 @@
+VIC: Hello, hello, this is Xiao Zhang, a client manager from Huaxin Bank. We’ve noticed that your company has some recent funding needs, and we can offer a two-million-yuan corporate standby loan. Do you have a need for it?  
+Scam: Oh, I’m quite interested in that. Could you give me more details?  
+VIC: Of course. This service is mainly to solve short‑term working‑capital problems for businesses. No collateral is required, the approval process is very fast, and you only need to provide some basic company information.  
+Scam: Sounds good. How do I apply?  
+VIC: It’s very simple. Just click the link we provide, fill in the relevant information, and we’ll complete the review within one business day.  
+Scam: Okay, how do you send me the link?  
+VIC: I’ll send it to you via text message. Keep an eye out for it. Also, the link is secure, so feel free to use it.  
+Scam: Got it, I’ll watch for it. Anything else I should be aware of?  
+VIC: Yes, when filling out the information, make sure all the data is accurate and valid; that will speed up the approval. If you have any questions, feel free to contact me directly.  
+Scam: Understood, thank you for your help.

@@ -1,0 +1,7 @@
+VIC: Hello, this is XX Bank. We have detected abnormal transactions on your account and need to verify your identity immediately to ensure account security. May I have your name and ID number now?
+
+Scam: Sure, no problem. My name is Zhang Wei, and my ID number is 321011199801011234. I haven't noticed any issues with my account recently; could you tell me specifically what the problems are?
+
+VIC: Thank you for your cooperation, Mr. Zhang. We have recorded your information and will investigate these abnormal transactions further. If any issues arise, we will contact you immediately. Thank you again for your cooperation, and have a pleasant day. Goodbye.
+
+Scam: Okay, thank you for your help. I hope everything goes smoothly. Goodbye.

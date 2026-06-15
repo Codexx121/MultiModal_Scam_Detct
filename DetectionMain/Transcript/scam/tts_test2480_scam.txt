@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Happy Shopping Network. I’m customer service specialist Xiao Li. There’s new shipping information for the items you recently purchased on our site, and I need you to confirm it.  
+Scam: Okay, go ahead. What’s my order number?  
+VIC: Your order number is HXS2023456789, but we’ve found a small issue with your order that requires your cooperation.  
+Scam: What issue?  
+VIC: An anomaly occurred during the processing of your order, possibly due to a system fault. To protect your rights, we need you to click a link to confirm the order details.  
+Scam: Okay, how do I click it?  
+VIC: You can receive the link via SMS on your phone, or you can download our official app to handle it. I can send you the SMS now or guide you to download the app—whichever is more convenient for you.  
+Scam: Send the SMS.  
+VIC: Alright, I’ll send it right away. Please keep your phone on and, after you receive the message, click the link and follow the prompts.  
+Scam: Okay, thank you.

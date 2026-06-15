@@ -1,0 +1,10 @@
+VIC: Hello, this is Alipay customer service. You have a refund that needs to be processed.  
+Scam: Really? Is there a problem with my delivery?  
+VIC: No, your order has a refund anomaly and we need you to cooperate with a verification.  
+Scam: What do I need to do?  
+VIC: You need to download a dedicated verification app to ensure your account’s security.  
+Scam: Okay, how do I download the app?  
+VIC: You can download it through this link; I’ll send it to you right away.  
+Scam: Alright, I’ll wait for the link.  
+VIC: It’s been sent. Please download it as soon as possible and complete the verification. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you for your help.

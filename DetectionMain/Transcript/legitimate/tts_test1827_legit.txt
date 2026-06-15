@@ -1,0 +1,10 @@
+VIC: Hey, howare you?  
+Scam: Hello, how can I assist you?  
+VIC: I'd like to know if this restaurant has any vegetarian dishes?  
+Scam: We have a variety of vegetarian dishes, including stir-fried vegetables, vegetarian noodles, and various soups. You can check the menu and choose what you like.  
+VIC: What time does your restaurant open?  
+Scam: We open at 11 AM and close at 10 PM.  
+VIC: Okay, I'd like to reserve a table for two at 7 PM tomorrow, is that possible?  
+Scam: Sure, at 7 PM tomorrow. Okay, I'll reserve a table for two for you.  
+VIC: Thank you, I'll be there on time tomorrow.  
+Scam: Okay, see you tomorrow. Have a nice day.

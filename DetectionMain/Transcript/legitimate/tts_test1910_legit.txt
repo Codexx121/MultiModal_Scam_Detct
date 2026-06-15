@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiao Li. I'm at the entrance of Xintiandi Shopping Center. Could you come pick me up?
+Scam: Sure, Xiao Li, I'll be there right away. Which gate should I meet you at?
+VIC: I'm at the south gate, the one near the subway station.
+Scam: Got it. Just wait there; I might need about five minutes.
+VIC: Okay, no rush. I'll wait for you. The forecast says it might rain today, so remember to bring an umbrella.
+Scam: Thanks for the reminder, I'll bring one. When you see my car, just wave.
+VIC: Got it, I'll come out when I see your car. See you in a bit.
+Scam: See you soon, drive safely.

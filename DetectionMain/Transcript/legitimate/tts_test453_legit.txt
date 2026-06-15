@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Ming's phone. Xiao Ming can't take calls right now. How can I help you?  
+Scam: Hi, I'm Xiao Hua. Xiao Ming said he would go to the movies with me, but I can't reach him now. Do you know when he'll be available?  
+VIC: Oh, Xiao Hua, Xiao Ming has a meeting this afternoon, so he might be delayed. Do you think calling him around 6 p.m. would be okay?  
+Scam: Okay, I'll call him at 6 p.m. tonight. Thanks for your help.  
+VIC: You're welcome. If there's anything urgent, you can contact me directly and I can pass the message along.  
+Scam: Great, thank you so much. I'll get in touch if anything comes up.  
+VIC: No problem, don't worry. We're good friends, and helping each other is only natural.  
+Scam: Yeah, I think it's wonderful to be friends with Xiao Ming. I won't bother you any more; I'll contact him tonight.  
+VIC: Alright, reach out to him this evening. If he becomes free earlier, I'll have him call you back.  
+Scam: Okay, I’ll leave it to you. Bye.  
+VIC: Bye, have a great day.

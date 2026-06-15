@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, this is Meihua Home. How can I help you?
+VIC: I saw the sofa you advertised and would like to know the price and styles.
+Scam: Sure. We have a variety of styles and colors. Prices range from 3,000 yuan to 10,000 yuan. You can visit the store to try them out or view pictures online.
+VIC: Is it convenient for me to come over now?
+Scam: Absolutely. We’re open from 9 a.m. to 8 p.m., and you’re welcome anytime.
+VIC: Okay, I’ll come over now.
+Scam: Great. We’re located next to the city center square. Just enter from the north gate and walk straight ahead.
+VIC: Got it. How long will it take to get there?
+Scam: If you leave now, it should take about twenty minutes, assuming there’s no traffic.
+VIC: Thanks, see you in a bit.
+Scam: You’re welcome. See you soon.

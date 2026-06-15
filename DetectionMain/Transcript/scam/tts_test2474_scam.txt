@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li, a customer service representative from Industrial and Commercial Bank of China. We have found that your credit card may be at risk of fraudulent use and need you to cooperate with us for a security verification.  
+Scam: Really? What do I need to do?  
+VIC: Please provide your name and the last four digits of your ID card so we can verify your identity.  
+Scam: My name is Zhang Wei, and the last four digits of my ID are 5342.  
+VIC: Okay, Mr. Zhang Wei, I have verified your information. To ensure the safety of your funds, we need you to click a link and install a security verification app.  
+Scam: Alright, how do I download this app?  
+VIC: Please click this link, http://example.com, install the app, open it, and complete the verification process.  
+Scam: Okay, I'll download it right away.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me. Have a great day, goodbye.  
+Scam: Thank you, goodbye.

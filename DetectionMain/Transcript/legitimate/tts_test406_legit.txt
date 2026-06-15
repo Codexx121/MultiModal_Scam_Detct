@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiaoming Home Services Customer Service. I’d like to ask if you have any housekeeping needs recently?  
+Scam: Hi, I do need a housekeeping service. Could you help me clean my house?  
+VIC: Great! We offer comprehensive housekeeping services, including regular cleaning and deep cleaning. Which specific service would you like to learn about?  
+Scam: I mainly want to know about regular cleaning. How do you charge?  
+VIC: Our regular cleaning is priced by the number of rooms: a one‑bedroom apartment is 200 yuan per visit, a two‑bedroom is 300 yuan, and a three‑bedroom or larger is 400 yuan.  
+Scam: What are your service hours?  
+VIC: Our hours are very flexible. You can choose between 9:00‑12:00 a.m. or 1:00‑5:00 p.m., depending on what fits your schedule.  
+Scam: Do I need to book in advance?  
+VIC: Yes, to ensure quality we recommend booking one day ahead. Could you give me an approximate time now?  
+Scam: Okay, I’d like to book for next Friday at 2:00 p.m.  
+VIC: Alright, I’ve scheduled your service for next Friday at 2:00 p.m. Our staff will arrive on time. If you have any other requests, feel free to contact me.  
+Scam: Thank you for your help.

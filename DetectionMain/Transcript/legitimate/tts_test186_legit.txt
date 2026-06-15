@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: I saw that your store has a Huawei phone. Could you give me a detailed introduction?  
+Scam: Sure. This Huawei phone is one of our best‑sellers. It comes with the latest processor, a large battery, and a high‑definition camera—perfect for everyday use and photography.  
+VIC: What’s the price of this phone?  
+Scam: The original price is 3,999 yuan. We’re currently running a promotion, so you can get a 10% discount. The price after the discount is 3,599 yuan.  
+VIC: Can you make it even cheaper?  
+Scam: That’s already the promotional price. However, if you decide to purchase, we’ll give you a phone case worth 199 yuan as a free gift. How does that sound?  
+VIC: Could you also throw in something else?  
+Scam: Sure. In addition to the case, we can also give you a screen protector for full coverage.  
+VIC: Okay, I’ll think about it and get back to you if I need anything.  
+Scam: Feel free to contact us anytime. If you have any questions, just let us know. We hope you’ll find a satisfactory choice.

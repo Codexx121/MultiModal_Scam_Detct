@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the subway exit.  
+Scam: Oh, okay, I'll be there right away. Can you see the big tree next to the subway station?  
+VIC: I can see it, I'm waiting under the tree.  
+Scam: Got it, I see you. You're wearing a blue outfit, right?  
+VIC: Yes, that's right, it's blue. How's the traffic on your side?  
+Scam: It's fine, just a little jam, but I'll be there soon.  
+VIC: Good, it's a bit cold here too, so wear some extra clothes.  
+Scam: Yeah, I know, I'm wearing a jacket. See you in a bit.  
+VIC: Alright, see you soon.  
+Scam: Take care on the way.

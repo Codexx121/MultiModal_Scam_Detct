@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. Can your restaurant deliver to here?  
+Scam: Hello, yes we can. What's your exact address?  
+VIC: I'm at No. 8 Xin Cun Road. Can you deliver there?  
+Scam: Sure, we offer delivery service. What would you like to order?  
+VIC: I'd like to order a beef fried rice and a sweet‑and‑sour spare ribs, is that okay?  
+Scam: Got it, one beef fried rice and one sweet‑and‑sour spare ribs. Anything else?  
+VIC: Add a tomato and egg soup, please.  
+Scam: Okay, that's one beef fried rice, one sweet‑and‑sour spare ribs, and one tomato egg soup, total 36 yuan.  
+VIC: Great, I'll pay via WeChat Pay. Thank you.  
+Scam: You're welcome. We'll prepare it as soon as possible and deliver in about 30 minutes. If anything changes, we'll contact you in advance.

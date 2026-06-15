@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to ask about your haircut appointment service.  
+Scam: Of course, we offer a variety of hair services, including men's and women's styling, as well as facial treatments. Which service would you like to book?  
+VIC: I want a men's short haircut. How long does it usually take?  
+Scam: A men's short haircut typically takes about thirty minutes. Since it's your first visit, we'll need to record some basic information, which may take a little extra time.  
+VIC: Okay, when can I come in?  
+Scam: We have openings this afternoon. You can choose either 2 p.m. or 4 p.m.; which time is more convenient for you?  
+VIC: 4 p.m. works, I'll be there right at 4.  
+Scam: Great, we'll be waiting for you at the shop at 4 p.m. Please remember to bring your ID; we need to register it.  
+VIC: Okay, thanks. See you at 4.  
+Scam: You're welcome. See you at 4, and travel safely.

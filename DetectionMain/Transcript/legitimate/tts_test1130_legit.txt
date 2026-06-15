@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to order some takeout.
+Scam: Hello, happy to serve you. Which restaurant would you like to order from?
+VIC: I'd like to order from that noodle shop. Their beef noodles are really good.
+Scam: Alright, would you like a medium or large portion of beef noodles? Would you like to add any other dishes?
+VIC: Give me a large portion of beef noodles, plus a side of cold cucumber salad.
+Scam: Got it, one large portion of beef noodles and one cold cucumber salad. What's your address?
+VIC: I live in Building 3, Xingfu Community.
+Scam: Alright, Building 3, Xingfu Community. We'll deliver as soon as possible. Estimated delivery time is thirty minutes.
+VIC: Alright, thank you.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Enjoy your meal!

@@ -1,0 +1,10 @@
+VIC: Hello, I ordered takeout from your place, but it hasn't arrived yet.  
+Scam: Hello, we have received your order. The rider is on the way, but there might be a bit of traffic, so it could be a little late.  
+VIC: How much longer until it arrives? I'm waiting to eat.  
+Scam: The rider just messaged me; it should take about fifteen more minutes. Please wait a bit longer.  
+VIC: Okay, I'll wait. If it goes over the expected time, do you have any compensation?  
+Scam: Yes, if it exceeds the time, we will give you a discount coupon as compensation based on the situation.  
+VIC: That's fine, I understand traffic can be congested sometimes. Thank you for your patience.  
+Scam: You're welcome. Customer satisfaction is our principle. If you have any other questions, feel free to contact me.  
+VIC: Okay, thanks. I'm going to hang up now. Goodbye.  
+Scam: Okay, goodbye, and enjoy your meal.

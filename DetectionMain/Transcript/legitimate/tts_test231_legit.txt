@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Ming. I'm preparing to move soon and would like to inquire about your moving services.  
+Scam: Hello, I'm Xiao Li from the moving company's customer service. I'm happy to assist you. What specific information would you like to know?  
+VIC: I'd like to know what your service process is like, and roughly how much it will cost.  
+Scam: Our moving service process starts with an on‑site assessment, where we determine the service plan based on the number and volume of items. Then we arrange a professional team for packing and transportation. As for the cost, we calculate it based on distance, floor level, and the amount of items, and we’ll provide you with a detailed quote before the move.  
+VIC: Does the on‑site assessment require an appointment?  
+Scam: Yes, you can schedule the assessment by phone or through our website. We’ll arrange for a staff member to visit as soon as possible.  
+VIC: Okay, I’ll need to move sometime next week. Does that fit into your schedule?  
+Scam: Next week we have availability. You can choose a convenient time, and we’ll reconfirm your moving time the day before.  
+VIC: Great, let’s set it for next Saturday then.  
+Scam: Sure, we’ll arrive on Saturday as scheduled. If anything changes, we’ll contact you in advance. Thank you for your trust, and have a pleasant day.  
+VIC: Thank you, see you then.  
+Scam: See you then, goodbye.

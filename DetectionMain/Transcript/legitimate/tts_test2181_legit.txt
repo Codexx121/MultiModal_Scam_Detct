@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm at the office. What's up?
+VIC: I just got to your area and was thinking we could grab lunch together.
+Scam: Sure, give me a moment, I'll come down right away.
+VIC: Okay, I'll wait for you at the entrance.
+Scam: Got it. Take a look around—any good spots you’d recommend?
+VIC: There's a small noodle shop up ahead. I heard the food is pretty good. Want to give it a try?
+Scam: Sounds good, do whatever you think. I'm coming down now.
+VIC: Alright, see you in a bit.
+Scam: See you soon.

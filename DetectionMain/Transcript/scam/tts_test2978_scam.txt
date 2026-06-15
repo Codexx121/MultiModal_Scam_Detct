@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang from the Rural Commercial Bank.  
+Scam: Hello, Manager Zhang.  
+VIC: We’ve noticed that your company may have some cash‑flow needs lately, and I can offer you a low‑interest loan service. Would you be interested in learning more?  
+Scam: Oh, I’m a bit tight on cash right now. Could you tell me more?  
+VIC: Of course. We have a loan product specifically designed for businesses—no collateral required, fast approval, high limits. As long as you provide some basic information, we can start the application process right away.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click this link and fill out the relevant details, and we’ll assign a dedicated officer to follow up.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. I’ll send you the link via text; make sure to fill it out promptly. Also, to speed up approval, you can enter your bank card details on the application form so we can conduct the verification directly.  
+Scam: Got it, thanks for your help.

@@ -1,0 +1,11 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, I'm Manager Li from the Tianhe branch of the Agricultural Bank. We have a special promotion right now for customers who own property. You might be interested.  
+Scam: Oh, what exactly is the promotion?  
+VIC: The promotion is designed to help property owners improve their cash‑flow efficiency. You can apply for a loan quickly through our platform at a very favorable interest rate.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just download our app, fill in some basic information, and submit proof of your property. We'll review it immediately.  
+Scam: Okay, how do I download the app?  
+VIC: Click the link I sent you to download our official app—it's very convenient.  
+Scam: Alright, I'll give it a try.  
+VIC: Great. If you have any questions while using it, feel free to contact me. My phone number is 8‑8‑6. Have a pleasant experience!

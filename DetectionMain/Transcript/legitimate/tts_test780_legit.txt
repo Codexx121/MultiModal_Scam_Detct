@@ -1,0 +1,14 @@
+VIC: Hello, I’m from Che Xiaobao Installation Service Platform. I saw that you purchased a dashcam on JD.com. Do you need help arranging installation?  
+Scam: No, I already have it.  
+VIC: You already arranged it before, right?  
+Scam: I didn’t arrange anything; I haven’t contacted anyone yet.  
+VIC: Could you give me your address? I can help you schedule the nearest store.  
+Scam: I’m at No. 1 Tianan Road, Tianan District.  
+VIC: Okay, let me check if there’s a partner store nearby.  
+Scam: Sure, thank you.  
+VIC: I found one. There’s a partner store in Tianan District. Would it be convenient for you to come for installation tomorrow morning?  
+Scam: Tomorrow morning works. What time exactly?  
+VIC: How about 10 a.m.?  
+Scam: 10 a.m. is fine, thank you.  
+VIC: Great, I’ve booked it for you. Tomorrow at 10 a.m. Remember to bring your dashcam. Goodbye.  
+Scam: Okay, thanks. Goodbye.

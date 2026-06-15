@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from Yuntian Bank. We’ve recently launched a special loan product that only requires a single ID card to apply, with a maximum limit of up to one million and very favorable interest rates. Are you interested?  
+Scam: Oh, a loan, huh? I’ve actually been needing some funds lately. Could you tell me more?  
+VIC: Of course. This loan product is very flexible and can be used for any legitimate purpose, such as buying a house, renovating, traveling, etc. Approval is extremely fast; as long as the documents are complete, the funds can be disbursed as early as the same day.  
+Scam: Sounds good. How do I apply?  
+VIC: You only need to provide a photo of your ID card, and we can pre‑screen you. For your convenience, you can download our bank’s official app and submit the application through it—very easy and quick.  
+Scam: Download the app? How do I do that?  
+VIC: Just search “Yuntian Bank” in your phone’s app store, download our official app, then register, log in, and follow the prompts to submit your application.  
+Scam: Okay, I’ll give it a try. If I have any issues, how can I contact you?  
+VIC: You can contact customer service directly within the app, or call our hotline at 400‑123‑4567. Someone is available 24 hours a day.  
+Scam: Got it, thank you. I’ll consider it.  
+VIC: You’re welcome. Feel free to reach out with any questions. Have a great day, goodbye.

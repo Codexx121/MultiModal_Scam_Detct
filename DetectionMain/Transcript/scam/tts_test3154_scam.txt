@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm Manager Li from Huaxia Bank. We have a special loan program—no collateral required and very low interest—perfect for current cash‑flow needs. Are you interested in learning more?
+Scam: I’ve actually been needing some funds lately. What are the requirements for your loan?
+VIC: The requirements are very simple: just a good credit record and a stable job, and you can apply. I have a link you can click to get all the details; the application process is also very convenient and fully online.
+Scam: How do you send me the link?
+VIC: Hold on a moment, I’ll send it right away. First add me on WeChat; I can’t send the link here. Once you add me, I’ll send it directly.
+Scam: Okay, I’ll add you on WeChat.
+VIC: Great, my WeChat ID is xiaoli123. After you add me, please leave a note so I can find you. Once you’ve added me, I’ll send the link immediately, and you can follow the steps there.
+Scam: Okay, I’m adding you now.

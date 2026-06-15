@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'm Xiao Ming. I’m renting an apartment in a nearby community and wanted to ask if you have any suitable listings.
+Scam: Hello, Xiao Ming. We do have a few good units available. What layout are you looking for?
+VIC: I’m looking for a two-bedroom, one living‑room unit, preferably with a balcony, and the price shouldn’t be too high.
+Scam: We have a couple of two‑bedroom, one‑living‑room options. One is in Garden Community, comes with a balcony, and costs 3,200 per month. The other is in Sunshine Community, no balcony, but 2,800 per month.
+VIC: Could you take me to see the one in Garden Community?
+Scam: Sure, I can arrange for you to view the Garden Community unit tomorrow at 10 a.m. Does that work for you?
+VIC: Great, I’ll be there at 10 a.m. sharp tomorrow.
+Scam: Okay, Xiao Ming, I’ll meet you at the gate of the community. Remember to bring your ID and some cash; if you like it, we can sign the contract on the spot.
+VIC: Got it, thanks for the reminder. See you tomorrow.
+Scam: You’re welcome. See you tomorrow.

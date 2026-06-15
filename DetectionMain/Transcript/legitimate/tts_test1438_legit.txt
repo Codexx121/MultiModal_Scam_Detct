@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your taxi service.
+Scam: Hello, this is Huaxia Travel. How can I help you?
+VIC: I'd like to know what types of vehicles you have available.
+Scam: We have economy, comfort, and business class vehicles. You can choose according to your needs.
+VIC: If I want to book a comfort class vehicle, how far in advance should I make a reservation?
+Scam: We generally recommend booking one hour in advance to ensure the vehicle arrives on time.
+VIC: Okay, I'm planning to leave around 3 PM. Can I make a reservation?
+Scam: Of course, I'll book it for you. Please tell me your pickup location and destination.
+VIC: I'm departing from Financial Street, heading to Capital International Airport.
+Scam: Alright, I've noted that down. Please keep your phone accessible, and the driver will contact you before departure.

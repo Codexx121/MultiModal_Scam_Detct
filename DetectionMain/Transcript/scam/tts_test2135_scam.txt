@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from China Construction Bank. Did you recently apply for a loan with our bank?  
+Scam: Yes, is there a problem?  
+VIC: We found some issues with your loan application documents and need you to resubmit certain materials so the approval can proceed smoothly.  
+Scam: What documents do I need to submit?  
+VIC: You need to provide photos of the front and back of your ID card, your bank card information, and your latest income proof.  
+Scam: How should I submit these to you?  
+VIC: You can click the link I sent you and follow the prompts to upload the documents.  
+Scam: Okay, I'll take care of it right away.  
+VIC: Great, thank you for your cooperation. If you have any questions, feel free to contact me.  
+Scam: Alright, thank you.

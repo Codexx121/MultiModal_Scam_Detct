@@ -1,0 +1,12 @@
+VIC: Hello, the phone of a certain brand you recently purchased on Taobao has an issue, and we need to process a refund for you.  
+Scam: Oh, really?  
+VIC: Yes, we have verified the situation. To protect your rights, we need you to cooperate with us to complete the refund process.  
+Scam: Okay, what do I need to do?  
+VIC: First, click the link we sent you, go to the refund page, and fill in the required information.  
+Scam: Alright, I’ll click the link right away.  
+VIC: Wait a moment. To ensure security, we need you to provide your bank card number and verification code.  
+Scam: Sure, my bank card number is 1234567890123456 and the verification code is 123456.  
+VIC: Got it, we have received your information and will process your refund shortly.  
+Scam: Thank you, how long will I have to wait?  
+VIC: Usually the refund will be credited within 24 hours. If it doesn’t arrive within that time, please contact our customer service.  
+Scam: Okay, thanks.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming. I'd like to inquire about your restaurant's reservation service.
+Scam: Hello, Li Ming. I'm Xiao Zhang, a server. It's my pleasure to assist you. How may I help you?
+VIC: I'd like to learn about your signature dishes, and also your weekend business hours.
+Scam: Our signature dishes include braised lion's head meatballs, steamed sea bass, and Shanghai-style stir-fried shrimp. They're all very popular. Our weekend hours are from 10 a.m. to 10 p.m.
+VIC: That sounds great. I'd like to reserve a table for four, preferably with a view of the outside.
+Scam: Of course. Our restaurant has several large windows with a lovely view. I'll reserve a window-side table for you. What time would you like the reservation for?
+VIC: We're planning to arrive around 7 p.m. Would that be okay?
+Scam: Absolutely. A table at 7 o'clock has been reserved for you. When you arrive, just give the front desk your name.
+VIC: Great, thank you for your help. See you then.
+Scam: You're welcome. We look forward to your visit. Have a wonderful day. Goodbye!

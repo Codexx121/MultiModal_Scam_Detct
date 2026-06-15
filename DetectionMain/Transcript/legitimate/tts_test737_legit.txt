@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I have an appointment at your shop for a haircut tomorrow and I'd like to confirm the time.  
+Scam: Hello, Xiao Ming, I'm a customer service representative from the barbershop. Your appointment is at 3 PM tomorrow, right?  
+VIC: Yes, that's the time. I just want to check if anything has changed.  
+Scam: Sure, let me check. Yes, your appointment is still set for 3 PM tomorrow, no changes.  
+VIC: Great, I was worried there might be a change.  
+Scam: No worries, we'll have everything ready for your scheduled time. Just come by then.  
+VIC: Okay, what if I'm running late?  
+Scam: If you're going to be late, please let us know in advance. We'll try to hold your spot, but adjusting the time may affect the schedule for later clients, so try not to be late.  
+VIC: Got it, thanks for the heads‑up. I'll be on time.  
+Scam: You're welcome. If you have any questions, feel free to contact us. See you tomorrow!

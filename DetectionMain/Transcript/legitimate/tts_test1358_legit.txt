@@ -1,0 +1,11 @@
+VIC: Hello, is that you?
+Scam: Hello, yes, this is me. What can I do for you?
+VIC: I wanted to ask, how do you make your beef noodle soup? The last time I had it, it was absolutely delicious.
+Scam: Oh, that beef noodle soup is our signature dish. We use specially selected beef, slow-stewed for several hours, paired with our house-made broth.
+VIC: Hearing you describe it is making my mouth water.
+Scam: Haha, well next time you come, we can even give you a bigger portion for you.
+VIC: Really? That's wonderful, I'll come by tomorrow.
+Scam: Great, see you tomorrow. Don't forget to bring some friends along.
+VIC: Absolutely, definitely. You'll have to treat us well then.
+Scam: Don't worry, we'll definitely take great care of you. See you tomorrow!
+VIC: Alright, see you tomorrow.

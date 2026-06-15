@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to book a table for tomorrow at noon.  
+Scam: Hello, which restaurant are you booking a table at?  
+VIC: The one at your place, the branch in downtown.  
+Scam: Got it, I know which one you mean. How many people?  
+VIC: Just the two of us.  
+Scam: Okay, two guests, tomorrow at noon, downtown branch. I can make the reservation for you. Would you like a window seat?  
+VIC: If possible, a window seat would be best.  
+Scam: Sure, I'll try to arrange a window seat for you. Any special requests?  
+VIC: Nothing special, just hoping for a quiet environment.  
+Scam: Understood, I'll pick a relatively quiet area. Your reservation is recorded; please arrive ten minutes early tomorrow and we'll have everything ready.  
+VIC: Great, thank you for your service. See you then.  
+Scam: You're welcome. We look forward to your visit. Goodbye.

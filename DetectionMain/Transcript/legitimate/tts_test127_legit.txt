@@ -1,0 +1,10 @@
+VIC: Hello, I saw online that you have a smartwatch and I'd like to learn more about it.
+Scam: Hello, I'm happy to assist you. This smartwatch comes in a variety of colors and features. Could you tell me specifically which features you're most interested in?
+VIC: I mainly want to know about its battery life and whether it can connect to a phone.
+Scam: This smartwatch has excellent battery life, lasting up to seven days under normal use. Of course, it can also connect to a phone and supports a wide range of smartphone brands.
+VIC: What about outdoor sports — is it waterproof?
+Scam: Yes, this smartwatch has great waterproof functionality, so wearing it while swimming is no problem at all.
+VIC: That sounds great. Are there any discounts if I place an order now?
+Scam: We currently have a 10% discount for first-time customers. If you're a new user, you can take advantage of this offer. In addition, we include one year of free warranty service.
+VIC: That's wonderful, I'll place an order right away. By the way, do you support cash on delivery?
+Scam: Yes, we do. You can select cash on delivery when placing your order. If you have any other questions, please feel free to contact us anytime.

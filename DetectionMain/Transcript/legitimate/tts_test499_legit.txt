@@ -1,0 +1,10 @@
+VIC: Hello, I just arrived near your place. Can you tell me how to get there?  
+Scam: Hello, which direction are you coming from?  
+VIC: I'm coming from the train station side.  
+Scam: Okay, after you leave the train station, turn left and go straight for about five hundred meters; you'll see a red mailbox.  
+VIC: What after I see the red mailbox?  
+Scam: After you see the red mailbox, turn right and follow the small path; you'll see a blue mailbox.  
+VIC: Found the blue mailbox, then what?  
+Scam: From the blue mailbox, go straight and you'll see a small park. My house is right across from the park.  
+VIC: Got it, I'm on my way. Thanks.  
+Scam: You're welcome, take care on the road.

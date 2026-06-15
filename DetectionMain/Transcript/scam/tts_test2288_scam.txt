@@ -1,0 +1,9 @@
+VIC: Hello, good morning, I'm a customer service representative from Nongfa Bank. We have some latest loan policies—would you be interested in learning about them?  
+Scam: Hello, I don't need a loan right now, thank you.  
+VIC: Oh, that's a shame. Our loan policies are very flexible, unsecured, fast approval, high limits—really convenient. If you like, I can send you a link so you can quickly learn about and apply online.  
+Scam: In that case, just send me the link and I'll look at the details.  
+VIC: Sure, no problem. I'll send you a link right away. Please wait a moment; you'll receive a text message on your phone, and clicking the link will take you directly to our application page.  
+Scam: Okay, I'll wait for the text.  
+VIC: The text has been sent. Please click it as soon as you see it, and if you have any questions, feel free to contact me.  
+Scam: Thank you for your help.  
+VIC: You're welcome. If you have any questions, you can contact me anytime. I hope our service can help you.

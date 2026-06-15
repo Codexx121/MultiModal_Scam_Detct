@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'd like to inquire about your restaurant's reservation service.
+Scam: Hello, Xiao Li. It's my pleasure to serve you. How may I help you?
+VIC: I'd like to make a reservation for two people, around 7 PM.
+Scam: Sure. Would you prefer indoor or outdoor seating? We have nice views in both areas.
+VIC: Indoor would be fine, somewhere quiet.
+Scam: Alright, I've reserved a quiet indoor table for you. Do you have any special dietary requirements?
+VIC: I'm allergic to seafood, but everything else is fine.
+Scam: Understood. We'll make a note of that to ensure no seafood dishes are served. Is there anything else we should be aware of?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. We'll have your table ready before 7 PM. We look forward to your visit.

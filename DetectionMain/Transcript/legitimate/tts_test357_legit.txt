@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Are you Xiao Ming?
+Scam: Yes, who are you?
+VIC: I'm your classmate Xiao Hua. How have you been lately?
+Scam: Pretty good, and you? Been busy recently?
+VIC: Not too bad, just a bit busy with work. Anything new with you lately?
+Scam: I recently changed jobs and I'm still getting used to it. How about you, any plans?
+VIC: Planning to go on a trip this weekend to relax. Are you free? Want to go together?
+Scam: Sounds nice, but I have something this weekend. Maybe next time.
+VIC: Alright, I'll definitely invite you next time. The weather's getting cooler, wear more layers and don't catch a cold.
+Scam: Okay, thanks. You take care of yourself too.

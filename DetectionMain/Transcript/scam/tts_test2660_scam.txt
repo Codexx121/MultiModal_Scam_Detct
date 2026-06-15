@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Your package was unfortunately lost during transit. We can process a refund for you now. Is that convenient?
+Scam: Oh, really? What should I do then?
+VIC: Don’t worry, we’ve already set up the refund process. Just provide your bank card number and verification code, and we’ll handle the refund.
+Scam: Okay, how do I give you that information?
+VIC: Please add our customer service WeChat ID. We’ll send you a link via WeChat; click the link and follow the prompts.
+Scam: What’s the WeChat ID?
+VIC: The ID is wukongkefu. Add it and let me know, and we’ll process it as soon as possible.
+Scam: Okay, I’ll add it right away.
+VIC: Great. After you add it, just reply to me, and we’ll start processing your refund immediately.
+Scam: Okay, thank you for your help.

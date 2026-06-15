@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hey, hello.
+VIC: I'm from the neighborhood property management. There have been some delivery issues recently that I need to confirm with you.
+Scam: Sure, go ahead.
+VIC: We've noticed that a few of your packages haven't been picked up on time recently, which has been causing the parcel lockers to stay full.
+Scam: Oh, I see. I've been pretty busy with work lately, so I sometimes forget.
+VIC: I understand. If it's convenient for you, would you like to set up automatic notifications? That way you won't miss them.
+Scam: Sure, I'll try setting that up.
+VIC: Great. Also, if the parcel lockers are full, you can contact our front desk, and we'll hold your packages for you temporarily.
+Scam: That's great. Thanks for the reminder. I'll be more careful from now on.
+VIC: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day.
+Scam: Thanks, you've been working hard too. Goodbye.

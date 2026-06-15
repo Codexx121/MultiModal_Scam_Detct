@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer manager from XYZ Bank. You previously consulted us about a loan, and now we have a special opportunity. You can apply for a low‑interest loan of 500,000 yuan. Are you available to talk now?  
+Scam: Sure, I'm free. Tell me about it—what's the loan about?  
+VIC: This loan is our bank's newest product: no collateral required, fast approval, and even faster disbursement, with a very favorable rate. You just need to provide some basic information to apply.  
+Scam: Sounds good, but I'm a bit short on cash right now and not sure I can repay.  
+VIC: No need to worry. We'll tailor a repayment plan based on your situation to keep the burden low. And if you agree to apply now, we can also give you a free credit assessment.  
+Scam: Alright, I'll think about it.  
+VIC: Great. To make the application easy, I have a link for you. Click it to download our app, register, and you can apply online instantly—very convenient.  
+Scam: Download the app? Can you give me the link?  
+VIC: Of course, just a moment—I’ll send it right away. For security, it's best to click the link directly on your phone.  
+Scam: Okay, I'll check my phone in a bit. Thanks.

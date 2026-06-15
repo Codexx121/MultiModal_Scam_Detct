@@ -1,0 +1,10 @@
+VIC: Hello, is this Miss Li?  
+Scam: Yes, it is. Who am I speaking with?  
+VIC: I'm a customer service representative from Industrial and Commercial Bank of China, employee ID 1234. We noticed that your account activity with us has been low recently and wanted to see if you have any cash‑flow needs.  
+Scam: Oh, I don't have that need at the moment.  
+VIC: All right, would you be interested in any of our bank's investment and wealth‑management products? We currently have some high‑yield offerings that are very suitable for conservative investors.  
+Scam: Investment products sound good. Could you tell me more?  
+VIC: Certainly. To serve you better, you can click this link to download our latest wealth‑management app, which will give you a clearer view of our products.  
+Scam: Okay, I'll download it right away.  
+VIC: Great. After downloading, please register and link your bank card so you can easily view and manage everything. If you have any questions, feel free to contact me, employee ID 1234.  
+Scam: Okay, thank you for your help.

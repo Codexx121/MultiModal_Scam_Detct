@@ -1,0 +1,13 @@
+VIC: Hello, I'm a customer service representative from XX Bank. We have recently noticed some abnormal activity on your account and need you to verify it as soon as possible. For the security of your account, may I ask if now is a convenient time?
+
+Scam: Oh, hello. I haven't really used this account much lately, so I'm not sure why it's flagged as abnormal. Could you tell me specifically what's going on? I'm not very knowledgeable about these things, so I hope you can explain.
+
+VIC: Of course, sir. We found several suspicious transfer records. The amounts are small, but to ensure the safety of your funds we need you to provide your ID number so we can verify your identity and freeze these suspicious activities. Would that be okay?
+
+Scam: Hmm, that does sound serious. However, I've heard that some scammers impersonate bank staff. Can you tell me how I can confirm that you are a genuine bank representative?
+
+VIC: I understand your concern, sir. To prove my identity, you can tell me the amount of a recent transaction you made, and I will verify it for you. That way you can be sure I'm a real bank representative. Does that work for you?
+
+Scam: Alright, you have a point. I think I had a recent transfer of 125 yuan for a water bill. Could you check that for me?
+
+VIC: Sure, let me look it up... Yes, I found the record. It is indeed your recent water bill transfer of 125 yuan. That should put your mind at ease. Now we need to verify your identity promptly so we can handle these suspicious transfers. Could you please provide your ID number?

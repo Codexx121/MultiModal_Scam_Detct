@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Have you reached the bookstore in the old town?  
+Scam: Not yet, I'm looking for it.  
+VIC: Then turn left at the intersection with the big clock tower and keep going straight.  
+Scam: Okay, I know the clock tower. I'll turn left and go straight. Thanks.  
+VIC: When you get there, give me a call and we can grab a coffee and chat.  
+Scam: Sure, is there a good coffee shop near the bookstore?  
+VIC: Yes, there's a small café right next to the bookstore. The atmosphere is nice; you'll definitely like it.  
+Scam: Great, I'll contact you when I arrive. See you soon.

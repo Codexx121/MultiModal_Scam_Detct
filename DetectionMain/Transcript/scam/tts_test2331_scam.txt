@@ -1,0 +1,10 @@
+VIC: Hello, this is Nanyang Bank, I'm loan officer Li Ming. I understand your company may need financing soon; I wanted to see if you have any such needs.  
+Scam: Oh, hello, we don't have any need for that at the moment, thank you.  
+VIC: Alright, no problem. If you ever do need it, feel free to contact me. By the way, we have a special promotion: just register our app and you can enjoy lower rates and faster approval. Are you interested in learning more?  
+Scam: Register the app? Sounds good, how do I register?  
+VIC: Great, just click this link, download our app, and after registering enter the referral code 123456 to get the special offer.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. If you have any issues after downloading, you can contact me and I'll help you right away. Also, if any of your friends need it, feel free to refer them to our service—they'll thank you.  
+Scam: Sure, thanks for the recommendation.  
+VIC: You're welcome. I hope our service can help you. If you have any questions, just contact me. Have a great day.  
+Scam: Okay, goodbye.

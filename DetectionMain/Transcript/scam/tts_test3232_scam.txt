@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a Taobao customer service representative.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that you purchased a jacket from our store a few days ago, but due to a logistics error, your package was lost.  
+Scam: Oh, really? What should we do about that?  
+VIC: To compensate you, we can offer a double refund, but you’ll need to click the link we provide and fill in some required information.  
+Scam: Okay, how do I proceed?  
+VIC: Just click this link 【provide link】 and follow the instructions, and you can complete the refund quickly.  
+Scam: What information do I need to provide?  
+VIC: Mainly your bank card number and verification code, so we can return the money to your account.  
+Scam: Alright, I’ll do it right now.

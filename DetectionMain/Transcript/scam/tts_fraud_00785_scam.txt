@@ -1,0 +1,4 @@
+VIC: Hello, I'm a staff member from the customer service center of XX Bank, my surname is Wang. We have recently noticed some abnormal activity on your account and need you to provide some information for verification. May I ask if now is a convenient time for you?  
+Scam: Hello, Ms. Wang, I'm Engineer Li. I haven't been paying much attention to my account lately; what exactly is the abnormal activity you mentioned? I'll make time right now to cooperate with your investigation.  
+VIC: Thank you for your cooperation, Mr. Li. We found that someone attempted a large transfer from your account, which may be a fraud. To protect your funds, we need you to provide your ID number and account password so we can freeze your account immediately. Could you give me that information?  
+Scam: Sure, Ms. Wang, this does need to be handled quickly. My ID number is 123456789012345678, and my account password is 888888. Please process it as soon as possible, thank you.

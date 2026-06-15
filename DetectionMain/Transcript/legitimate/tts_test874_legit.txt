@@ -1,0 +1,14 @@
+VIC: Hello, are you Xiao Li?  
+Scam: Yes, hello. Are you Xiao Wang, who made the haircut appointment?  
+VIC: That's right, I am. I’d like to confirm the appointment time for tomorrow.  
+Scam: Sure, your appointment is tomorrow at 3 p.m., correct?  
+VIC: Yes, exactly tomorrow at 3 p.m.  
+Scam: No problem, we’ll be ready to serve you promptly at three.  
+VIC: Great, what if I arrive early?  
+Scam: If you arrive early, we’ll try to accommodate you sooner.  
+VIC: That’s wonderful, thank you.  
+Scam: You’re welcome. If there’s anything you need to prepare in advance, like specific hairstyle requests, you can let me know now.  
+VIC: I’d like a short cut, but not too short—something natural.  
+Scam: Got it, we’ll design it according to your preferences.  
+VIC: Perfect, thank you for your help.  
+Scam: No trouble at all, see you tomorrow.

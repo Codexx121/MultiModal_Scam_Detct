@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I'm Xiao Zhang. I'd like to ask about your fitness classes.  
+Scam: Hello, Xiao Zhang. I'm Xiao Li, a customer service representative at the fitness center. I'm happy to help you. What kind of class are you interested in?  
+VIC: I'd like to learn about your yoga classes. Are there any promotions right now?  
+Scam: We do have a promotion on yoga classes. The regular price is 300 yuan per session, but now it's only 200 yuan. If you take ten consecutive sessions, there's an additional discount.  
+VIC: That sounds good. Do I need to book a class in advance?  
+Scam: Yes, to ensure you can attend the class you want, we recommend booking ahead. You can book directly through our mini‑program or by phone.  
+VIC: Okay, I'd like to book an afternoon yoga class for tomorrow. Is that possible?  
+Scam: Of course. Let me check tomorrow afternoon's schedule. What time would you like to book?  
+VIC: Around 3 p.m., maybe.  
+Scam: I checked—there's a yoga class at 3 p.m. I can book it for you. Would you like me to confirm your personal information?

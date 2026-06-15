@@ -1,0 +1,8 @@
+VIC: Hello, where are you?
+Scam: I'm at Gate 4 of the mall. Where are you?
+VIC: I'm waiting for you at the parking lot exit. After you come out of Gate 4, go straight—you'll see a big sign—then turn right to reach the exit.
+Scam: Got it. How many minutes will it take to get to you?
+VIC: About three to five minutes. Call me when you're close.
+Scam: Okay, I'll contact you when I arrive. You wait there for a bit.
+VIC: Sure, stay safe. I'll be waiting.
+Scam: Will do, I'm almost there.

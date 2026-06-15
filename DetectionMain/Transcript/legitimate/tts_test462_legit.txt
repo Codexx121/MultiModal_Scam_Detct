@@ -1,0 +1,15 @@
+VIC: Hello, have you arrived?  
+Scam: Uh, I'm stuck at No. 1.  
+VIC: Oh, you're stuck at No. 1? Should I move back a bit, do I need to drive around?  
+Scam: Cancel that, there's not much left to add, I'm at No. 1. What about ahead?  
+VIC: No. 1 is just there, right? I'm already at No. 1. Can you honk?  
+Scam: What? That's useless, you can't see the car that's blocking.  
+VIC: Aren't you at No. 1?  
+Scam: Yeah.  
+VIC: I'm right at No. 1 here.  
+Scam: It's blocked here, can't see it.  
+VIC: Got it, I know which car is yours—silver IR with license plate 51152—can't see it.  
+Scam: Did you see it on my phone?  
+VIC: Can't see it.  
+Scam: I can hear you.  
+VIC: I didn't see it.

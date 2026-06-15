@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: Hi, I just got to the park entrance. Where are you?
+VIC: I'm still on the subway; just two stops to go.
+Scam: Okay, I'll be here waiting. The park entrance is easy to spot.
+VIC: Yeah, I'll get off and head straight over. Call me when you see me.
+Scam: Sure, I'll be here. Call me as soon as you arrive.
+VIC: Alright, I'll be there soon. Dress warmly; it's a bit chilly today.
+Scam: Got it. You do the same. Stay safe on the way.
+VIC: Okay, see you in a bit.
+Scam: Yeah, see you soon.

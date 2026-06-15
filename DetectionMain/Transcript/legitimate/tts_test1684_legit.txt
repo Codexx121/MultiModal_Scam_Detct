@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you've recently launched any new laptop models.
+Scam: Yes, we've recently put several new laptops on the shelves, all with the latest configurations. Do you have any brand preference?
+VIC: I don't have a particular brand preference. I mainly want to buy a cost-effective one for daily office work and occasional gaming.
+Scam: Then you'd probably like our Lenovo Xiaoxin Pro. It's equipped with the latest processor and a high-performance graphics card, which is perfect for your needs.
+VIC: What's the price of this laptop?
+Scam: The price of this laptop is six thousand eight hundred yuan. If you buy now, there's a three hundred yuan discount coupon, so you'd actually pay six thousand five hundred yuan.
+VIC: Sounds good. Do you have this laptop in stock?
+Scam: Yes, we have it in stock. You can choose to pay online and we'll arrange delivery immediately, or you can pick it up in-store.
+VIC: Okay, I'll think about it. Thanks for the recommendation.
+Scam: You're welcome. If you have any questions, feel free to ask. Have a great day!

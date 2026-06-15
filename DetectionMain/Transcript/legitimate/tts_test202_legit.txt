@@ -1,0 +1,12 @@
+VIC: Hello, I'm Zhang San. I'm thinking about getting a new phone and have read some reviews. Do you have any recommendations?
+Scam: Hello, Zhang San, I'm Xiao Wang, in charge of phone sales here. What price range and features are you looking for?
+VIC: I'm budgeting around 3,000 yuan, want good camera performance, and preferably strong battery life.
+Scam: Got it. With a budget of about 3,000 yuan, we have several models with excellent camera and battery performance, such as the new X brand Y model. You might consider that.
+VIC: X brand Y model sounds good. What are the camera specs?
+Scam: The X brand Y model has a 48-megapixel main camera and a 16-megapixel front camera. The photo quality is excellent and it supports a super night mode.
+VIC: That sounds really nice. Is it still in stock?
+Scam: Yes, we still have stock. If you're interested, you can come to the store anytime or place an order online.
+VIC: Great, I plan to visit your store tomorrow. What's the exact address?
+Scam: Our store is on the third floor of the Electronics City in the city center. Take Metro Line 2 to City Center Station, exit at Exit C, and walk straight for about 500 meters.
+VIC: Thanks for the detailed information. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a smooth trip.

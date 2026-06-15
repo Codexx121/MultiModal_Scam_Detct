@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li from Shangpin Department Store customer service. Is there any problem with the electric kettle you recently purchased from us?  
+Scam: Hello, no problem, it's fine.  
+VIC: That's great. Our electric kettle comes with a warranty, so if you encounter any issues later, feel free to contact us.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Do you need to restock any household items recently?  
+Scam: Hmm, I'm looking for some kitchen supplies, like cookware and tableware.  
+VIC: We actually have a non-stick cookware set and a beautiful tableware set right now, both with great value. Would you like to learn more?  
+Scam: Sure, tell me about it. What's the price?  
+VIC: The non-stick cookware set was originally 500 yuan, now on promotion for 380 yuan. The tableware set was originally 400 yuan, now on promotion for 280 yuan.  
+Scam: Okay, I'll think about it. Thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact us anytime. We hope our products bring you convenience.  
+Scam: Okay, thanks, goodbye.  
+VIC: Goodbye, have a pleasant life.

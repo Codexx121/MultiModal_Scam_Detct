@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaoming's water and electricity repair service. You had scheduled a home inspection of the electrical circuit for today, correct?  
+Scam: Oh, hello. Yes, I remember making an appointment. When will you arrive?  
+VIC: We should be there in about half an hour. Is that convenient for you?  
+Scam: Sure, I'll wait for you.  
+VIC: Great. To save time, let me first understand which areas of your home have electrical issues.  
+Scam: Mainly the kitchen outlets sometimes trip, and the living room lights flicker.  
+VIC: Got it. We'll bring the necessary tools and spare parts and try to resolve everything in one visit.  
+Scam: Okay, I'll be at home then.  
+VIC: We'll be careful on the road and try to get there quickly. If anything changes, we'll contact you in advance.  
+Scam: Okay, thank you.

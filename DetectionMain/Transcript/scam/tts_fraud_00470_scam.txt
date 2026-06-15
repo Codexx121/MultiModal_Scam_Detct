@@ -1,0 +1,2 @@
+VIC: Hello, this is the bank's credit card service center. We have detected suspicious transactions on your account and need to verify your identity immediately for protective measures. May I have your full name and ID number?  
+Scam: Hello, I understand you're acting in good faith, but as a doctor I've had extensive training in cybersecurity and fraud prevention. Could you first tell me which bank's credit card service center you represent? I need to verify that.

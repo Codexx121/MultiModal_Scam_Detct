@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the food court. You previously ordered a meal from us, and we have a promotional offer we'd like to tell you about.  
+Scam: Oh, hello, go ahead, what’s the promotion?  
+VIC: Here’s the deal: we have a set menu that normally costs 180 yuan, now discounted to only 120 yuan, and it comes with a free dessert.  
+Scam: Sounds good. What dishes are included in the set?  
+VIC: The set includes a signature beef noodle soup, a vegetable salad, chicken wings, and a dessert. You can choose either mango pudding or red bean soup for the dessert.  
+Scam: If I order now, how long will delivery take?  
+VIC: If you place the order now, it should arrive in about forty minutes.  
+Scam: Okay, I’ll take the set with mango pudding.  
+VIC: Got it, your order has been placed. Your order number is 1234567, and a delivery person will contact you shortly to confirm the exact address.  
+Scam: Alright, thank you.

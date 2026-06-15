@@ -1,0 +1,10 @@
+VIC: Hello, I'm in front of your store. I can see the sign but I don't see the entrance.  
+Scam: Hello, are you at the gate of the electronics company?  
+VIC: Yes, I see the company's sign, but I don't see your store's entrance.  
+Scam: Oh, walk a little to the right and you'll see a small door with our logo on it.  
+VIC: Got it, I see it now.  
+Scam: Great, come on in. We have dedicated staff here to attend to you.  
+VIC: Okay, thanks. By the way, I'm here today to check out your new smart watch.  
+Scam: No problem. Once you’re inside, go straight left; the display area for our new watches is over there.  
+VIC: Alright, I’ll head there right away.  
+Scam: Okay, we’ll be waiting for you inside.

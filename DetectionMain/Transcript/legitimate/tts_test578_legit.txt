@@ -1,0 +1,10 @@
+VIC: Hello, I just saw your massage services on your website. Could you help me make an appointment?
+Scam: Hello, sure thing. When would you like to book?
+VIC: I'd like to book this Saturday at 3 p.m. Is that possible?
+Scam: Yes, Saturday at 3 p.m. is available. Would you like a single or a double session?
+VIC: A single session is fine. Also, could you tell me your exact address?
+Scam: Of course, our address is 108 Heping Road, near Guangming Park.
+VIC: Got it. After the booking is confirmed, will you send me a text message?
+Scam: Yes, once the appointment is confirmed we’ll send a verification text to the mobile number you provide.
+VIC: Great, my phone number is 137 0000 0000. Thank you.
+Scam: All set, noted. See you Saturday at 3 p.m., and have a wonderful day!

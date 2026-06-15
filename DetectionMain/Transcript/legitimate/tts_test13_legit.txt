@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello.
+VIC: May I ask if you are Li Ming?
+Scam: Yes, who is this?
+VIC: I'm a customer service representative from Tianzheng Electric. I came across your resume. Is it convenient to chat now?
+Scam: I'm a bit busy right now, but we can talk. Go ahead.
+VIC: We are currently hiring an embedded software development engineer. Would you be interested in learning more about it?
+Scam: Embedded software development engineer? Sure, sure. I'm actually considering a job change.
+VIC: That's great. This position is mainly responsible for controller development, and the salary and benefits are quite good.
+Scam: Sounds good. Can I add your WeChat? It would be more convenient to communicate that way.
+VIC: Of course. My phone number is also my WeChat ID. Add me.
+Scam: Okay, I'll add you right away. Talk to you in a bit.

@@ -1,0 +1,7 @@
+VIC: Hello, this is your delivery driver. Your order has arrived and I'm at the entrance of the complex. Is it convenient for you to come down and pick it up?  
+Scam: Hmm, I'm in room 1004. Please leave it at the entrance for me; I'll come down in a moment to get it.  
+VIC: Sure, I'll be there right away and leave it at your door. Please keep an eye on it.  
+Scam: Okay, thanks for your hard work.  
+VIC: You're welcome. Feel free to contact me if you need anything. Enjoy your meal.  
+Scam: Okay, goodbye.  
+VIC: Goodbye.

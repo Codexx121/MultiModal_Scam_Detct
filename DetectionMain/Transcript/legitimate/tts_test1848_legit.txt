@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm still on the way, almost there. How about you?
+VIC: I'm waiting for you at the entrance of the residential complex. It's easy to find.
+Scam: Okay, I'll be there right away. You're wearing red, so I'll spot you instantly.
+VIC: Right, I'm wearing red. Call me when you arrive.
+Scam: Got it, see you in a bit.
+VIC: Yeah, see you soon.
+Scam: How long have you been waiting?
+VIC: Not long, just a few minutes. No rush.
+Scam: Good, there's a bit of traffic, but I'll be there soon.

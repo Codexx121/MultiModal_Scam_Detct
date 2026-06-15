@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I saw your restaurant's advertisement and would like to know about your signature dishes and prices.
+Scam: We have many signature dishes, such as our famous braised pork, steamed fish, and spicy hot pot. As for prices, the braised pork is 68 yuan per serving, steamed fish ranges from 80 to 120 yuan depending on size, and the spicy hot pot is 70 yuan.
+VIC: They all sound good. What are your opening hours?
+Scam: We're open from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+VIC: Great, I'd like to come this weekend to try it. Do I need to make a reservation in advance?
+Scam: Weekends are busy, so we recommend booking ahead to guarantee a table.
+VIC: Then I'd like to reserve a table for two at 7:30 p.m. on Saturday.
+Scam: Done. I've booked a table for two at 7:30 p.m. on Saturday. Please bring your reservation details when you arrive.
+VIC: Okay, thank you. See you on Saturday.
+Scam: See you Saturday. We look forward to your visit. Goodbye.

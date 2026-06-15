@@ -1,0 +1,10 @@
+VIC: Hello, is this Xiao Zhang?
+Scam: Hmm, yes, who is this?
+VIC: It's your cousin. How have you been lately?
+Scam: Oh, cousin, it's been a while. I'm doing well, how about you?
+VIC: I'm fine too. Work has been pretty busy lately. Anything new on your end?
+Scam: Not much, just learning how to cook. It's pretty interesting.
+VIC: That's great. Cooking is a useful skill. What's your specialty dish?
+Scam: My specialty is Kung Pao chicken. The recipe is pretty simple, but it tastes good.
+VIC: Then next time we get together, you better show us your skills. Everyone misses your cooking.
+Scam: Sure thing, I'll definitely cook for everyone then.

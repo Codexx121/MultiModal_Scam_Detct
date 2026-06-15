@@ -1,0 +1,10 @@
+VIC: Hello, this is JD customer service. The item you purchased on our platform was lost due to a problem with the logistics company, and we’re preparing to compensate you. Could you cooperate with us?  
+Scam: Really? That’s great, thank you.  
+VIC: No need to thank us, it’s our duty. To make the compensation easier, could you provide your bank card number and verification code?  
+Scam: Sure, I’ll give it right now.  
+VIC: Excellent, you’re very helpful. Also, to protect your account security, we recommend you download our latest security verification app, which will better safeguard your personal information.  
+Scam: Okay, I’ll download it now.  
+VIC: Great, after downloading you can enter your bank card details in the app, and we’ll process your compensation as soon as possible.  
+Scam: Alright, thank you for your help.  
+VIC: You’re welcome. Is there anything else I can assist you with?  
+Scam: Nothing for now, thanks.

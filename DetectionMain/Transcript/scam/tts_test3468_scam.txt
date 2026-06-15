@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from Construction Bank. According to our system's assessment, you qualify for one of our low-interest loan options.  
+Scam: Oh, really?  
+VIC: Yes, this loan program is especially suitable for users who need funds, with a very favorable interest rate. Would you like to learn more?  
+Scam: Hmm, sure, I actually need some money recently.  
+VIC: Great! To ensure the security of your information, we need you to download our official app to complete the application.  
+Scam: Okay, how do I download it?  
+VIC: You can search for our name in your phone's app store, download it, register an account, and then follow the prompts.  
+Scam: Got it, thank you.  
+VIC: You're welcome. If you encounter any issues during the process, feel free to contact me. Also, to speed up approval, you can prepare your ID card and bank statements in advance.  
+Scam: Okay, I’ll get them ready.

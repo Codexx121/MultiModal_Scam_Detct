@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Ming. I'm looking to buy a new phone and wanted to ask if your store has the latest Huawei models?
+Scam: Hello, Xiao Ming. We have Huawei's newest phones in stock. Which model are you interested in?
+VIC: I'm interested in the Huawei Mate 50. Could you tell me the specific specs and pricing for this model?
+Scam: The Huawei Mate 50 has high-end specs, featuring the latest Kirin chipset. It comes in two variants: 8GB+128GB and 8GB+256GB, priced at 3,999 yuan and 4,299 yuan respectively.
+VIC: That sounds good, but I'm a bit tight on cash right now. Do you offer installment payment options?
+Scam: Of course. We support various installment plans — you can choose 3, 6, or 12 months, with very low interest rates. Which one suits you best?
+VIC: I'd like to go with the 12-month installment plan so the monthly payments are more manageable.
+Scam: Sure. With the 12-month plan, you'd pay around 358 yuan per month, with an interest rate of 3%. Take your time to think it over.
+VIC: I see. When can I come by the store to take a look and handle the installment paperwork?
+Scam: If it's convenient, come by tomorrow at 3 PM. I'll have the phone ready for you, and we can process everything on the spot.
+VIC: Great, see you tomorrow at 3 PM. Thanks for your help.
+Scam: You're welcome. Feel free to reach out if you have any questions. See you tomorrow.

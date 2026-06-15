@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Where are you? Are you waiting for the bus at the bus stop?
+Scam: I'm at the bus stop, but the bus hasn't come yet. Where are you?
+VIC: I'm at the subway station, about to head home. You got off work pretty early today, huh?
+Scam: Yeah, I didn't have much work today, so I finished early. How about you? How was your day at work?
+VIC: Not bad, just a bit busy. By the way, where are you planning to go later?
+Scam: I want to go to the supermarket to buy some things. I'm planning to cook something nice tonight.
+VIC: Good idea. I was just about to buy some groceries too. How about I come meet you and we can shop together?
+Scam: Sure, great. Wait for me at the subway station, and I'll call you as soon as I get on the bus.

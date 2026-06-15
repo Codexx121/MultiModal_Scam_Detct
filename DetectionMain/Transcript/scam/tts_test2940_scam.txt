@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, hello, hello.  
+VIC: Hi, I'm a customer service representative from Industrial and Commercial Bank. We noticed you’ve recently had some loan needs. We have a special loan program that can help you solve your funding issues. Would you be interested in learning more?  
+Scam: Sure, I'd like to learn more.  
+VIC: Great! This loan program is very flexible—no collateral required and the approval process is quick. All you need to do is provide some basic information and we can process it for you.  
+Scam: What information do I need to provide?  
+VIC: Just your ID number and bank account details. We’ll also send a verification code to your phone; once you give us that code, we can proceed.  
+Scam: Okay, how do I do that?  
+VIC: First, scan this QR code and follow the prompts to enter your information. We’ll handle the rest as soon as possible.  
+Scam: Alright, I’ll scan it right away.

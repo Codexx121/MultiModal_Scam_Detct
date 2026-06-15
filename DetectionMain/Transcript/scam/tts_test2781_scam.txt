@@ -1,0 +1,10 @@
+VIC: Hello, this is Customer Service from Bank of China Finance. I'm Customer Service Manager Xiao Wang. Did you recently apply for a loan on our platform?  
+Scam: Oh, really? I did apply for a loan recently, but I haven't received any response yet.  
+VIC: Your loan application has already been approved, but we need you to complete an identity verification. Are you able to do that right now?  
+Scam: Identity verification? How do I do that?  
+VIC: It's very simple. Just click the link I send you and follow the prompts.  
+Scam: Okay, I'll check it out later.  
+VIC: I'll send the link right away. Make sure to complete it quickly, otherwise the loan amount will be cancelled.  
+Scam: Alright, I'll do it now.  
+VIC: If you have any questions during the process, feel free to contact me. Good luck with the operation.  
+Scam: Thank you, I'll be careful.

@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. I'm interested in your fitness package. Could you give me a detailed introduction?  
+Scam: Hello, Xiao Li. I'm Xiao Zhang from the fitness center's customer service. Of course. We currently have two packages: a basic package that includes full-day access to the gym, and an advanced package that, in addition to the basic package, offers one-on-one guidance from a personal trainer.  
+VIC: The personal trainer guidance sounds good. How much does that package cost?  
+Scam: The monthly fee for the advanced package is 500 yuan, which includes two personal training sessions per week. If you choose a quarterly or annual plan, there are additional discounts.  
+VIC: I'd like to try it first. How do I sign up?  
+Scam: You can come directly to our front desk to sign up, or book online through our official website. If you decide now, I can help you book online.  
+VIC: Okay, I'd like to book online. What information do I need to provide?  
+Scam: You'll need to provide your name, contact details, and the type of package you want to book. If you have any health issues or special fitness needs, you can let us know in advance.  
+VIC: My name is Xiao Li. My phone number is 13800138000. I'd like to book the advanced package.  
+Scam: Okay, Xiao Li, I've booked it for you. You can come to the fitness center tomorrow at 9 a.m. Our personal trainer will be waiting for you at the front desk.  
+VIC: Thank you, Xiao Zhang. See you then.  
+Scam: You're welcome, Xiao Li. See you then, and enjoy your workout.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. We met last week, remember?
+Scam: Oh, Xiao Zhang, yes, I remember. Hello, what's up?
+VIC: Well, a friend of mine just opened a new restaurant, and I was wondering if you'd be interested in going to try it out together?
+Scam: A new restaurant, sounds great. What kind of cuisine?
+VIC: Mainly Sichuan food, pretty authentic flavors, plus quite a few creative dishes.
+Scam: Sichuan food? That's great. I've been craving something spicy lately. When are we going?
+VIC: How about this weekend? Saturday evening at seven, does that work?
+Scam: Sure, Saturday evening at seven, no problem.
+VIC: Great, I'll come pick you up then, and we'll head straight to the restaurant.
+Scam: Sounds good, thank you. See you then.

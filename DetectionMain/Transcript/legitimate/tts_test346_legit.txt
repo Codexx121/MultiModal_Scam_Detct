@@ -1,0 +1,15 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hi, we saw that you previously inquired about our home appliances. How are you feeling about them now?
+Scam: Hmm, I'm still thinking. What models of washing machines and refrigerators do you have?
+VIC: We have many models of washing machines and refrigerators. Are you leaning toward a front‑load or a top‑load washing machine? For refrigerators, would you prefer a single‑door, double‑door, or multi‑door unit?
+Scam: I prefer a front‑load washing machine, and for the refrigerator I want a double‑door, energy‑saving one.
+VIC: Got it. We have an energy‑saving silent series of front‑load washers that are great for home use. We also have energy‑saving double‑door refrigerators, and I can give you a detailed introduction.
+Scam: What price range are these products in?
+VIC: Front‑load washers are roughly between 2,000 and 4,000 yuan, and energy‑saving double‑door refrigerators are about 3,000 to 6,000 yuan.
+Scam: What about delivery and installation?
+VIC: Delivery and installation are both free. We’ll arrange home delivery the day after you place the order, and a professional technician will handle the installation.
+Scam: Okay, I’ll think it over and get back to you once I decide.
+VIC: Sure, feel free to contact me whenever you’re ready. My phone is 13800138000, and you can also add me on WeChat for convenient communication.
+Scam: Thanks for your patient answers. Goodbye.
+VIC: You’re welcome. I hope our products bring you convenience. Goodbye.

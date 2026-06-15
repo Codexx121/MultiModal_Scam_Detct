@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from XYZ platform. We noticed an issue with a recent purchase you made on our platform and need to confirm a few details with you.  
+Scam: Hi, what’s the problem?  
+VIC: We’ve observed that your shipment may be experiencing a delay. Would you like us to apply for expedited shipping on your behalf?  
+Scam: Does expedited shipping cost extra?  
+VIC: No, expedited shipping is free. We’ll prioritize your order to ensure it arrives as soon as possible.  
+Scam: Okay, please go ahead and handle that for me.  
+VIC: No problem—I’ll take care of it right away. We also need to verify one small detail: is your shipping address correct?  
+Scam: The address should be fine; you can double‑check it.  
+VIC: Got it, I’ll verify it immediately. If everything checks out, your order should arrive within two days.  
+Scam: Thank you for your help.

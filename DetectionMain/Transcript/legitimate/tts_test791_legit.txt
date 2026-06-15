@@ -1,0 +1,11 @@
+VIC: Hello, I'm the property management customer service for the community. I'd like to confirm that your water and electricity bill hasn't been paid this month. When would be convenient for you to come and pay it?
+Scam: Oh, hello, I'm not able to go out much lately. Is there any way to pay online?
+VIC: Of course, you can pay through our WeChat public account or Alipay life account—it's very convenient.
+Scam: What's the name of the WeChat public account?
+VIC: The public account is called "Happy Community Property". After you follow it, select "Convenient Services" in the menu, then click "Water & Electricity Payment" and follow the prompts.
+Scam: Okay, I'll give it a try. What if I run into problems?
+VIC: If you encounter any issues, you can contact our customer service hotline at 400-123-345. We'll resolve it promptly.
+Scam: Got it, thanks for your help. I'll do it right away.
+VIC: You're welcome. If you have any questions, feel free to contact us. After you pay, please let me know to confirm.
+Scam: Okay, thanks, bye.
+VIC: Bye.

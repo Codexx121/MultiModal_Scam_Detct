@@ -1,0 +1,12 @@
+VIC: Hello, this is the Ping An Financial Services Center. I'm customer service specialist Xiao Li.  
+Scam: Hello, what's going on?  
+VIC: We've noticed your recent spending records, and you might need some additional financial support.  
+Scam: Oh, really?  
+VIC: Yes, we offer a low-interest loan service for premium customers, no collateral required, fast approval. Would you like to learn more?  
+Scam: I currently have enough cash on hand, so I don't need a loan right now.  
+VIC: That's great, but if you change your mind, you can contact us anytime. By the way, we have a promotion where you can learn some financial tips and have a chance to win a small gift. Are you interested in participating?  
+Scam: Sounds good. How do I join?  
+VIC: Excellent. Just click the link I send you, register, and you can join the event.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I'll send the link right away. Remember to check your text messages, and feel free to contact me if you have any questions.  
+Scam: Okay, thank you.

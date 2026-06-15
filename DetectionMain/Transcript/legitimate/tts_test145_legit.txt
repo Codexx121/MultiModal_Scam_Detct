@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?
+Scam: I can hear you. Keep your voice down a bit — it's a little noisy on this end.
+VIC: Oh, okay. Are you calling to inquire about our restaurant's menu?
+Scam: Yes, I'd like to know if you have a set meal for four people.
+VIC: We do. We have a four-person set meal that includes four main courses, a soup, and a dessert — perfect for a family dinner.
+Scam: That sounds great. How much does it cost?
+VIC: The original price is 280 yuan, but we're running a special offer right now, so it's only 220 yuan.
+Scam: What are your business hours?
+VIC: We're open from 11 a.m. to 9 p.m. On weekends, we stay open until 10 p.m.
+Scam: Great. I'm planning to come by on Saturday evening at 7. Do I need to make a reservation?
+VIC: I'd recommend booking in advance. Weekends tend to be quite busy, and a reservation will guarantee you a table.

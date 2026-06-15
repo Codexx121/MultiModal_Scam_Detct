@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: Hello, I can hear you. How can I help you?  
+VIC: I'm a customer service representative from an e‑commerce platform. I noticed you have some points that are about to expire, and I wanted to know if you plan to redeem them.  
+Scam: Oh, I'm not very clear on the points situation. Could you explain in detail?  
+VIC: Of course. The points in your account are accumulated from your purchases on our platform, and each point can offset a certain amount of cash. If you don't redeem them, the points will be cleared at midnight tonight.  
+Scam: I see. Let me check the text message—how many points are you talking about?  
+VIC: You have a total of 268,000 points, which can offset nearly 4,000 yuan worth of goods.  
+Scam: Wow, that's a lot. I'll go check it right now.  
+VIC: Great, please quickly follow the link in the text message and choose the items you want to redeem.  
+Scam: Okay, thanks for the reminder.

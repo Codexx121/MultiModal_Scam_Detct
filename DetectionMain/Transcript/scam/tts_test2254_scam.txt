@@ -1,0 +1,15 @@
+VIC: Hello, is this Li Hua?  
+Scam: Hello, I am Li Hua. Who are you?  
+VIC: I'm your old classmate Zhang Ming. I heard you started a business recently—impressive.  
+Scam: Not really, it's just okay. How have you been?  
+VIC: I've been working on a project that's generating good returns, and I'd like to invite you to collaborate.  
+Scam: Collaborate? What exactly does that involve?  
+VIC: It's a new investment platform with very high returns and low risk.  
+Scam: An investment platform? How does it work?  
+VIC: It's simple—you just download our app, register an account, and you can start investing.  
+Scam: Sounds good, but I'm a bit short on cash right now.  
+VIC: No problem, you can start with a small amount to try it out.  
+Scam: Alright, I'll think about it.  
+VIC: Sure, here's the app download link; check it out when you have time.  
+Scam: Okay, thanks. I’ll hang up now and get in touch when I’m free.  
+VIC: Great, hope we have a pleasant cooperation. Goodbye.

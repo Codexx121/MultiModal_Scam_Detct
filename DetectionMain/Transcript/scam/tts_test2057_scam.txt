@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the customer service center. I noticed that there was an issue with a recent purchase you made on our platform, and I need to help you resolve it.  
+Scam: Oh, really? What happened?  
+VIC: It turns out there was an anomaly with your order—probably a logistics issue. We need your cooperation to confirm some details by clicking a link.  
+Scam: Okay, what do I do?  
+VIC: Just click the link, enter your order number and phone number, and follow the prompts. That should fix the problem.  
+Scam: What happens after I click it?  
+VIC: After you click, you'll be taken to our customer service page. Once you confirm your information there, we’ll handle it as quickly as possible.  
+Scam: Alright, I’ll give it a try.  
+VIC: Go ahead, and if you run into any issues, just let me know.  
+Scam: Thanks.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Blue Sky Express Customer Service Center, I'm customer service representative Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve found that one of your packages was unfortunately lost in transit, and we can process a compensation for you.  
+Scam: Oh, what do I need to do?  
+VIC: To handle this quickly, we need you to provide your bank card information so we can transfer the compensation directly to your account.  
+Scam: Okay, do I need to give the card number and verification code?  
+VIC: Yes, the card number and verification code are required. Also, to verify your identity, we need you to click this link and complete a simple verification.  
+Scam: Alright, I’ll do that right away.  
+VIC: Thank you for your cooperation. If you encounter any issues during the process, feel free to contact me at any time.  
+Scam: Okay, thank you.

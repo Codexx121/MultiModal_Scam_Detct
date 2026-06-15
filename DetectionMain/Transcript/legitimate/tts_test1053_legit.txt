@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Wang. I'm looking to rent a place recently and I saw your listing. Could you give me some details?
+Scam: Hello, Xiao Wang, of course. Which area are you looking in?
+VIC: Somewhere near the city center, preferably with convenient transportation.
+Scam: Sure, I have a few options. There's a one-bedroom apartment for three thousand yuan per month, and a two-bedroom apartment for four thousand yuan per month.
+VIC: Hmm, I'd like to see the one-bedroom. Could you take me to have a look?
+Scam: Sure, when would be convenient for you?
+VIC: I'm free this Friday afternoon, would that work?
+Scam: Friday afternoon works fine. How about we set it at 3 PM?
+VIC: Great, let's meet at 3 PM on Friday. What's the address?
+Scam: The address is on a street in the city center. I'll send you the exact details via text message, so keep an eye out.
+VIC: Alright, thanks. See you on Friday.

@@ -1,0 +1,10 @@
+VIC: Hey, are you home?
+Scam: Yeah, I'm home, what's up?
+VIC: I just came out of the supermarket and brought you some fruit on the way. Want me to bring it over?
+Scam: Oh, really? That's great! Could you check if there are any fresh apples while you're at it?
+VIC: Sure, I'll go check right away. Is your door still open?
+Scam: It's open, just come right up. I'm still home.
+VIC: Alright, I'm heading over now.
+Scam: Okay, be careful on the way.
+VIC: I'll leave the fruit at your door, remember to bring it in.
+Scam: Got it, thanks so much, you're really kind.

@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hi.  
+VIC: You're Xiao Li, right? I just saw your order. The cake you ordered is ready. Are you able to pick it up now?  
+Scam: Oh, okay. I just finished class. I should be able to get to your shop in about twenty minutes.  
+VIC: Alright, I'll hold it for you. See you in twenty minutes.  
+Scam: Okay, thanks. By the way, is there a parking spot at your shop?  
+VIC: Yes, we have a small parking lot behind the store. You can park there.  
+Scam: Got it, thanks for the heads‑up.  
+VIC: No problem. If you have trouble finding it when you come, just call me.  
+Scam: Will do. I'll call you then. Hang up for now, see you later.  
+VIC: Okay, see you later.

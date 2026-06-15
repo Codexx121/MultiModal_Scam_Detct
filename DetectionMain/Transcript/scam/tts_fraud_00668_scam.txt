@@ -1,0 +1,4 @@
+VIC: Dear customer, hello! This is the customer service center of XX Express. We have noticed some irregularities with your package and need your cooperation to resolve them. May I ask if you are available to take a call right now?  
+Scam: Hello, I'm quite busy at the moment, but I can listen for a while. What's going on with my package?  
+VIC: Alright, we'll get in touch another time to confirm this issue. Thank you for your cooperation, and have a pleasant day. Goodbye.  
+Scam: Okay, goodbye to you as well. I hope there won't be any problems.

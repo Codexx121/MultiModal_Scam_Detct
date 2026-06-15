@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, who is this?  
+VIC: This is Xiaoming. I need to talk to Xiaohua.  
+Scam: Oh, Xiaoming. Xiaohua is out. Would you like me to leave a message?  
+VIC: Sure, please tell him that we’ll meet at the usual spot at noon tomorrow.  
+Scam: Got it, no problem. I’ll let him know. Anything else you need me to pass on?  
+VIC: That’s all. Thanks.  
+Scam: You’re welcome. I’ll tell him as soon as he gets back.  
+VIC: Thanks again. Goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from an e-commerce platform. You previously purchased some items on our platform, and you currently have unused points in your account.
+Scam: Oh, really? I have unused points?
+VIC: Yes, you've accumulated 120,000 points in your account, which can be redeemed for items. If you don't use them before midnight tonight, they will expire.
+Scam: How do I redeem them?
+VIC: There's a link in the SMS you received. Click the link to enter our points mall, choose the items you like, and redeem them directly with your points.
+Scam: Can these points really be used as cash deductions?
+VIC: Yes, these points can be converted into cash deductions at a set ratio. The value of the items you redeem will be deducted directly from your points.
+Scam: Okay, I'll check the SMS and redeem them tonight.
+VIC: Sure. If you encounter any issues during the redemption process, feel free to contact our customer service, and we'll assist you as soon as possible.
+Scam: Thank you, I understand. Goodbye.

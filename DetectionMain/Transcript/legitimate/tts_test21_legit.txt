@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hello, who is this?
+VIC: I'm from the Chengyang District Fucheng Road Community Health Service Center. I saw your résumé and wanted to learn more about you.
+Scam: Oh, hello, I'm so-and-so, currently working in Shibei.
+VIC: I see you've been working in public health. We have a vacancy for a public health director position—would you be interested?
+Scam: The position sounds good, but my current job is in Shibei, which is a bit far from your location.
+VIC: I understand, that is a distance. However, our project is a three‑way collaboration between the group company, Chaoyang District government, and the National Administration of Traditional Chinese Medicine, which could be a great development opportunity for you.
+Scam: I get that, but considering commute time and family circumstances, it might not be convenient.
+VIC: I understand your concerns. If you have any other questions or need more information, feel free to contact me.
+Scam: Okay, thank you for understanding. I’ll reach out if needed. Goodbye.
+VIC: Alright, goodbye, and best wishes for your work.

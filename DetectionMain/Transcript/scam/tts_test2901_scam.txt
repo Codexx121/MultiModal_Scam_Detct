@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: I'm Liu, a client manager at Zhongxing Bank. We noticed you've been looking into a loan recently and wanted to see if you have any financing needs.  
+Scam: Oh, I'm somewhat interested, but I'm not clear on your loan terms.  
+VIC: We have a very favorable loan product—monthly interest of only 0.2%, fast approval, no collateral, no guarantee required.  
+Scam: Sounds good, but I've heard about many loan scams. Are you really trustworthy?  
+VIC: Mr. Li, we're a legitimate bank with no risk at all. To make it easier for you to learn the details, you can download our “Zhongxing Bank” app, which contains extensive information.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, once you download it you can apply for the loan directly through the app, and you can contact me anytime if you have questions.  
+Scam: Thanks, I'll be in touch.

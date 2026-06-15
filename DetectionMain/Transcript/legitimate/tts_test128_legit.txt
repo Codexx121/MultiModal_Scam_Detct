@@ -1,0 +1,11 @@
+VIC: Hello, I'd like to inquire about your haircut appointment service.
+Scam: Hello, I'm a customer service representative. How can I help you?
+VIC: I'd like to book a time for a haircut. When's the earliest you have available?
+Scam: Sure, let me check. What day would you like to book?
+VIC: Preferably tomorrow, and if tomorrow doesn't work, the day after would be fine too.
+Scam: We have an opening tomorrow at 11 AM, and another at 3 PM. The day after tomorrow is fully open. Which time works for you?
+VIC: I'll take tomorrow at 11 AM then.
+Scam: Great, tomorrow at 11 AM. We'll be here waiting for you. Would you like me to take down your contact information?
+VIC: Yes, my phone number is 130-1234-5678.
+Scam: Alright, I've got it noted down. See you tomorrow!
+VIC: Sounds good, see you tomorrow. Thanks.

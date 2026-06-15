@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I ordered a birthday cake from your store and would like to confirm my order details.  
+Scam: Hello, Mr. Zhang. I’m a service representative from the cake shop. We have received your order. Could you please give me the order number?  
+VIC: Sure, my order number is 1234567.  
+Scam: Okay, let me check… just a moment.  
+VIC: Thank you.  
+Scam: I’ve found it. You ordered an 8‑inch strawberry cream cake, to be delivered at 3 p.m. tomorrow, correct?  
+VIC: Yes, that’s right. One more question: do I need to pay in advance?  
+Scam: No, you can choose cash on delivery. Our delivery person will bring a POS machine to your door.  
+VIC: That’s great, thank you for your service.  
+Scam: You’re welcome. If you need any further assistance, feel free to contact us. Have a wonderful day!

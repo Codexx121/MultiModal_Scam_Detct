@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hi, I'm Xiao Zhang from Lightning Express. You have a package that's arrived. Would you like me to deliver it to your door?
+Scam: Oh, sure, thank you. Please deliver it to my home. The address is Unit 1, Building 3, Happiness Residential Complex, Room 402.
+VIC: Got it, Unit 1, Building 3, Happiness Residential Complex, Room 402. I'll be there in about half an hour. Will you be home waiting for me?
+Scam: Yes, I'm at home. I'll be waiting for you.
+VIC: Alright, I'll head straight up when I arrive. If anything changes, I'll call you in advance.
+Scam: Okay, thank you, Xiao Zhang.
+VIC: No problem, it's my job. Feel free to contact me if you have any questions.
+Scam: Okay, thanks for your trouble.

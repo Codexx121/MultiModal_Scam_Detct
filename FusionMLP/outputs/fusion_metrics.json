@@ -1,0 +1,12 @@
+{
+  "best_val_f1": 0.9957081545064378,
+  "test_accuracy": 1.0,
+  "test_precision": 1.0,
+  "test_recall": 1.0,
+  "test_f1": 1.0,
+  "train_samples": 1925,
+  "val_samples": 241,
+  "test_samples": 241,
+  "total_params": 147906,
+  "trainable_params": 147906
+}

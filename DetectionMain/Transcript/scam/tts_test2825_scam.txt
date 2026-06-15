@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from Agricultural Bank. I'm calling to see if you have any need for cash flow.  
+Scam: Oh, tell me more. I actually do need some money lately.  
+VIC: Great, we have a low‑interest credit loan for premium customers with very favorable rates. You might want to consider it.  
+Scam: How do I apply?  
+VIC: It's very simple. Just click this link and fill in some basic information.  
+Scam: A link? How do I click it?  
+VIC: Copy the link into your phone's browser and follow the prompts to complete the process.  
+Scam: Okay, I'll give it a try.  
+VIC: Sure, if you encounter any problems during the process, feel free to contact me.  
+Scam: Thank you, I'll try it right away.  
+VIC: You're welcome. Good luck with your application. Goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to find out if you have any positions that would suit my work experience.
+Scam: Of course. What was your previous work experience?
+VIC: I used to work as a sales associate at a children's clothing store and also managed the shop.
+Scam: That sounds like a good fit. We’re actually looking for a sales manager. Would you be interested in learning more?
+VIC: A sales manager? What are the main responsibilities?
+Scam: Mainly overseeing the daily operations of the sales team, developing sales strategies, and boosting team performance.
+VIC: That sounds good, but I’m not very familiar with the sales manager role.
+Scam: No problem—we can discuss it in detail and see if the position is a good match for you.
+VIC: Okay, when would it be convenient for us to talk?
+Scam: How about tomorrow at 10 a.m.? We can meet at the office for a detailed discussion.
+VIC: Sure, see you tomorrow at 10 a.m.
+Scam: Great, see you tomorrow. Drive safely.

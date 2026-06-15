@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Hello, yes I can hear you. How can I help?
+VIC: This is the restaurant calling. You made a reservation for 7 PM tonight — we just wanted to confirm whether you'll still be coming?
+Scam: Oh, I remember the reservation. We might be a little late though, probably around 7:30.
+VIC: No problem at all, we'll hold your table until 7:30. Do you have any special dietary requirements?
+Scam: One of our friends doesn't eat spicy food, but everything else is fine.
+VIC: Got it, we'll make a note of that. Also, we have a special recommendation today — a steak and seafood platter. Would you be interested in trying it?
+Scam: Sounds good, we'll decide when we see the menu.
+VIC: Alright, our server will go over the details when you arrive. Please stay safe on the road, and we'll see you then.
+Scam: Thanks, see you then.

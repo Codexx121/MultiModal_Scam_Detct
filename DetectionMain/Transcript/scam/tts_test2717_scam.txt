@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, this is a Shunfeng Express customer service representative. We found that your package was unfortunately lost during transit. To compensate for your loss, we need to process a refund for you. Are you available to proceed?
+Scam: Sure, go ahead.
+VIC: Okay, to process the refund we need you to provide your bank card number and a verification code, which will be sent to your phone shortly.
+Scam: I see, I'll wait for the code.
+VIC: The verification code has been sent. Please check your phone and let me know once you receive it, and we can process the refund immediately.
+Scam: Got it, the code is 1 2 3 4 5 6.
+VIC: Thank you. We're processing it now; please wait a moment. The refund will arrive soon. For security, we also recommend you download our official app to check shipment status in the future.
+Scam: Okay, thanks.

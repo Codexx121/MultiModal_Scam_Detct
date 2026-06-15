@@ -1,0 +1,10 @@
+VIC: Hello, is your restaurant open?  
+Scam: Hello, our restaurant is currently open. How can we help you?  
+VIC: I'd like to know what your specialty dishes are.  
+Scam: Our specialties are braised pork, steamed fish, and Kung Pao chicken, all very popular.  
+VIC: How much is the Kung Pao chicken?  
+Scam: Kung Pao chicken is 35 yuan per serving.  
+VIC: Okay, when would be a good time for me to come?  
+Scam: Our hours are from 11 a.m. to 9 p.m.; you can choose a convenient time to visit.  
+VIC: Would around 5 p.m. this afternoon work?  
+Scam: Absolutely, 5 p.m. is perfect. We'll have everything ready for you.

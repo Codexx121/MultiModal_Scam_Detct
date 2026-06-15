@@ -1,0 +1,10 @@
+VIC: Hello, this is the Credit Department of Huaxia Bank, I'm Manager Zhang. Your loan application has been approved, you can come in to process it.  
+Scam: A loan? I never applied for one.  
+VIC: It might have been applied by a friend or family member, but that's fine. Do you need a loan now? We have very favorable terms.  
+Scam: I do need some money, but I'm not sure what your loan conditions are.  
+VIC: Our loans are very simple—no collateral, no guarantee. Just provide some basic information and we can disburse the funds quickly.  
+Scam: Sounds good, what do I need to do?  
+VIC: Great, just click the link I’m sending you, fill in the required details, and the application is complete.  
+Scam: Okay, I’ll give it a try.  
+VIC: Alright, I’ll send it now. Remember not to close the page while filling it out, or the information could be lost.  
+Scam: Got it, thanks.

@@ -1,0 +1,15 @@
+VIC: Hello, may I speak to Mr. Li?  
+Scam: Hello, who is this?  
+VIC: I'm a customer service representative from the Credit Department of Huaxin Bank. We noticed you might have a need for cash flow recently, so we'd like to recommend our fast loan service.  
+Scam: I don't need a loan.  
+VIC: Alright, but our loan service is very flexible, zero interest, simple procedures. If you change your mind, you can contact us anytime. Could you leave a contact method?  
+Scam: Sure, let's add each other on WeChat.  
+VIC: Great, add me on WeChat. My ID is hxbank001; please note your name when you add me.  
+Scam: Okay, are you actually a bank?  
+VIC: We're a partner of the bank, a department that handles loan consulting and document review. Any loan needs can be addressed through me.  
+Scam: How much can you lend?  
+VIC: A single loan can go up to one million yuan, with the exact amount approved based on your personal qualifications.  
+Scam: Do you have an app or website for applications?  
+VIC: Yes, you can download our official app “Huaxin Loan,” register, and fill in the required information. Our account manager will contact you as soon as possible.  
+Scam: Okay, I'll consider it, thank you.  
+VIC: You're welcome. If you have any questions, feel free to reach out. Have a great day.

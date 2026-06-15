@@ -1,0 +1,11 @@
+VIC: Hello, are you calling to inquire about the ride-hailing service?
+Scam: Yes, I'd like to take a ride to the city center. How much would it cost?
+VIC: From your location to the city center, it would cost about fifty yuan.
+Scam: Okay, and how long would it take to get there?
+VIC: If there's no traffic, it should take about thirty minutes.
+Scam: When will the driver arrive at my location?
+VIC: I'll head out right now and should reach you within fifteen minutes.
+Scam: Got it. What's the license plate number? So I can identify the car.
+VIC: The plate number is Jing A 88888. I'll call you when I arrive.
+Scam: Okay, thanks, driver. I'll wait for you.
+VIC: You're welcome. Stay safe on the road. See you soon.

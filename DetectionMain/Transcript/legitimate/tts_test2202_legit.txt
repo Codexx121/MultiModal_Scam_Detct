@@ -1,0 +1,14 @@
+VIC: Hello, is this Xiao Li?  
+Scam: Hello, yes, speaking. What can I do for you?  
+VIC: I heard your bike rental service is good, and I'd like to learn more.  
+Scam: Yes, we offer bike rentals with various models. How long do you want to rent?  
+VIC: About a week. What's the price?  
+Scam: For a week, it's 25 yuan per day, a total of 175 yuan.  
+VIC: Is a deposit required?  
+Scam: Yes, the deposit is 300 yuan, refundable based on the bike's condition when you return it.  
+VIC: Can I book it now?  
+Scam: Of course, when would you like to pick it up?  
+VIC: Is tomorrow at 10 a.m. okay?  
+Scam: That works. I'll be here at 10 a.m. tomorrow.  
+VIC: Great, thanks. See you tomorrow.  
+Scam: Sure, see you tomorrow. Take care on the road.

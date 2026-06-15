@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Yeah.
+VIC: Hi, I'm at the entrance to your residential complex. You're on the first floor, right?
+Scam: That's right. Just leave the stuff on the table.
+VIC: Okay. Is the table on the left side?
+Scam: Yes, it's the table to the left as you walk in.
+VIC: Got it. I see it. Is there anything else you need me to bring in?
+Scam: No, that's all. Thanks.
+VIC: No problem. I've put everything down. When would be a good time for you to come pick it up?
+Scam: In about ten minutes. I'm a bit tied up right now.
+VIC: Sure, I'll wait. Feel free to contact me anytime if you need anything.
+Scam: Okay, thanks for your help. See you in a bit.

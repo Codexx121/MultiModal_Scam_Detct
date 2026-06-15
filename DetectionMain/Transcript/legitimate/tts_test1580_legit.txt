@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask what flavors of pizza you have.
+Scam: Hello, we have a variety of flavors including Classic Italian, Seafood Supreme, Hawaiian Delight, Vegetarian, and more. Which one would you like to try?
+VIC: I'd like to try the Seafood Supreme. Do you have any promotions right now?
+Scam: Yes, if you order the Seafood Supreme pizza now, you can enjoy a buy-one-get-one-small-pizza-free deal. It's a great value.
+VIC: That sounds good. Can I order half a portion?
+Scam: Of course, we offer half portions, full portions, and other sizes for you to choose from.
+VIC: Then I'll have half a portion of the Seafood Supreme and a small cup of cola.
+Scam: Alright, your order is half a portion of Seafood Supreme pizza and a small cup of cola, totaling forty-five yuan.
+VIC: Okay, I'll pay with Alipay. How long will it take to deliver?
+Scam: We'll deliver within thirty minutes. Remember to keep your phone on.

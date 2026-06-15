@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hey, hi.
+VIC: You're the one who booked a haircut, right? Is the 10 a.m. slot tomorrow morning okay?
+Scam: It works, but I might not be able to get there until 11 a.m.; I have something else.
+VIC: Got it, I'll keep the slot for you at 11 a.m.
+Scam: Great, thanks.
+VIC: You're welcome. Do I need to bring anything else?
+Scam: No, I just want a short, fresh cut.
+VIC: All right, see you tomorrow.
+Scam: Okay, see you tomorrow.

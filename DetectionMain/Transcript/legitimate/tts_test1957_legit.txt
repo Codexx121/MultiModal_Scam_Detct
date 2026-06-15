@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I’d like to ask about your repair services.  
+Scam: Sure, what time would you like to book?  
+VIC: Let me think… would tomorrow afternoon work?  
+Scam: Tomorrow afternoon is available, but you need to book in advance. Are you able to book right now?  
+VIC: Yes, let’s book for 3 p.m. tomorrow.  
+Scam: Okay, 3 p.m. tomorrow is now reserved for you.  
+VIC: Great, see you tomorrow.  
+Scam: See you tomorrow—drive safely.

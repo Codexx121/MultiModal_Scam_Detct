@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li Home Services. How can I help you today?
+Scam: Hello, I'd like to learn more about your cleaning services. How exactly do you charge?
+VIC: Sure. Our cleaning services are priced based on the area and the level of difficulty. Regular home cleaning is fifty yuan per hour, while deep cleaning may cost a bit more.
+Scam: How much would deep cleaning cost per hour, roughly?
+VIC: For deep cleaning, it's about seventy yuan per hour. If you'd like to book an appointment, I can help arrange that for you.
+Scam: Great, I'd like to book a deep cleaning session. It should take about three hours.
+VIC: Sure. Could you please provide me with the specific time and address?
+Scam: The time is this Saturday at 2 PM, and the address is Unit 2, Room 401, Building 3, Happiness Residential Complex.
+VIC: Got it. This Saturday at 2 PM, Unit 2, Room 401, Building 3, Happiness Residential Complex. We'll be there on time.
+Scam: Great, thank you. See you then.
+VIC: You're welcome. See you then. Have a wonderful day!

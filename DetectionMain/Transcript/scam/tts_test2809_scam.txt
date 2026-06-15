@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Guangzhou Bank.  
+Scam: Hi, Xiao Li. What's up?  
+VIC: We noticed that you recently expressed interest in purchasing investment products. I have a high‑yield product that fits your investment profile.  
+Scam: Really? What’s the return on that product?  
+VIC: The annualized return can reach 15%, and the risk is very low. If you’re interested, add me on WeChat and I’ll send you the details.  
+Scam: That’s a huge return—are you sure? How do I proceed?  
+VIC: Yes, it’s true. First add me on WeChat; I’ll provide detailed information, including proof of returns and a contract sample.  
+Scam: Okay, I’ll add you. What’s your WeChat ID?  
+VIC: My WeChat ID is guangzhouli123. When you add me, please note your name.  
+Scam: Got it, I’ll add you right away.

@@ -1,0 +1,10 @@
+VIC: Hello, I would like to book a table for tomorrow evening at 6:00, is that possible?  
+Scam: Hello, of course. How many people?  
+VIC: Four.  
+Scam: Got it, four people. Do you have any special requests? For example, a window seat?  
+VIC: If there's a window seat, that would be best, but it's fine if not.  
+Scam: Understood. I'll do my best to arrange a window seat. Do you need to pre-order your food?  
+VIC: No, we can order when we arrive.  
+Scam: Alright, see you tomorrow at 6:00. If anything changes, please contact us in advance.  
+VIC: Okay, thank you. See you tomorrow.  
+Scam: You're welcome. See you tomorrow.

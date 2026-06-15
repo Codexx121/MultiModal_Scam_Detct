@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a customer service representative from the Agricultural Bank.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve noticed some unusual activity on your account recently. To ensure the safety of your funds, we need you to cooperate with us for verification.  
+Scam: Okay, what do you need me to do?  
+VIC: Please provide your ID number and bank card number so we can verify the information.  
+Scam: Sure, my ID number is 123456789012345678 and my bank card number is 6222 0808 1234 5678.  
+VIC: Thank you for your cooperation. Additionally, we suspect you may be involved in a fraud case. To protect your funds, we need you to transfer the money to the secure account we provide.  
+Scam: Really? What should I do?  
+VIC: Yes, simply transfer your funds to this account: 6222 0808 1234 5679, then send us the transfer receipt. We’ll handle the rest behind the scenes.  
+Scam: Okay, I’ll transfer it right away.

@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, may I ask who you are?
+VIC: I'm from the Credit Center of Agricultural Bank. We recently have an unsecured loan product with low interest rates and fast disbursement. Are you interested in learning more?
+Scam: Hmm, I'm a bit short on cash right now. Could you give me the details?
+VIC: Of course. You just need to provide some basic personal information, and we can assess your loan amount. For convenience, you can download our bank's official app—it's very simple to use.
+Scam: Download an app? How do I know the app is safe?
+VIC: This is our official channel, absolutely safe. I'll send you the download link to your phone. After installing, you can apply for the loan directly through the app, which is very convenient.
+Scam: Okay, I'll take a look in a moment.
+VIC: Great. If you have any questions after downloading, feel free to contact me. My phone number is 13812345678. Wish you all the best, goodbye.
+Scam: Thank you, goodbye.

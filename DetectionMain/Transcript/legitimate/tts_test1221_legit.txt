@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hi, I'm Xiao Wang. Did you have any issues with the rice cooker you bought at our store last month? We received your return request.
+Scam: Yes, the rice cooker never cooks the rice properly. I'm not sure if it's broken.
+VIC: I see. We'll look into this. If it's convenient for you, could you send us a video or a photo first so we can make an initial assessment?
+Scam: Sure, I'll send it to you shortly.
+VIC: Great. Once you send it over, I'll process it as soon as possible. If there's indeed a problem, we'll replace it with a new one or issue a refund.
+Scam: That's great, thank you.
+VIC: You're welcome, that's what we're here for. Do you have any other questions?
+Scam: No, just the issue with the rice cooker.

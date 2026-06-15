@@ -1,0 +1,10 @@
+VIC: Hello, this is a loan officer from Ping An Bank. We have a special loan program—no collateral, low interest rate. Are you interested in learning more?  
+Scam: Oh, really? I actually need some cash flow right now.  
+VIC: Yes, it’s perfect for you. To make the application easy, I have a link for you. Click it, fill in some basic information, and we can approve it quickly.  
+Scam: Okay, how do I know this link is really from your bank?  
+VIC: This is our bank’s official link, absolutely safe. You can click it and see; if you have any doubts, you can contact me anytime.  
+Scam: I’ll give it a try.  
+VIC: Great, after you click, just follow the prompts to fill in the information, and we’ll process it immediately. If you have any questions, feel free to reach out.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Good luck with your application. If you need any help, just contact me. Goodbye.  
+Scam: Goodbye.

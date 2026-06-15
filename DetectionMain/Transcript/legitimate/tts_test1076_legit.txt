@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. What can I do for you?
+Scam: Hello, this is Xiao Li. I'd like to inquire about your housekeeping services.
+VIC: Sure. Our housekeeping services include cleaning, moving, babysitting, and more. Which specific service are you looking for?
+Scam: I'm planning to have a thorough cleaning done over the weekend. Can you provide that kind of service?
+VIC: Of course. We have a professional cleaning team that can provide comprehensive cleaning services. How large is your home approximately?
+Scam: About 120 square meters.
+VIC: Okay, for 120 square meters, it usually takes about three to four hours to complete. The rate is 200 yuan per hour. Does that sound good to you?
+Scam: That price is acceptable. I'd like to start at 2 PM on Saturday. Is that okay?
+VIC: Sure, Saturday at 2 PM. We'll arrange for our staff to arrive on time. What's your specific address?
+Scam: The address is Room 602, Unit 2, Building 3, Sunshine Residential Complex, No. 33 Sunshine Road.

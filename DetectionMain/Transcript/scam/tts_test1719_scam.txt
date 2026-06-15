@@ -1,0 +1,12 @@
+VIC: Hello, this is the customer service center of Nongfa Bank, I'm customer service manager Xiao Wang.  
+Scam: Hello, how can I help you?  
+VIC: We’ve noticed you’ve been shopping online a lot lately. Have you encountered any product quality issues or lost deliveries?  
+Scam: Yes, I have, but they were all resolved.  
+VIC: Great. To protect your rights, we’re launching a shopping protection plan that can help you handle those problems.  
+Scam: Sounds good. How do I join?  
+VIC: It’s very simple. Just click this link, download our official app, register, and fill in the required information, and you’ll be able to enjoy our protection services.  
+Scam: Okay, how do I download the app?  
+VIC: You can download it directly through this link: [link]. After downloading, just follow the prompts.  
+Scam: Thanks for your help, I’ll download it right away.  
+VIC: You’re welcome. If you have any issues while using it, feel free to contact our customer service. Have a great day, goodbye.  
+Scam: Okay, goodbye.

@@ -1,0 +1,9 @@
+VIC: Hello, this is the customer service for City Express. Your package will be delivered today. Are you at home?  
+Scam: Yes, I'm at home. When will the package arrive?  
+VIC: It’s expected between 3:00 and 4:00 PM. If anything changes, we’ll let you know in advance.  
+Scam: Okay, thank you. Please remember to inform me ahead of time if there are any changes.  
+VIC: No problem, we’ll notify you promptly. Also, your package is fragile, so we’ll handle it with extra care.  
+Scam: That’s great, thanks for the heads‑up. I’m worried about the safety of the package.  
+VIC: That’s what we’re here for. Rest assured, we’ll make sure it arrives safely.  
+Scam: Then I’m relieved. Thanks for your service, goodbye.  
+VIC: You’re welcome. Have a great day, goodbye.

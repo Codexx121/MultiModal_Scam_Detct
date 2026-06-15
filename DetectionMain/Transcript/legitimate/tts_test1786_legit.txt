@@ -1,0 +1,11 @@
+VIC: Hello, did you order takeout from our restaurant?
+Scam: Yes, hello. I just ordered a portion of Kung Pao Chicken and a bowl of Hot and Sour Soup.
+VIC: Alright, do you have any special requests for those two dishes?
+Scam: For the Kung Pao Chicken, please don't add peanuts. And could you change the Hot and Sour Soup to tomato soup instead? I haven't been able to handle spicy food very well lately.
+VIC: No problem. We can leave the peanuts out of the Kung Pao Chicken, and we can swap the Hot and Sour Soup for tomato soup as well.
+Scam: That's great. Also, could you add some extra rice for me?
+VIC: Of course, the extra rice won't cost you anything.
+Scam: That's really kind of you. My address is Room 306, Unit 4, Building 2, Xingfu Residential Complex, No. 100 Xingfu Road.
+VIC: Alright, I've got your address down. It should arrive in about half an hour. If there are any changes, we'll contact you in advance.
+Scam: Okay, thank you. I'll wait by the entrance in a bit. If there are any issues, feel free to call me anytime.
+VIC: Sure, we'll have everything ready for you as soon as possible. See you then.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm a resident of the community. I'd like to inquire about the water and electricity maintenance schedule for this week.
+Scam: Hi, which building are you in?
+VIC: I'm in Building 3.
+Scam: The maintenance time for Building 3 is this Friday from 3 PM to 5 PM. Do you need to make an appointment in advance?
+VIC: Yes, I need to make an appointment. How do I do that?
+Scam: You can just tell me your building number and apartment number, and I'll write it down. When the time comes, a maintenance worker will contact you.
+VIC: Okay, I'm in Building 3, Unit 2, Room 402.
+Scam: Alright, I've recorded it. Remember to be home this Friday at 3 PM to wait for the maintenance worker. Feel free to contact me if you have any questions.
+VIC: Okay, thank you. Goodbye.
+Scam: You're welcome. Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Ah, hello, what's up?
+VIC: I'm the neighbor of Xiao Ming's family. I wanted to ask if you have any free time next week; we'd like to organize a small gathering.
+Scam: Oh, that's a good idea. I'm pretty free next week. When would be convenient for you?
+VIC: Great, we're planning to start at 2 p.m. on Saturday afternoon. Does that work for you?
+Scam: Sure, Saturday at 2 p.m. is fine.
+VIC: We'll probably prepare some snacks and drinks. Is there anything else we should bring?
+Scam: What you have planned sounds great. If needed, I can provide some fruit and snacks.
+VIC: Thanks so much, that would make it perfect. Also, we plan to play some board games. Do you have any suitable games at home?
+Scam: I do. I have a few games, like “Who Is the Undercover” and “Werewolf,” which are great for gatherings.
+VIC: That's perfect. See you on Saturday, and we'll bring a few things ourselves.
+Scam: Okay, see you Saturday. Have fun!

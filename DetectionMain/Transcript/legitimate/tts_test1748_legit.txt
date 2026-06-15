@@ -1,0 +1,11 @@
+VIC: Hello, this is Customer Service Representative Xiao Li from the Rewards Mall.
+Scam: Hello, what can I do for you?
+VIC: We noticed that you still have a lot of membership points in your account that haven't been redeemed yet. Are you aware of that?
+Scam: Oh, really? How come I didn't notice?
+VIC: Yes, all the points will expire and be reset to zero by midnight tonight.
+Scam: What should I do? What can the points be redeemed for?
+VIC: Of course, you can redeem some practical items, such as smart wristbands, kitchen appliances, and so on.
+Scam: That sounds great. How do I redeem them?
+VIC: You just need to log in to our Rewards Mall, select the items you like, and then redeem them with your points.
+Scam: Okay, I'll go try it out right now. Thanks for the reminder.
+VIC: You're welcome. If you run into any issues during the redemption process, feel free to contact me anytime.

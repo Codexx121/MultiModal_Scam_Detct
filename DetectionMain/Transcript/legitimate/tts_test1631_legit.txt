@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from the food delivery platform. You have an unused coupon in your account that will expire at midnight tonight. Haven't you had a chance to use it yet?
+Scam: No, no evidence?
+VIC: These coupons were earned from previous promotions you participated in and can be used to offset delivery fees. You can check them in your account or log into our app for more details.
+Scam: No, no objections, but what if it really does expire?
+VIC: If you don't use it before midnight tonight, the coupon will become invalid. But don't worry, I can help you apply for an extension.
+Scam: No, no objections, so how do I apply?
+VIC: You just need to log into the app, go to the coupons page, and click on the extension request. We'll review it and get back to you, usually it's processed very quickly.
+Scam: No, no objections, okay, I'll give it a try.
+VIC: Great, if you have any questions, feel free to contact our customer service anytime. Enjoy your meal!
+Scam: No, no objections, thank you for your help.

@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm a customer service representative from Happy Community. I'd like to ask if you have any suggestions or needs regarding our community services.
+Scam: Oh, actually, I've noticed recently that the community's waste sorting guidance isn't clear enough, and residents sometimes sort incorrectly.
+VIC: Thank you for your feedback; we will strengthen the promotion of waste sorting. Are there any other areas that need improvement?
+Scam: Well, the community's parking spaces are quite tight, and I'd hope more spots could be added.
+VIC: We've noticed that issue as well and are planning new parking spaces, which should be ready for use next month.
+Scam: That's great, thank you for your efforts.
+VIC: You're welcome. Resident satisfaction is the driving force behind our work. If you have any other questions, feel free to contact us at any time.
+Scam: Okay, thanks, goodbye.
+VIC: Goodbye, and have a pleasant day.

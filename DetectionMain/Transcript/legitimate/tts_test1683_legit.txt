@@ -1,0 +1,10 @@
+VIC: Hello, is this Xin Yue Restaurant?
+Scam: Hello, yes it is. Would you like to make a reservation?
+VIC: Yes, I'd like to reserve a table for two tomorrow evening.
+Scam: Sure, what time tomorrow evening?
+VIC: Around 6:30.
+Scam: Alright, 6:30, a table for two has been reserved for you. Do you have any special seating requests? Such as a window seat?
+VIC: A window seat would be best if available.
+Scam: Understood, we'll try our best to arrange a window seat. Could you please provide your name and contact number?
+VIC: My name is Li Ming, and my phone number is 133-1234-5678.
+Scam: Alright, Mr. Li, everything has been noted. Tomorrow evening at 6:30, Xin Yue Restaurant, a window table for two. We look forward to your visit!

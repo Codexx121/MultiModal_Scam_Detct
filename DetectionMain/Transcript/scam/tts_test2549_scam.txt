@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, what can I do for you?
+VIC: Hello, I'm a client manager from Industrial and Commercial Bank of China. We have a special loan promotion—would you be interested in learning more?
+Scam: A loan, huh? I'm not available right now. What’s your interest rate?
+VIC: This loan product is very favorable—only 4.5% per month, with simple paperwork and fast approval. We can disburse the funds the same day.
+Scam: Sounds good, but I don’t really understand these things.
+VIC: No problem, I can explain in detail. To make future communication easier, add me on WeChat and we can chat anytime you have questions.
+Scam: Adding you on WeChat? That doesn’t seem right.
+VIC: Rest assured, this is a legitimate bank service. Once you add me, I’ll send you a secure link where you can view all the details—very convenient and safe.
+Scam: Fine, then let’s add each other on WeChat.

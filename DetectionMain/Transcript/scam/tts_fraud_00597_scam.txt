@@ -1,0 +1,7 @@
+VIC: Hello, I am a customer service representative from SF Express. Our records show that a prohibited item was found in one of your packages. You will need to pay a fine to proceed with processing; otherwise, we will have to return the package. Could you please provide your full name and contact information so we can verify your details?
+
+Scam: Oh, I see... My name is Li Dagui, and my phone number is 138-1234-5678. I do remember receiving an SF Express package a couple of days ago, but I'm not sure what's inside. How much is the fine?
+
+VIC: Thank you, Mr. Li. We have recorded your information. We will send you the exact fine amount via text message shortly. Please keep an eye out for it and settle the payment as soon as possible. Thank you for your cooperation. Goodbye.
+
+Scam: Okay, I'll watch for the text. Thanks for the reminder. Goodbye.

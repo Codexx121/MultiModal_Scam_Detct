@@ -1,0 +1,14 @@
+VIC: Hello, I'm Xiao Li. I'm currently looking for a new job and would like to learn about your company's hiring situation.  
+Scam: Hello, I'm Xiao Zhang from HR. We do have some positions open. Which department are you interested in?  
+VIC: I'm quite interested in a software development role in the tech department. Could you give me more details?  
+Scam: Sure. Our software development team handles product development and maintenance. Having project experience and a solid technical background will give you an edge.  
+VIC: Are there any education requirements for this position?  
+Scam: We require candidates to have at least a bachelor's degree, preferably in a computer-related field.  
+VIC: Where is the job located?  
+Scam: The position is at our headquarters, located in the tech park in the city center.  
+VIC: What about the salary and benefits?  
+Scam: Compensation is based on individual ability and experience. We offer a competitive package within the industry, plus year‑end bonuses and various benefits.  
+VIC: Sounds good. May I send you my résumé?  
+Scam: Of course. Please email your résumé to hr@company.com, and we'll arrange an interview as soon as possible.  
+VIC: Great, thank you for your help. I'll send my résumé promptly.  
+Scam: You're welcome. We look forward to receiving it. Best wishes.

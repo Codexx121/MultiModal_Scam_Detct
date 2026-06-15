@@ -1,0 +1,3 @@
+VIC: Hello, I'm a customer service representative from XX Express. Our system shows that one of your packages has been detained by customs for suspected contraband, and a fine must be paid before it can be released. Could you please verify your personal information so we can confirm that this package belongs to you?
+
+Scam: Hello, customer service from the courier company. This sounds serious. I have indeed received some strange packages recently, but I haven't purchased anything that could involve contraband. To verify, could you first tell me some basic details about the package, such as the sender and its contents, so I can check more thoroughly? Also, how much is the fine I need to pay?

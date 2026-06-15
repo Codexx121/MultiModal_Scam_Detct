@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from China Merchants Bank. My surname is Zhang. We have a special loan promotion—would you be interested in learning more?  
+Scam: A loan? I’ve actually been needing some cash flow lately. Could you give me the details?  
+VIC: Of course. This loan product has a very low interest rate and fast approval. You just need to provide some basic information and we can approve it quickly.  
+Scam: Sounds good. What do I need to do?  
+VIC: Simply click this link and follow the prompts to fill in your information.  
+Scam: A link? How do I know it’s safe?  
+VIC: Rest assured, we’re a legitimate bank. The link goes directly to our official application page and is completely safe.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, I’ll send it to you right away. Please hold on a moment.  
+Scam: Okay, thank you.

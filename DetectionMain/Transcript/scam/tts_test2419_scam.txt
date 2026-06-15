@@ -1,0 +1,14 @@
+VIC: Hello, is this Miss Zhang?
+Scam: Hello, who is this?
+VIC: Hi, I'm Manager Zhou from the Industrial and Commercial Bank. We recently launched a new loan product—no collateral, no guarantee, fast approval, low interest. Do you have any funding needs at the moment?
+Scam: I don't have any needs right now, thank you.
+VIC: Oh, would it be convenient for you to add me on WeChat? We can stay in touch and I can share more offers with you.
+Scam: Sure, add me. My WeChat is my phone number.
+VIC: Great, I'm Manager Zhou. I'll send you a QR code shortly so you can scan and add me on WeChat. If you have any questions, feel free to ask anytime.
+Scam: Okay, thank you.
+VIC: You're welcome. By the way, we also have an investment product with stable returns and low risk. Would you be interested in learning more?
+Scam: Sure, you can give me an introduction first.
+VIC: Alright, I'll send you a detailed overview and instructions via WeChat shortly. You can complete the purchase directly on WeChat—very convenient.
+Scam: Okay, I'll wait for your information.
+VIC: I'll send it to you soon. Also, if you have any questions, feel free to contact me anytime. I'll provide you with the most professional service. Have a pleasant day, goodbye.
+Scam: Thank you, goodbye.

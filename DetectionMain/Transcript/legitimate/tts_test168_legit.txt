@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang from the property management office. Your water and electricity bill for this month hasn't been paid yet.
+Scam: Really? How come I didn't receive any notification?
+VIC: Your phone might have blocked the message. I can resend a reminder to you.
+Scam: Sure, thank you.
+VIC: Alright, I'll send it to you right away. By the way, there are a few water pipe repairs happening in the community recently, which might affect the water supply. Would you like to store some water in advance?
+Scam: I'd better prepare some water ahead of time. It would be a real hassle if the water gets cut off.
+VIC: That's a good idea. Also, our property management has recently launched an online payment service. You can pay your water and electricity bills directly through our mini-program. It's very convenient.
+Scam: Online payment sounds great. I'll give it a try.
+VIC: Great. If you have any questions, feel free to contact us anytime, and we'll be happy to help.
+Scam: Thanks for the reminder. Your property management service is really thoughtful.

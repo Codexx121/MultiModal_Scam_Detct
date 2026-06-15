@@ -1,0 +1,10 @@
+VIC: Hi, can I still make an appointment for a haircut there?
+Scam: Sure, what time would you like to book?
+VIC: Preferably tomorrow at 3 PM, is that okay?
+Scam: 3 PM works. Do you have any special requests? Like a particular stylist or style?
+VIC: No special requests, just a regular trim, nothing too fancy.
+Scam: Alright, I'll book you for 3 PM tomorrow. Remember to come ten minutes early.
+VIC: Got it, thanks. By the way, do you offer drinks there?
+Scam: Yes, we have free mineral water and coffee. You can help yourself when you arrive.
+VIC: That's great, thanks. See you tomorrow.
+Scam: You're welcome, see you tomorrow.

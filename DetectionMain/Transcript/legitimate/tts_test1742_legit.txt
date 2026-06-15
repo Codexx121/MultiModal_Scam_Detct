@@ -1,0 +1,10 @@
+VIC: Hey, driver, I've been waiting for you at the bus stop up ahead. How come I haven't seen you yet?
+Scam: My app shows you're at the next intersection. Did you go the wrong way?
+VIC: No, I've been waiting here the whole time — right at the bus stop with the big billboard.
+Scam: Oh, I see. Hold on, I'll drive up a bit further and I should be able to see you.
+VIC: Okay, I'll wait here. Drive slowly and be safe.
+Scam: Got it. Don't worry, I'll be right there.
+VIC: Driver, I can see your car now — right up there under that streetlight.
+Scam: I see you. Go ahead and get in.
+VIC: Okay, driver. Thanks for the ride. Take me to People's Park.
+Scam: All aboard. Buckle up, and we're on our way.

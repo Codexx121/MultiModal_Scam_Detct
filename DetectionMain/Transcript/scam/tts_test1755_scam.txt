@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Bank of China Finance.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed you recently browsed loan products on our platform. Would you like to learn about our latest offers?  
+Scam: Oh, let me see. What promotions do you have?  
+VIC: We have low‑interest loans with fast approval and no collateral required.  
+Scam: Sounds good, but I've applied elsewhere and always get rejected.  
+VIC: Rest assured, our approval criteria are relatively lenient. As long as you provide some basic information, the approval rate is very high.  
+Scam: What do I need to do?  
+VIC: You can click the link we sent you, fill in some basic details, and then a dedicated representative will contact you.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I'll send you the link right away. Please keep an eye out for it.  
+Scam: Okay, thank you.

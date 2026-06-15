@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of the community.  
+Scam: Hello, are you there? Wait a moment, I'm coming down right away.  
+VIC: Okay, I'll wait here.  
+Scam: Do you see the security booth at the gate?  
+VIC: I see it, it's right at the entrance.  
+Scam: Tell the guard your name, and I'll have him let you in.  
+VIC: Got it, let me know when you're down.  
+Scam: Alright, I'm coming down now, just a moment.  
+VIC: No rush, take care on the way.  
+Scam: Thanks, see you in a bit.

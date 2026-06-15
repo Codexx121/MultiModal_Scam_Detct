@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hello, I'd like to inquire about your food delivery service.
+VIC: Hello, of course. How can I help you?
+Scam: I'd like to know your delivery hours and whether you have any discount promotions.
+VIC: Our delivery hours are from 11 a.m. to 9 p.m. As for discounts, orders over 50 yuan qualify for a 10-yuan reduction.
+Scam: Great. If I need to place an order, how should I go about it?
+VIC: You can order through our official website or mobile app, or you can call us directly to place an order. The phone number is 137***.
+Scam: If I order by phone, approximately how long will delivery take?
+VIC: Generally, it takes about 30 to 45 minutes from the time of ordering to delivery. The exact time depends on the volume of orders at that moment.
+Scam: Alright, thank you for your help.
+VIC: You're welcome. Feel free to contact us anytime if you have any questions. Have a wonderful day!

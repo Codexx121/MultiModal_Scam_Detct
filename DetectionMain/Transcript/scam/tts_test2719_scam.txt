@@ -1,0 +1,12 @@
+VIC: Hello, this is customer service from Shenzhen Bank. Are you Zhang Wei?  
+Scam: Yes, who is this?  
+VIC: We noticed that you recently applied for a loan on our website, but you haven't completed the final steps.  
+Scam: Oh, really? I did apply, but I haven't received any response.  
+VIC: Don't worry, we can help you with that. Just click the link now, finish the remaining steps, and the loan will be credited immediately.  
+Scam: Okay, how do I click the link?  
+VIC: Just reply to this message, and I'll send you the link.  
+Scam: Alright, I'll reply shortly.  
+VIC: Okay, hold on a moment, I'll send it right away.  
+Scam: Got it, I'll handle it right away.  
+VIC: Once you've completed the process, let me know. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

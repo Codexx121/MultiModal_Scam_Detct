@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, it's your old friend Xiao Li. There's a great money‑making opportunity right now—are you interested?  
+Scam: Oh, tell me about it. What kind of opportunity?  
+VIC: I recently joined an investment platform that focuses on cryptocurrency trading. The returns are very high. Want to earn some extra cash together?  
+Scam: Sounds good, but how do you know the platform is safe?  
+VIC: I did a lot of research before joining. The platform is legitimate and already has over a hundred thousand registered users. You can sign up for a trial account with as little as 100 yuan. To put your mind at ease, I’ll give you an invitation code—enter it when you register and you’ll get a newcomer bonus.  
+Scam: Alright, tell me how to register.  
+VIC: Great, just click this link and you’ll go straight to the platform’s registration page. Remember, you must use my invitation code when you sign up.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent. After you register, feel free to contact me if you have any questions. Wish you smooth investing—see you on the road to wealth!  
+Scam: Thanks, I’ll be careful.

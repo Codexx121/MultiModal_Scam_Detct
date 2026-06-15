@@ -1,0 +1,12 @@
+VIC: Hello, is this the property management for the community?  
+Scam: Hello, this is the community property management. How can I help you?  
+VIC: I'd like to know how the parking spaces are charged in our community.  
+Scam: Sure, our parking spaces are 300 yuan per month for a monthly lease, and 5 yuan per hour for temporary parking.  
+VIC: Oh, so if I rent for a month, can I come and go at any time?  
+Scam: Yes, after you rent for a month you'll have a fixed parking spot and can come and go whenever you like.  
+VIC: Okay, what if I move out—can I get a refund?  
+Scam: You can, but you need to give us thirty days' notice, and we will deduct a handling fee.  
+VIC: Got it. I'll come by this weekend to take a look, is that okay?  
+Scam: Of course, we have staff on duty over the weekend, you can just come over.  
+VIC: Great, thank you, see you this weekend.  
+Scam: You're welcome, see you this weekend, and have a pleasant day.

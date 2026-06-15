@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager at the Rural Commercial Bank.  
+Scam: Oh, hello.  
+VIC: We have a very good credit loan product with a low interest rate and fast approval. Do you have any funding needs recently?  
+Scam: Oh, I do need some money lately.  
+VIC: That's great—I can help you apply. You just need to download our official app, fill in some basic information, and you’ll get a quick approval.  
+Scam: Download the app? How do I do that?  
+VIC: You can click this link to download the app directly. The link is: http://example.com/app.  
+Scam: Okay, I’ll give it a try.  
+VIC: Once you’ve downloaded it, just register and fill out the details. If you have any questions, feel free to contact me anytime.  
+Scam: Alright, thanks.

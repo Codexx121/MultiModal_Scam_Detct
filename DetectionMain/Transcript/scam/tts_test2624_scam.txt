@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hmm, yes, who is this?  
+VIC: Mr. Li, good morning. I’m Manager Li from a financial consulting firm. You previously inquired about a small loan with us—do you remember?  
+Scam: Oh, yes, I do. Do you have any promotions?  
+VIC: Yes, Mr. Li. We’ve just launched a loan product that’s perfect for small and medium business owners—no collateral, no guarantee, fast approval, quick disbursement, and low interest. It’s ideal for someone like you.  
+Scam: Really? What’s the process?  
+VIC: It’s very simple, Mr. Li. Just download our company’s app, register, fill in the required information, and submit your application. We’ll approve it as soon as possible.  
+Scam: Download an app? Is it safe?  
+VIC: Absolutely safe, Mr. Li. Our app is nationally certified and will never leak your personal information. Plus, new users can claim a welcome gift when they download now.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, Mr. Li. You’ve made a wise choice. If you have any questions, feel free to contact me. Wishing you all the best.

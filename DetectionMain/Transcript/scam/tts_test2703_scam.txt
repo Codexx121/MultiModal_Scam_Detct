@@ -1,0 +1,10 @@
+VIC: Hello, this is the manager of the Jinhe Branch of Agricultural Bank. We have noticed some irregularities with your account and need to verify your identity information.  
+Scam: Oh, really? I haven't done anything recently.  
+VIC: The situation is that we detected large fund movements in your account. For security reasons, we need you to cooperate with a brief investigation.  
+Scam: Alright, what do I need to do?  
+VIC: First, I need you to provide your ID number and the phone number you have on file with the bank. We will send a verification code to your phone.  
+Scam: Oh, I see. Here it is: the ID number is 1234567890123, and the reserved phone number is 130123456.  
+VIC: Got it. The verification code has been sent; please check the SMS and tell me the code.  
+Scam: Let me see, the code is 6521.  
+VIC: Thank you for your cooperation. The final step, to confirm your account's security, is to enter the code on our secure website. I will send the link to you via SMS right away.  
+Scam: Okay, I'll wait for the text.

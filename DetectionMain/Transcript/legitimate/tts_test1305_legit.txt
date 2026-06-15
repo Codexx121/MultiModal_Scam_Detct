@@ -1,0 +1,10 @@
+VIC: Hello, I'm Zhang San. I booked a haircut at your shop for 3:30 this afternoon.
+Scam: Hello, Mr. Zhang San. I'm Xiao Wang from the hair salon. We've reserved a spot for you. Are you on your way now?
+VIC: I should be there in about ten minutes. Is there a long queue over there?
+Scam: It's not very busy right now. You probably won't have to wait long when you arrive. We'll get everything ready for you in advance.
+VIC: Great, I'll head over as soon as I can. Thank you.
+Scam: You're welcome. We'll be waiting for you. Please be safe on the road.
+VIC: By the way, my scalp has been a bit itchy lately. Do you have any recommended shampoos or hair care products?
+Scam: Yes, we have a shampoo suitable for sensitive scalps, along with a matching conditioner. They work quite well.
+VIC: I'd like to give it a try. Could you recommend something for me when I get there?
+Scam: Of course. I'll give you a detailed introduction when you arrive. I hope you'll like it.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I recently bought something from your store and there's a problem. I'd like to know how to handle it.  
+Scam: Hello, I'm customer service Xiao Zhang. I'm glad to assist you. What exactly is the issue you're encountering?  
+VIC: I bought an air purifier a few days ago, and after using it for a few days I've noticed it's making a lot of noise. I can't sleep at night.  
+Scam: I'm sorry for the inconvenience. Could you tell me the exact purchase date and the model of the product?  
+VIC: I bought it last Monday, and the model is Blue Sky Breeze A02.  
+Scam: Okay, let me check your order. Hmm, found it. In this situation you can choose to return or exchange. We can also provide a home service for you.  
+VIC: If I choose to exchange, how long will it take to complete?  
+Scam: We will arrange a staff member to pick up the item within three business days after you confirm the exchange, and we will replace it with a new product as soon as possible.  
+VIC: Alright, I'll go with the exchange. I hope this time it goes smoothly.  
+Scam: You won't be disappointed. Please leave your contact information and address, and we will arrange the process as soon as possible.

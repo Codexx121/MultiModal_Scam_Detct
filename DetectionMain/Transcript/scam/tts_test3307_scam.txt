@@ -1,0 +1,10 @@
+VIC: Hello, this is the Financial Security Service Center. I am Manager Li.  
+Scam: Hello, Manager Li. How can you help me?  
+VIC: We are currently conducting a financial security survey and have found that your account may be at risk of exposure.  
+Scam: Really? What should I do?  
+VIC: To ensure the safety of your funds, we need you to cooperate with us for a security verification.  
+Scam: Okay, what do I need to do?  
+VIC: You can click the link we sent you and follow the prompts.  
+Scam: Okay, I’ll do it right away.  
+VIC: If you encounter any problems during the process, feel free to contact me at any time.  
+Scam: Thank you, I’ll be careful.

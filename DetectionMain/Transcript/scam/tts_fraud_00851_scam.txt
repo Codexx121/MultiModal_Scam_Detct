@@ -1,0 +1,5 @@
+VIC: Hello, this is Xiao Zhang from the UnionPay Customer Service Center. One of your bank cards may be involved in an illegal transaction, and for the safety of your funds we need to take immediate action. Are you available to talk now?  
+Scam: Oh, I see... my bank card has a problem? (sounds a bit panicked) I have indeed received some strange messages lately. But how did you get my number?  
+VIC: We contacted you through the bank’s customer information database; this is our standard security procedure. I understand your concerns, but rest assured we are official UnionPay customer service and will not disclose any of your information. To verify your identity, I need to confirm some details—may I?  
+Scam: Sure, sure... (a little hesitant) What information do you need to verify? But my son often reminds me not to give out my bank card details to anyone, so I have to be careful.  
+VIC: I understand your worries. We just need to verify some basic information, such as your name and the last four digits of your ID number, to ensure we’re speaking with the actual cardholder. That will also keep your funds safer. You can feel free to provide that information.

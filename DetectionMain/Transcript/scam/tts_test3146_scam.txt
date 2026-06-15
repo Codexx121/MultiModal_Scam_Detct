@@ -1,0 +1,10 @@
+VIC: Hello, this is a SF Express customer service representative. You have a package that needs to be confirmed for receipt.  
+Scam: Oh, okay, I have indeed made some online purchases recently.  
+VIC: That's right, but we found some issues with your order information in our system and need your cooperation to resolve them.  
+Scam: What should I do?  
+VIC: To ensure your information is secure, we need you to verify your identity through a secure link.  
+Scam: A secure link? How do I use it?  
+VIC: You can click on this link and follow the instructions on the page.  
+Scam: Okay, I'll do it right now.  
+VIC: If you encounter any problems during the process, feel free to contact me at any time.  
+Scam: Thank you, I'll go ahead.

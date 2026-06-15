@@ -1,0 +1,10 @@
+VIC: Hello, this is the loan service center of Guotai Bank. I'm Manager Li. I see that your credit record is excellent, and we can offer you a low‑interest loan of 100,000 yuan. Are you interested in learning more?  
+Scam: A loan? I'm a bit short on cash right now, but I have thought about borrowing to expand my small business.  
+VIC: Yes, there's a perfect opportunity right now. You can apply through our official app—it's very convenient and the approval rate is high. Just download the app, register an account, and submit some basic information.  
+Scam: Is it really that easy? Then I’ll give it a try.  
+VIC: Exactly, just click this link, https://example.com/app, to download our official app. I can also give you an internal link for faster, more secure access.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great, after downloading, remember to register an account. If you encounter any problems, you can contact me directly; my phone number is 13800138000.  
+Scam: Alright, thank you for your help.  
+VIC: You're welcome. I wish you a smooth application. If you need anything, you can also add me on WeChat for further contact.  
+Scam: Will do, thanks.

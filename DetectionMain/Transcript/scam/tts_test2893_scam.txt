@@ -1,0 +1,19 @@
+VIC: Hello, this is a client manager from Shenzhen Bank. I saw that you had a loan inquiry with us before, and we now have a special loan product with an interest rate as low as 0.02%. Would you like to learn more?
+
+Scam: Sure, I'd like to hear about it. What are the conditions for your loan product?
+
+VIC: As long as you have a stable source of income and a good credit history, you can apply. To simplify the process, I suggest you download our app, where you can apply directly—it's very convenient.
+
+Scam: Download the app? I'm worried it might not be secure.
+
+VIC: Rest assured, our app is legitimate and fully secure. If you're concerned, you can first provide some basic information over the phone, and I’ll help you pre‑screen. Once approved, you can then download the app to fill in the detailed information.
+
+Scam: I can provide the information, but will you leak my personal data?
+
+VIC: Absolutely not. We take customer information confidentiality very seriously. To give you more peace of mind, I’ll send you a link where you can see our official security statement.
+
+Scam: Okay, send me the link.
+
+VIC: Sure, just a moment—I’ll send it right away. Once you receive it, check it out, and if you have any questions, feel free to contact me.
+
+Scam: Alright, I’ll wait for your link.

@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, who is this?  
+VIC: I'm Manager Li from Guang'an Bank. You're one of our major clients, and I wanted to recommend a wealth‑management product to you.  
+Scam: Oh, really? I've been looking to invest in some products lately.  
+VIC: Great! This product has a very high return and very low risk—perfect for you.  
+Scam: What do I need to do?  
+VIC: Just click this link, register for our investment platform, and you can start investing.  
+Scam: Okay, let me take a look.  
+VIC: Also, Mr. Zhang, we have a limited‑time promotion: the first 100 registrants will receive an extra return bonus.  
+Scam: I better act fast, thank you, Manager Li.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Good luck with your investment.

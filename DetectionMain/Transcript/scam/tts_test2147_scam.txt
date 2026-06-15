@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hi, who is this?
+VIC: Hello, I'm Xiao Zhang from the Credit Center of Construction Bank. I have some good news for you.
+Scam: What good news?
+VIC: Here's the deal: our bank now has a special loan program for small and medium-sized enterprises, with amounts up to 500,000, very low interest rates, and fast approval.
+Scam: Really? I actually need some cash flow right now.
+VIC: Exactly, this loan is perfect for you. To give you more details, I have a link you can click to see the full information.
+Scam: A link? How do you send it to me?
+VIC: Just download our official app, register, and you'll see the link—it's that easy.
+Scam: How do I download the app?
+VIC: You can search for our name in your phone's app store, or I can send you a direct download link; just click it and it will install.
+Scam: Okay, I'll give it a try.
+VIC: Great, remember to register after you download it. If you have any questions, feel free to contact me.

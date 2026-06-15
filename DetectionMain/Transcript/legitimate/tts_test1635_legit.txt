@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: Hey, hi. I just checked, and my train should arrive at 2:30 in the afternoon.
+Scam: Okay, I've got the general idea. Don't rush — I'm on my way too.
+VIC: Yeah, so where are you right now?
+Scam: I just left the office. I should be there in about half an hour.
+VIC: Alright, then I won't rush to get off the train. Just give me a call when you arrive.
+Scam: Sure, no problem. I'll contact you as soon as I get there. Don't worry.
+VIC: Okay, thanks. Be careful on the road.
+Scam: Alright, you too. See you in a bit.

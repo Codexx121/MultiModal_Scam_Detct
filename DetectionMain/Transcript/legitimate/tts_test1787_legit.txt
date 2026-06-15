@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li. I'd like to ask for your thoughts on our restaurant's new dishes today.
+Scam: Hello, Xiao Li, new dishes? I haven't tried them yet.
+VIC: Well, we've recently launched several new dishes, and I heard you're a regular at our restaurant, so I'd love to hear your opinion.
+Scam: Oh, I see. Then I can go and give them a try.
+VIC: Great! You can come this weekend, and we'll reserve a spot for you.
+Scam: The weekend works, but what time should I arrive?
+VIC: If it's convenient for you, how about around 6 PM?
+Scam: 6 PM works. I'll make a reservation in advance.
+VIC: Sure, I'll book it for you right away. Also, we have a new dish tasting voucher that you can use when you come.
+Scam: Wonderful, thank you for arranging everything.
+VIC: You're welcome. We look forward to your visit. If you need any help, feel free to call me anytime.

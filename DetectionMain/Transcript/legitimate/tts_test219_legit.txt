@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Are you there?  
+Scam: Hello, Xiao Li, I'm here. What's up?  
+VIC: I booked a table at your restaurant recently, but something urgent came up and I might be a bit late.  
+Scam: No problem, how long do you think you'll be?  
+VIC: About forty minutes late. Is that okay?  
+Scam: That's fine, we'll hold the table for you. Drive safely.  
+VIC: Thanks, and one more thing—when I booked, I chose a window seat. Will that still be available?  
+Scam: Of course, we'll do our best to honor your request, but if the window seat is taken by another guest when you arrive, you may need to adjust slightly.  
+VIC: Got it, I understand. Thank you for your cooperation.  
+Scam: You're welcome. If you have any questions, feel free to contact us anytime. We're here to help.

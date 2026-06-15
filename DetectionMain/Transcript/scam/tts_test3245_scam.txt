@@ -1,0 +1,10 @@
+VIC: Hello, I’m a customer service representative from Ali Finance. You have a loan limit of 50,000 yuan under your name, no collateral required, and the interest rate is very low. Would you be interested in learning more?  
+Scam: A loan? I don’t need money right now.  
+VIC: Well, it’s worth knowing about it, just in case you need it in the future. Our loan application process is very simple; you only need to provide some basic personal information, and we can approve it quickly.  
+Scam: How do I apply?  
+VIC: It’s very easy. Just download our official app, register an account, and follow the prompts to fill out your details.  
+Scam: Download an app? How will I know this app is yours?  
+VIC: You can search for our official website and download the app from there, or I can send you a direct download link, which is more convenient.  
+Scam: Send a link? I’m worried it might be risky.  
+VIC: Rest assured, our link is safe, and we provide professional customer support. If you have any questions, you can contact us at any time.  
+Scam: Okay, then send me the link.

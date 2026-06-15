@@ -1,0 +1,10 @@
+VIC: Hey, are you inside that tech park?
+Scam: Yeah, I'm here. What's up?
+VIC: I can't get in with the delivery. Your entrance is locked.
+Scam: Oh, just tell the security guard that I'm here waiting for you.
+VIC: The security guard isn't around. I can't reach anyone.
+Scam: I see. Then I'll come out to get it. Wait there for a bit.
+VIC: Okay. Call me when you're on your way. I'll be waiting at the entrance.
+Scam: Sure, I'm heading over now. Don't worry.
+VIC: Alright, thanks.
+Scam: No problem. See you in a bit.

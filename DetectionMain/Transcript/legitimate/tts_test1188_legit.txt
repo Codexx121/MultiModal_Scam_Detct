@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li. I just saw your car repair service on your website and wanted to learn more about it.
+Scam: Hello, Mr. Xiao Li. I'm customer service representative Xiao Zhang. It's my pleasure to serve you. What would you like to know?
+VIC: I'd like to know about your tire replacement service. How much does it cost approximately?
+Scam: The tire replacement service fee varies depending on the tire model and brand. Generally, the service fee for replacing one tire is fifty yuan, and the tire price will be determined based on the specific situation.
+VIC: Oh, I see. If I have a tire that needs replacing, can I just bring it over directly?
+Scam: Of course. You can bring it directly, and our technician will inspect and replace it for you.
+VIC: Great. When would be a convenient time for me to come by?
+Scam: Our business hours are from 9 a.m. to 6 p.m. You can come by anytime. If you're concerned about wait times, you can make an appointment in advance, and we'll reserve a time slot for you.
+VIC: Then I'd like to book an appointment for tomorrow at 10 a.m. Is that okay?
+Scam: Sure, I'll book your appointment for tomorrow at 10 a.m. Remember to bring the tire that needs replacing. If you have any other questions, feel free to ask anytime.
+VIC: Great, thank you. See you tomorrow.
+Scam: You're welcome. See you tomorrow. Have a wonderful day!

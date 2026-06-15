@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I booked a housekeeping service for 2 p.m. on your platform yesterday, but no one has shown up yet.  
+Scam: Hello, Xiao Li, this is customer service representative Xiao Zhang. I'm very sorry for the inconvenience. Let me check the details of your appointment.  
+VIC: Sure, thank you.  
+Scam: I see that a morning order was cancelled, so our staff had to handle that, which caused a delay.  
+VIC: What should we do now? I have other things to take care of at home.  
+Scam: We sincerely apologize. We'll dispatch someone immediately; they should arrive in about thirty minutes. If that timing doesn't work for you, we can reschedule.  
+VIC: Let's stick to the original plan; I'll wait.  
+Scam: Okay, we apologize again for the delay. Our staff will be there as soon as possible. If you need any further assistance, please feel free to contact me.  
+VIC: Alright, thank you for your help.  
+Scam: You're welcome. We look forward to providing you with quality service. Goodbye.

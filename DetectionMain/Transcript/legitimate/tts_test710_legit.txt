@@ -1,0 +1,11 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: I'm Xiaoming. How have you been lately?  
+Scam: I'm doing well, just pretty busy with work. How about you?  
+VIC: I'm fine, just the weather's been changing a lot and I've caught a bit of a cold.  
+Scam: Then take care of yourself and drink plenty of hot water.  
+VIC: Thanks. By the way, are you free next weekend? How about we go hiking together?  
+Scam: Sure, I was actually hoping to get outdoors.  
+VIC: Great! Let's meet at the foot of the mountain at 9 a.m. on Saturday.  
+Scam: Sounds good, see you Saturday at nine. Bring plenty of water—there might not be any vendors up there.  
+VIC: Got it, thanks for the reminder. See you then.

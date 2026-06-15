@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'd like to inquire about your haircut services.  
+Scam: Hello, Xiao Li, I'm Xiao Wang from the barbershop's customer service. How can I help you?  
+VIC: I'd like to know what haircut packages you offer. What options are available?  
+Scam: We have basic haircuts, trendy styling, and a full package that includes washing, cutting, and blow‑drying. Which one are you interested in?  
+VIC: I'd like details on the full package that includes washing, cutting, and blow‑drying. How much does it cost?  
+Scam: The full package is 80 yuan and includes shampoo, haircut, and blow‑dry styling.  
+VIC: Okay, do I need to make an appointment in advance?  
+Scam: Yes, to ensure you have enough time to enjoy our service, we recommend booking ahead.  
+VIC: Can I book for tomorrow at 3:30 PM?  
+Scam: Tomorrow at 3:30 PM works. I'll reserve it for you. Please arrive ten minutes early.

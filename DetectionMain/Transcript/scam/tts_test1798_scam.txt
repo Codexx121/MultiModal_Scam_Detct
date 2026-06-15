@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service of Haitan Investment Company, I'm Xiao Li. We noticed that you previously browsed investment products on our platform. I wonder if you have any investment plans recently?  
+Scam: Oh, hello, I don't have any investment plans right now.  
+VIC: Understood, but I have a particularly good opportunity. Our company has just launched a high‑yield investment product with an annualized return of up to 10%, very low risk, and there’s a limited‑time discount right now. Would you like to learn more?  
+Scam: Sounds nice, but I’m not very familiar with these. Could you explain in detail?  
+VIC: Of course. This product is perfect for beginner investors, and our client managers will provide one‑on‑one service, handling your investments and guaranteeing your returns. If you’re interested, you can register an account first, and then our client manager will contact you.  
+Scam: What information is required to register an account?  
+VIC: Very simple—you just need to provide your name, ID number, and mobile phone number. We’ll review it on the backend, and once approved you can start investing.  
+Scam: Okay, how do I register?  
+VIC: You can click this link directly or scan the QR code I sent you to go to our registration page and follow the prompts.  
+Scam: Alright, thank you for the introduction. I’ll consider it.

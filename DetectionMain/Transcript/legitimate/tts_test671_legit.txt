@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'm calling to inquire about your haircut appointment service.  
+Scam: Hello, Xiao Li, I'm the salon's customer service representative, you can call me Xiao Zhang. How can I help you?  
+VIC: I'd like to know your business hours and how far in advance I need to book a haircut.  
+Scam: Our hours are from 9 a.m. to 8 p.m., and we recommend making a haircut appointment at least one day ahead.  
+VIC: So could I book for tomorrow at 3:30 p.m.?  
+Scam: Yes, we have an opening at 3:30 p.m. tomorrow, and I can schedule it for you.  
+VIC: Great, what information do you need?  
+Scam: Just your name and contact details, and I'll record them. You'll receive a text reminder.  
+VIC: My name is Xiao Li, and my phone number is 12345678901.  
+Scam: Okay, Xiao Li, I've booked a haircut for you tomorrow at 3:30 p.m.; you'll get a reminder text. Is there anything else I can help you with?

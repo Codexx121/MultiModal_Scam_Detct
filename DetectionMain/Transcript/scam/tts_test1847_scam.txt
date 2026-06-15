@@ -1,0 +1,14 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, this is me. Who are you?
+VIC: Oh, I'm a customer service manager from SuDai Finance. We've noticed that you recently have a need for working capital, and we'd like to know if you are considering applying for a quick loan.
+Scam: Oh, a loan. How do I apply?
+VIC: It's very simple. Just download our SuDaiBao app, follow the prompts to fill out your information, and once approved you can receive the funds as soon as the same day.
+Scam: Sounds good, but is there a fee?
+VIC: The fee is very low—just one percent of the loan amount—and it can be deducted from the loan itself after approval.
+Scam: What about the interest?
+VIC: The interest is also reasonable—an annual rate of only 3.5%, far below the market average.
+Scam: How can I be sure you’re legitimate?
+VIC: We are a nationally certified, legitimate financial institution, and all of our operations are regulated. You can rest assured. In addition, we offer a free credit assessment for new users at no cost.
+Scam: Okay, I'll give it a try.
+VIC: Great! Just scan the QR code I’ll send you to download the app, then register and fill in the required information.
+Scam: Alright, I’ll do that shortly.

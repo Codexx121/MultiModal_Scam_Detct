@@ -1,0 +1,10 @@
+VIC: Hello, I’m Manager Zhang from the Credit Department at China CITIC Bank. We have a special loan product that I’d like to tell you about—are you interested?  
+Scam: Oh, a loan? I do have a bit of cash flow need right now.  
+VIC: Great! This loan product is perfect for you. To make sure your information is accurate, I’ll need some personal details: your ID number, bank card number, and a verification code.  
+Scam: Sure, here you go. My ID number is 123456789012345, my bank card number is 678901234567890123, and the verification code is 45678.  
+VIC: Thank you for your cooperation. I’ve recorded everything. To complete the final review, you need to click this link to download our official app and follow the instructions.  
+Scam: Okay, I’ll download it right away.  
+VIC: After downloading, be sure to enter the verification code 45678 in the app so the loan can be processed smoothly. If you have any questions, feel free to contact me.  
+Scam: Got it, thanks Manager Zhang. I’ll finish it as soon as possible.  
+VIC: You’re welcome. Best of luck. If you have any questions, just let me know. Goodbye.  
+Scam: Okay, goodbye.

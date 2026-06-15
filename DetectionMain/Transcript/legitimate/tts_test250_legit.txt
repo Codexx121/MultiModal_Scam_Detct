@@ -1,0 +1,10 @@
+VIC: Hello, is the flower shop near my house still open?  
+Scam: Hello, yes it is. How can I help you?  
+VIC: I'd like to order a bouquet to give to my friend tomorrow.  
+Scam: Sure, what kind of bouquet are you looking for?  
+VIC: Just something that looks warm, preferably in pink tones.  
+Scam: Okay, for a pink bouquet we have a mix of pink roses with small daisies. How does that sound?  
+VIC: Sounds good, my friend will probably like it. How much is it?  
+Scam: That combination is 200 yuan, free shipping.  
+VIC: Alright, I'll take that. Can it be delivered to this address tomorrow afternoon?  
+Scam: Yes, just give me the address and we'll deliver it on time.

@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to ask if you have any one‑day tour packages suitable for a weekend getaway.
+Scam: Of course! We have many one‑day tours for weekend trips. What type of attractions are you interested in?
+VIC: I prefer natural scenery, like mountains and water. Can you recommend a few places?
+Scam: Sure. One route takes you to Yunshan Lake Scenic Area. The scenery is beautiful, and there are hiking trails—perfect for relaxing.
+VIC: Sounds good. How long does that itinerary take?
+Scam: It takes about eight hours: depart at 8 a.m. and return around 4 p.m.
+VIC: What’s the price for this package?
+Scam: The price is 150 yuan per person, which includes round‑trip transport, lunch, and entrance tickets.
+VIC: Okay, I’ll think about it. If I decide to go, how do I book?
+Scam: You can book directly on our website or call our customer service at 400‑151‑515. Our service hours are 9 a.m. to 6 p.m.
+VIC: Thanks for the detailed information. I’ll consider it.
+Scam: You’re welcome. If you have any other questions, feel free to ask. Have a great day!

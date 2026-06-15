@@ -1,0 +1,14 @@
+VIC: Hello, is this Xiao Li?
+Scam: Yes, who's this?
+VIC: It's Xiao Wang, remember me? We had dinner together last time.
+Scam: Oh, I remember now, Xiao Wang, hello.
+VIC: How have you been lately? I heard you changed jobs?
+Scam: Yeah, I switched to a new position. I'm now a product manager at an internet company.
+VIC: That's great. Is work going well?
+Scam: It's okay. It was a bit hectic at first, but I'm slowly getting used to it. What about you? What have you been up to lately?
+VIC: Me? I've been preparing for a new project. It's a bit busy, but manageable.
+Scam: That's great. Let's get together sometime — it's been a long time since we last met.
+VIC: Sure, when are you free? How about the weekend?
+Scam: The weekend should work. What time exactly?
+VIC: How about 2 PM? Let's meet at the usual spot.
+Scam: Sounds good, no problem. See you then.

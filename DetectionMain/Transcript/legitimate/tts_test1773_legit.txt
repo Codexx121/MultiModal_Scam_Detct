@@ -1,0 +1,13 @@
+VIC: Hello.
+Scam: Hello.
+VIC: Is this Xiao Liu?
+Scam: Yes, this is Xiao Liu. Who's speaking?
+VIC: I'm a server from Happy Restaurant. You previously placed an order with us. I'm calling to ask if you're free this weekend — we'd love to prepare a family gathering for you.
+Scam: A family gathering? We are free this weekend. Do you have any recommended set menus?
+VIC: We have a Family Joy Set Menu, which includes main courses, soups, and desserts for ten people — perfect for a family gathering.
+Scam: That sounds great. How much does it cost?
+VIC: The Family Joy Set Menu is 500 yuan. If you'd like to add extra dishes, we'll calculate the cost based on your selections.
+Scam: We'd like to book that set menu, then. Saturday evening at 6 PM.
+VIC: Great. Saturday at 6 PM — we'll reserve a spot for you. If you have any other requests, feel free to contact us anytime.
+Scam: Sounds good. Thanks. See you then.
+VIC: See you then. Have a wonderful day.

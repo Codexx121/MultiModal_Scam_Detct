@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: This is customer service from Happy Shopping Mall. There was an issue with a product you purchased on our platform, and we need to process a refund for you. Is that convenient?  
+Scam: Oh, really? How do I get the refund?  
+VIC: To ensure the security of your account, we need you to verify your identity first. Just provide your name and the phone number you used when you made the purchase.  
+Scam: Okay, my name is Li Ming, and the phone number is 13812345678.  
+VIC: Thank you, Mr. Li. Your information has been verified. To expedite the refund, you need to click the link we will send you and fill in the required details.  
+Scam: Alright, I’ll do that right away.  
+VIC: Okay, please hold on. Our system will immediately send the link to your phone. Please keep an eye out for it.  
+Scam: Got it, I’m filling it out now.  
+VIC: If you have any questions, feel free to contact our customer service. Once the process is complete, we’ll refund the amount back to your account as soon as possible.  
+Scam: Thank you, that puts my mind at ease.

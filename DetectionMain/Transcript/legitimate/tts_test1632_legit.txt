@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Ming. I'd like to inquire about your restaurant's signature dishes.
+Scam: Hello, I'm Xiao Hong, a server at the restaurant. Our signature dishes include braised pork, steamed fish, and spicy stir-fry hot pot. Which dish would you like to know more about?
+VIC: I'd like to learn more about the steamed fish. How much does it cost?
+Scam: The steamed fish is sixty-eight yuan. It's made with fresh sea bass, prepared in a light and healthy style, and is very popular among our guests.
+VIC: That sounds great. What time does your restaurant open in the evening?
+Scam: Our restaurant opens at 5:30 PM and stays open until 10 PM.
+VIC: Great. Can I make a reservation for 7 PM tonight?
+Scam: Of course. How many people will be dining?
+VIC: Four people.
+Scam: Alright, I've made the reservation for you. Just come directly at that time. If there are any changes, please let us know in advance.
+VIC: Okay, thank you for your help.
+Scam: You're welcome. We look forward to your visit. Have a wonderful day. Goodbye.

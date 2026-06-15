@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I'm looking to buy a computer recently. Could you help me with a recommendation?
+Scam: Hello, Xiao Zhang, of course. What will you mainly use the computer for? Office work or gaming?
+VIC: Mainly for office work, and occasionally for gaming.
+Scam: Got it. Then I'd recommend a great value computer for you. It has an Intel Core 10th generation processor, 8GB of RAM, a 500GB solid-state drive, and it's priced around 5,000.
+VIC: Sounds good. How's the battery life on this computer?
+Scam: The battery life on this computer is quite good. Under normal usage, it can last around eight hours.
+VIC: Then I've decided to buy this one. Do you have it in stock?
+Scam: We currently have it in stock. You can come to the store to pick it up, or we can have it delivered to you by courier.
+VIC: I live in Tian'an District. How long would delivery take?
+Scam: Based on the address you provided, it would generally take about two to three days to arrive.

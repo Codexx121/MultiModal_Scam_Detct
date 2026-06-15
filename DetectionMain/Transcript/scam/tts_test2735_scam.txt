@@ -1,0 +1,12 @@
+VIC: Hello, this is the Alibaba Financial Services Center. I am Customer Service Manager Xiao Zhang.  
+Scam: Hello, what can I do for you?  
+VIC: We’ve noticed your recent transaction history on our platform and think you might have a need for working‑capital financing.  
+Scam: Oh, really?  
+VIC: Yes, we have a special loan program that offers low interest rates, no collateral, and fast disbursement.  
+Scam: That sounds good, but I’ve never heard of your service.  
+VIC: It’s a new program that just launched. To attract new customers, we’re offering extra perks for early applicants.  
+Scam: How do I apply?  
+VIC: It’s very simple. Just click this link to download our app, then fill out the required information.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you run into any issues after downloading, feel free to contact me. Here’s my WeChat—add me so we can stay in touch.  
+Scam: Sure, I’ll add you. Thank you.

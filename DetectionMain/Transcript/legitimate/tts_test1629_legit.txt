@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Wang. I just bought a piece of clothing from an online store, but I think I may have selected the wrong size.
+Scam: Hello, Xiao Wang. I'm Customer Service Representative Xiao Zhang. How can I help you?
+VIC: I'd like to know, if I want to exchange it for a different size, what should I do?
+Scam: You can apply for a return or exchange. We support no-questions-asked returns and exchanges within seven days.
+VIC: How do I go about doing that?
+Scam: You can go to the order details page, click "Apply for After-Sales Service," then select "Exchange," and fill in the relevant information.
+VIC: After I apply, how long will the exchange take?
+Scam: Generally, we will process the exchange and ship out the new item within three to five business days after we receive the returned product.
+VIC: Okay, I also wanted to ask, am I responsible for the shipping cost?
+Scam: If the exchange is due to a product quality issue or a size discrepancy — something that's our platform's responsibility — we will cover the shipping cost. If the exchange is for personal reasons, then you would need to bear the shipping cost yourself.
+VIC: I understand. Thank you for your help. I'll follow the steps you described.
+Scam: You're welcome. If you have any other questions, feel free to contact us anytime. Have a wonderful day!

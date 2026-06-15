@@ -1,0 +1,16 @@
+VIC: Hello, this is the real estate agency. I'm calling to ask if your house is still available for rent?
+Scam: Hello, yes, it's still available. Which community is the house in?
+VIC: The one near the subway station, Sunshine Garden Community.
+Scam: Yes, that house is still available for rent.
+VIC: Great, how big is that house?
+Scam: It's two bedrooms and one living room, about eighty square meters.
+VIC: What's the rent?
+Scam: The rent is one thousand eight hundred yuan per month.
+VIC: Are the furniture and appliances fully equipped?
+Scam: Yes, all furniture and appliances are included, ready to move in.
+VIC: That's great. I have a client who's been very interested in this type of property recently.
+Scam: You can bring them to see it. When would be a convenient time for a viewing?
+VIC: Would this weekend around ten in the morning work?
+Scam: Sure, I'll be home waiting for you then.
+VIC: Great, thanks. See you then.
+Scam: Sure, goodbye.

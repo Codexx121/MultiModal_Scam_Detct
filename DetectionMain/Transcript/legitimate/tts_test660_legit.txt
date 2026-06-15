@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from the delivery company. Your package will be delivered to your home between 3 and 4 p.m. today. Can you confirm that you'll be home?
+Scam: Hello, I should be home at that time, but I might go out for a bit.
+VIC: I see. Then we can give you a call at three o'clock to confirm. Does that work for you?
+Scam: That works, but I usually don't answer calls from unknown numbers. What's your phone number?
+VIC: Our company number is 400‑123‑456. You can save it so you won't miss our call.
+Scam: Okay, I'll save it. What if I'm not home when the delivery arrives?
+VIC: If you're not home, we can temporarily store the package in a nearby locker, or arrange a new delivery time.
+Scam: Where is the locker?
+VIC: The locker is on the right side of the north gate of the residential complex. Just follow the instructions in the SMS to pick up your package.
+Scam: Got it, thank you for your help.

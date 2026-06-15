@@ -1,0 +1,14 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you, hello.  
+VIC: I'm Xiao Ming. Are you looking for a shop to rent out?  
+Scam: Yes, that's right. I do have a shop available for rent.  
+VIC: Where is the shop located?  
+Scam: It's on a commercial street in the city center, with very convenient transportation.  
+VIC: I see. What kind of business was the shop used for?  
+Scam: It used to be a coffee and light‑food place. The lease has expired, and we're looking to rent it out again.  
+VIC: Got it. Do you have any requirements for the new tenant?  
+Scam: We hope the new tenant can bring some fresh concepts, preferably related to food and beverage.  
+VIC: Okay, what about the rent?  
+Scam: The rent is negotiable; it will depend on the type of business you plan to run.  
+VIC: Understood. Can I come take a look?  
+Scam: Of course, when would be convenient for you?

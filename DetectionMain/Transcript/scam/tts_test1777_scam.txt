@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Zhang, a client manager at Agricultural Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We noticed your recent loan application with us, and we have a preferential loan amount we can offer you.  
+Scam: Really? That's great.  
+VIC: Yes, but the preferential amount is limited, so we need you to confirm it as soon as possible.  
+Scam: How do I confirm?  
+VIC: You can click the link in the text message we sent you, fill in the required information, and the application will be completed.  
+Scam: Okay, let me check the message.  
+VIC: Hold on a moment, I'll send it to you right now.  
+Scam: Got the message, I'll fill it out right away.  
+VIC: Great, if you have any questions, feel free to contact me.

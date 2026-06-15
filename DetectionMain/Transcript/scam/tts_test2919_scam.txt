@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, this is Huaxing Bank. I'm customer service representative Xiao Zhang. We’ve recently launched a special loan program for small‑business owners. I wonder if you’d be interested in learning more?
+Scam: A loan? I haven’t thought about that.
+VIC: Here’s the deal: our loan program is very favorable—interest rates as low as 3%, fast approval, and quick disbursement. It’s perfect for cash‑flow needs.
+Scam: Sounds good, but I’m not very familiar with these things.
+VIC: No problem, I can give you a detailed explanation. To make it easier, I can add you on WeChat and send you the materials. How does that sound?
+Scam: Adding on WeChat works, but is this loan really legitimate?
+VIC: Absolutely no issue—we’re a reputable bank and all procedures are fully compliant. Just prepare the required documents and you can complete the application quickly.
+Scam: Alright, add me on WeChat and I’ll look at the information.
+VIC: Sure, I’ll add you right away. Once we’re connected, I’ll send you the detailed materials, and you can contact me anytime with questions.

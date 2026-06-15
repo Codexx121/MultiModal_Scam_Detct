@@ -1,0 +1,10 @@
+VIC: Hello, where are you now?  
+Scam: Hey, hello, I've already arrived at the parking lot. Are you close?  
+VIC: I'm still on the road, probably need about ten more minutes.  
+Scam: Okay, I'll wait for you in the parking lot. It's pretty big here, easy to find.  
+VIC: Got it. Is there a big sign at the entrance of the parking lot?  
+Scam: Yes, there's a large sign at the entrance that says "Parking Lot," and there's a charging station next to it.  
+VIC: Okay, I've noted that, so I shouldn't get lost.  
+Scam: Yeah, no problem. Just follow the navigation.  
+VIC: Will do. I'll call you when I arrive.  
+Scam: Alright, I'll wait for your call. Drive safely.

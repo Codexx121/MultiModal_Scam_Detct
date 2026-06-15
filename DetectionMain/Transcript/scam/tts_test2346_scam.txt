@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: I'm Manager Li from the Credit Department of Guangfa Bank. We have a loan product with a very low interest rate. Would you like to learn more about it?
+Scam: Oh, sure, I'd like to learn more.
+VIC: Great, this loan product is specially designed for premium customers. You only need to provide some basic information to get fast approval.
+Scam: What do I need to do?
+VIC: Just click this link and fill in some basic details, and a dedicated representative will contact you.
+Scam: Okay, I'll give it a try.
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me. To make future communication easier, shall we add each other on WeChat?
+Scam: Sure, I'll add you on WeChat.

@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Liu, a credit officer from XX Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, our bank has just launched a low‑interest loan product that’s perfect for anyone needing funds. Do you have any short‑term financing needs right now?  
+Scam: Not at the moment, thank you.  
+VIC: I see. But if you ever need it in the future, you can consider it. I can add you on WeChat so you can reach out to me anytime.  
+Scam: I’ll pass on WeChat; if I really need something I’ll contact the bank myself.  
+VIC: That’s fine, but I do have a dedicated link you can click to learn more about our loan product—very convenient.  
+Scam: I won’t click the link; I’m worried it’s not safe.  
+VIC: Rest assured, the link from our bank is completely secure and poses no risk. If it’s more convenient, I can help you download our app for easier access.  
+Scam: No need to download the app, thanks.  
+VIC: Alright, but I still want to remind you that this loan product is truly advantageous. If you ever need it, feel free to contact me. Here’s my phone number—please note it: 13812345678.  
+Scam: Got it, thank you.  
+VIC: You’re welcome. I won’t bother you further; feel free to reach out with any questions. Goodbye.  
+Scam: Goodbye.

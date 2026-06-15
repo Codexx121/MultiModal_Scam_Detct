@@ -1,0 +1,15 @@
+VIC: Hello, is this Xiaoming?
+Scam: Yeah, yes, is Xiaoming there?
+VIC: He is, hold on a second, I'll get him.
+Scam: Okay, thanks.
+VIC: Xiaoming, phone call.
+Scam: Coming, coming.
+VIC: Hello, Xiaoming, this is Xiaohua.
+Scam: Hi, Xiaohua, what's up?
+VIC: So, we're planning to go camping in the suburbs this weekend, are you interested in coming along?
+Scam: Really? That's awesome, I was just worried about having nothing to do this weekend.
+VIC: That's great, we'll probably meet at the park around eight on Saturday morning, then head out together.
+Scam: Alright, I got it, I'll be there on time.
+VIC: Okay, see you then.
+Scam: Yeah, see you then, hanging up now.
+VIC: Okay, bye.

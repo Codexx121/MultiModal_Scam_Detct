@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, who are you?  
+VIC: Hi, I’m a customer service representative from some e‑commerce platform. We’ve noticed that the item you recently purchased from us has a quality issue, and we need to process a refund for you.  
+Scam: Oh, really? What do I need to do?  
+VIC: To ensure the safety of your funds, we need you to first download a security app. This is our official security software.  
+Scam: Download an app? How do I do that?  
+VIC: Just open your phone’s app store, search for “Secure Pay,” download and install it, and then you can proceed with the refund.  
+Scam: Okay, I’ll download it right away.  
+VIC: Once it’s installed, open the app, tap “Contact Customer Service” in the upper right corner, enter your order number and name, and we’ll handle it immediately.  
+Scam: Got it, I’ll do that now. Thanks.

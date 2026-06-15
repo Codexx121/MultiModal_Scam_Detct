@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your haircut appointment service.
+Scam: Hello, I'm a customer service representative. I can help you book an appointment. What time slot would you like to schedule?
+VIC: I'd like to book this Saturday at 3 PM. Is that available?
+Scam: Sure, Saturday at 3 PM — we still have availability at that time.
+VIC: That's great. What information do I need to provide?
+Scam: Please provide a mobile phone number so we can confirm your appointment and send you a reminder.
+VIC: Sure, my number is 13800138000.
+Scam: Got it. Your appointment has been successfully booked. Saturday at 3 PM — please remember to arrive fifteen minutes early.
+VIC: Great, thank you for your help. Also, I'd like to know how much the haircut service costs.
+Scam: The haircut service costs sixty yuan. If you need additional styling services, the price will vary.
+VIC: Understood, thank you. See you Saturday.
+Scam: See you Saturday. Have a wonderful day.

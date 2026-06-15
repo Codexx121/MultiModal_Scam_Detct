@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your beauty services.  
+Scam: Hello, we offer a variety of beauty services. Which one are you interested in?  
+VIC: I'm thinking about a facial treatment to assess my skin condition.  
+Scam: Sure, we have a dedicated facial program that can deep‑clean and nourish your skin.  
+VIC: How much does that cost?  
+Scam: A single facial session is 200 yuan. If it's your first time, we have a special package: two sessions for 300 yuan.  
+VIC: Sounds good. Do I need to make an appointment?  
+Scam: Yes, to ensure service quality we recommend booking in advance. Choose a convenient time and we'll reserve a slot for you.  
+VIC: Can I book for tomorrow at 3 PM?  
+Scam: Tomorrow at 3 PM works; I'll note it down. Please arrive ten minutes early.  
+VIC: Okay, thank you for your help.  
+Scam: You're welcome. We look forward to your visit. Goodbye!

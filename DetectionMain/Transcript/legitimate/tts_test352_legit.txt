@@ -1,0 +1,10 @@
+VIC: Hello, is your restaurant still open?  
+Scam: Hello, we are open. Would you like to reserve a table?  
+VIC: Yes, I plan to come at 7 p.m. Do I need to book?  
+Scam: Of course. At 7 p.m. it won’t be too crowded, but it’s still better to reserve to guarantee a spot.  
+VIC: Okay, I’ll reserve a table for two.  
+Scam: Alright, a table for two has been reserved for you. Just come in when you’re ready.  
+VIC: May I ask if you have any vegetarian recommendations?  
+Scam: Yes, we have a signature stir‑fried seasonal vegetables dish and a mushroom tofu soup—both are very popular.  
+VIC: Sounds good, I’ll try them.  
+Scam: Great, we hope you enjoy them. If you need anything else, just let us know.

@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hey, hello.
+VIC: Do you have any new phone models over there?
+Scam: Yes, we just received a batch of new phones. Which model would you like to learn about?
+VIC: I'm interested in the latest flagship. What’s the price?
+Scam: The flagship is now on sale for 6,800 yuan, down from its original price of 7,600 yuan.
+VIC: Oh, if I pay in full, are there any additional discounts?
+Scam: Paying in full entitles you to a free set of a phone case and screen protector, plus a one‑year extended warranty.
+VIC: Okay, when can I come to pick it up?
+Scam: You can choose to pick it up this afternoon or tomorrow morning. Which time is convenient for you?
+VIC: Is 10 a.m. tomorrow morning okay?
+Scam: Yes, 10 a.m. tomorrow morning. We’ll have it ready for you.

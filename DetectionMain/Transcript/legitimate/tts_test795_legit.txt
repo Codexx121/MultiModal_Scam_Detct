@@ -1,0 +1,16 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: Are you still hiring over there?
+Scam: Yes, we are. Which position are you interested in applying for?
+VIC: I saw a warehouse manager position on a job site.
+Scam: That position is still open. How old are you, and do you have relevant work experience?
+VIC: I'm thirty‑five and have two years of warehouse management experience.
+Scam: Great. We need a warehouse manager to handle inbound and outbound inventory, and sometimes to help with moving goods.
+VIC: What are the working hours like?
+Scam: The shift is from 8 a.m. to 5 p.m., with a one‑hour lunch break.
+VIC: And what about the salary and benefits?
+Scam: The base salary is 4,500 a month, plus performance bonuses, and we provide the five social insurances and one housing fund.
+VIC: Sounds good. What do I need to do to apply?
+Scam: Just send your resume to our email address. Once we receive it, we’ll contact you promptly to arrange an interview.
+VIC: Okay, thanks for your patience. I’ll send my resume right away.
+Scam: You’re welcome. Looking forward to receiving your resume. Best of luck.

@@ -1,0 +1,13 @@
+VIC: Hello  
+Scam: Hello, hi there  
+VIC: I'm Xiao Li from the customer service team at Changning Network Technology. We have a special promotion right now—would you be interested?  
+Scam: What promotion?  
+VIC: We have an investment and wealth‑management program that promises a monthly return of up to ten percent, with extremely low risk—perfect for investing.  
+Scam: That’s a very high return. Is it trustworthy?  
+VIC: Absolutely trustworthy. Our company is a leader in the industry, and many clients have already earned substantial returns. You can start with a small investment to try it out.  
+Scam: How do I get involved?  
+VIC: It’s very simple. Just download our official app, register, and complete real‑name verification, and you can start investing.  
+Scam: Download the app?  
+VIC: Yes, our app is completely secure and carries no risk. If you have any questions after downloading, you can contact me anytime. My phone number is 136‑0112‑345.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, you’re a wise person. Wish you success with your investment—feel free to reach out if you have any questions. Goodbye.

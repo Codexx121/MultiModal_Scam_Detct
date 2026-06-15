@@ -1,0 +1,2 @@
+VIC: Hello, I am a customer service representative from your bank. It appears that there was an unusual transaction on your account just now. For your account's security, we need to take immediate action. Are you available at the moment?  
+Scam: Oh, hello. I did just receive a text message saying there was an issue with my account. However, I remember that banks usually don't call directly to handle such matters. Could you first tell me your employee ID and name? I need to verify.

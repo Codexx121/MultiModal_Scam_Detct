@@ -1,0 +1,11 @@
+VIC: Hello, I’m a customer service representative from National Express. Our system shows that one of your packages has been held up due to customs clearance issues. A small fee needs to be paid to complete the clearance, otherwise the package will be returned. Could you provide your contact information so we can proceed?
+
+Scam: Oh, really? I did order some things online recently, so it could be that package. This sounds urgent, right? I need to take care of it quickly. How much is the fee you mentioned? I’ll get it ready.
+
+VIC: Yes, it is quite urgent because if it isn’t handled within 48 hours, the package will be automatically returned. The fee is 150 RMB, which covers the customs clearance service charge and taxes. You can pay through our official payment link, which I’ll send you right away. To ensure security, please provide your mobile number first; we’ll verify it in the system before sending the payment link.
+
+Scam: 150 yuan, that’s not too expensive. My phone number is 138xxxx1234. Send the link quickly—I’m afraid the package will be delayed. I hate dealing with hassles, so the faster the better.
+
+VIC: Got it. I’ll send you the payment link as soon as possible. Please watch for a text message. If you have any questions, feel free to contact our customer service. Thank you for your cooperation, have a great day. Goodbye.
+
+Scam: Goodbye. I hope this gets resolved smoothly without any more problems.

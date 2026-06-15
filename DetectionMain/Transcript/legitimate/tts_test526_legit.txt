@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask about your store's opening hours.  
+Scam: Hello, we usually open at 9 a.m. and close at 10 p.m.  
+VIC: Can I come over right now?  
+Scam: Yes, we're open right now.  
+VIC: Do you have any specialty dishes to recommend?  
+Scam: Our signature dishes are the spicy hot pot and steamed sea bass, both very popular.  
+VIC: Sounds good, I'll head over later to try them.  
+Scam: Great, you're welcome to visit; you can call ahead to reserve a table.  
+VIC: Okay, I've noted that. Thanks for your help.  
+Scam: You're welcome, looking forward to your arrival.

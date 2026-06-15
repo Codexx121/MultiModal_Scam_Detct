@@ -1,0 +1,7 @@
+VIC: Hello, I am a customer service representative from International Express Delivery Services. We have found that one of your packages may contain prohibited items, and we need you to address this matter as soon as possible. To ensure your package can be delivered smoothly, please provide some detailed information.
+
+Scam: Oh, really? I do have a package recently, but I’m not sure what prohibited items it might contain. What information do you need from me?
+
+VIC: We need your full name, ID number, and the tracking number of the package so we can verify its contents and take appropriate action. Please provide this information promptly to avoid delays in the customs clearance process.
+
+Scam: Hmm, that sounds serious. I need to verify the details of this package because I’m not sure what’s inside. Could you tell me the specific information about the package, such as the shipping address and approximate shipping date? That way I can confirm whether it’s actually mine.

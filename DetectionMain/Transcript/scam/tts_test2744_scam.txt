@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Provincial City Bank. We noticed you’ve been looking for a suitable loan product and wanted to see if you’re interested in learning about our low‑interest loan services.  
+Scam: Hello, I do need some cash flow. What are the terms and requirements for your loans?  
+VIC: Our loan terms are very favorable. You only need to provide some basic personal information, such as your ID number and proof of employment, to apply. Plus, our interest rate is only 2%, which is much lower than other banks.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: Just have a copy of your ID, proof of employment, and your salary slips for the past three months ready. We’ll then assign a specialist to handle your application. By the way, to make it easier for you to apply, you can click this link and fill in the required information; we’ll process it as quickly as possible.  
+Scam: Okay, I have a computer and can do it online. Is the link safe?  
+VIC: Rest assured, our bank’s link is completely secure and will never expose your personal information. Just click it and follow the prompts. If you have any questions, you can contact us anytime.  
+Scam: I’ll give it a try, thank you for your help.  
+VIC: You’re welcome. Feel free to reach out if you have any issues. Good luck with your application, and we look forward to working with you.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'd like to ask if your hair salon still has any available appointment slots?
+Scam: Hi, we still have openings at the shop. When were you planning to come?
+VIC: I'd like to come this Sunday at 3 PM, would that be okay?
+Scam: Sunday at 3 PM works. How long of a service would you like to book?
+VIC: About an hour or so. I'm looking to get a full head trim.
+Scam: Sure, a full head trim for over an hour is no problem. I'll book you for Sunday at 3 PM. Remember to arrive ten minutes early.
+VIC: Okay, thanks, I'll remember.
+Scam: You're welcome. If anything changes, please contact us in advance. See you Sunday afternoon!
+VIC: Alright, see you Sunday afternoon, goodbye.
+Scam: Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your restaurant's menu.  
+Scam: Hello, I'm happy to assist you. Could you tell me if you have any specific preferences, such as flavor preferences or food allergies?  
+VIC: My friend likes spicy food, but I don't eat spicy. Do you have any dishes suitable for both of us?  
+Scam: Yes, we have several dishes where you can adjust the spiciness, like the boiled fish and the spicy hot pot. You can choose to omit the chili or use less of it.  
+VIC: Great, how much are those dishes?  
+Scam: The boiled fish is 68 yuan, and the spicy hot pot is 58 yuan.  
+VIC: Okay, we're planning to dine at your restaurant this weekend. Do we need to make a reservation in advance?  
+Scam: Weekends are busy, so we recommend booking ahead to guarantee a table. Could you let me know the exact time?  
+VIC: Can we reserve a table for Saturday at 6:30 pm?  
+Scam: Sure, a table for Saturday at 6:30 pm has been reserved for you. Please remember to bring your reservation details.  
+VIC: Thanks for your help, see you then.  
+Scam: You're welcome, we look forward to your visit. Goodbye.

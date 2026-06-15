@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, who is this?  
+VIC: Oh, hi. I’m a customer service representative from Tianan Express. The system shows that one of your packages was lost in transit, and we’re currently processing a refund for you.  
+Scam: Really? That’s awful. What was inside?  
+VIC: According to our records, it contained some electronic items of considerable value. To expedite your refund, we need you to provide a bank card number.  
+Scam: Okay, but I need to confirm—are you really from Tianan Express?  
+VIC: Yes, you can verify my employee ID on our official website. I’m Customer Service Rep Xiao Li. To speed up the refund, you can either give me your bank card number directly or click the link we’ll send you and follow the instructions.  
+Scam: Alright, let me see how to do that.  
+VIC: Sure. You’ll receive a link shortly; just click it and follow the steps. If you have any questions, feel free to contact me.  
+Scam: Okay, thanks.

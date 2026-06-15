@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li, a client manager from the Agricultural Bank.  
+Scam: Hi, what can I do for you?  
+VIC: Our bank has recently launched a special credit loan for customers in Dongguan City, with a monthly interest rate as low as 0.02%.  
+Scam: Oh, what are the requirements for this loan?  
+VIC: As long as you have paid into the social security and housing provident fund, you can apply. The process is very simple; you just need to provide some basic information.  
+Scam: Sounds good, but I don't have any immediate need for money right now.  
+VIC: I see. If you ever need it in the future, feel free to contact me. Add me on WeChat for easy communication.  
+Scam: Sure, add me on WeChat. What’s your WeChat ID?  
+VIC: My WeChat ID is abcd123456. Once you add me, you can consult me anytime.  
+Scam: Okay, I’ll add you. Thank you.  
+VIC: You're welcome. If you have any questions, just let me know. Bye.

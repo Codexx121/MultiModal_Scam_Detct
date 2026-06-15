@@ -1,0 +1,10 @@
+VIC: Hello, I am a customer service representative from Industrial and Commercial Bank. We recently launched a new loan product and I was wondering if you might be interested in learning more?  
+Scam: A loan? I do have a bit of a cash need right now. Could you tell me more?  
+VIC: Of course. This loan product requires no collateral, has a fast approval process, and offers low interest rates—perfect for your current situation. If you’re interested, you can click the link I’ll send you, fill out the required information, and a dedicated team member will contact you.  
+Scam: Okay, but how do I know that link is safe?  
+VIC: The link is our official one and is completely secure, so you can rest assured. Additionally, to protect your information, I recommend you use a secure network environment.  
+Scam: Alright, I’ll give it a try.  
+VIC: Thank you for your trust. If you encounter any issues during the process, feel free to contact me at any time.  
+Scam: Okay, thanks.  
+VIC: You’re welcome. Good luck with the process.  
+Scam: Goodbye.

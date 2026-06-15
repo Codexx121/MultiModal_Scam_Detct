@@ -1,0 +1,19 @@
+VIC: Hello, is this Mr. Li? I'm Xiao Wang, a manager at the Rural Commercial Bank. We have a loan product tailored for small and medium-sized enterprises. I was wondering if your company has any need for working capital?
+
+Scam: Hello, I don't have that need at the moment.
+
+VIC: Understood, Mr. Li. However, if you ever have any financial needs in the future, remember to contact me. We also have a dedicated app that allows you to apply for loans online—very convenient. Would you be interested in learning more?
+
+Scam: An app? That sounds good. Could you send me a link?
+
+VIC: Of course, Mr. Li. I'll send it to you right away. To ensure security, just download our official app and enter the referral code 123456 to enjoy our exclusive services.
+
+Scam: Okay, thank you for the recommendation.
+
+VIC: You're welcome, Mr. Li. If you have any questions, feel free to reach out anytime. Also, if you're interested in other financial products, you can consult through the same app. We have a professional team ready to assist you.
+
+Scam: Okay, I'll keep an eye on it. Thanks again.
+
+VIC: Mr. Li, if you find our service satisfactory, feel free to recommend it to your friends as well. Thanks again, and I wish you all the best!
+
+Scam: Okay, thanks again. Goodbye!

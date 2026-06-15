@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I’ve been thinking about the second‑hand phone at your store from yesterday and I’d like to learn more.
+Scam: Hello, Xiao Zhang, this is Xiao Li. Which second‑hand phone are you referring to?
+VIC: The Huawei Mate 30. I looked at it and think the price is a bit high; I wonder if it could be cheaper.
+Scam: Oh, that model just arrived and is in excellent condition, so the price is set at market rate. However, I can ask the boss to see if any discount is possible.
+VIC: That would be great, thank you. A lower price would really help since I’m a bit short on cash right now.
+Scam: I understand. I’ll check right away. Give me your contact info and I’ll let you know as soon as I have news.
+VIC: Sure, my phone number is 136‑0000‑0000. You can reach me anytime.
+Scam: Got it, 136‑0000‑0000. I’ve noted it and will get back to you as soon as possible.
+VIC: Okay, I’ll wait for your reply. Thanks for your help, goodbye.
+Scam: You’re welcome. Feel free to contact me if you have any questions. Goodbye.

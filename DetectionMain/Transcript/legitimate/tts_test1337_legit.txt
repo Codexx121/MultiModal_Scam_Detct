@@ -1,0 +1,8 @@
+VIC: Hello, this is Zhang San. I just placed an express delivery order. Could you help me check where it is?
+Scam: Hello, Zhang San. I'm Xiao Li from the express delivery customer service. Sure, could you tell me your order number?
+VIC: Sure, my order number is 123456789.
+Scam: Okay, please hold on a moment while I check. Mm, your package has already arrived at the South City Distribution Center and is expected to be delivered tomorrow morning.
+VIC: That's great, I'll be home tomorrow morning. Also, could you please keep an eye on it and give me a call when it arrives?
+Scam: Sure, we'll notify you on time. Is there anything else I can help you with?
+VIC: Nothing else for now. I'll contact you if I have any questions. Thank you for your service.
+Scam: You're welcome, it's our job. Feel free to contact us anytime if you need help. Have a great day!

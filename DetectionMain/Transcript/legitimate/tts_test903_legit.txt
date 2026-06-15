@@ -1,0 +1,14 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I saw that your store has a new model of headphones. Could you tell me about it?  
+Scam: Of course. This headset is the latest Bluetooth 5.0 version, with clear sound, long battery life, and active noise cancellation—perfect for daily commuting.  
+VIC: Sounds good. How much does it cost?  
+Scam: It’s priced at 399 yuan. If you purchase now, you get a one‑month free trial, and you can return it for any reason if you’re not satisfied.  
+VIC: Okay, I’ll think about it. Do you offer home delivery?  
+Scam: Yes, we provide nationwide courier service. Orders usually arrive within two to three days after placing them.  
+VIC: Great, I’ve decided to buy it. Can you place the order for me?  
+Scam: Sure, I’ll handle that. I’ll need a shipping address and a contact phone number.  
+VIC: The address is No. 1 Tiananmen Square, and the phone number is 133‑0000‑0000.  
+Scam: Got it. Your order has been created successfully. We’ll arrange shipment as soon as possible. Anything else I can help you with?  
+VIC: No, that’s all. Thank you for your help. Goodbye.  
+Scam: You’re welcome. Enjoy your new headphones. Goodbye.

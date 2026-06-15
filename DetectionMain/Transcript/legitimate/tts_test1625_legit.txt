@@ -1,0 +1,10 @@
+VIC: Hello, could you help me order some takeout?
+Scam: Hello, of course. What would you like to eat?
+VIC: I'd like a plate of beef fried rice and a portion of sweet and sour spare ribs, delivered to Youtong Residential Complex.
+Scam: Sure, Youtong Residential Complex, got it. Could you tell me which building and which unit specifically?
+VIC: It's Building 3, Unit 2, door number 102.
+Scam: Okay, Building 3, Unit 2, door number 102. What's your phone number?
+VIC: My number is 8866554321.
+Scam: Alright, 8866554321. Your order has been placed and should arrive in about thirty minutes.
+VIC: Great, thanks. If you can't find the address, just give me a call.
+Scam: Sure, will do. Enjoy your meal. Goodbye.

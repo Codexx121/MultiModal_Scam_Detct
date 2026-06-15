@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you offer on-site electric scooter repair services.
+Scam: Yes, we do provide on-site repair services. What seems to be the problem with your scooter?
+VIC: It won't move when I push it, and the display screen won't light up. I'm not sure what's wrong.
+Scam: This could be due to a dead battery or loose wiring. You can first check if the battery has charge. If the battery is charged, then check whether the battery cables are loose.
+VIC: I've already checked — the battery has charge and the cables aren't loose, but it still won't move.
+Scam: Then the issue might be with the scooter's motor or controller. We can send someone to inspect it on-site. If it's convenient, could you provide your address?
+VIC: Sure, my address is Unit 2, Building 3, Xingfu Residential Complex. When can you come over?
+Scam: We'll arrange a repair technician to come within an hour. Please leave us a contact number so we can reach you.
+VIC: Sure, my phone number is 13800138000. Thank you.
+Scam: You're welcome. We'll handle it as soon as possible. If you have any other questions, feel free to contact us anytime. Goodbye.

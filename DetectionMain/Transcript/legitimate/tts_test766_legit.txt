@@ -1,0 +1,8 @@
+VIC: Hello, I'm waiting for you at the bus stop.  
+Scam: Hi, I'll be there soon. Do you see my car lights?  
+VIC: I see them. Could you drive a little further forward? There's a crosswalk ahead.  
+Scam: Got it, I see it. Are you on the opposite side of the crosswalk?  
+VIC: Yes, I'm across from it. Come over and pick me up.  
+Scam: Okay, I'm coming right away. Drive safely.  
+VIC: Will do, thanks. I'll wait for you.  
+Scam: You're welcome, see you in a bit.

@@ -1,0 +1,10 @@
+VIC: Hello, is this the delivery guy?
+Scam: Hi, I'm the delivery guy for Building 19, Room 106. I'm in the room and can't get out of bed. Could you please help me receive the delivery?
+VIC: Oh, I'll have to ask the security guard first to see if they'll let you in.
+Scam: Okay, thanks for your trouble.
+VIC: The security guard said they're not allowing deliveries in anymore. It's a new rule starting in September.
+Scam: But it was fine before, so why the sudden change?
+VIC: Some residents complained that the delivery e-bikes were too loud and disturbing their rest, so they made the rule.
+Scam: I see, so what should I do? I haven't even gotten dressed yet.
+VIC: How about this, I'll go pick up the delivery for you. Just wait for me at the entrance.
+Scam: Okay, thanks so much. I'll head down right away.

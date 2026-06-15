@@ -1,0 +1,10 @@
+VIC: Hello, I saw a mobile phone on your website that I'm interested in. I'd like to ask about it.
+Scam: Hello, I'm happy to assist you. Which phone would you like to know more about?
+VIC: It's the latest model that was recommended on your website. It looks really nice in the photos.
+Scam: The one you're referring to is our flagship product. It has very high specs and excellent camera quality.
+VIC: Oh, so what's the price of this phone?
+Scam: This phone is priced at 3,800 yuan. If you purchase now, you can also enjoy a discount promotion.
+VIC: Hmm, and what about delivery? Approximately how long would it take to arrive?
+Scam: We typically ship the next day after the order is placed. Depending on your location, it should arrive within about three to five days.
+VIC: Alright, and what payment methods do you support?
+Scam: We accept credit cards, debit cards, Alipay, and WeChat Pay. You can choose whichever method is most convenient for you.

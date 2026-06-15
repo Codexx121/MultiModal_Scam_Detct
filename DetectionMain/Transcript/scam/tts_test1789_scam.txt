@@ -1,0 +1,10 @@
+VIC: Hello, this is Shanghai Bank, I'm client manager Xiao Zhang.  
+Scam: Hello, Manager Zhang.  
+VIC: We noticed you've been looking for loan information recently. We have a credit loan product that's perfect for you, with a very favorable annual interest rate of just three percent.  
+Scam: Really? I do need some cash flow right now.  
+VIC: Yes, this product is ideal for you. To make it easy for you to see the details, you can click the link I’ll send you; it contains all the information about the loan.  
+Scam: Okay, how do I get the link?  
+VIC: I can send it to you via SMS; just give me your mobile number.  
+Scam: Alright, my mobile number is 13800138000.  
+VIC: Got it. You'll receive a text shortly with a link—just click it to view the full details. If you have any questions, feel free to contact me directly.  
+Scam: Okay, thank you for your help.

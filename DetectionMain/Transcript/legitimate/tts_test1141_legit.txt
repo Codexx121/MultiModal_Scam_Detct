@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Yun, your smart customer service assistant. Our system shows that you have unused shopping points that will expire at midnight tonight.
+Scam: Oh, really? How come I didn't know about that?
+VIC: We sent you a reminder text message earlier — you might have missed it. These points can be redeemed for 400 yuan in cash, which is a really great deal.
+Scam: Oh, I see. Can I still use them now?
+VIC: Of course. As long as you log in to our website right away and choose the items you like to redeem, you can enjoy the cash discount with your points.
+Scam: What kind of items can be redeemed with the points?
+VIC: There are many categories, such as electronics, home goods, fashion clothing, and some limited-time special offers, like the latest smartphones, smartwatches, and more.
+Scam: Alright, I'll go check it out. Thanks for the reminder.
+VIC: You're welcome. If you run into any issues during the redemption process, feel free to contact me anytime. Happy shopping!
+Scam: Okay, I will. Thanks.

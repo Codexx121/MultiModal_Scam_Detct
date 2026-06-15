@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Yeah
+VIC: Hello, I'm a customer service representative from the Happiness Community property management. I noticed your water and electricity bill hasn't been paid this month. Would it be convenient for you to come over and pay it now?
+Scam: Ah, okay, I've been a bit busy lately and forgot to pay.
+VIC: No problem. Let us know when it's convenient for you, and we can note it down and you can come by when you have time.
+Scam: Can I stop by after I get home tonight?
+VIC: Sure, we have staff on duty until 9 p.m., just come find us when you arrive.
+Scam: Okay, I'll come tonight, thanks.
+VIC: You're welcome. If you have any questions, feel free to contact us anytime. See you tonight.
+Scam: Alright, see you tonight.

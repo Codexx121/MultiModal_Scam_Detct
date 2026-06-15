@@ -1,0 +1,16 @@
+VIC: Hey, where are you?
+Scam: I'm right next to this location.
+VIC: But there's no one around here.
+Scam: Where exactly are you? Did you find the mall?
+VIC: I see a clinic.
+Scam: That clinic? I'm right next to it.
+VIC: Strange, I didn't see you.
+Scam: I'm at the Guannan convenience store.
+VIC: A convenience store? I see a private restaurant.
+Scam: A private restaurant? I can't see any time difference here.
+VIC: Maybe I took the wrong way. I'll send you my location.
+Scam: Okay, I'll wait for your location.
+VIC: Got it, I'm heading your way.
+Scam: Alright, I'll wait for you at the convenience store entrance.
+VIC: Almost there, please wait a moment.
+Scam: No problem, I'm here.

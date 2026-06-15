@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Tianan Express. One of your parcels was returned because the address was incomplete.  
+Scam: Oh, really? How did my parcel get returned?  
+VIC: It appears your address was a bit unclear, so we need you to confirm the details.  
+Scam: How should I confirm it?  
+VIC: For convenience, you can click our link and fill in the information, and we’ll arrange to resend it.  
+Scam: A link? Is it safe?  
+VIC: Absolutely safe—this is our official link, you can trust it.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, once you’ve submitted the information we’ll process it as soon as possible. If you have any other questions, feel free to contact me.  
+Scam: Okay, thank you.

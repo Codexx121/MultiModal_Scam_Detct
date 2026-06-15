@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. How's your delivery service?  
+Scam: Hello, Xiao Ming. Our delivery service is very convenient and fast; you can place an order through our app or by phone.  
+VIC: I'd like to order a beef rice bowl today, can I add some spice?  
+Scam: Of course, we can adjust the spiciness of the beef bowl to your taste. How spicy would you like it?  
+VIC: Medium spiciness, please. Also, do you have any promotions right now?  
+Scam: Yes, we do. Orders over 50 yuan get a 10-yuan discount, and we also include a free drink.  
+VIC: Great, I was just thinking about getting a drink. How long will delivery take?  
+Scam: Usually we deliver within thirty minutes of ordering, though the exact time may vary depending on order volume and traffic.  
+VIC: Okay, I'm placing the order. The address is 100 Heping Road. Can you deliver there?  
+Scam: Yes, that address is within our delivery area. I'll arrange it for you as soon as possible.

@@ -1,0 +1,12 @@
+VIC: Hey, hello.
+Scam: Hello.
+VIC: Hi, this is the café on Garden Street. I’d like to check if you have any available seats. A friend of mine wants to drop by.
+Scam: Hi, we still have some seats available. What time are you planning to come?
+VIC: Around 3 p.m., just the two of us.
+Scam: No problem. We’ll reserve a spot for two at 3 p.m.
+VIC: Great. Another friend might arrive a bit later—can you wait a while for them?
+Scam: Sure, we can hold a table for a bit. Just let us know if it’s over half an hour, and we’ll need to reconfirm.
+VIC: Okay, I understand. Thanks for your cooperation.
+Scam: You’re welcome. Feel free to contact us if you have any questions.
+VIC: Alright, see you then. Bye.
+Scam: Bye.

@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from Alibaba Group. I'm Li Hua. Are you Zhang Wei?  
+Scam: Yes, hello. What can I help you with?  
+VIC: We noticed that you recently purchased a smart watch on our platform, but unfortunately it was lost in transit.  
+Scam: Really? What should I do? I'm still waiting for it.  
+VIC: We sincerely apologize for the inconvenience. To compensate you, we will issue a refund and give you a 200‑yuan shopping voucher.  
+Scam: That's great. How do I proceed?  
+VIC: For security reasons, we need you to click a link to verify your identity so we can process the refund.  
+Scam: Okay, how do I click the link?  
+VIC: You can scan the QR code with WeChat or directly click the link in the text message I sent you.  
+Scam: Alright, I'll check the message in a moment. Thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Have a nice day.

@@ -1,0 +1,10 @@
+VIC: Hello, I saw your job posting online. Are you still hiring?
+Scam: Hello, yes, we are still hiring. Which position would you like to know more about?
+VIC: I'd like to learn about the customer service specialist position. Could you tell me more about the job responsibilities?
+Scam: Of course. The customer service specialist is mainly responsible for answering customer calls, addressing customer inquiries, handling customer complaints and suggestions, and maintaining customer satisfaction.
+VIC: That sounds like a good fit for me. What are the working hours?
+Scam: We operate on a shift system. The morning shift is from 9 AM to 6 PM, and the afternoon shift is from 2 PM to 10 PM. You get two days off per week.
+VIC: What about the compensation?
+Scam: It's a base salary plus performance bonuses, around 3,000 to 4,000 per month. If you perform well, there's also a year-end bonus.
+VIC: That sounds good. When can I come in for an interview?
+Scam: You can come to our company for an interview tomorrow at 10 AM. The address is [某某路某某号]. Remember to bring your resume.

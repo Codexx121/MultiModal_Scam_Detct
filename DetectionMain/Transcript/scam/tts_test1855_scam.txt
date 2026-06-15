@@ -1,0 +1,19 @@
+VIC: Hello, this is Shenzhen Ping An Bank. I'm Customer Service Manager Li Hua. We recently launched a loan product for small and medium-sized business owners—zero collateral, fast disbursement. Are you interested in learning more?
+
+Scam: Oh, a loan? I'm a bit tight on cash right now, and I don't know much about loans. Could you explain in detail?
+
+VIC: Of course. This product is especially suited for businesses facing cash flow difficulties. We don't require any collateral; as long as your company has good credentials, you can obtain the loan.
+
+Scam: Sounds good. What documents do I need to provide?
+
+VIC: You'll need to prepare your company's business license, tax registration certificate, and the last year's bank statements, plus your personal ID.
+
+Scam: I think I have all those. What should I do next?
+
+VIC: First, download the official Ping An Bank app, register, and fill in the required information. Then upload the documents above. Our review team will process your application as soon as possible.
+
+Scam: Download the app—so I just register after downloading?
+
+VIC: Yes. Follow the instructions after downloading. If you have any questions, feel free to contact me at 0755-12345678.
+
+Scam: Okay, thanks. I'll consider it.

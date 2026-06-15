@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Zhang. I'd like to inquire about your haircut appointment service.  
+Scam: Hello, Xiao Zhang, I'm a customer service representative here. How can I help you?  
+VIC: I'd like to book a haircut for the weekend. Are you open on weekends?  
+Scam: Yes, we are open on weekends. Our usual hours are from 9 a.m. to 7 p.m.  
+VIC: Can I schedule for Saturday at 10 a.m.?  
+Scam: That's fine; we have an opening at 10 a.m. on Saturday. Would you like me to book it for you?  
+VIC: Yes, please go ahead and make the reservation.  
+Scam: Done. I've booked you for Saturday at 10 a.m. Please arrive ten minutes early so you don't miss your appointment.  
+VIC: Great, thank you for your help. Also, do you provide shampoo and conditioner?  
+Scam: Yes, we offer a full range of hair-washing services using branded products.  
+VIC: That's wonderful, thanks for the information. See you on Saturday!  
+Scam: You're welcome. See you Saturday, and have a wonderful weekend!

@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the subway station and I don't see anyone.
+Scam: Which exit are you waiting at?
+VIC: I'm at Exit A of the West Station. It seems there's no subway entrance here. I'm on the bridge.
+Scam: Okay, wait a moment. I'll be right there.
+VIC: Alright, I'll wait for you by the traffic light.
+Scam: Are you far from the traffic light?
+VIC: I'm just a little past the traffic light. There's a bridge, right? I'm on the bridge.
+Scam: Okay, I see you. I'll be right there.
+VIC: Alright, thank you.
+Scam: No problem. See you in a bit.

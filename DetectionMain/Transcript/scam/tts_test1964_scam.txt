@@ -1,0 +1,10 @@
+VIC: Hello, hi there
+Scam: Hello, who is this?
+VIC: Hi, I'm Xiao Li, a customer service representative from the Happy Shopping platform. We noticed that a product you recently purchased on our platform may have an issue, and we’d like to confirm with you.
+Scam: Oh, really? I did buy some things recently. Is there a problem?
+VIC: Yes, the item with order number 123456 was unfortunately lost in transit. We’re very sorry about that. To compensate you, we’ll issue a full refund and send you a small gift. Would that be okay?
+Scam: That sounds great, but how do I proceed?
+VIC: It’s very simple. Just click the link we sent you and follow the instructions; we’ll process your refund as quickly as possible.
+Scam: Okay, I’ll watch for the link.
+VIC: All right, you’ll receive a text message shortly—please keep an eye out. Also, to ensure your information’s security, you’ll need to download our official app to complete verification. It’s safe to use.
+Scam: Got it. Thanks.

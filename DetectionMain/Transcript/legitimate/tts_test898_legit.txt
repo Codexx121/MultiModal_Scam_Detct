@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiaoming. Can I book a haircut appointment there?
+Scam: Hi Xiaoming, yes we can. You can book a haircut here. Which time slot would you like?
+VIC: Is 4 p.m. this Saturday okay?
+Scam: 4 p.m. on Saturday works, but that day is busy. Do you need to pay a deposit in advance?
+VIC: Yes, I need to pay a deposit. How much is it?
+Scam: The deposit is fifty yuan. After you get your haircut, the deposit will be deducted from the total cost.
+VIC: Okay, how do I pay the deposit?
+Scam: You can pay via WeChat or Alipay. I’ll send you a payment code.
+VIC: Alright, I’ll pay shortly. Also, do you offer perming?
+Scam: Yes, we do perming, but it takes longer—about three hours. Would you like to book a perm service?
+VIC: Not right now; let’s just book the haircut for now. We can decide later.
+Scam: Sure, I’ll book you for a haircut at 4 p.m. this Saturday. Just show up on time.
+VIC: Thanks. See you Saturday.
+Scam: See you Saturday. Drive safely.

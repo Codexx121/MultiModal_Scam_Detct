@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I just booked a haircut on your website for tomorrow and want to confirm the time.  
+Scam: Hello, Xiao Li, I'm customer service Xiao Zhang. Your appointment is at 10 a.m., right?  
+VIC: Yes, but a friend recommended a stylist named Lao Wang. I wonder if I could switch to him.  
+Scam: Lao Wang is a senior stylist at our shop; appointments with him can be tight, but let me check for you.  
+VIC: Okay, thanks.  
+Scam: I found that Lao Wang has a slot at 10 a.m. tomorrow, so I can book you with him.  
+VIC: Great, please change my appointment to Lao Wang.  
+Scam: Done, I've updated your appointment. Anything else I can help with?  
+VIC: No, that's all. Thanks for your help, see you tomorrow.  
+Scam: You're welcome. See you tomorrow, have a great day.

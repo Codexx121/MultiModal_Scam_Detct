@@ -1,0 +1,11 @@
+VIC: Hello, this is the Taobao Customer Service Center, I'm customer service specialist Xiao Li.  
+Scam: Hello, what's the matter?  
+VIC: We have detected that the product you recently purchased may have quality issues. To protect your rights, we can now offer you a refund service.  
+Scam: Really? That's great, I was just about to contact you.  
+VIC: Yes, to facilitate the process, we need you to provide the bank card information you used at the time of purchase so we can process the refund quickly.  
+Scam: Okay, what do I need to do?  
+VIC: You can click this link and fill in the relevant information; we will process your refund as soon as possible.  
+Scam: Is this link safe?  
+VIC: Very safe, this is our official processing page, you can use it with confidence.  
+Scam: Alright, I'll give it a try.  
+VIC: Okay, if you encounter any problems during the process, feel free to contact me at any time. Have a pleasant day, goodbye.

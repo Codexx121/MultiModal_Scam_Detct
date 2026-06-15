@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. It seems your water heater is having a problem. Could you come over to fix it?
+Scam: Hi, Xiao Zhang. I’m Xiao Li from the maintenance department. What exactly is wrong with the water heater?
+VIC: The hot water just won’t come out. It seems it can’t get hot.
+Scam: Got it. Let me note that down. Which neighborhood is your address, and what’s the building and unit number?
+VIC: We’re at Sunshine Community, Building 4, Unit 2, Apartment 302.
+Scam: I should be able to arrive in about half an hour. Will you be able to wait for me?
+VIC: Sure, I’ll be at home waiting for you.
+Scam: Alright, I’ll give you a call beforehand to confirm when I arrive.
+VIC: Okay, thanks for your help.
+Scam: You’re welcome. That’s my job—rest assured, I’ll get this sorted out as soon as possible.

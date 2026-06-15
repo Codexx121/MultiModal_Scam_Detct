@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li. We talked about that fitness course before. How have you been lately?
+Scam: Oh, hi. I've been okay lately, just a bit busy with work.
+VIC: That's good. Being busy means you have a lot going on, which means you're valued.
+Scam: Haha, true, but I just don't have time to work out.
+VIC: Yeah, that's an issue, but exercising can really help improve work efficiency too.
+Scam: Exactly, that's what I think too. I just don't know when I'll find the time.
+VIC: How about this weekend? Are we free? We could arrange a trial session so you can get a feel for it.
+Scam: Let me check the weekend. I should have some time.
+VIC: Great! Let me book you in for Saturday at 3 PM. Does that work?
+Scam: Sure, sure. Saturday at 3 PM it is.
+VIC: Perfect. See you Saturday. I hope you'll enjoy our class.
+Scam: Thanks. Looking forward to Saturday's class. Bye.
+VIC: Bye. Hope everything goes well for you.

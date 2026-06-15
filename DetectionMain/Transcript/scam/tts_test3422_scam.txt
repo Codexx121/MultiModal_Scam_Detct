@@ -1,0 +1,11 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hello, this is Kyushu Bank. I'm your account manager, Xiao Zhang. Your business license has been registered for a full year, so you can apply for an unsecured corporate loan. Is there anything you need?  
+Scam: Oh, does this service really exist?  
+VIC: Yes, we have a dedicated funding service for businesses. As long as you meet the criteria, the application process is very simple. Do you have time to learn more about it?  
+Scam: I guess so, but I'm a bit short on cash right now and I'm not sure if I can get approved.  
+VIC: Our bank's eligibility requirements are relatively relaxed. As long as your company meets the basic conditions, the approval rate is quite high. You can take a look first, and if it seems suitable, you can apply later.  
+Scam: What documents do I need to prepare?  
+VIC: You only need to provide a copy of your business license, the latest year's financial statements, and your personal identification. Once you have everything ready, you can log in to our official website or download our official app to submit the application.  
+Scam: Okay, I'll go prepare the documents.  
+VIC: Great. If you encounter any issues while preparing the materials, feel free to contact me at any time. Wish you prosperous business, goodbye.

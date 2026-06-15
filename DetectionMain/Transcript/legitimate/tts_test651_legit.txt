@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from Jujia Home Repair Service. Your air conditioner repair appointment has been scheduled, and our technician will come to your home at 10 a.m. tomorrow morning.  
+Scam: Oh, okay, thank you.  
+VIC: You're welcome. Our technician will bring all the tools and go straight to the job. You just need to have the warranty card and the purchase invoice ready.  
+Scam: Got it, I’ll have them ready tomorrow. What if I’m not home?  
+VIC: If you’re not home tomorrow, you can contact us in advance to reschedule, or have the technician call you to confirm a specific time.  
+Scam: How long will the repair take?  
+VIC: Usually the inspection and repair take about an hour; if the issue is more complex, it may take a bit longer.  
+Scam: Understood, I’ll try to be home tomorrow.  
+VIC: Great. If you have any questions, feel free to contact our customer service. We hope you’ll be satisfied with our service.  
+Scam: Thanks, I’ll wait for the technician tomorrow.

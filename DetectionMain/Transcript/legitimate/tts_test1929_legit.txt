@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of your store, but I don't see your sign.  
+Scam: Hello, our sign is on the left; you might have missed it because of the angle. Walk a bit forward, and you'll see a red door—that's our store.  
+VIC: A red door? Okay, I'll walk forward and look.  
+Scam: Yes, the red door with our logo on it. Do you see it?  
+VIC: I see it, I see it. Until what time are you open today?  
+Scam: We're open until 10 p.m. tonight. It's still early, so you can take your time choosing.  
+VIC: I heard you have some new desserts. Could you tell me about them?  
+Scam: Of course. Our new desserts are mango mousse, strawberry cheesecake, and matcha red bean—they're all very popular. Which one interests you most?  
+VIC: I prefer matcha. Could I have a serving of the matcha red bean dessert?  
+Scam: Sure, one matcha red bean dessert, we'll prepare it right away. Anything else you need?

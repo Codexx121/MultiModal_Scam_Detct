@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of your store. Can you see me?
+Scam: Yeah, I'm over here. Which entrance are you at? I'll come pick you up.
+VIC: I'm at the main entrance, there's a big green sign.
+Scam: Okay, I'll be right there. Just wait a moment.
+VIC: Alright, I see you. You're wearing a red shirt.
+Scam: Yes, I'm wearing red. Come on over, let's go to the front desk over there to get you checked in.
+VIC: Okay, got it. Thank you.
+Scam: No problem, it's my job. Feel free to ask me if you have any questions.
+VIC: Do you have luggage storage here?
+Scam: Yes, we do. We have a dedicated luggage storage area. You can leave your bags there.

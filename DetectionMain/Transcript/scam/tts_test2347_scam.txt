@@ -1,0 +1,12 @@
+VIC: Hello, this is the Bank of China customer service center. I'm Xiao Zhang.  
+Scam: Hi, what's going on?  
+VIC: Well, we noticed some unusual activity on your account recently. It might be due to a data sync issue during a system upgrade.  
+Scam: Oh, what should I do?  
+VIC: To ensure your account's security, we need you to cooperate with a simple identity verification.  
+Scam: Okay, what do I need to do?  
+VIC: You can click this link to download our official app, then follow the prompts.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. It's our official channel, and it guarantees that your personal information won't be leaked.  
+Scam: Alright, I'll give it a try.  
+VIC: Once you download it, log in and complete the verification as instructed. If you have any questions, feel free to contact me.  
+Scam: Thank you, I'll try it.

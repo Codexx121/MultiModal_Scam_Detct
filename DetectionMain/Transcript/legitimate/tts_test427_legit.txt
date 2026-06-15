@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I just arrived at the entrance of your store, but I can't find the entrance. Could you guide me?
+Scam: Hello, Xiao Ming, I'm waiter Xiao Wang. If you're standing at the storefront, there's a glass door straight ahead, with a red sign next to it. Do you see it?
+VIC: I see it, but the door is closed. How do I get in?
+Scam: That door should be automatic. If you get a little closer, it should open by itself. If it still won't open, wait a moment and I'll come out to meet you.
+VIC: Okay, I'll try again.
+Scam: Alright, give it a try. I'll be waiting here.
+VIC: It opened, thank you!
+Scam: You're welcome, come on in. Someone will take you to a seat.
+VIC: Okay, thank you for your service.
+Scam: You're welcome. Welcome, and enjoy your meal.

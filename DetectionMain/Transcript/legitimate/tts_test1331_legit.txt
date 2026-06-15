@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire whether you have an appointment available for a haircut tomorrow.
+Scam: Yes, we do. What time would you like to book?
+VIC: Preferably around 10 in the morning, if that's possible.
+Scam: That works. We still have openings at 10 o'clock.
+VIC: How do I go about making the appointment?
+Scam: You can book through our phone line or online platform. We'll need your name and contact information.
+VIC: Sure, my name is Li Ming, and my phone number is six-nine-zero-one.
+Scam: All set, Mr. Li Ming. Your appointment is confirmed, and we'll give you a call beforehand to verify.
+VIC: Great, thank you.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. Goodbye.

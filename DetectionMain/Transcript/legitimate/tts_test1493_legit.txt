@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Wang's Hair Salon?
+Scam: Hello, Xiao Wang's Hair Salon, how can I help you?
+VIC: I'd like to book an appointment for a hairstyle design at 2 PM tomorrow. Is that possible?
+Scam: 2 PM tomorrow, sure, we have availability then. Which stylist would you like to book?
+VIC: I'd like to book the stylist in your shop who's best at design.
+Scam: Sure, that would be Master Zhang. He's very skilled, and quite a few people book him. Let me confirm for you.
+VIC: Great, thank you.
+Scam: Master Zhang does have an opening at 2 PM tomorrow. I can book the appointment for you.
+VIC: Perfect, I'll be there at 2 PM sharp tomorrow.
+Scam: Great, see you tomorrow. Please note that if something comes up and you can't make it, it's best to let us know at least two hours in advance to avoid any unnecessary inconvenience.
+VIC: Got it, thanks for the reminder. See you tomorrow!
+Scam: You're welcome, see you tomorrow!

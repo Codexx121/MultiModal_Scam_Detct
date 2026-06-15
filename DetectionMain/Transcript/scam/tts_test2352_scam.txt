@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service manager at XYZ Bank. You previously inquired about a loan with us, and we now have a low-interest loan program that would be perfect for you. I wonder if you'd be interested in learning more.  
+Scam: Oh, I see. I did inquire before, but I'm fairly well off at the moment and don't need a loan right now.  
+VIC: I understand, but I have an opportunity for you. If you apply through our custom app, you can get an even lower rate and a faster approval process—very convenient. Would you like to download it and give it a try?  
+Scam: Download an app? Sounds good. What's the app called, and is it safe?  
+VIC: Rest assured, our app is very secure. It's called "XYZ Loan." You can scan the QR code I send you to download it, or just click the link I provide—very convenient.  
+Scam: Okay, I'll give it a try. How do I get the link or QR code?  
+VIC: Great, I'll text you the link right away. Just click it to download, and if you run into any issues during the download, feel free to contact me.  
+Scam: Thanks for your help. I'll keep an eye out for the text.  
+VIC: No problem, that's my job. If you have any other questions, or you're not sure how to use it after downloading, you can always reach out. Enjoy using it!  
+Scam: Okay, thanks, goodbye.

@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: Yes, I can hear you. Hello.  
+VIC: I'm a customer service representative from Xiao Yun Convenience Store. I'd like to ask if you have any suggestions about your shopping experience with us.  
+Scam: Oh, your store, I think it's pretty good, just that sometimes the product updates are a bit slow.  
+VIC: Thank you for your feedback; we'll update the products as soon as possible. By the way, are you aware of the recent promotions at our store?  
+Scam: Not really, what promotions are there?  
+VIC: We have a buy‑one‑get‑one‑free deal, and if you spend over 200 yuan you can enter a raffle with some nice little gifts.  
+Scam: Really? Then I'll be sure to take a closer look next time I go.  
+VIC: Great, feel free to contact us anytime you need anything. Our service hours are 9 a.m. to 9 p.m.  
+Scam: Okay, thanks. I'll hang up now and will browse again when I have time.  
+VIC: Alright, have a pleasant day. Goodbye.

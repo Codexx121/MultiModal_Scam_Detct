@@ -1,0 +1,16 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you provide housekeeping services.
+Scam: Yes, we offer housekeeping services including cleaning, nannies, and maternity matrons.
+VIC: What are your service hours?
+Scam: We offer flexible service hours and can arrange them according to your needs, whether it's half-day, full-day, or long-term service.
+VIC: What about the pricing?
+Scam: The price varies depending on the service content and duration. You can provide specific requirements, and I can give you an accurate quote.
+VIC: I need a cleaning person to come once a week for four hours each time.
+Scam: Okay, based on your needs, the price for once a week, four hours each time, is two hundred yuan per visit.
+VIC: That sounds good. How do I make a reservation?
+Scam: You can tell me your specific address and a convenient time, and I'll arrange the service for you. Would you like to confirm the reservation now?
+VIC: Sure. My address is Room 402, Unit 3, Building 12, Xingfu Community. Is Saturday at 10 AM okay?
+Scam: Okay, I've booked it for you. The cleaning person will arrive on time every Saturday at 10 AM. If there are any changes, please notify us one day in advance.
+VIC: Okay, thank you for your help.
+Scam: You're welcome. If you have any questions, please feel free to contact us. Have a great day!

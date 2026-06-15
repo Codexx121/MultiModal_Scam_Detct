@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your delivery service.  
+Scam: Hello, I'm happy to assist you. What information would you like to know?  
+VIC: I'd like to know the latest time you can deliver.  
+Scam: We can deliver as late as 10 p.m. Would you like to place an order?  
+VIC: Hmm, I might need the delivery around 9:30 p.m. Is that possible?  
+Scam: Absolutely. You can place an order in advance through our app or mini‑program, and we'll deliver on time.  
+VIC: Okay, can I place the order an hour ahead?  
+Scam: That's perfectly fine. If you order early, we'll be ready to ensure a punctual delivery.  
+VIC: That's great, thank you for your patient answers.  
+Scam: You're welcome. If you have any other questions, feel free to contact us. Enjoy your meal.

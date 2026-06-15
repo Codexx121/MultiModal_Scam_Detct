@@ -1,0 +1,14 @@
+VIC: Hello, I'm a client manager from Tian'an Bank. We have a special promotional credit loan—would you like to learn more about it?  
+Scam: Hmm, I do need some cash flow right now.  
+VIC: Great, our loan approval is fast, the interest rate is low, and there's no collateral or guarantee required. You just need to provide some basic information, and I can submit the application for you.  
+Scam: What do I need to do?  
+VIC: It's simple—you just click the link I send you and fill in the required details.  
+Scam: Okay, I'll do it in a moment.  
+VIC: This link will take you directly to our application page. If you encounter any problems, feel free to contact me.  
+Scam: Thanks, I'll handle it as soon as possible.  
+VIC: You're welcome. If you have any questions, just let me know. By the way, have you had any issues with lost packages recently?  
+Scam: Yes, my package went missing a couple of days ago.  
+VIC: That's unfortunate. We can help you file a compensation claim for the lost delivery—just provide the tracking number.  
+Scam: Really? That would be great. The tracking number is 123456789.  
+VIC: Got it, I'll take care of it right away. You'll receive a link shortly; click it and fill in the information to submit your claim.  
+Scam: Okay, thank you.

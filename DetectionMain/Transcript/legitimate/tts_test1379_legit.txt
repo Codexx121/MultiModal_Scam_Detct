@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Are you there?
+Scam: Hello, Xiao Li, I'm here. What's up?
+VIC: How have you been lately? Is work going well?
+Scam: Not bad, just a bit busy. How about you?
+VIC: Same here. We've got more projects lately, and overtime is pretty common.
+Scam: Take care of yourself, don't wear yourself out.
+VIC: Thanks for your concern, I'll be careful. Are you free to grab dinner together this weekend?
+Scam: Sure, how about Saturday evening?
+VIC: Sounds good. Saturday at six in the evening. I'll book a table.
+Scam: Great, see you then.

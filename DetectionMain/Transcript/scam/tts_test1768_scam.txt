@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Agricultural Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We noticed that you’ve recently browsed many investment products on our platform, and we’re wondering if you’d be interested in learning about some new investment opportunities.  
+Scam: Hmm, I’d like to hear more.  
+VIC: Great, we have a newly launched wealth management product with very stable returns and low risk. You can click the link I’m sending you to download our official app, which contains a detailed introduction.  
+Scam: Okay, I’ll take a look.  
+VIC: Thank you very much for your cooperation. After installing the app, you can enter the invitation code ABCD1234, and you’ll receive a newcomer bonus.  
+Scam: Got it, I understand.  
+VIC: If you encounter any issues during the process, feel free to contact me directly. My WeChat is abc123456, and I’m online anytime.  
+Scam: Alright, thank you.

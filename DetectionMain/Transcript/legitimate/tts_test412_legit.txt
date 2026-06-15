@@ -1,0 +1,8 @@
+VIC: Hello, hi.
+Scam: Hello, hi. I'm near you. How do I get to your house?
+VIC: Turn right at the intersection in front of you, then go straight to the third traffic light and turn left. You'll see my building.
+Scam: Okay, which building is yours?
+VIC: It's the one with the blue exterior walls, Building 8. When you see the convenience store downstairs, that's it.
+Scam: Got it. I'll be there right away. Wait for me at home.
+VIC: Okay, I'll be at home. Be careful on the way.
+Scam: Thanks. See you in a bit.

@@ -1,0 +1,11 @@
+VIC: Hello, this is JD Finance customer service. I'm Xiao Wang. We have detected some irregularities in your account and need your cooperation to resolve them.  
+Scam: Hi, what's wrong with my account?  
+VIC: There have been a few suspicious transactions recently, which may indicate that your account has been compromised. For your financial security, we need you to verify your identity.  
+Scam: How do I verify my identity?  
+VIC: You can click this link and enter your bank card number and verification code. We will handle it on the back end.  
+Scam: Okay, I'll do it right away.  
+VIC: Once you click the link, you will be redirected to our official page. After entering the information, wait a few minutes and we will send a verification code to your phone.  
+Scam: I received the code. Is this it?  
+VIC: Yes, that's the correct code. Enter it on the page and then click confirm.  
+Scam: Okay, I've entered it. What now?  
+VIC: Please hold on a moment while we process your information on the back end. Once the processing is complete, we will call you to confirm.

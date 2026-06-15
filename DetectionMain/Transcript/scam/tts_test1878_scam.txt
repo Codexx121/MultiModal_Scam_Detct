@@ -1,0 +1,10 @@
+VIC: Hello, this is the Happiness Loan Customer Service Center. I'm customer service manager Xiao Li. We have a special loan promotion right now—would you like to hear more about it?  
+Scam: Hmm, a loan? I'm a bit short on cash at the moment. Can you tell me the details?  
+VIC: Of course. This loan offer is very favorable—no collateral required, just some personal information, and we can approve it quickly, with funds disbursed as soon as the same day.  
+Scam: Sounds good, but how do I apply?  
+VIC: Just download our Happiness Loan app, register, and fill in the required information. Our customer service team will review your data promptly.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app has passed multiple security certifications, so you have nothing to worry about. Plus, new users get a special gift package with lots of useful benefits.  
+Scam: Hmm, I'll give it a try.  
+VIC: Great! Just follow the instructions, and if you encounter any issues, you can contact me anytime. I wish you all the best and hope our service can help you.  
+Scam: Okay, thank you for your help. I'll consider it.

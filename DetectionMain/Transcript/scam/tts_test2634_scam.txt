@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Who are you?  
+VIC: I’m a customer service representative from your courier company. You have a package that was lost during transit, and I can process a claim for you now.  
+Scam: Is that true? How do I know you’re really a courier representative?  
+VIC: You can check my caller ID; I’m calling from the official customer service hotline. To process the claim, I’ll need some personal information from you.  
+Scam: Okay, what information do you need?  
+VIC: I’ll need your name, ID card number, and bank card number so we can transfer the compensation to your account.  
+Scam: Won’t that be a problem? I’m afraid of being scammed.  
+VIC: Rest assured, we’re a legitimate company and there’s no issue. If you’re still uneasy, you can add me on WeChat and I’ll send you the company’s ID badge and authorization letter.  
+Scam: Alright, I’ll add you on WeChat.  
+VIC: Okay, once I add you on WeChat I’ll send all the proof documents, and then we can continue with the claim process.

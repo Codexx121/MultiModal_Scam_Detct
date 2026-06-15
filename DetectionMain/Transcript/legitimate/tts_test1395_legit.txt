@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hey, hi.
+VIC: Are you off work yet?
+Scam: Just got home. How about you?
+VIC: I'm still on my way. Worked overtime today, so it's a bit late.
+Scam: Working overtime is tough. Be safe on the road.
+VIC: Thanks. You get some rest early too.
+Scam: Okay, be careful on the way. Send me a message when you get here.
+VIC: Alright, I will. Don't worry.
+Scam: I'll hang up now. Take care on the road.

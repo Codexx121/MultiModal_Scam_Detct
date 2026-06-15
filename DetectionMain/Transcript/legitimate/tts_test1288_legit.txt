@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I was wondering if your restaurant has any reservations available?
+Scam: Hello, I'm a server at the restaurant. We still have tables available. What time would you like to reserve?
+VIC: I'd like to reserve a table for 7 PM, for two people. Is a window seat possible?
+Scam: Sure, we have a table by the window. Do you have any special requests?
+VIC: No special requests, just hoping for a quieter environment. Is that okay?
+Scam: No problem, that spot is indeed quite quiet, perfect for conversation.
+VIC: Great, so we can just show up at that time?
+Scam: Yes, just come by then and I'll have everything arranged for you.
+VIC: Wonderful, thanks for your help. See you then.
+Scam: You're welcome. See you then, and have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the Shunfeng Express Customer Service Center. I'm Customer Service Manager Xiao Li.  
+Scam: Hello, what can I do for you?  
+VIC: We found that one of your packages was lost during transit, and we are preparing to issue a refund for you.  
+Scam: That's terrible. How do I get the refund?  
+VIC: To ensure a smooth refund, we need you to provide some personal information, including your bank card number and verification code, so we can transfer the money directly to your card.  
+Scam: Okay, how do I provide that information?  
+VIC: You can click the link we sent you in a text message and follow the prompts to submit the information.  
+Scam: I'll check the text right away.  
+VIC: Okay, we’ll be here waiting for your reply. If you encounter any problems, feel free to contact me.  
+Scam: Thank you, I’ll take care of it as soon as possible.

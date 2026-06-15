@@ -1,0 +1,11 @@
+VIC: Hello, is this Xiao Wang?
+Scam: Yes, it's me. Hello, what can I do for you?
+VIC: This is Xiao Li. Our company just received a new shipment of electronic products today, and I wanted to ask if you'd be interested in taking a look.
+Scam: Electronic products? I've actually been thinking about getting a new phone recently. Do you have any recommendations?
+VIC: We just got a new phone in. It has pretty high specs and great battery life. How has your current phone been? Do you have any specific requirements?
+Scam: Mainly I want to watch videos and play games. I hope the battery lasts long, and the screen should be big and sharp.
+VIC: Then this phone would be perfect for you. It has a 6.5-inch large screen and a 4,000mAh battery. You can play games for hours without any problem.
+Scam: Sounds good. What's the price?
+VIC: It's on promotion right now at 2,999 yuan, which is 200 yuan off the original price. Think it over?
+Scam: Alright, I'll think about it. I'll come by and take a look when I have time. Thanks.
+VIC: Sure, you're welcome anytime. Feel free to call me if you have any other questions.

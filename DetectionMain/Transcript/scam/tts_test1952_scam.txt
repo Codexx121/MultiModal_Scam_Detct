@@ -1,0 +1,14 @@
+VIC: Hello, is this Zhang Ming?  
+Scam: Yes, who is this?  
+VIC: I'm a client manager from Huatai Bank. We’ve just launched a special loan product with a great promotion, and I wanted to see if you might be interested.  
+Scam: A loan? I don’t really need one right now, thanks.  
+VIC: Oh, I see. Would you be willing to add me on WeChat? Sometimes the bank has internal promotional info, and I can notify you right away.  
+Scam: Add me on WeChat? That’s a bit uncomfortable; I usually don’t add strangers.  
+VIC: I understand your concern. But would you be interested in learning about our product? If you really don’t need it, just let me know and I won’t bother you.  
+Scam: Fine, go ahead.  
+VIC: Our loan offers a very low interest rate, fast approval, and no collateral required. If you ever need funds in the future, you can contact us anytime.  
+Scam: Sounds good, but I still think I don’t need it.  
+VIC: Alright, how about this: I’ll add you on WeChat, and if you ever need anything you can reach me directly—convenient and quick.  
+Scam: Okay, I’ll add you on WeChat then.  
+VIC: Great, here’s my WeChat QR code. Please scan it.  
+Scam: Sure, I’ve scanned it.

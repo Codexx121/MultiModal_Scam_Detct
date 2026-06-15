@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm waiting for you at the subway station exit. Hurry up and come over.
+VIC: I just got out of the subway station. I don't see you. Which exit exactly are you at?
+Scam: I'm at Exit 3. There's a small convenience store to the left of the exit. Do you see it?
+VIC: I see it. I'll be right there.
+Scam: Okay, I'll wait for you here.
+VIC: It's a bit congested on my end. I might be a few minutes late. Don't leave, okay?
+Scam: No problem, I'll wait for you here. Be careful on your way.
+VIC: Thanks, I'll get there as soon as I can.
+Scam: Alright, see you in a bit.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from Huatai Bank's customer service. Mr. Zhang, is this you?  
+Scam: Hello, I'm Zhang. What's up?  
+VIC: Mr. Zhang, we've noticed that you recently need some working capital. Our bank offers an unsecured, low‑interest corporate loan product. Would you like to learn more?  
+Scam: Oh, sure. What are the loan terms?  
+VIC: Mr. Zhang, our loan product is very flexible. All you need is some basic company information, and you can get a quick approval and fast disbursement. If you can provide financial statements and credit certificates, the loan amount can range from 100,000 to 1,000,000 yuan.  
+Scam: Sounds good, but how do I actually apply?  
+VIC: It's very simple, Mr. Zhang. First, download our bank's official app, then submit a loan application through the app, fill in the required information, and upload the necessary documents. Our reviewers will process it as soon as possible.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe, Mr. Zhang. Our app is certified by the state and is very secure and reliable. You can also use the app to check loan progress and manage your account—very convenient.  
+Scam: Okay, I'll consider it. Thank you.  
+VIC: You're welcome, Mr. Zhang. If you have any questions, feel free to contact me at 13800138000. I hope our service can help you. Wishing you prosperous business. Goodbye.

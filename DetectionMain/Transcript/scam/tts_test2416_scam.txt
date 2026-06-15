@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager from China CITIC Bank. We have a very good loan product recently; would you be interested in learning more about it?  
+Scam: Hi, I don't have any loan needs at the moment.  
+VIC: I see, that's a pity. But if you ever have any funding needs, feel free to contact us. We also offer other financial products, such as credit cards and wealth‑management products, which might suit you well.  
+Scam: What special advantages do your credit cards and wealth‑management products have?  
+VIC: Our credit cards come with high limits and a generous interest‑free period. As for the wealth‑management products, we have a professional team managing them, with stable returns and relatively low risk. If you’re interested, I can send you a link with detailed information.  
+Scam: Okay, could you send me the link?  
+VIC: Of course. I’ll send it to you immediately via text message. Once you receive it, just click the link, register and log in to our platform, and you can view all the details.  
+Scam: Alright, I’ll keep an eye out for it.  
+VIC: Great, thanks again for your support. If you have any questions, feel free to contact me. Have a pleasant day!  
+Scam: Thank you, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Hua, a client manager from Industrial and Commercial Bank of China.  
+Scam: Hello, what's this about?  
+VIC: We noticed that your online shopping frequency has increased recently. To protect your funds, we need you to cooperate with a simple identity verification.  
+Scam: How do I verify?  
+VIC: You can click this link and fill in the required information. We'll verify your identity immediately to ensure there are no abnormal transactions.  
+Scam: Okay, I'll do it right now.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me.  
+Scam: Hmm, okay.  
+VIC: Also, we have a promotional offer: just download our app and you can enjoy extra shopping discounts.  
+Scam: That sounds good, I'll download it and try.

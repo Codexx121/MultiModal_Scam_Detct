@@ -1,0 +1,10 @@
+VIC: Hello, I'm a client manager at Construction Bank, my name is Li Wei.
+Scam: Hello, Manager Li.
+VIC: Based on your credit record, we have prepared a special loan offer for you.
+Scam: Oh, really? I do need some cash flow right now.
+VIC: Yes, the loan amount is high, the interest rate is low, and the disbursement is fast.
+Scam: What do I need to do?
+VIC: You just need to download our official app, fill in some basic information, and our customer service will contact you further.
+Scam: Okay, I'll download it right away.
+VIC: Great, after downloading, be sure to register and complete real‑name authentication.
+Scam: Got it, thank you, Manager Li.

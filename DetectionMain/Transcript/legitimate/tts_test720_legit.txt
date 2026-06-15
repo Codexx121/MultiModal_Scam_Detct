@@ -1,0 +1,10 @@
+VIC: Hey, have you reached the community gate yet?  
+Scam: I just got here. Which gate are you waiting at?  
+VIC: I'm waiting at the north gate, but I didn't see your car.  
+Scam: You said you were at the south gate. I'm over here.  
+VIC: Oh, I forgot to adjust the location. Can you come to the north gate?  
+Scam: Sure, just a moment. I'll be there shortly.  
+VIC: Okay, thanks. I'll be waiting at the north gate.  
+Scam: No problem. Drive safely.  
+VIC: Alright, see you in a bit.  
+Scam: See you soon.

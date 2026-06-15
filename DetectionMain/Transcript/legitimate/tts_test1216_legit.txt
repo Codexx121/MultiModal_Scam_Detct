@@ -1,0 +1,14 @@
+VIC: Hello, hi there.
+Scam: Hi, hello, how can I help you?
+VIC: I'd like to know what signature dishes your restaurant has.
+Scam: Our signature dishes include braised pork belly, steamed fish, and dry pot chicken — they're all very popular.
+VIC: They all sound great. How about the prices?
+Scam: The braised pork belly is thirty-five yuan, the steamed fish ranges from fifty to eighty yuan depending on size, and the dry pot chicken is forty-five yuan.
+VIC: What are your business hours?
+Scam: We're open every day from 11 a.m. to 9 p.m., and on weekends we stay open until 10 p.m.
+VIC: Great, I'm planning to come by and try it out this weekend.
+Scam: That's wonderful. It gets a bit busier on weekends, so I'd recommend making a reservation in advance.
+VIC: Then could I book a table for Saturday at 6:30 p.m.?
+Scam: Of course, Saturday at 6:30 p.m. — I'll hold the spot for you.
+VIC: Thanks, see you then.
+Scam: You're welcome. See you Saturday, and have a wonderful day.

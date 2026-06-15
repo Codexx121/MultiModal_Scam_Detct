@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask about your store's latest promotions.  
+Scam: Hello, which promotion would you like to know about?  
+VIC: I saw you recently launched a new phone model, and I want to know what discounts are available now.  
+Scam: The new phone does have a promotion. Right now you can get a 20% discount, plus a free gift.  
+VIC: What is the free gift?  
+Scam: The gift is a pair of Bluetooth earphones—high quality and perfect for pairing with the new phone.  
+VIC: If I choose to pay in installments, can I still get this discount?  
+Scam: Installment payments also qualify for the 20% discount, but the free gift can only be claimed once.  
+VIC: Okay, I'd also like to know what your installment policies are.  
+Scam: We support various installment options, such as credit‑card installments, typically up to 12 months, with very low fees per installment.  
+VIC: Sounds good, I'll think it over. Thanks for the information.  
+Scam: You're welcome. Feel free to reach out with any questions; we hope our phone becomes your top choice.

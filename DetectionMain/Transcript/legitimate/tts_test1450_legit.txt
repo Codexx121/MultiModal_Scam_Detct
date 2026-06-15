@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I'm looking to change jobs recently, and I heard you have some job openings?
+Scam: Hello, Xiao Zhang. I'm Xiao Li, a recruitment specialist. Yes, we are currently hiring. What kind of work experience do you have?
+VIC: I previously worked in an internet company doing tech support. I'm quite familiar with network maintenance and customer service.
+Scam: That's great. We're actually looking for someone just like that. Would you be able to come to our company for an interview?
+VIC: Sure, I'm pretty free this week. When would be convenient for you?
+Scam: We have availability every afternoon this week. You can pick a time that works for you. How about tomorrow at 3 PM?
+VIC: Tomorrow at 3 PM works. Could you send me the address?
+Scam: Sure, the company address is XX Road, XX number. When you arrive, you can give me a call and I'll come pick you up.
+VIC: Great, thank you. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

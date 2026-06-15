@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have any short‑term rentals suitable for two people.  
+Scam: Hello, we do. How long are you planning to rent?  
+VIC: About a month; we're here on a short business trip.  
+Scam: We have several one‑month options. Do you have any specific requirements, like a kitchen or internet?  
+VIC: Ideally a kitchen so we can cook, and a good internet connection because we need to handle some work.  
+Scam: Got it. We have rooms like that; the rent is 4,500 yuan per month with a 1,500 yuan deposit. Does that work for you?  
+VIC: The rent and deposit are fine. Do I need to pay in advance?  
+Scam: Yes, you'll need to pay the first month's rent and the deposit upfront. We accept Alipay or WeChat Pay.  
+VIC: Okay, I'll come tomorrow to sign the contract. Where is the exact address?  
+Scam: The address is No. XX, XX Road, XX Building. See you tomorrow.

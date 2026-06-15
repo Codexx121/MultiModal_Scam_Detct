@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, are you Mr. Li? I'm Manager Zhang from Huaxia Investments. We’ve just launched a high‑yield investment product that’s perfect for successful people like you. Would you be interested in learning more?
+Scam: Investment product? The market’s been unstable lately, I’m a bit worried.
+VIC: I completely understand your concerns, but our product is managed by a professional team with strong risk controls, and its recent performance has been excellent. You can start with a small amount to try it out and experience our service.
+Scam: How do I get involved?
+VIC: It’s very simple. Just click the link I’ll send you, download our official app, register, and you can purchase directly. There’s also an exclusive discount waiting for you.
+Scam: I see, I’ll take a look first.
+VIC: Sure, here’s the link [this is a fictional link for demonstration only]. Open it and follow the instructions. If you have any questions, feel free to contact me.
+Scam: Okay, thank you, I’ll check it out.

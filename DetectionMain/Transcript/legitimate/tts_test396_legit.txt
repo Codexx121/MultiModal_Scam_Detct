@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hi, hello.
+VIC: I saw your job posting online and wanted to learn more.
+Scam: Sure, which position are you interested in?
+VIC: I'd like to know if you have any roles suitable for recent graduates.
+Scam: Yes, we have several positions for fresh graduates, such as Sales Assistant and Marketing Assistant. Which one interests you more?
+VIC: I'm interested in the Marketing Assistant role. Could you tell me more about its responsibilities?
+Scam: Of course. A Marketing Assistant mainly handles market research, plans activities, and assists the Marketing Manager with daily tasks. Do you have any relevant internship experience?
+VIC: Yes, I interned at an advertising agency during university and participated in several market research projects.
+Scam: Great, your experience would be very helpful to us. You can send your résumé to our recruitment email, and we'll arrange an interview as soon as possible.
+VIC: Okay, thank you for your help. I'll send my résumé over promptly.
+Scam: You're welcome. We look forward to receiving your résumé. Best wishes.

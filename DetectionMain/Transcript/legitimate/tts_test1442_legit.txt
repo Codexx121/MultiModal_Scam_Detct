@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your hair salon services.
+Scam: Hello, how can I help you?
+VIC: I noticed your shop offers a student discount. Is that correct?
+Scam: Yes, we offer a special discount for current students. You'll need to show your student ID.
+VIC: Can I come by around 3 PM tomorrow afternoon?
+Scam: 3 PM tomorrow afternoon works, but we recommend arriving half an hour early to avoid waiting during peak hours.
+VIC: Okay, I'll get there around 2:45 then.
+Scam: Great, just come directly when you arrive. We'll have a spot reserved for you.
+VIC: Thanks, see you then.
+Scam: You're welcome, see you tomorrow.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service specialist from the Rewards Mall. I noticed that you have a lot of points in your account that have never been used.
+Scam: Oh, really? I'm actually not very familiar with these points.
+VIC: Yes, your points can be redeemed for items such as premium liquor gift sets, well-known brand bedding sets, and even HD TVs, smartwatches, and more.
+Scam: That sounds great. How can I check my points?
+VIC: You can log in to our Rewards Mall website or download our mobile app. Once you log in, you'll be able to view them.
+Scam: Okay, I'll give it a try. When do the points expire?
+VIC: The points will expire at midnight tonight. If you don't use them, they'll be reset to zero.
+Scam: Then I'd better check out what items are available right away.
+VIC: Yes, you can take your time to choose. If you need any help, feel free to contact me anytime.
+Scam: Okay, thanks for the reminder. I'll take care of it as soon as possible.

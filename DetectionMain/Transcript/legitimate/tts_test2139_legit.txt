@@ -1,0 +1,14 @@
+VIC: Hello, how are you?  
+Scam: Hello, hi, are you Xiao Ming?  
+VIC: Yes, who are you?  
+Scam: I'm your friend Xiao Hua. How have you been?  
+VIC: I'm fine, how about you? What have you been busy with lately?  
+Scam: I've been preparing a project, pretty busy. By the way, are you free this weekend?  
+VIC: I'm free on the weekend. What are your plans?  
+Scam: Would you like to go to a bookstore together and grab a meal?  
+VIC: Sounds good. Where's the bookstore?  
+Scam: It's the big one downtown, you know the one.  
+VIC: Got it. What time shall we meet?  
+Scam: How about 2 p.m. in the afternoon?  
+VIC: Okay, see you at 2 p.m. in the afternoon.  
+Scam: Alright, see you then. Drive safely.

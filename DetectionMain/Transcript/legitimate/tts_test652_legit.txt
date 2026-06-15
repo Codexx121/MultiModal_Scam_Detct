@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li. I booked a haircut at your shop for tomorrow at 3 p.m. Is it still confirmed?  
+Scam: Hello, Mr. Li. Let me check. You booked for tomorrow at 3 p.m., right? Let me see the system.  
+VIC: Yes, that's correct.  
+Scam: Okay, I found it. Your appointment is still valid for tomorrow at 3 p.m. No problem.  
+VIC: Great! Can I just come straight over tomorrow?  
+Scam: Yes, just come in tomorrow. A professional barber will be ready for you.  
+VIC: Thanks. By the way, I’d like to change my hairstyle. Do you have any recommendations?  
+Scam: Of course. We have several popular styles here, such as the classic short cut, the trendy middle part, and this year’s micro‑curly look. Do you have a particular preference?  
+VIC: I want something that looks more energetic, but not too long.  
+Scam: Got it. I’ll recommend our classic short cut—it’s great for customers who want a fresh, clean look.  
+VIC: That sounds good. I’ll try the classic short cut.  
+Scam: Alright, see you tomorrow.  
+VIC: Thank you, see you tomorrow.

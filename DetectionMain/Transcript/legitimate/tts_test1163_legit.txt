@@ -1,0 +1,9 @@
+VIC: Hello, I'm at the entrance of the residential complex. How do I get to your store?
+Scam: Hello. After you exit the residential complex entrance, turn right, walk straight to the second traffic light, then turn left, and keep walking all the way to the end. Our store will be on your left-hand side.
+VIC: Okay, turn left at the second traffic light and walk all the way to the end, right?
+Scam: That's right, that's the route. We still have seats available, so come on over.
+VIC: How long will it take me to get there?
+Scam: If you walk, it'll take about fifteen minutes. If you ride a bike, it should take around ten minutes.
+VIC: Okay, I'll ride my bike over. I should be there in about ten minutes.
+Scam: Great, see you then. We'll meet at the store.
+VIC: Thanks, see you in a bit.

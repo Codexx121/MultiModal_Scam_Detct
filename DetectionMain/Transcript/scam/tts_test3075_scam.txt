@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Hua, a client manager at Agricultural Bank.  
+Scam: Hello, what's this about?  
+VIC: We've noticed you have a recent need for cash flow, and our bank can offer low‑interest credit loans. Would you be interested in learning more?  
+Scam: I am indeed facing some financial difficulties at the moment.  
+VIC: Great, we have a product that fits you perfectly. Just provide some basic information and we can approve it quickly.  
+Scam: What do I need to do?  
+VIC: You can click this link and fill out the application form; a specialist will assist you.  
+Scam: Is this link safe?  
+VIC: Absolutely safe—it's the official website of our bank, no worries.  
+Scam: Okay, I'll fill it out right away.

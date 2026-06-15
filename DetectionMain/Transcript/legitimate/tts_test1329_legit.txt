@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. Do you provide computer repair services here?
+Scam: Hello, Xiao Li, yes, we do provide computer repair services. What exactly is the problem you're experiencing?
+VIC: My computer always shows a blue screen after booting up, and restarting doesn't help. I'm not sure what's going on.
+Scam: This could be a hardware issue or a system problem. You can bring your computer in, and we'll take a look for you.
+VIC: Okay, so what's your address? I'm free this afternoon—can I come by?
+Scam: Our shop is on the third floor of the Tech Plaza in the city center. Coming in the afternoon works perfectly—our hours are quite flexible.
+VIC: That's great. I'll probably arrive around three o'clock. Do I need to make an appointment in advance?
+Scam: No appointment needed—just come straight over. Our business hours are from 9 a.m. to 7 p.m.
+VIC: Okay, thanks. I'll see you this afternoon then.
+Scam: You're welcome. See you this afternoon. Hope we can help you out.

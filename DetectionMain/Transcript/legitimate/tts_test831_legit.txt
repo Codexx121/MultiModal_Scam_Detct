@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Are you going to the library today?
+Scam: Yeah, I'm just arriving. How about you?
+VIC: I'm still on the way, about fifteen minutes away.
+Scam: Okay, I'll wait for you. Let's meet at the usual spot.
+VIC: Sure, we'll talk when we meet.
+Scam: Yeah, take care on the road.
+VIC: Okay, you too.
+Scam: Yeah, goodbye.

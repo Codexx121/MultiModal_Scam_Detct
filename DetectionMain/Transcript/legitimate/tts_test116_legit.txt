@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhao. There have been some changes in our community's property management services recently, and I'd like to hear your thoughts.
+Scam: Hello, Xiao Zhao. What's going on?
+VIC: Well, some homeowners have been reporting that the landscaping maintenance in the community hasn't been very timely, and the parking situation has been a bit chaotic. I'd like to hear any suggestions you might have.
+Scam: Hmm, I think the landscaping definitely needs improvement, especially the lawn near the children's playground. As for parking, I think the parking spaces could be reorganized.
+VIC: Great, I'll make a note of your suggestions. Also, regarding the parking reorganization, we're planning to hold a homeowners' meeting next month to discuss the specific plan.
+Scam: That sounds good. I'll attend when the time comes.
+VIC: Thank you very much for your support. By the way, have you encountered any issues in your daily life recently that our property management could help resolve?
+Scam: Nothing major at the moment, but there's been an issue with the internet cable at home. I was wondering if the property management could help with an inspection.
+VIC: Of course. I'll note down your information and arrange for a staff member to come by tomorrow for an inspection. What's your address?
+Scam: Sure. I live in Unit 402, Building 3, Unit 2.
+VIC: Got it, I've written it down. I'll contact you tomorrow. Is there anything else I can help you with?
+Scam: Nothing else for now. Thank you for your help.

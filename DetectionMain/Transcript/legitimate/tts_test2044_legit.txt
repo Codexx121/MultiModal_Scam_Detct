@@ -1,0 +1,20 @@
+VIC: Hello  
+Scam: Hey, hi  
+VIC: Hi, weren’t you supposed to meet me about that shop during the Merlin period? The one for transfer?  
+Scam: Ah, let me check. I’m not free today, maybe I scheduled you yesterday.  
+VIC: You’re not free now; you scheduled me yesterday, you scheduled me in the morning.  
+Scam: I said I scheduled you yesterday. I didn’t, I didn’t agree to anything. I said I’d schedule you later.  
+VIC: Then it’s fine.  
+Scam: I said I’ll be free soon.  
+VIC: Which one are you talking about now? Tell me which one, I don’t know which one you’re referring to.  
+Scam: You’ve already arrived.  
+VIC: I’ve already arrived.  
+Scam: It’s a fruit stall.  
+VIC: They sell fruit.  
+Scam: Hmm.  
+VIC: Tiandong Fruit.  
+Scam: Yeah.  
+VIC: Didn’t you say yesterday that this was a noodle shop?  
+Scam: No, I didn’t. I asked you, you said you sell noodles, you said “yes, yes, yes,” just take a look first. Okay, if it works out later, let me know, okay?  
+VIC: Okay, okay, I’ll have a look around first.  
+Scam: Okay, okay.

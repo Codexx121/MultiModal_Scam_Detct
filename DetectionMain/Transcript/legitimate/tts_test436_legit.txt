@@ -1,0 +1,10 @@
+VIC: Hello, this is the service desk at Chengnan Food Plaza. You made a reservation for dinner tonight; I just need to confirm the number of guests and the time.  
+Scam: Oh, hi. I booked for 7 p.m. for four people.  
+VIC: Got it—7 p.m., four people. Your table is ready. Do you have any special dietary requirements?  
+Scam: One friend doesn’t eat spicy food; otherwise, no special requests.  
+VIC: Understood. We’ll take extra care of that. Also, tonight we have fresh seafood and specialty grilled meats. Would you like us to prepare those in advance?  
+Scam: Yes, please bring a portion of seafood and a portion of grilled meat. Thank you.  
+VIC: Seafood and grilled meat noted; we’ll have them ready for you. Anything else I can help with?  
+Scam: No, that’s all. Thanks for your service.  
+VIC: You’re welcome. Just come to the service desk and give your name when you arrive. Enjoy your meal, and goodbye.  
+Scam: Okay, goodbye.

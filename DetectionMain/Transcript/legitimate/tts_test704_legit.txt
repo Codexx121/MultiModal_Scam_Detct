@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the e‑commerce platform. I’d like to remind you that the shopping points in your account will expire at midnight tonight.  
+Scam: Oh, really? I didn’t notice that.  
+VIC: Yes, you have accumulated 200,000 points, which can be redeemed for 4,000 yuan in cash. If you don’t redeem them, the points will be cleared.  
+Scam: What should I do? I don’t plan to shop anytime soon.  
+VIC: You could consider using those points to purchase household items or electronics. Our platform has many great products, such as tobacco, alcohol, general merchandise, mobile phones, and digital gadgets.  
+Scam: Hmm, I’ll think about it. I received the message you sent; I’ll check the platform in a bit.  
+VIC: Okay, please handle it as soon as possible to avoid the points expiring. Is there anything else I can help you with?  
+Scam: No, thanks for the reminder.  
+VIC: You’re welcome. If you have any questions, feel free to contact our customer service at any time. Have a pleasant shopping experience!  
+Scam: Alright, thank you. Goodbye!

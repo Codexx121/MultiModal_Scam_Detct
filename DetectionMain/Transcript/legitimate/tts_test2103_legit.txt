@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I saw your website—do you offer computer repair services?  
+Scam: Hello, Xiao Zhang, yes, we do offer computer repair services. What issue are you experiencing?  
+VIC: My computer keeps restarting automatically. I've tried rebooting the system and cleaning up junk files, but it still won't work.  
+Scam: That could be a hardware problem, such as an issue with the RAM or power supply. We recommend bringing it in for us to check.  
+VIC: Can I schedule an appointment? I'm free this Sunday.  
+Scam: We're open as usual on Sunday. You can choose either 9 am–11 am or 2 pm–4 pm.  
+VIC: I'd like to book the 2 pm slot, if that's okay.  
+Scam: Sure, I've booked you for Sunday at 2 pm. Remember to bring your computer and power cable.  
+VIC: Great, thank you. I'll be there on time.  
+Scam: You're welcome. If you have any other questions, feel free to contact us. Have a nice day.

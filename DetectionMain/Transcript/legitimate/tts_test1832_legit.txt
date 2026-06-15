@@ -1,0 +1,12 @@
+VIC: Hello, this is Meituan Waimai. Is it convenient for you to order food recently?  
+Scam: Hmm, it's okay. Do you have any recommendations?  
+VIC: We have a promotion right now—spend 50 yuan and get 10 yuan off, plus extra discounts for first-time orders from new users.  
+Scam: Sounds good, I'll see if there's anything I want to eat.  
+VIC: Sure, our menu offers a variety of dishes, such as Sichuan cuisine, Cantonese cuisine, and home-style dishes. Do you have any preferences?  
+Scam: I'm in the mood for something light lately. Any suggestions?  
+VIC: For a light meal, we have steamed fish, boiled shrimp, and garlic broccoli, all of which are very popular.  
+Scam: Then I'll try the steamed fish and garlic broccoli.  
+VIC: Okay, those two dishes are indeed suitable for a light palate. Would you like me to place the order for you?  
+Scam: Yes, please.  
+VIC: No problem, I'll place the order right away. It should be delivered in about half an hour. Do you need to add any notes?  
+Scam: No, thank you.

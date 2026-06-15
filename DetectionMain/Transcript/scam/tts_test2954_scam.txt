@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hello, how are you?
+VIC: I'm Manager Zhang from China Construction Bank, in charge of loan services. I'd like to know if you have any recent funding needs?
+Scam: Oh, I see. I do need some cash flow right now.
+VIC: Great! We have a special credit loan with very low interest and simple procedures. All you need to do is download our app, fill in some basic information, and you can get approved quickly.
+Scam: Does downloading the app cost anything?
+VIC: No, no, no. Downloading and using it is free; you only pay interest after the loan is approved. Just click this link to download our app directly.
+Scam: Okay, I'll give it a try.
+VIC: Excellent. After you download it, remember to follow the prompts to fill in your information. If you run into any problems, feel free to contact me anytime.
+Scam: Okay, thank you.

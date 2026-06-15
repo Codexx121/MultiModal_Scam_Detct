@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: I'm Xiao Li. I saw a fitness package on your platform the day before yesterday and would like to learn more.
+Scam: Sure, Mr. Xiao Li, I'm customer service representative Xiao Zhang. What information would you like to know?
+VIC: I want to know what's included in the package and how much it costs.
+Scam: The fitness package includes a three‑month membership, unlimited access to our facilities, and two personal‑training sessions. The price is 680 yuan.
+VIC: Sounds good. If I decide to purchase today, are there any discounts?
+Scam: If you buy today, we can give you a 10% discount and a complimentary body composition analysis.
+VIC: That's great. I’ll go ahead and buy it. How do I pay?
+Scam: You can pay online through our platform, or you can pay at the front desk of our gym. We’ll prepare the membership card and related materials for you.

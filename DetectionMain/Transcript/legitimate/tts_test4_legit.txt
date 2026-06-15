@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Li. I'd like to ask about your restaurant's opening hours.  
+Scam: Hello, Xiao Li. Our restaurant is open from 10 a.m. to 10 p.m., nonstop.  
+VIC: Okay, I'd like to reserve a table for 7:30 p.m. Is that possible?  
+Scam: Of course, a 7:30 p.m. table is fine. How many people should we book for?  
+VIC: Two people, me and a friend.  
+Scam: Got it, a table for two has been reserved for you. Any special requests, like a window seat?  
+VIC: A window seat would be best, but it's fine if not.  
+Scam: We'll try our best to give you a window seat. Could you leave your contact information, please?  
+VIC: Sure, my phone number is 000-0000-0000.  
+Scam: Got it. We'll contact you beforehand to confirm. Any other questions?  
+VIC: No, that's all. Thank you.

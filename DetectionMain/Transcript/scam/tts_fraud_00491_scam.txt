@@ -1,0 +1,5 @@
+VIC: Hello, this is Officer Zhang from the police department. I'm very sorry for the inconvenience, but we just received an emergency report that your family may be in trouble.  
+Scam: Officer Zhang, hello. Could you tell me exactly what's happening? I'm a bit worried.  
+VIC: Of course, I understand your concern. According to our investigation, your son is currently being held by unknown individuals, and the situation is extremely urgent. We're working on it full‑scale, but we need your cooperation.  
+Scam: Wait... (tone becomes serious) My son should be at school right now. Can you provide your badge number and the specific case details? I also need to contact my son to confirm.  
+VIC: I understand how you feel, but this is a very urgent matter and time is of the essence. We've tried contacting the school but got no response. For your son's safety, we can't take any risks. We need you to provide some information immediately so we can act.

@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: I'm from Yuedu Travel Agency. Do you have any travel plans coming up?  
+Scam: Hmm, I'm thinking about going out for a trip soon. Do you have any recommendations?  
+VIC: We just launched a three‑day Jiangnan water town tour, which includes several famous ancient towns and a food‑experience segment. It’s perfect for relaxing.  
+Scam: Sounds good. What’s the price?  
+VIC: It’s very affordable—only 1,200 yuan per person, which covers accommodation and some meals.  
+Scam: That price is acceptable. How far in advance do I need to book?  
+VIC: It’s best to book about a week in advance so we can secure the itinerary.  
+Scam: Okay, I’ll check the schedule and get back to you once I’m sure.  
+VIC: Anytime—feel free to contact us if you have any questions. Have a wonderful day!  
+Scam: Thank you, goodbye.

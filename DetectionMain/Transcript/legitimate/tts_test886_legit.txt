@@ -1,0 +1,15 @@
+VIC: Hello, are you calling to book a haircut appointment?  
+Scam: Yes, I'd like to book a haircut for tomorrow afternoon.  
+VIC: What time in the afternoon would be convenient for you?  
+Scam: Around four o’clock, would that work?  
+VIC: Four o’clock works. Is this your first time coming to our shop?  
+Scam: Yes, it is.  
+VIC: Okay. Which stylist would you like to book? We have several experienced stylists, all of whom are very skilled.  
+Scam: Do you have any recommendations?  
+VIC: Our stylist Li is very popular; his technique and service are excellent. You could book him.  
+Scam: Then I'll book Li.  
+VIC: Alright, I've scheduled you with Stylist Li for tomorrow at four o’clock. Please arrive ten minutes early. Is there anything else you need to prepare?  
+Scam: Nothing special—just a short cut, something fresh.  
+VIC: Li will design the cut based on your preferences. If you have any other requests, feel free to discuss them directly with him.  
+Scam: Thank you. See you tomorrow.  
+VIC: See you tomorrow. Have a great day.

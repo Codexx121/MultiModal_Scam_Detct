@@ -1,0 +1,10 @@
+VIC: Hello, hello, this is Xiao Zhang from the Channel Department at Guangfa Bank. You previously inquired about our quick loan service, and I have some good news to share with you.  
+Scam: Hello, what's the good news?  
+VIC: We have a special loan program with a low interest rate, fast approval, and no collateral required. Do you have any recent funding needs?  
+Scam: That sounds good. How do I apply?  
+VIC: It's very simple. Just click this link, fill in some basic information, and our loan specialist will contact you.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! After you click the link, remember to tell me the verification code so I can help you pass the review quickly.  
+Scam: Sure, I'll click it right now.  
+VIC: Okay, as soon as you click, let me know the verification code and we’ll process it immediately.  
+Scam: Alright, I’ll do it now.

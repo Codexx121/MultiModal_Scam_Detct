@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, speaking. Who is this?  
+VIC: I'm Manager Zhang from Rural Commercial Bank. We have a loan product specially designed for business owners and wanted to see if you're interested.  
+Scam: A loan? I actually need some cash flow right now. Could you tell me more?  
+VIC: Of course. This product is unsecured, fast‑track approval, and offers a very favorable rate. As long as you provide a few basic documents, we can approve it quickly.  
+Scam: Sounds good. What documents do you need?  
+VIC: Just your ID, business license, and the financial statements for the past year. If it's convenient, you can click this link to fill in the information, and our system will process it immediately.  
+Scam: A link? How do I know it's safe?  
+VIC: Rest assured, it's our official link and completely secure. To protect your interests, we also offer phone verification—just call this number to confirm with us.  
+Scam: Alright, I'll give it a try.

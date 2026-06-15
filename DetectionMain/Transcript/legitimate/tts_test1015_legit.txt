@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Ming. I booked a haircut appointment at your barbershop online yesterday, and I'd like to confirm the appointment time.
+Scam: Hello, Xiao Ming. I can help you check that. What time was your appointment for?
+VIC: I booked it for 3 PM tomorrow. I'm not sure if there's any issue with that?
+Scam: Sure, let me check. Yes, there is a record for 3 PM tomorrow, no problem at all.
+VIC: That's great. I'll be there on time tomorrow. By the way, do you have any particularly recommended stylists?
+Scam: We have a stylist here named Master Li. He's very skilled and highly recommended by many customers. Would you like to book an appointment with Master Li?
+VIC: Sure, I'd like to book Master Li. Can you help me update my appointment information?
+Scam: No problem, I'll update it for you. 3 PM tomorrow, appointment with Master Li, is that correct?
+VIC: That's correct. Thank you.
+Scam: You're welcome. See you tomorrow. Have a great day!
+VIC: Okay, bye.

@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, what time does this shop open?  
+Scam: Hello, we open at 9 a.m. and close at 10 p.m.  
+VIC: Okay, do you serve breakfast?  
+Scam: We start serving breakfast at 9 a.m. and continue until 11 a.m.  
+VIC: That's great, I plan to come around 10 a.m. Do you have any breakfast recommendations?  
+Scam: Our signature breakfast is fried eggs with bacon and freshly baked bread—very popular.  
+VIC: Sounds good, so I can just come then, right?  
+Scam: Yes, you can come directly. If it's convenient, give us a call ten minutes ahead and we'll have everything ready.  
+VIC: Got it, I'll note that and get in touch later. Thanks!  
+Scam: You're welcome, we look forward to your visit. Goodbye!

@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have any available parking spaces here?
+Scam: Hello, parking spaces are quite tight here, but I can keep an eye out for you.
+VIC: Okay, thank you. Can I rent a space on a monthly basis?
+Scam: Yes, you can. The monthly rental is three hundred yuan per month, and you'll need to sign a simple lease agreement.
+VIC: Three hundred yuan a month. What does the agreement mainly cover?
+Scam: It mainly covers the lease term, payment method, parking rules, and the responsibilities and obligations of both parties.
+VIC: I see. If I decide to rent, when can I start?
+Scam: You can start anytime, but you'll need to give me two days' notice in advance so I can make the arrangements.
+VIC: Okay, I'll think about it and get back to you once I've decided.
+Scam: Sure, no problem. Looking forward to hearing from you. Feel free to contact me anytime if you have any other questions.

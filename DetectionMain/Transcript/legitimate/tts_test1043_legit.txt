@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: This is the property management office for your neighborhood. Do you have any recent maintenance needs at your home?
+Scam: Oh, yes, actually. The water pipe in my home is leaking a bit, and I'd like to see how we can get it fixed.
+VIC: Sure, we have professional maintenance technicians here. We can schedule a time for a home inspection.
+Scam: That's great. Could you please book a technician for me? Preferably tomorrow morning, since I'll be free then.
+VIC: Sure, I'll arrange that right away. Your address is Building 3, Unit 2, right?
+Scam: Yes, that's the one.
+VIC: Alright, the technician will arrive around 10 AM tomorrow. Please be home to wait for him at that time.
+Scam: Got it, thank you so much. I appreciate the technician's hard work.
+VIC: You're welcome. Feel free to contact the property management office anytime if you have any issues. Have a great day.
+Scam: Alright, goodbye.

@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello
+VIC: Good morning, this is Xiao Li, a customer service representative from Tian'an Finance. We noticed you might have a need for cash flow, and we can offer you low‑interest loan services. Are you available to talk now?
+Scam: I'm not available at the moment, but could you give me a brief overview so I can see if I'm interested?
+VIC: Sure. We provide unsecured personal loans up to 500,000 yuan, with fast approval—funds can be disbursed the same day. If you’re interested, you can click the link we provide, fill in some basic information, and our manager will contact you as soon as possible.
+Scam: Oh, that sounds good. How do you send me the link?
+VIC: You can simply search for our official website; there’s a “Quick Apply” button on the homepage. Click it and follow the prompts. If you can’t go online right now, I can send you a text message with the link, and you can open it when it’s convenient.
+Scam: Then send the text; I’ll check it later.
+VIC: Alright, is your phone number 1‑3‑7‑1‑2‑3‑1‑4‑5‑6?
+Scam: Yes, that’s the one.
+VIC: Got it, the text has been sent. Please keep an eye out for it. If you encounter any issues during the process, feel free to contact me.
+Scam: Okay, thank you.
+VIC: You’re welcome. Wish you all the best. Goodbye.

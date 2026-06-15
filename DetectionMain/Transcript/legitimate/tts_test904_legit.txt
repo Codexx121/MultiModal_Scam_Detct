@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. The takeout I ordered from your store recently hasn't been delivered on time. What's going on?  
+Scam: Hello, Xiao Ming, I'm a customer service representative from the delivery platform. I'm sorry for the unpleasant experience.  
+VIC: Yeah, the last few orders were promised to arrive within half an hour, but they all took over an hour.  
+Scam: We sincerely apologize. This may be due to bad weather recently, causing traffic congestion on the roads.  
+VIC: Do you have any compensation measures?  
+Scam: In this situation, our platform will provide you with a free meal voucher code that you can use on your next order.  
+VIC: How do I use this voucher code?  
+Scam: You can go to the personal center in our app, find "My Coupons," and then select to use this voucher code.  
+VIC: Okay, thank you for the answer. I hope the next delivery will be on time.  
+Scam: Absolutely, we will strengthen delivery management to ensure service quality. We apologize again for the inconvenience.

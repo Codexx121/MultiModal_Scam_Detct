@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to make a reservation for tomorrow's lunch.
+Scam: Hello, I'm happy to serve you. What time would you like to reserve?
+VIC: Around noon, would that be okay?
+Scam: Sure, noon is perfect. How many people will be dining?
+VIC: Two people. By the way, do you have a vegetarian menu?
+Scam: Yes, we do have a dedicated vegetarian menu for you to choose from. Would you like to let the chef know about any special dietary requirements in advance?
+VIC: Sure, thank you. If possible, I'd also like to reserve a window seat.
+Scam: Of course, window seats have a great view. I'll reserve one for you. Is there anything else I can help you with?
+VIC: Nothing else for now, thank you for your help.
+Scam: You're welcome, your reservation is all set. See you tomorrow!

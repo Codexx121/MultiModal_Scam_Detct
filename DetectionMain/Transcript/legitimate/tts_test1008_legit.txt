@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any programming courses suitable for beginners.
+Scam: Yes, we have introductory programming courses for beginners, including popular languages like Python and Java. Which one are you interested in?
+VIC: I'm planning to start with Python. I've heard from friends that it's relatively easy to pick up.
+Scam: That's right, Python is indeed a great language for beginners. Our Python courses are divided into beginner, intermediate, and advanced levels, and you can start with the beginner level.
+VIC: What does the beginner course cover?
+Scam: The beginner course mainly teaches the basic syntax of Python, such as variables, data types, control structures, functions, and other foundational content, along with some small project exercises.
+VIC: That sounds good. What's the schedule like?
+Scam: The classes are held twice a week, each session lasting about two hours. The entire beginner course takes roughly ten weeks. You can adjust the class times according to your own schedule.
+VIC: Alright, I'll think about it and get back to you if I decide to sign up.
+Scam: Sure, feel free to contact us whenever you've made your decision. If you have any other questions, you're welcome to ask. Hope it goes well with your decision.

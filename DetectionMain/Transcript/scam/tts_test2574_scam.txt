@@ -1,0 +1,13 @@
+VIC: Hello, this is a customer service representative from a bank. We’ve noticed some unusual activity on your account and need to verify your information.  
+Scam: Hi, what’s the issue?  
+VIC: We discovered that someone attempted to log into your account. For your account’s safety, we need you to cooperate with us to complete identity verification.  
+Scam: What do I need to do?  
+VIC: Please provide your ID card number and bank card number so we can cross‑check the information.  
+Scam: Okay, my ID card number is… my bank card number is…  
+VIC: Thank you for your cooperation. We also need you to provide a verification code. The code has been sent to your phone—please check it.  
+Scam: Okay, I received it. The code is…  
+VIC: Thank you. We’ve confirmed your identity. To further protect your account, we recommend installing our latest security app.  
+Scam: Alright, how do I install it?  
+VIC: You can click this link to download our app. The link is… Once installed, it will better protect your account.  
+Scam: Okay, I’ll download it right away. Thanks for the reminder.  
+VIC: You’re welcome. If you have any questions, feel free to contact us anytime. Have a pleasant day—goodbye.

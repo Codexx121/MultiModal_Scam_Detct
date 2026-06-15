@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li from Happy Shopping's customer service. We noticed that your order may have encountered some issues and needs a refund. Is it convenient for you to discuss this now?  
+Scam: Hmm, I have been buying things online recently. Is there a problem?  
+VIC: We found an anomaly in your payment. To protect your rights, we need to guide you through a secure refund process.  
+Scam: Oh, I see. What do I need to do?  
+VIC: First, you need to download our official app. It will let you handle the refund more quickly and easily.  
+Scam: Download the app? What’s its name?  
+VIC: The app is called “Happy Shopping.” You can search for it in the app store and download it. After downloading, register using your order number so we can verify your information.  
+Scam: Okay, I’ll download it right away. After I finish, how do I contact you?  
+VIC: Once you’ve installed it, you can find customer service inside the app. Click the online chat to reach me. Also, to ensure your funds are safe, we recommend using a bank card for the refund so it can be credited faster.  
+Scam: Got it, thank you for your help.  
+VIC: You're welcome. If you have any questions, feel free to contact me anytime. Have a great day, goodbye!  
+Scam: Goodbye!

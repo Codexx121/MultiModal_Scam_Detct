@@ -1,0 +1,10 @@
+VIC: Hello, I'm a new resident who just moved in. I'd like to inquire about the property management fee and parking fee.
+Scam: Hello, which building are you in?
+VIC: I'm in Building 3.
+Scam: Oh, Building 3. The property management fee and parking fee are separate. The property management fee is a fixed monthly amount, while the parking fee is adjusted depending on how tight the parking availability is.
+VIC: So if I've already paid the property management fee, can the parking fee be reduced?
+Scam: Generally, the property management fee includes basic parking costs. However, if parking spaces is particularly tight, there might be an additional parking fee. You can go to the property management office to confirm the details.
+VIC: Alright, I'll go ask at the property office tomorrow. Thank you for your help.
+Scam: You're welcome. Feel free to ask me anytime if you have any questions. I hope you enjoy living here.
+VIC: Thank you. Goodbye.
+Scam: Goodbye.

@@ -1,0 +1,14 @@
+VIC: Hello, I'd like to inquire about your haircut appointment service.
+Scam: Hello, this is Sunshine Barbershop. How can I help you?
+VIC: I'd like to book a haircut. Do you have any availability this weekend?
+Scam: Yes, we still have a few time slots available this weekend. Which specific day would you like to book?
+VIC: Would Saturday at 2 PM work?
+Scam: Saturday at 2 PM is available. Our stylists are all free at that time.
+VIC: Great. How early should I arrive?
+Scam: We suggest arriving ten minutes early so you have time to relax and get ready for your haircut.
+VIC: Understood. What information do I need to provide?
+Scam: You just need to provide your name and contact number. We'll confirm your appointment the day before your haircut.
+VIC: Sure. My name is Li Hua, and my phone number is 138-0000-0000.
+Scam: Got it, Li Hua. We've recorded your details. See you Saturday at 2 PM. We'll contact you in advance if there are any changes.
+VIC: Alright, thank you. Goodbye.
+Scam: You're welcome. Goodbye.

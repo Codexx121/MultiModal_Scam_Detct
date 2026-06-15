@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Could you recommend a restaurant suitable for two people?
+Scam: Of course, what type of cuisine are you looking for?
+VIC: We'd like Sichuan food, something spicy.
+Scam: Sure, there's a Sichuan restaurant nearby called Spicy Pavilion. It has authentic flavors and a nice atmosphere.
+VIC: Spicy Pavilion, sounds good. Do you know their opening hours?
+Scam: Spicy Pavilion is open from 11 AM to 10 PM. You should be fine going there now.
+VIC: Great, thanks. Do we need a reservation?
+Scam: They require reservations on busy weekends, but today is a weekday, so you can just walk in. There should be seats available.
+VIC: Alright, we'll head over then. Thanks for the recommendation.
+Scam: You're welcome. Hope you enjoy your meal. Goodbye!

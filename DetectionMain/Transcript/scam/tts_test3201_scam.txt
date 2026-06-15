@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: Mr. Li, hello, I'm Manager Li, a loan officer from Dongguan Bank. We have a new product called “Mingxiang Loan.” I wonder if you’d be interested in learning more about it.  
+Scam: A loan? I don’t really need that.  
+VIC: Mr. Li, please don’t dismiss it so quickly. This loan product is very flexible and the interest rate is extremely low. You only need to provide some basic information, and we can approve it quickly.  
+Scam: I see, but how do I know you’re legitimate?  
+VIC: Mr. Li, rest assured, this is an official product of Dongguan Bank. You can apply through our official app, which is safer. I can send you a link; once you download the app, you’ll see more details.  
+Scam: Okay, please send me the link.  
+VIC: Sure, I’ll send it right away. Please check your messages. If you have any questions after downloading, feel free to contact me.  
+Scam: Thanks, I’ll take a look.

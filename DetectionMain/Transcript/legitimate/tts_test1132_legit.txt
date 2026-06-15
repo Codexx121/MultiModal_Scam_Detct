@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: This is Xiao Ming. I've been thinking about buying a new phone recently, and I'd like to inquire about the phones at your store.
+Scam: Hello, Xiao Ming. We have a variety of phone brands here. Do you have any specific requirements? For example, budget, brand, or any particular features you're looking for?
+VIC: My budget is around three thousand, and I'd like one with good camera quality.
+Scam: Sure, with a budget of around three thousand, we recommend the following options for good camera phones: one is Brand A's Model X, and the other is Brand B's Model Y. Both are phones with excellent camera performance. You can take a look and consider them.
+VIC: What's the difference between these two phones?
+Scam: Brand A's Model X mainly has strong battery life and a smooth system, making it great for extended use. Brand B's Model Y, on the other hand, has more powerful camera functionality with multiple lenses, making it ideal for users who enjoy photography. You can choose based on your own needs.
+VIC: I really enjoy photography, so I'll go with Model Y. Do you have this phone in stock?
+Scam: Model Y is in stock. You can come to the store to check it out in person, or you can order online and pick it up in-store. If it's convenient, can you come over now?
+VIC: I'm coming over right now. Where exactly is your store located?
+Scam: Our store is on the third floor of City Plaza. When you come, you can navigate to City Plaza — it's very easy to find. See you when you get here!

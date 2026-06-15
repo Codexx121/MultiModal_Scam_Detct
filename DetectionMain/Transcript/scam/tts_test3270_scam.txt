@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from Yijia Mall. There's an issue with your order that requires your attention.  
+Scam: Oh, what kind of issue?  
+VIC: Your order can't be processed automatically due to a system upgrade. You need to click our customer service link to complete verification.  
+Scam: Okay, how do I click the link?  
+VIC: Just reply with the number eight, and I'll send a text message with the link to your phone. Click the link to finish verification.  
+Scam: Sure, I'll reply with eight.  
+VIC: All right, please wait a moment. The text will be sent to your phone shortly; be sure to check it promptly and follow the instructions.  
+Scam: Got the text, I'm going to click the link now.  
+VIC: Great, just follow the prompts on the page to complete verification. If you have any issues, feel free to contact me.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Have a pleasant day, goodbye.

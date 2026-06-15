@@ -1,0 +1,10 @@
+VIC: Hello, are you here yet?
+Scam: Hello, I just arrived. Where are you?
+VIC: I'm at the subway station exit. Do you see the big screen?
+Scam: I see it. Walk to the right, I'm waiting for you over here.
+VIC: Okay, I'm coming over right away.
+Scam: Hurry up, I'm waiting for you here.
+VIC: I see you. There are so many people over here.
+Scam: Yeah, there are a lot of people today. Be careful.
+VIC: Have you arrived at the restaurant you booked?
+Scam: Not yet, I'll call and ask. Come over first, I'm waiting for you here.

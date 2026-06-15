@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: Good morning, Mr. Li. I’m Xiao Zhang, a loan officer from Guangzhou Bank. I saw that your technology company is doing well, so I’m calling specifically. Our bank offers loan services for small and medium enterprises with low interest rates and fast approvals. I was wondering if you have any recent funding needs?  
+Scam: Loans? I’m actually pretty well funded right now, so I don’t really need a loan.  
+VIC: Oh, I see. But Mr. Li, have you considered expanding your business or purchasing new equipment? We can provide unsecured loans, and the process is very simple.  
+Scam: That sounds good, but I’m not familiar with this type of loan. How does it work?  
+VIC: It’s very simple, Mr. Li. All you need to do is click the link I’ll send you, fill out a few basic details, and our client manager will contact you immediately to complete the paperwork.  
+Scam: A link? I don’t see one.  
+VIC: It might be a network delay. I’ll send it again—please check your inbox. Or you can just download our app; it’s even easier to apply.  
+Scam: Okay, I’ll give it a try.

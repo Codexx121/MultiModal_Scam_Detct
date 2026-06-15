@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who is this?
+VIC: I'm Xiao Li. I heard from a friend that there's a nice little restaurant here, and I'd like to try it. Could you tell me how to get there?
+Scam: Are you coming in through the east gate?
+VIC: Yes, I'm coming from the east gate.
+Scam: Then go straight after you enter, turn right at the second intersection, and after about two hundred meters you'll see a red sign—that's our restaurant.
+VIC: Okay, how long will it take to get there?
+Scam: About ten minutes. If you walk a bit faster, you should be there in seven or eight minutes.
+VIC: Great, thanks for your help. I'll head out now.
+Scam: You're welcome. Welcome, and take care on the way.

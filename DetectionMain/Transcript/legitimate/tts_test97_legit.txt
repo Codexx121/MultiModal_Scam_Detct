@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Wang?
+Scam: Hi, this is Xiao Li. Yes, it's me. What's up?
+VIC: I’d like to ask about your bank’s account opening service. I’m thinking of opening a savings account.
+Scam: Sure, no problem. Our account opening process is very simple—you just need to bring your ID card and a one‑inch photo.
+VIC: What’s the minimum deposit required to open an account?
+Scam: The minimum opening deposit is 100 yuan; after that you can deposit or withdraw at any time.
+VIC: Do I need an appointment to open an account?
+Scam: No appointment is needed; you can just come in. If it’s convenient for you, you could call me first and I’ll check the teller’s availability, which can save you some waiting time.
+VIC: Okay, can I come by at 3 p.m. this afternoon?
+Scam: 3 p.m. works. When you arrive, just say you’re looking for me and I’ll take care of you.
+VIC: Thanks for your help. See you then.
+Scam: You’re welcome. See you then, and drive safely.

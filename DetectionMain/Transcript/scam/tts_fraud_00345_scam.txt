@@ -1,0 +1,6 @@
+VIC: Hello, this is International Express Service. We have noticed that your package encountered some issues during customs inspection. To ensure your package can be delivered smoothly, please provide some necessary information.  
+Scam: Oh, really? What problem did my package have? I did recently buy some items from abroad. What information do you need from me?  
+VIC: To expedite the processing, please provide your full name, ID card number, and the bank card information used for payment. We need this information to verify your identity and handle the related paperwork for the package.  
+Scam: Okay, I understand. But this information seems pretty important. Do you really need my ID number and bank card details? I'm a bit concerned.  
+VIC: I understand your concerns, but please rest assured that this is a standard procedure. We just need to ensure the ownership information of the package is correct. If you do not provide this information, your package may be detained or returned. Would you like to proceed this way?  
+Scam: Oh, I see. Alright, I understand. But I'm still a bit uneasy. Could you give me an official contact number or website so I can look up your information online? That would make me feel more at ease.

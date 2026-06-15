@@ -1,0 +1,10 @@
+VIC: Hello, is this Liu Ming?  
+Scam: Hello, I am Liu Ming.  
+VIC: Good morning, Mr. Liu. I'm a customer service representative from Alibaba's AliExpress. We noticed you recently purchased an item on our platform, but due to a logistics issue, your order has encountered an anomaly and we need your cooperation to resolve it.  
+Scam: Oh, really? What happened?  
+VIC: Your order number is 123456789. Because of an internal system failure at the courier company, your package was mistakenly returned to the warehouse. To compensate you, we’re offering a free express delivery. Please click the link we sent to confirm your shipping address.  
+Scam: Okay, how do I confirm it?  
+VIC: You can click the link in the text message we sent you; just enter your order number and phone number to confirm the address.  
+Scam: Alright, I’ll check the message in a moment.  
+VIC: The text will be sent to your phone shortly. To speed up the process, please confirm as soon as possible. If you have any questions, you can call our customer service line at 400-123-4567.  
+Scam: Okay, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I ordered a takeout from your restaurant, but it hasn't been delivered yet. Could you check on it for me?
+Scam: Hello, Mr. Wang. Please hold on a moment, I'll check for you. The delivery person for your order should be Master Li. I'll contact him.
+VIC: Okay, thank you for your help.
+Scam: I've reached him. Master Li said there's a small issue with the delivery vehicle and he's looking for a place to get it fixed. It might be a little late. Would that be okay with you?
+VIC: I have a meeting soon. If it doesn't arrive in time, I might not be able to eat it.
+Scam: I understand your situation. Let me urge Master Li again and see if he can resolve it sooner. If it really can't be helped, I can cancel the order and refund you. What do you think?
+VIC: Alright, if it really can't be helped, then that's the only option.
+Scam: Okay, I'll get back to you as soon as possible. I apologize again for the inconvenience.
+VIC: Thank you for your understanding. I hope your service can improve.
+Scam: Thank you for your suggestion. We'll work on improving.

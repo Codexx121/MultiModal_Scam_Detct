@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I've been looking for rental listings recently and saw some suitable properties on your website. Could you help me learn more about them?
+Scam: Hello, Xiao Ming. I'm the landlord. I'm happy to help you. Which property are you most interested in?
+VIC: The two-bedroom, one-living-room apartment near the park. What's the rent and the deposit?
+Scam: The rent for this apartment is 2,500 yuan per month, and the deposit is two months' rent.
+VIC: Can I take a look at the place? When would be convenient?
+Scam: Of course. I'm free this weekend. How about Saturday at 3 PM?
+VIC: Saturday at 3 PM works for me. Should I just go directly?
+Scam: Yes, come directly. I'll be waiting for you at home. The address is 16 Park Road. It's easy to find.
+VIC: Great, thank you. See you Saturday.
+Scam: You're welcome. See you Saturday. I hope you'll be satisfied.

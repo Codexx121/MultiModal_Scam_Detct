@@ -1,0 +1,10 @@
+VIC: Hello, this is the Credit Center of Beijing Bank, I'm Manager Li. We have a low-interest loan product that suits you. Do you have time to learn more about it?  
+Scam: Hmm, I'm not very convenient right now. What is your loan interest rate?  
+VIC: This month's loan rate is very favorable, only 0.2%, and the process is simple, no collateral needed, and approval is fast.  
+Scam: Sounds good, how do I apply?  
+VIC: Just download our official app, register, and fill in the required information. We'll process it for you as soon as possible.  
+Scam: Okay, after I download the app, what documents do I need to provide?  
+VIC: You only need to provide a photo of your ID card, proof of employment, and bank statements. We'll complete the review within one business day.  
+Scam: How can I know that you are a legitimate bank?  
+VIC: You can check our credentials on our official website, or call our customer service line directly for verification.  
+Scam: Alright, I'll go download your app and take a look, thank you.

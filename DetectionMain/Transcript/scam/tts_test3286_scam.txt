@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Starlight E-commerce Platform. The smartwatch you recently purchased on our platform needs to be recalled and replaced for free due to a manufacturing batch issue. Could you handle this for us?  
+Scam: What? My watch has a problem? What should I do now?  
+VIC: Don't worry, we have a new watch ready for you. To ensure your information security, you need to download our official app to complete the replacement process. It's very simple—can you download it now?  
+Scam: Okay, I'll give it a try.  
+VIC: Great. After downloading, please register and log in with your phone number, then click the "Recall Service" button on the homepage and follow the prompts. If you have any questions, you can contact me at any time.  
+Scam: Do I need to provide any information?  
+VIC: Yes, you'll need to provide the order number from your purchase and your delivery address so we can verify your identity and arrange for a courier to pick up the item.  
+Scam: Alright, I understand. I'll download the app right away.  
+VIC: Thank you very much for your cooperation. The app will provide detailed instructions. If you have any doubts, feel free to contact me. Have a great day!  
+Scam: Thanks, goodbye.

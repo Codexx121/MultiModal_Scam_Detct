@@ -1,0 +1,10 @@
+VIC: Hello, this is Shenzhen Rural Commercial Bank. I'm client manager Xiao Li. You previously inquired about our loan services. Are you interested in learning more now?  
+Scam: Hi, I do have some cash flow needs recently. Could you explain in detail?  
+VIC: Of course. We have a fast loan product specifically designed for small and medium enterprises—no collateral, quick approval, and very favorable rates.  
+Scam: Sounds good. How do I apply?  
+VIC: You just need to submit some basic information through our bank’s official app. Once approved, the funds can be credited to you the same day.  
+Scam: Oh, I see. How do I download the app?  
+VIC: It’s very simple—you can download it directly from the link I’ll send you.  
+Scam: Okay, send me the link.  
+VIC: Sure, I’ll send it right away. To ensure your information is secure, I’ll need your phone number first so I can send you a verification code.  
+Scam: Alright, my phone number is 13812345678.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Li, a loan officer from Zhongzhou Bank.  
+Scam: Hello, who are you?  
+VIC: Oh, I'm Manager Li. Based on your company, Some Tech Co., Ltd., we have a special corporate loan program—no collateral required, up to 400,000 yuan. Interested?  
+Scam: Is that for real? It sounds too good.  
+VIC: It’s real. The government is encouraging entrepreneurship, and our bank launched this policy to support small and medium enterprises.  
+Scam: What are the requirements?  
+VIC: The conditions are simple: your company just needs to be operating normally with a fixed business location.  
+Scam: Sounds good, but I’m skeptical.  
+VIC: I understand your concerns. We’re a reputable bank and don’t engage in illegal activities. Add me on WeChat and I’ll send you the detailed information.  
+Scam: Alright, I’ll add you on WeChat.  
+VIC: Great, add me—my WeChat ID is “Li Manager Loan Consultation”.

@@ -1,0 +1,12 @@
+VIC: Hey.  
+Scam: Hello, what's up?  
+VIC: Hey, how have you been? It's been a long time.  
+Scam: I'm fine, just a bit busy with work. How about you?  
+VIC: Same here, I've been preparing a project lately. By the way, are you free this weekend?  
+Scam: I should be free. What do you have planned?  
+VIC: Want to try that new restaurant that just opened? I heard it's pretty good.  
+Scam: Sure, I'm actually looking to try a new place too. What time should we meet?  
+VIC: How about six in the afternoon? Does that work for you?  
+Scam: Sounds good, see you at six. I'll wait for you to confirm the exact location.  
+VIC: Okay, I'll text you in a bit. See you weekend!  
+Scam: See you weekend, bye.

@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: I'm Xiao Zhang. Tomorrow at around 11:30 a.m., I'll meet you at the entrance of your apartment complex. Remember to bring the key.
+Scam: Okay, Xiao Zhang. I'll be at the entrance tomorrow and won't forget the key.
+VIC: So it's set for 11:30 tomorrow. See you then, no excuses.
+Scam: Right, no excuses. Be careful on the way, and send me a message when you arrive.
+VIC: Got it. I'll stay safe on the way and text you as soon as I get there. You should also get ready early.
+Scam: Sure, don't worry. I'll prepare in advance. See you tomorrow.
+VIC: Great, see you tomorrow. Bye.
+Scam: Bye.

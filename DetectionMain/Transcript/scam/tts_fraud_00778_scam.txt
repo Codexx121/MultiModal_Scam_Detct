@@ -1,0 +1,2 @@
+VIC: Hello, I am a representative from the customer service center of XX Bank. We have detected unusual activity on your account. For your safety, please provide your account information so we can address this issue promptly.  
+Scam: Oh, really? Thank you for the heads‑up. I haven’t been paying much attention to my account lately. What information do I need to provide?

@@ -1,0 +1,10 @@
+VIC: Hello, this is the Wealth Management Consulting Center, I'm financial advisor Xiao Li.  
+Scam: Hello, who are you?  
+VIC: I'm Xiao Li. Our center has recently launched a high‑return investment product. I wonder if you'd be interested in learning more?  
+Scam: Investment? I don't have time, and I'm not interested.  
+VIC: Here's the thing: this product is very simple. You just need to download our app, register an account, and you can start investing. The returns are very stable and far better than keeping money in a bank.  
+Scam: Really? Sounds good, but I don't really understand this stuff.  
+VIC: No problem, I can walk you through it step by step. First download our app, then let me know and I'll guide you through the registration.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, open your phone's app store, search for “Wealth Treasure,” download and install it. Once installed, open the app, tap Register, and enter your phone number and verification code.  
+Scam: Okay, I found it and I'm downloading now.

@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hello, I'm Manager Zhang from the Bank of China Credit Card Center. We’re launching a special promotion for our premium customers—are you interested in learning more?  
+Scam: Sure, tell me about it. What’s the promotion?  
+VIC: This time we’re offering credit limit increases and some complimentary household items. If you’re interested, you can add me on WeChat and I’ll give you the details.  
+Scam: Okay, how do I add you on WeChat?  
+VIC: Just add the WeChat linked to this phone number. Once you’ve added me, I’ll send you the activity details, and you can ask me any questions anytime.  
+Scam: Alright, I’ll add you on WeChat and see.  
+VIC: Great, let me know once you’ve added me so I can make a note.  
+Scam: Got it, thanks.

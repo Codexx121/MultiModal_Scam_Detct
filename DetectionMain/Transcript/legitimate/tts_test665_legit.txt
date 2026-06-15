@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello?
+VIC: I'm Xiao Wang. How have you been lately?
+Scam: Pretty good, and you? What have you been busy with recently?
+VIC: I've been preparing a project, so it's been busy. How about you, any news?
+Scam: I just moved to a new place and am renovating it—pretty tiring.
+VIC: Wow, a new home, congratulations! How's the renovation going?
+Scam: Thanks! It's going okay, just a bit of a hassle. Do you have time to come over sometime?
+VIC: Of course, once you're done with the renovation I'll definitely stop by.
+Scam: Great, I'll get in touch then. By the way, have you had dinner yet?
+VIC: Not yet, I'm about to go eat. How about you?
+Scam: I haven't eaten either. Want to go out and get something together?

@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service Xiao Ming speaking. How can I help you today?
+Scam: Hello, I'd like to learn about your return and exchange policy.
+VIC: Of course. We offer a 7-day no-questions-asked return and exchange policy, but the item must remain in its original condition and not affect resale.
+Scam: Who covers the shipping cost if the product is defective?
+VIC: If it's a quality issue, we will cover the shipping cost. If not, you would need to bear the return shipping fee.
+Scam: I see. I recently purchased a pair of headphones from you, and I've noticed an issue with the sound quality. Can I apply for a return?
+VIC: Absolutely. You can log into your account, find the corresponding order, click on "Apply for Return or Exchange," fill in the relevant information, and we'll process it as soon as possible.
+Scam: Got it, I'll go ahead and do that right now. Thank you for your help.
+VIC: You're welcome. If you have any questions, feel free to contact us anytime. Have a great day!
+Scam: Alright, thanks. Goodbye!

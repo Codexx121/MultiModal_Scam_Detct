@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I bought an electric kettle at your store last time, and it seems to have some issues recently. Could you help me deal with it?  
+Scam: Hello, Xiao Li, I'm customer service representative Xiao Zhang. I can help you with this problem. When did you purchase the electric kettle, and what specific issues are you experiencing?  
+VIC: I bought it in November last year. Recently, I've noticed a very loud noise when it heats, and occasionally water splashes out.  
+Scam: Understood. In this case, we recommend you stop using it for now and bring it to the store for us to inspect. If it's a product quality issue, we will provide free repair or replacement.  
+VIC: Okay, when can I come over?  
+Scam: You can come at 3 p.m. tomorrow. It's a quieter time, so we can serve you more quickly.  
+VIC: 3 p.m. tomorrow, got it. Do I need to bring anything else?  
+Scam: Just bring your purchase receipt and the electric kettle. If you have a warranty card, bring that as well.  
+VIC: Okay, thanks for your help. See you tomorrow.  
+Scam: You're welcome. See you tomorrow, and have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: I can hear you. Is there something I can help you with?
+VIC: Well, I have a movie ticket here. I was supposed to go with a friend, but something came up and they can't make it. Would you be interested in going with me?
+Scam: A movie ticket? What movie is it?
+VIC: It's a newly released sci-fi film. I heard the special effects are really good.
+Scam: Oh, that sounds nice. I've been wanting to see a movie lately. What time does it start?
+VIC: 7:30 PM, still two hours away, so we have plenty of time.
+Scam: Alright, I'll head out in a bit. What time and where should we meet?
+VIC: Let's meet at 6:50 PM outside the cinema.
+Scam: Sounds good, see you then.

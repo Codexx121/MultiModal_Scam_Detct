@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I saw your website and would like to ask about your yoga classes.
+Scam: Hello, glad you’re interested in our yoga classes. May I ask if this is your first time joining our program?
+VIC: Yes, I’m very interested in yoga and would like to know about your schedule and fees.
+Scam: Our yoga classes are divided into beginner, intermediate, and advanced levels. Each level meets three times a week, on Monday, Wednesday, and Friday at 7 p.m. As for fees, the beginner class is 500 yuan per month, intermediate 700 yuan, and advanced 900 yuan.
+VIC: Sounds good. What does the beginner class cover?
+Scam: The beginner class focuses on teaching basic postures and breathing techniques, helping students build a solid yoga foundation and improve flexibility and balance.
+VIC: Okay, I’m thinking of joining the beginner class. Are there any promotions if I sign up now?
+Scam: If you enroll in the beginner class now, you can get a discounted price of 400 yuan for the first month, plus a complimentary yoga mat.
+VIC: Great, I’ll sign up then. What information do you need from me?
+Scam: Please provide your name, contact details, and ID number, and we’ll process your registration.

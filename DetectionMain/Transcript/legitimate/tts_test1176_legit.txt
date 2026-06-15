@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's reservation service.
+Scam: Of course, what would you like to know?
+VIC: I'm planning to book a table for Saturday evening. What time do you start serving?
+Scam: We start serving at 5 PM on Saturday evenings. For reservations, it's best to book a day in advance.
+VIC: Alright, then I'd like to book a table for two, arriving around 7 o'clock.
+Scam: Sure, I've reserved a table for two for you at 7 PM on Saturday evening. Please arrive ten minutes early, and let me know if you have any special requests.
+VIC: Great, thank you. By the way, do you have any recommended dishes?
+Scam: Our signature dishes are steamed sea bass and dry pot bullfrog, both highly rated by our guests. You might want to give them a try.
+VIC: Sounds good, I'll order them when I come. Thanks for your help.
+Scam: You're welcome, we look forward to your visit. If you have any other questions, feel free to contact me anytime.

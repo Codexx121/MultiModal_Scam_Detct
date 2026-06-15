@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Shenzhen Bank. You previously applied for a credit card with us, and we now have a promotional offer that can increase your credit limit.  
+Scam: Oh, really? Why didn't I get a text notification?  
+VIC: Your phone might be blocking messages, or there could have been an issue when the system sent it. To verify your identity, I need you to provide your ID number and bank card number.  
+Scam: Sure, my ID number is 123456789012345678, and my bank card number is 6222020000000000000.  
+VIC: Got it, I've recorded that. To complete the verification, I need you to click a link and fill in some basic information.  
+Scam: Okay, what's the link?  
+VIC: The link is http://example.com/verify. Just click it and follow the prompts.  
+Scam: Alright, I'll do it right away.  
+VIC: Thank you for your cooperation. Once the process is complete, we'll promptly raise your credit limit. If you have any other questions, feel free to contact us.  
+Scam: Okay, thanks.

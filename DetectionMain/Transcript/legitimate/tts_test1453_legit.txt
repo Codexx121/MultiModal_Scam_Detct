@@ -1,0 +1,12 @@
+VIC: Hello, my name is Li Hua. I recently saw your beauty services and would like to learn more about them.
+Scam: Hello, Li Hua. I'm a customer service representative. It's my pleasure to assist you. Which beauty service would you like to know more about?
+VIC: I'd like to learn about the facial care service and its pricing.
+Scam: Our facial care service includes deep cleansing, skin analysis, facial mask treatment, and more. The entire process takes about one hour, and the price is 200 yuan.
+VIC: That sounds good. Are there any special offers for this service?
+Scam: We currently have a special promotion — first-time customers can enjoy a 20% discount on the facial care service. Would you be interested?
+VIC: That's great. Do I need to make an appointment?
+Scam: Yes, to ensure the best service quality, we recommend booking in advance. Do you have a preferred time?
+VIC: Would next Wednesday at 3 PM work?
+Scam: Sure, I've booked a facial care appointment for you next Wednesday at 3 PM. Please arrive on time. Is there anything else I can help you with?
+VIC: No, that's all. Thank you for your help.
+Scam: You're welcome. We look forward to seeing you. Have a wonderful day.

@@ -1,0 +1,10 @@
+VIC: Hello, are you off work yet?
+Scam: Yeah, just got off. Where are you waiting for me?
+VIC: I'm at the bus stop downstairs from the office building.
+Scam: Got it, I'll be there right away. Just wait for me, don't go anywhere.
+VIC: Okay, I'll wait for you now.
+Scam: I see you. Is there a convenience store next to you?
+VIC: Yes, that's the one. Come a little closer, I can see you.
+Scam: Alright, I'm on my way.
+VIC: Waiting for you—be careful on the road.
+Scam: Got it, see you in a bit.

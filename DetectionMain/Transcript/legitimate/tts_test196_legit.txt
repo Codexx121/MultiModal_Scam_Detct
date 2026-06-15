@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, this is Sunshine Beauty Salon. How can we help you?
+VIC: I'd like to book a beauty treatment for tomorrow. What services would you recommend?
+Scam: Of course. Our most popular services are deep skin cleansing and facial massage, which can effectively improve skin quality. Are you interested in trying them?
+VIC: Sounds good. How much do those two services cost together?
+Scam: Together they're 300 yuan, but for first‑time customers we have a promotion—only 260 yuan.
+VIC: That's great. Can I schedule it for 3 p.m. tomorrow afternoon?
+Scam: Sure, 3 p.m. tomorrow afternoon. I'll reserve that slot for you. May I have your name and contact information?
+VIC: Okay, I'm Li Hua, phone number 1‑3‑4‑5‑6‑7‑8‑9‑0.
+Scam: Got it, Ms. Li Hua. I've booked a beauty treatment for you at 3 p.m. tomorrow. See you then.
+VIC: Thank you, goodbye.
+Scam: You're welcome, goodbye.

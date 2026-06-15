@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. How have you been lately?  
+Scam: Hi Xiao Zhang, I'm doing pretty well, thanks. How about you?  
+VIC: I'm fine too, just been busy with work lately. By the way, how was that restaurant you mentioned last time?  
+Scam: That restaurant is really nice—great ambiance and service, and the food is delicious.  
+VIC: Sounds good. Want to grab a meal together this weekend if you're free?  
+Scam: Sure, but that place gets crowded on weekends, so we need to book in advance.  
+VIC: I'll call right now to make a reservation. What time works for you?  
+Scam: I'm free around 4 p.m.; any time before 6 p.m. works.  
+VIC: Okay, I'll book a table for 5:30 p.m. See you then.  
+Scam: Great, see you at 5:30. I’ll hang up now; we’ll keep in touch.

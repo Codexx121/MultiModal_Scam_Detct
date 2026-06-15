@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua from Huatai Bank's customer service team.  
+Scam: Hello, what's up?  
+VIC: We noticed that you have recently browsed loan products on our platform, so I'm calling to see if you have any cash flow needs.  
+Scam: Oh, really? I have been a bit tight on cash lately.  
+VIC: Great, then let me recommend a very favorable loan plan for you—no collateral required, quick approval, and a very low interest rate.  
+Scam: Sounds good. How do I apply?  
+VIC: It's very simple. Just click the link I send you, fill in some basic information, and our staff will contact you as soon as possible.  
+Scam: Is that link safe?  
+VIC: Absolutely safe. We are a legitimate bank, so you can rest assured. To make it easier for you, I'll send the link to you right now via text.  
+Scam: Okay, thank you.

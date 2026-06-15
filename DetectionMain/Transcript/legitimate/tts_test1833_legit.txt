@@ -1,0 +1,10 @@
+VIC: Hey, have you had a meal yet?  
+Scam: Not yet, I'm just about to head out to find something to eat.  
+VIC: Want to come along? I know a new noodle shop that looks pretty good.  
+Scam: Sure, I'd love to try the new place. When should we go?  
+VIC: Let's leave right now, it's less crowded early.  
+Scam: Okay, I'll head downstairs and wait for you.  
+VIC: Got it, I'll be there shortly.  
+Scam: Call me when you arrive.  
+VIC: No problem, see you in a bit.  
+Scam: Yeah, see you soon.

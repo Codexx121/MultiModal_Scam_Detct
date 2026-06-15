@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from UnionPay. We have detected that your bank card may be involved in an illegal transaction. To protect the safety of your funds, we need you to cooperate with us for identity verification. Are you available now?
+
+Scam: Hello. My bank card has indeed shown some abnormal transaction records recently. Could you provide your employee number and the UnionPay branch you belong to? I need to verify your identity.
+
+VIC: Of course, my employee number is 12345, and I am with UnionPay's Beijing headquarters. To handle this quickly, could you please give me your name and ID number? We need to cross‑check the information.
+
+Scam: Sorry, according to regulations, personal identity information cannot be provided over the phone. Also, the official UnionPay number should be 95516; the number you have seems incorrect. I suggest you contact me through official channels, or I will call 95516 directly to verify.
+
+VIC: Okay, since you have doubts about the identity, I will record your information here, and one of our specialists will contact you later for further verification. Please keep your line open. Goodbye.
+
+Scam: Alright, I will watch for the call. If there are any issues, I will contact UnionPay's official customer service directly. Thank you for understanding, goodbye.

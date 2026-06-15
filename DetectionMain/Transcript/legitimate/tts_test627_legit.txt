@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Our air conditioner has been having some issues lately, and I'd like you to take a look.  
+Scam: Hello, Xiao Li, I'm Xiao Wang from the maintenance service. Could you tell me the specific problem?  
+VIC: It's been hot lately, but the AC isn't cooling much, and it sometimes makes strange noises.  
+Scam: Understood. That could be a clogged filter or low refrigerant. We'll arrange for a technician to come by as soon as possible.  
+VIC: When roughly can they come?  
+Scam: Let me check the schedule—does around 3 p.m. today work for you?  
+VIC: 3 p.m. is fine. The address is Unit 602, Building 3, Sunshine Garden.  
+Scam: Got it. The technician will arrive on time. Is there anything else you need help with?  
+VIC: No, that's all. Thank you.  
+Scam: You're welcome. Feel free to contact us anytime you have questions.

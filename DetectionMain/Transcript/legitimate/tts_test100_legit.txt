@@ -1,0 +1,11 @@
+VIC: Hello, this is your friend Xiaoming.
+Scam: Hi Xiaoming, how have you been lately?
+VIC: I've been pretty good, been busy preparing a project recently. How about you?
+Scam: I'm okay, just a bit tired from work.
+VIC: You should make sure to rest well, don't overwork yourself.
+Scam: Thanks for your concern, I'll be careful.
+VIC: By the way, are you free this weekend? How about we go hiking together?
+Scam: Sounds good, but I'll need to check my schedule. What time are you planning to set off?
+VIC: Planning to head out at eight in the morning, still early enough. See if you can adjust your schedule?
+Scam: Should be fine, I'll give it a try. Do you have any plans?
+VIC: Just a simple hike, get some fresh air, and relax a bit.

@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello, what time is it now?
+VIC: It's 3 p.m. now. Is there something you need?
+Scam: Actually, I'm planning to go to the library. Do you know how to get there?
+VIC: Of course. Go straight from here, turn left at the second intersection, then keep going for about 500 meters. You'll see a big stone lion—that's the library.
+Scam: Got it. What time does the library close?
+VIC: The library usually closes at 6 p.m., so hurry up and go.
+Scam: Thanks for your help. I'll leave right away.
+VIC: You're welcome. Take care on the way, and I hope you find the library without any trouble.
+Scam: Thanks, goodbye.
+VIC: Goodbye, and best of luck.

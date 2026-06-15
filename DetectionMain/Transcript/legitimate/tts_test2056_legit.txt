@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, who is this?  
+VIC: Hey, I’m Xiao Li. I’m near the Huafeng Hotel. Can you see me?  
+Scam: I just arrived at the Huafeng Hotel and am standing at the entrance. I haven’t seen you yet.  
+VIC: There’s a Tongtai Department Store right here; it should be just a little ahead of you.  
+Scam: Oh, let me check. Maybe I’m going the wrong way.  
+VIC: No, just keep walking forward. I’ll be waiting here.  
+Scam: Okay, I’ll move forward.  
+VIC: By the way, did you bring an umbrella? The weather forecast says it might rain today.  
+Scam: I did. Thanks for the reminder. See you in a bit.

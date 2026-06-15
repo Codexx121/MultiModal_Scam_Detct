@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hi, who is this?
+VIC: Hi, I’m a loan officer from XX Bank. I saw that you previously inquired about a loan with us, and we now have a new low‑interest loan product. Would you be interested in learning more?
+Scam: I actually do need one. Could you give me a detailed introduction?
+VIC: Of course. This loan product requires no collateral, has a fast approval process, and offers very favorable rates. All you need to do is provide some basic personal information, and we can pre‑approve you.
+Scam: Sounds good. What documents do I need to prepare?
+VIC: Just have your ID card, bank card, and proof of income ready. To speed up the approval, you can scan this QR code to download our app, register, and then fill in the required information.
+Scam: Okay, I’ll download it right away.
+VIC: Great! If you run into any problems while using it, feel free to contact me. My WeChat is XXXX—add me as a friend so we can follow up easily.
+Scam: Alright, I’ll add you on WeChat and will get back to you if I have any questions.

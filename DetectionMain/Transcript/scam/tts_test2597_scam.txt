@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Li from the Credit Department of the Rural Commercial Bank. Do you have any funding needs recently?  
+Scam: Hi, not at the moment.  
+VIC: That's a pity. We have a special loan program with very low interest and simple procedures.  
+Scam: Low interest? What procedures are required?  
+VIC: Just provide your ID card and bank statements, and we can approve it quickly.  
+Scam: Sounds good, but I’m not able to go to the bank right now.  
+VIC: No problem. You can click our link, fill in the relevant information, and we can complete the application online.  
+Scam: A link? Is it safe?  
+VIC: Absolutely safe. It’s the official website of our bank, so you can click with confidence.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! Here’s the link. Click it and follow the prompts. If you have any questions, feel free to contact me.

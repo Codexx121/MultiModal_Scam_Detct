@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hey, hi. Is it convenient for you to talk right now?
+VIC: Yeah, it's fine. What's up?
+Scam: I saw that there's an apartment for rent in your complex. I'd like to find out more about it.
+VIC: Oh, right. It's a two-bedroom, one-living-room unit. It's in great condition.
+Scam: What's the rent?
+VIC: Fifteen hundred a month, utilities not included.
+Scam: Can I come take a look?
+VIC: Sure. When are you free?
+Scam: Would tomorrow at three in the afternoon work?
+VIC: Sure. Tomorrow at three. I'll meet you at the entrance of the complex.

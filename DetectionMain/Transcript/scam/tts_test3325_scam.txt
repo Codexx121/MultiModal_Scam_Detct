@@ -1,0 +1,10 @@
+VIC: Hello, this is Global Express customer service. There's an issue with your shipment during transit, and we need your cooperation to resolve it.  
+Scam: What kind of issue? What's wrong with my package?  
+VIC: Your package was lost in transit. To compensate you, we need some information to verify your identity.  
+Scam: What information do you need from me?  
+VIC: Please provide your ID number and bank account so we can process the compensation.  
+Scam: That's very sensitive information—how can you guarantee its safety?  
+VIC: Rest assured, our system is highly secure. Your information will only be used for the compensation process and will not be disclosed to any third parties.  
+Scam: I'm still a bit worried. Can you give me a link to submit the information online?  
+VIC: Of course, you can click this link (mentioned in the voice message) to go to our official page and submit your details.  
+Scam: Okay, I'll give it a try. Thank you.

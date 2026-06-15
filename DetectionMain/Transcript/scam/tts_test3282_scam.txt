@@ -1,0 +1,21 @@
+VIC: Hello, this is a client manager from the bank. I’ve noticed your recent account activity has been quite strong, and I’d like to find out if you have any cash‑flow needs.
+
+Scam: Oh, hi. How can I help you?
+
+VIC: We’ve just launched a low‑interest loan product that’s fast to approve, no collateral required, and very convenient. If you need it, I can help you apply.
+
+Scam: A low‑interest loan sounds good. How do I apply?
+
+VIC: All you need to do is download our bank app, fill in some basic information, and you’ll be able to complete the application. To speed up the approval, I have a special link that will take you straight to the application page.
+
+Scam: Okay, I’ll give it a try.
+
+VIC: Great! After you click the link, just follow the prompts. If you run into any problems, feel free to contact me at any time.
+
+Scam: Got it, thanks.
+
+VIC: You’re welcome. Is there anything else I can help you with? For example, investment and wealth management, credit card applications, etc.
+
+Scam: I don’t have any other needs at the moment, thank you.
+
+VIC: Alright. If you have any questions, just let me know. I wish you all the best.

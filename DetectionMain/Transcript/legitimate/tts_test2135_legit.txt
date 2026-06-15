@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your weekend promotion.
+Scam: This weekend we have a buy‑two‑get‑one‑free deal and some items are 20% off. Are there any products you're particularly interested in?
+VIC: I'm looking for a new pair of headphones. Any recommendations?
+Scam: We have several very popular headphones with great sound quality, and they even support wireless charging. Would you like details on the models and prices?
+VIC: Sure, send me the models and prices.
+Scam: Alright, I'll send them over right away. Please keep an eye on your inbox.
+VIC: Okay, thanks.
+Scam: You're welcome. Feel free to contact me if you have any questions.

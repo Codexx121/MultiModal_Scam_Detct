@@ -1,0 +1,11 @@
+VIC: Hello, is this the Property Management Office of Happiness Residential Community?
+Scam: Hello, this is the Property Management Office of Happiness Residential Community. How can I help you?
+VIC: I live in Building 3, Unit 2. I've recently noticed that the faucet at home is leaking a bit. I was wondering if you could arrange for someone to come and fix it?
+Scam: Sure, please hold on for a moment while I take down your information. What is your unit number?
+VIC: The unit number is Building 3, Unit 2, Room 602.
+Scam: Alright, Room 602. We will arrange a maintenance technician to come to your home for inspection and repair as soon as possible. Under normal circumstances, the technician will come within one working day. Does that time work for you?
+VIC: That works. Thank you for your trouble.
+Scam: You're welcome, it's our job to help. Is there anything else I can assist you with?
+VIC: Not at the moment. If I have any issues, I'll contact you again.
+Scam: Alright, feel free to reach out to us anytime if you have any questions. Have a wonderful day. Goodbye!
+VIC: Thank you, goodbye!

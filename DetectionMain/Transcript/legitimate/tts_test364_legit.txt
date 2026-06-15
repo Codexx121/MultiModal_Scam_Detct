@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, are you calling to inquire about our massage services?
+VIC: Yes, I'd like to know your service hours and the pricing.
+Scam: Our hours are from 10 a.m. to 10 p.m. Prices vary by treatment—for example, a full-body massage is 200 yuan per session, and a foot massage is 150 yuan.
+VIC: Hmm, how far in advance do I need to book?
+Scam: We recommend booking a day ahead to ensure an available time slot.
+VIC: Okay, I plan to come tomorrow at 2 p.m. Can I make an appointment?
+Scam: Sure, I’ll book you for a full-body massage tomorrow at 2 p.m. Please bring your ID.
+VIC: Great, thanks. One more question—it's my first time here, how do I get there?
+Scam: After you exit the subway station, go straight along the main road. Turn right at the first intersection, then walk about 300 meters. You'll see our shop with a blue sign that says “Relaxation Pavilion.”
+VIC: Got it, thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to call. Have a great day.

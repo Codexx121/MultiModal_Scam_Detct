@@ -1,0 +1,10 @@
+VIC: Hello, is this Ms. Zhang?  
+Scam: Yes, I am. What is it about?  
+VIC: Ms. Zhang, hello, this is a customer service representative from Tianan Express. We found that one of your packages was accidentally lost during transit, and we’re very sorry.  
+Scam: What? My package is really lost? What should I do?  
+VIC: Yes, we’ve verified the situation. To compensate for your loss, we’ve decided to refund you and also give you an additional compensation of 200 yuan.  
+Scam: Really? That’s great. How do I get the refund?  
+VIC: You just need to click the link we’ll send you and follow the instructions on the page; you can easily complete the refund and compensation.  
+Scam: Okay, I’ll do it in a moment.  
+VIC: All right, the link will be sent to your phone shortly. If you have any questions, feel free to contact us. We apologize again for the inconvenience.  
+Scam: Thank you, I’ll hang up now.

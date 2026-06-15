@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: I'm Manager Li from China Construction Bank. We have a new loan service that we can offer you. Would you be interested in learning more?  
+Scam: Oh, a loan service. I do have a bit of cash flow needs lately.  
+VIC: That's great! This service is perfect for you. To make it easier for you to understand the details, you can click the link I send you to download our official app, which contains a detailed introduction and the application process.  
+Scam: Okay, I'll take a look.  
+VIC: Just a moment, I'll send it to you right away. To ensure your information is secure, I'll send the link via text message; just click it when you receive it.  
+Scam: Okay, I'll wait for the text.  
+VIC: The text has already been sent to your phone. Have you received it?  
+Scam: I got it, I'll download it right away.

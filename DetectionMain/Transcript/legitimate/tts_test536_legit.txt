@@ -1,0 +1,10 @@
+VIC: Hello, is it convenient for you to talk right now?  
+Scam: Hi, I can talk now. What's going on?  
+VIC: I'm a customer service representative from Happy E‑Commerce. I noticed you still have a lot of points in your account that haven't been used. They will be reset to zero at midnight tonight.  
+Scam: Points reset? Can you explain exactly what's happening?  
+VIC: Of course. The points you earn when you shop on our platform can be exchanged for goods or used as cash discounts. However, all points are cleared at the end of each month, so you need to use them before they expire.  
+Scam: Oh, I see. How can I check my points?  
+VIC: You can view them through our app or website, or just give me your username and I’ll look it up for you.  
+Scam: I'll check on the app and let you know in a bit.  
+VIC: Okay, let me know once you’ve found them and I’ll help you out.  
+Scam: I found them. I have 268,000 points. Are they really about to be reset?

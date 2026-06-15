@@ -1,0 +1,10 @@
+VIC: Hello, this is Huadu Flower Shop. May I ask if you have any special plans for the upcoming Mother’s Day?  
+Scam: Hmm, I’m planning to give my mom a bouquet of flowers. Do you have any recommendations?  
+VIC: Of course! We have a special Mother’s Day bouquet that includes roses, carnations, and lilies—very popular. We also have a custom design that features your mom’s favorite flowers, like sunflowers and daisies, symbolizing warmth and happiness.  
+Scam: That sounds nice. How much does that bouquet cost?  
+VIC: The special Mother’s Day bouquet is 280 yuan. If you order now, you can enjoy a 10% discount.  
+Scam: Okay, I’ll book that bouquet. When would it be delivered?  
+VIC: We can deliver at the time you specify, free of charge. When would you like it delivered?  
+Scam: I’d like it delivered on Saturday morning. The address is Sunshine Garden Community.  
+VIC: Saturday morning at Sunshine Garden Community. We’ll deliver on time. Is there anything else you need help with?  
+Scam: No, thank you.

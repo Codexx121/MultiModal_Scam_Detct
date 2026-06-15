@@ -1,0 +1,12 @@
+VIC: Hey, can you hear me?
+Scam: I can hear you. Hello.
+VIC: Hi, I'm a waiter at a local restaurant. I'd like to ask if you have a small private room that can accommodate ten people?
+Scam: Yes, we have several private rooms in different styles that can meet your needs.
+VIC: Great, we're planning a dinner gathering this weekend and need to make a reservation. Do you have any recommended rooms?
+Scam: We have a Jiangnan-style private room that’s elegant and perfect for a gathering. Are you interested?
+VIC: Sounds good. What’s the minimum spend for that room?
+Scam: The minimum spend is 3,000 yuan, but we have some weekend promotions, so the actual cost might be lower.
+VIC: Okay, can that room hold ten people?
+Scam: Absolutely, and we also offer a catering service. You can freely choose the dishes.
+VIC: Excellent, we’ll book that room. The time is this Saturday at 6 p.m.
+Scam: Sure thing. I’ll reserve it for you: Saturday at 6 p.m., Jiangnan-style private room, ten people. No problem.

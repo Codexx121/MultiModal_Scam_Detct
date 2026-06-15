@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: I'm Xiao Li. I recently saw a new smartwatch on your site and I'm quite interested. I'd like to know more details.
+Scam: Certainly, Mr. Xiao Li. This smartwatch is a newly launched product with a comprehensive set of features, including health monitoring, message notifications, activity tracking, and more. Would you like to know the specific price?
+VIC: Yes, what's the price?
+Scam: The retail price is 2,999 yuan. There's currently a promotion—10% off if you purchase now.
+VIC: How long does delivery take?
+Scam: Typically we ship within 24 hours of your order. Delivery time varies by region, but it usually arrives within one to three business days.
+VIC: Great, is there any after‑sales service guarantee?
+Scam: Of course. We offer a one‑year warranty; any issues not caused by user damage can be repaired free of charge, so you can buy with confidence.
+VIC: That's wonderful. I'll think it over and get back to you if I decide to purchase.
+Scam: Very well, Mr. Xiao Li. If you have any questions, feel free to contact us. Have a great day, goodbye.
+VIC: Goodbye

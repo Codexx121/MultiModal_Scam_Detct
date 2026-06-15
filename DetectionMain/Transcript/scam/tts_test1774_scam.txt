@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Ping An Bank. We currently have a very favorable loan product that can solve your cash flow problems. Are you interested in learning more?  
+Scam: I don't need a loan right now.  
+VIC: That's a shame, but this product is really suitable for customers with temporary funding needs. The interest rate is very low, and the disbursement is fast. Could you consider it?  
+Scam: I still don't want it, thank you.  
+VIC: I understand your concerns. However, to make it easier for you to contact us quickly in the future if you need anything, could we add each other on WeChat?  
+Scam: Even if I add WeChat, I might not use it, thanks.  
+VIC: How about this: I'll send you a link. You can look at the product details whenever you have time; there's no harm in checking it out.  
+Scam: Okay, send it.  
+VIC: Great, I'll send it right away. Also, after you click the link, you'll be asked to enter some basic information so we can more accurately assess your loan eligibility.  
+Scam: Okay, I understand.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of the community, but the gate is locked and I can't get in.  
+Scam: Hello, please find the security guard and ask them to open the gate.  
+VIC: Okay, but I don't know where the security guard is.  
+Scam: The security office is on the left side of the community entrance; you should be able to see it.  
+VIC: I see it, I'll go over right now. Thanks.  
+Scam: You're welcome. When you get to the security office, just let them know.  
+VIC: Got it, I'm on my way.  
+Scam: All right, if you have any other issues, feel free to contact me.  
+VIC: Okay, thank you.  
+Scam: No problem, just go ahead.

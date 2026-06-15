@@ -1,0 +1,10 @@
+VIC: Hello, this is Happy Restaurant. You just mentioned the Spicy Chicken in your order, but we're all out right now. Would you like to switch to something else?
+Scam: Oh, the Spicy Chicken is sold out? Do you have any other recommendations?
+VIC: We have Shredded Pork with Garlic Sauce, Kung Pao Chicken, and Hot and Sour Shredded Potatoes. They're all quite popular. Would you like to try one?
+Scam: Shredded Pork with Garlic Sauce sounds good. I'll switch to that then.
+VIC: Alright, one order of Shredded Pork with Garlic Sauce. Would you like to add anything else?
+Scam: Add a stir-fried green vegetable too, something light.
+VIC: Sure, one stir-fried green vegetable. Your order has been noted. It should arrive in about thirty minutes. The address is 12 Happiness Road, correct?
+Scam: That's right, 12 Happiness Road, no problem.
+VIC: Great, thank you for your order. Feel free to contact us if you have any questions. Enjoy your meal.
+Scam: Alright, thanks. Bye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from the Credit Department of ICBC. We’ve recently launched a new loan product with a very favorable interest rate. I wonder if you’d be interested in learning more about it?  
+Scam: Ah, a loan—I've actually been having some cash flow issues lately.  
+VIC: Great, this product is perfect for you. To help you understand it better, you can click the link I sent and download our official app, which contains detailed product information and the application process.  
+Scam: Okay, how can I be sure that this app is the official one from your bank?  
+VIC: Our app is called “ICBC Credit Assistant.” After downloading, enter the invitation code 123456 to enjoy the exclusive preferential rate.  
+Scam: Oh, I see. I’ll need to look into it first.  
+VIC: Sure, once you’ve downloaded the app, feel free to contact me with any questions. I’ll guide you through the entire application.  
+Scam: Alright, I’ll give it a try.  
+VIC: By the way, to speed up your approval, you can prepare your ID card and bank statements in advance; that will make the process faster.  
+Scam: Okay, thanks for the advice.

@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'm calling to ask if you have any shoes suitable for outdoor sports.
+Scam: Yes, we have several pairs of shoes specifically designed for outdoor sports. What specific information would you like to know?
+VIC: I mainly want to know about the slip resistance and breathability of the shoes, as well as the price.
+Scam: We have a particularly recommended pair. It has excellent slip resistance, suitable for various complex terrains, and good breathability to keep your feet dry. In terms of price, this pair is priced at one thousand two hundred yuan.
+VIC: That sounds good, but I need a larger size. Do you have size forty-five?
+Scam: We do have size forty-five in stock, but the inventory is limited. You can place your order now, and we will arrange the delivery as soon as possible.
+VIC: Alright, I've decided to place the order. How do I pay?
+Scam: You can pay through our official website or mobile app. We support various payment methods such as credit cards, Alipay, and WeChat Pay.
+VIC: I see, thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to ask. Happy shopping!

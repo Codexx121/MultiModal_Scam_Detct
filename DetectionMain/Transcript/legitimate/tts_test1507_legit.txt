@@ -1,0 +1,10 @@
+VIC: Hello there.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your promotional offers this week.
+Scam: We have a buy-one-get-one-free deal this week, perfect for gifting to friends or family.
+VIC: Which specific items are included?
+Scam: It includes our snack gift bundles and daily necessities sets, both very practical.
+VIC: What are the prices for these items?
+Scam: The snack gift bundle originally costs 150 yuan, but now you only need to pay 100 yuan to take it home. The daily necessities set originally costs 200 yuan, and it's also buy-one-get-one-free.
+VIC: That sounds great. Can I place an order now?
+Scam: Of course, placing an order now comes with an extra small gift. I can help you register your information.

@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to reserve a table at a restaurant for tonight at 7 p.m., is that possible?
+Scam: Of course. How many people will be in your party?
+VIC: We’re four.
+Scam: Great, a table for four has been reserved for you. Do you need any special arrangements, such as a child seat or a non‑smoking area?
+VIC: We’d like a quiet corner, preferably with a view of the outside.
+Scam: No problem, we’ll set you up in a quiet, window‑side spot. May I have your phone number so we can confirm the reservation?
+VIC: My number is 888‑888‑8888.
+Scam: Got it, 888‑888‑8888. When you arrive, just give us the number and we’ll have your table ready.
+VIC: Great, thanks for your help.
+Scam: You’re welcome. We look forward to seeing you. Have a nice day!

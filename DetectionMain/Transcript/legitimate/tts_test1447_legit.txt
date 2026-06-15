@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming. I have a haircut appointment for tomorrow morning. Just confirming, the time is 10 o'clock, right?
+Scam: Hello, Li Ming, that's correct. Your appointment is for 10 o'clock tomorrow morning, no problem.
+VIC: Great. I'll go to bed early tonight and be there on time tomorrow.
+Scam: Perfect. We'll also prepare everything in advance. Just give your name when you arrive.
+VIC: Do I need to wash my hair before the haircut?
+Scam: We'll wash your hair first, then style it according to your preferences.
+VIC: Got it, thanks for letting me know. I'll be there on time.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. See you tomorrow.
+VIC: Alright, see you tomorrow.
+Scam: Goodbye, and have a good night's rest.

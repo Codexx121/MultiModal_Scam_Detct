@@ -1,0 +1,14 @@
+VIC: Hello, I'd like to ask how to book a car to the airport for tomorrow.  
+Scam: Hello, sure thing. Do you need to reserve a pick‑up service for tomorrow?  
+VIC: Yes, I need to be at the airport at 8 a.m. tomorrow. Can you arrange that?  
+Scam: Absolutely, I'll make the reservation for you. Where will you be departing from?  
+VIC: I'll be leaving from near Tiananmen Square.  
+Scam: Got it. It takes about an hour from Tiananmen Square to the airport, so I'll have the driver pick you up at 7 a.m.  
+VIC: Great, and I have a lot of luggage. Could you arrange a larger vehicle?  
+Scam: No problem, I'll assign you a business‑class car with plenty of space for your bags.  
+VIC: Thanks a lot. How is the fare calculated?  
+Scam: The cost depends on the vehicle type and distance. A business‑class car from Tiananmen Square to the airport is about 300 yuan.  
+VIC: Okay, that puts my mind at ease. Will the driver contact me before the trip?  
+Scam: Yes, the driver will call you an hour before departure to confirm the exact pick‑up location.  
+VIC: All right, thank you for your help.  
+Scam: You're welcome. Have a pleasant journey, and feel free to contact us if you have any questions.

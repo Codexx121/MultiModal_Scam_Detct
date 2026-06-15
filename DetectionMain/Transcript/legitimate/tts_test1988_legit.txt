@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your housekeeping services and how they're priced.
+Scam: Our housekeeping fees depend on the type of service—cleaning, cooking, or elder care—each has its own rate.
+VIC: How is the cleaning service priced specifically?
+Scam: For cleaning, we charge 30 yuan per hour. If you book a full‑day service, we can offer a discount.
+VIC: I need about two hours of cleaning. Do you provide on‑site service?
+Scam: Absolutely, we offer on‑site service. Could you give me the address and a preferred time?
+VIC: I live in Xingfu Community and would like to schedule for this Saturday at 10 a.m.
+Scam: Got it—Xingfu Community, Saturday at 10 a.m. We'll arrive on time. Please keep your phone reachable so we can confirm.
+VIC: Okay, thank you for your service.
+Scam: You're welcome. We look forward to serving you. Have a great day!

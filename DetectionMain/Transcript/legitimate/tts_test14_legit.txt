@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hey, why hasn't the takeout I just ordered been delivered yet?
+Scam: What address did you order it to?
+VIC: It's Building 3, Unit 102, Sunshine Community.
+Scam: Okay, let me check on that. Hold on, let me look up your order.
+VIC: Sure, go ahead and check.
+Scam: Your takeout should have already been delivered to Building 3, but it might have been placed in the delivery locker at the entrance.
+VIC: Delivery locker? I didn't see it.
+Scam: Take another look. The delivery locker is right at the main entrance of Building 3 — there's a small booth on the left side.
+VIC: Oh, found it, found it. Thanks!
+Scam: You're welcome. Enjoy your meal. Contact me if you have any other questions.

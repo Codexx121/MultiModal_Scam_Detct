@@ -1,0 +1,4 @@
+VIC: Hello, I am a customer service representative from XX Express. One of your packages encountered some issues during transit and we need your cooperation to resolve them.  
+Scam: Oh, really? I did make a purchase recently, so what kind of problem is there with the package?  
+VIC: During customs inspection, your package was found to possibly contain prohibited items. A fine must be paid for it to be released. To avoid delays, we need to address this matter promptly. Could you please provide your name and phone number so we can record it?  
+Scam: Prohibited items? That seems unlikely. Everything I bought was ordinary. Why do you think there are prohibited items inside?

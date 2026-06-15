@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from Xiangduwei. You previously ordered five ice creams, but we only have three in stock. How would you like to handle this?
+Scam: Oh, I see. Can I switch to other flavors?
+VIC: Hmm, switching flavors is fine, but our stock is limited. We only have chocolate and strawberry. Would that work for you?
+Scam: Chocolate is fine. How will I get a refund for the price difference?
+VIC: Sure, we’ll make up the chocolate ones for you. As for the refund, you can choose to have it credited back to your payment account, or I can give you cash on the spot. Which is more convenient for you?
+Scam: Cash on the spot would be more convenient.
+VIC: Alright, I’ll deliver them to you at 2 PM and return the price difference at the same time.
+Scam: Okay, thank you.
+VIC: You’re welcome. Feel free to contact me if you have any questions.
+Scam: Okay, goodbye.
+VIC: Goodbye.

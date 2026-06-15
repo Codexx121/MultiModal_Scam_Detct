@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Li from China Construction Bank.  
+Scam: Hi, who are you?  
+VIC: I'm Manager Li. Our bank is currently running a special loan promotion with a very low interest rate. Would you like to learn more?  
+Scam: Oh, really? I do need some cash flow right now.  
+VIC: Great! This loan is very convenient—no collateral required. Just provide some basic personal information.  
+Scam: What do I need to do?  
+VIC: Just download our bank's app and fill out the information as prompted. I'll expedite the process on my end.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe. We're a legitimate bank, and the app is officially certified. I'll send you a QR code to download it.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. I'll send the QR code to your phone. Please download and complete the form as soon as possible. If you have any questions, feel free to contact me.

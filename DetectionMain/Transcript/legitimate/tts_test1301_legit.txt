@@ -1,0 +1,15 @@
+VIC: Hello, hi.
+Scam: Hi, hello.
+VIC: What can I do for you?
+Scam: Well, I'd like to know about your swimming classes.
+VIC: Sure, our swimming classes are divided into beginner, intermediate, and advanced levels. Do you have any prior swimming experience?
+Scam: A little bit, but I'm not very proficient.
+VIC: Then I'd suggest you start with the beginner class. Our beginner class mainly teaches basic swimming techniques and water safety knowledge.
+Scam: Okay, when does the beginner class start?
+VIC: The beginner class meets every Monday, Wednesday, and Friday evening from 7:00 to 8:30 PM, for a total of ten sessions.
+Scam: That sounds good. How much does it cost?
+VIC: The entire beginner course costs five hundred yuan, which includes all sessions and pool usage fees.
+Scam: Great, I'd like to sign up.
+VIC: Wonderful. You can fill out the registration information on our official website, or come directly to our front desk to complete the paperwork.
+Scam: Okay, thank you for your help.
+VIC: You're welcome. Feel free to contact me anytime if you have any other questions. Enjoy your swimming!

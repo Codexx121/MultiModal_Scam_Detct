@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'm calling to inquire about your haircut services. Do you have any availability this weekend?
+Scam: What time would you like to book? Our weekend appointments tend to be quite busy.
+VIC: Preferably Saturday afternoon, around three o'clock.
+Scam: Saturday afternoon at three, let me check. Yes, we have an opening from three to four. Would you like to book that slot?
+VIC: Sure, I'd like to make the appointment.
+Scam: Great, we'll need your contact details to confirm the booking.
+VIC: My number is 138-0013-8000.
+Scam: Got it, I've noted it down. Saturday at three-thirty, we'll be ready fifteen minutes beforehand, so please arrive on time.
+VIC: Alright, thank you. See you then.
+Scam: You're welcome, see you then.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from China Merchants Bank. Did you submit a loan application earlier?  
+Scam: Ah, yes, I did.  
+VIC: Your documents have been approved. To ensure the information is accurate, we need you to complete a quick verification.  
+Scam: Verification? How do I do that?  
+VIC: We need you to download an app called “China Merchants Loan Assistant.” There are a few steps you’ll need to follow according to the prompts.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. It’s a bank‑specific app, so you can trust it. After downloading, open the app, enter your ID number and phone number, and we’ll send you a verification code.  
+Scam: Okay, I’ll give it a try.  
+VIC: Once you receive the code, follow the app’s instructions to complete the verification, and we can proceed with the loan disbursement.  
+Scam: What if I run into problems after downloading?  
+VIC: You can contact customer service directly through the app, or call me at 400‑123‑3455 anytime.

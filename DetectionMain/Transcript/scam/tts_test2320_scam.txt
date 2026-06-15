@@ -1,0 +1,12 @@
+VIC: Hello, is this Zhang Ming?
+Scam: Hmm, yes, who are you?
+VIC: I'm your old classmate Wang Lei. I'm currently working on an investment project with very attractive returns. Would you like to learn more?
+Scam: Investment? I'm a bit tight on cash right now, so it's not convenient.
+VIC: No problem. The investment amount is flexible, and our project has very low risk with stable returns—perfect for a conservative investor like you.
+Scam: How does it work exactly?
+VIC: All you need to do is download our app, register an account, and follow the prompts. If you're interested, I can send you a download link.
+Scam: How do I know this app is safe?
+VIC: Our company is a nationally certified, legitimate investment platform—there's no issue. You can download it first and try out our service.
+Scam: Okay, send me the link then.
+VIC: Sure, I'll send it right away. Once you receive it, download it promptly, register an account, and feel free to contact me anytime if you have questions.
+Scam: Okay, thanks.

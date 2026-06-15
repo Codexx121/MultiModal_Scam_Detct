@@ -1,0 +1,12 @@
+VIC: Hello, this is Zhang Hua, a customer service representative from the Agricultural Bank of China, Tianhe Branch.  
+Scam: Hello, what can I help you with?  
+VIC: We have recently launched a special loan product with an interest rate of only 2.3%, which is ideal for individuals and small businesses.  
+Scam: Really? That sounds good, but I don’t know much about it.  
+VIC: Yes, this product is very popular. To make it easier for you to learn the details, I can send you a link. By clicking the link you can view the full information and the application process.  
+Scam: Okay, I’d like to take a look.  
+VIC: Great, I’ll send the link via text message shortly. Also, to ensure the security of your information, we need you to provide a verification code that I’ll send to your phone; please tell me the code once you receive it.  
+Scam: Sure, I’ll wait for it.  
+VIC: The verification code has been sent, please check.  
+Scam: Got it, the code is 1 2 3 4 5 6.  
+VIC: Thank you, we’ve recorded it. Next, you can click the link and follow the prompts to complete the application. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you for your help.

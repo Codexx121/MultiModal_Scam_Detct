@@ -1,0 +1,11 @@
+VIC: Hello, this is Huahua Car Rental platform, I'm customer service representative Xiaohua. I'd like to confirm how your recent car rental experience has been.  
+Scam: Oh, hello, the rental experience was okay, but the navigation was a bit off when I picked up the car that day, and I couldn't find the exact location.  
+VIC: I'm very sorry for the inconvenience. Could you tell me which pickup location you had the issue at?  
+Scam: It was at the City Plaza pickup point; the location shown on the navigation was slightly off from the actual spot.  
+VIC: Got it. We'll verify and update the navigation information as soon as possible to prevent other users from encountering the same problem.  
+Scam: Okay, has the navigation information been updated now?  
+VIC: It's still being verified, but I suggest you try our customer service positioning service first; a dedicated staff member will guide you to the pickup point.  
+Scam: How do I use the customer service positioning service?  
+VIC: In our app, tap "Pickup Help" and select "Customer Service Positioning." We'll assign someone to contact you and provide real-time navigation assistance.  
+Scam: Okay, thanks for the suggestion, I'll give it a try.  
+VIC: You're welcome. If you have any questions, feel free to contact us. Have a pleasant experience, goodbye!

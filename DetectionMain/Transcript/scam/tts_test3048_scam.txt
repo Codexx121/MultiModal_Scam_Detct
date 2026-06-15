@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Shenzhen Bank. Your loan application on our platform has been approved. Do you have any funding needs at the moment?  
+Scam: I do, how do I proceed?  
+VIC: Great. To expedite the disbursement, you’ll need to download our official bank app, then register and link your bank card. This ensures the funds are secure and transferred quickly.  
+Scam: Okay, I’ll download it right away.  
+VIC: After downloading, you’ll also need to fill out a credit assessment form. We’ll determine the loan amount based on your credit profile.  
+Scam: What happens after I complete it?  
+VIC: Once you’ve filled it out, click the submit button. Our review team will complete the assessment within an hour and notify you of the result.  
+Scam: Got it, thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. By the way, are you interested in learning about our other wealth management products?  
+Scam: Yes, please give me an overview.

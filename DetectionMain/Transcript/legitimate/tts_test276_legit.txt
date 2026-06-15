@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the subway station entrance and can't find the way to your place.  
+Scam: Hello, after you exit the subway station, go right and turn left at the first traffic light you see.  
+VIC: Got it, I see the traffic light. After I turn, do I go straight?  
+Scam: Yes, go straight to the second intersection; you'll see a large billboard, then turn right.  
+VIC: Okay, I've noted that. What after the right turn?  
+Scam: After turning right, keep going for about three hundred meters and you'll see the entrance to a residential complex—that's my home.  
+VIC: Got it, I see the complex entrance. Is it the first gate?  
+Scam: Yes, the first gate. Go in, turn left, and at the end you'll find my building.  
+VIC: All right, I understand. Thanks for the directions; I'll be there soon.  
+Scam: You're welcome. Take care on the way and text me when you arrive.

@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Ming?
+Scam: Yes, who are you?
+VIC: I'm Zhang Hua, a client manager at the Agricultural Bank. We noticed that you've been browsing a lot of loan products on our platform recently and wanted to see if you have any loan needs.
+Scam: Oh, really? I do have a bit of a cash need lately. Do you have any special offers?
+VIC: We have a special promotion for premium customers, with a monthly interest rate as low as a few tenths of a percent. If you're interested, you can add my WeChat and I'll give you a detailed introduction.
+Scam: Add WeChat? Isn't that a bit unsafe?
+VIC: Rest assured, we operate legitimately. After you add me on WeChat, I can send you our official documents and my work ID. That way you can easily get all the details.
+Scam: Okay, what's your WeChat ID?
+VIC: My WeChat ID is abc123456. Once you add me as a friend, I'll send you the information. If you have any questions, feel free to reach out anytime.
+Scam: Alright, I'll add you right away. Thank you.

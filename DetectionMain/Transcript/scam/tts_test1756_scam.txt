@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm Li Xiao, a loan officer from Northeast Bank. We’ve just launched a loan product with a very low interest rate. Are you interested in learning more?
+Scam: A loan? I'm a bit short on cash right now, but I can take a look.
+VIC: Sure, this product’s interest is as low as 2.9%, which is perfect for you right now. You just need to fill out a simple application form, and we can prepare the loan for you.
+Scam: How do I fill out the form?
+VIC: Just click this link, and follow the prompts after it opens—very convenient.
+Scam: A link? I’ll give it a try.
+VIC: Yes, the link is safe, feel free to click it. If you have any other questions, you can add me on WeChat and contact me anytime.
+Scam: Okay, I’ll add you on WeChat.

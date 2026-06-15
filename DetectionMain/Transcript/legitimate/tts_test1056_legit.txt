@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello.
+VIC: I just placed a delivery order from your restaurant. About how long until it arrives?
+Scam: Hello, we've received your order. Under normal circumstances, it should arrive in about thirty minutes.
+VIC: Okay, I'll wait then. By the way, are your takeout containers eco-friendly?
+Scam: Yes, all of our containers are made from environmentally friendly materials, so you can use them with confidence.
+VIC: That's great. Nowadays, people are paying more attention to environmental protection.
+Scam: Yes, we also strongly support environmental initiatives. If you have any other needs, feel free to let me know anytime.
+VIC: Okay, thanks. I'll reach out again later depending on the situation.
+Scam: Sure, you're welcome anytime. Enjoy your meal!

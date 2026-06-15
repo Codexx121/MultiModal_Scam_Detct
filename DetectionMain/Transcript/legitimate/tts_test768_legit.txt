@@ -1,0 +1,16 @@
+VIC: Hello.
+Scam: Hey, hello.
+VIC: Are you looking for a new place to live lately?
+Scam: Yeah, I'm thinking about moving. My current place is a bit far.
+VIC: I have a good spot here, close to downtown and convenient transportation.
+Scam: Sounds nice. Where exactly is it?
+VIC: Near Qingyun Road, with all the amenities—supermarket, hospital, school.
+Scam: How much is the rent?
+VIC: About 1,500 a month for a single room, with a three-month deposit.
+Scam: That's fine. I'm free next week; can I come take a look?
+VIC: Of course. When would be convenient for you?
+Scam: I have time on Wednesday afternoon next week.
+VIC: Okay, let's set it for 3 p.m. next Wednesday.
+Scam: Great, see you then.
+VIC: Yeah, see you then. Bye.
+Scam: Bye.

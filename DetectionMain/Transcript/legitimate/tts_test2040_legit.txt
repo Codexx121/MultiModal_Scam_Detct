@@ -1,0 +1,11 @@
+VIC: Hello, this is a server from XYZ Restaurant. May I ask if you were satisfied with your dining experience last time at our restaurant?  
+Scam: Hmm, it was okay, pretty good.  
+VIC: Great, I’m glad to hear that. By the way, did you know we have a special promotion this weekend? Would you like to hear about it?  
+Scam: What’s the promotion?  
+VIC: This weekend we’re offering a special set menu—normally 288 yuan, now only 188 yuan, and you’ll also have a chance to enter a lucky draw.  
+Scam: Sounds nice. What can you win in the draw?  
+VIC: You could win a free dining voucher for our restaurant, plus some exquisite gifts.  
+Scam: That’s a good deal. I’ll plan to stop by this weekend.  
+VIC: Excellent. Would you like to make a reservation in advance? We can hold a table for you.  
+Scam: Sure, I’ll book a table for two on Saturday at 7 p.m.  
+VIC: Done. I’ve reserved a table for you at 7 p.m. on Saturday. See you then.

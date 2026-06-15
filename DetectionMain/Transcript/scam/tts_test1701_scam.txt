@@ -1,0 +1,21 @@
+VIC: Hello, this is Manager Li from Xinghui Bank. Our records show that you previously inquired about our loan services. I was wondering if you still have that need?
+
+Scam: Oh, hi. I do have a bit of cash‑flow need at the moment.
+
+VIC: Great! Our loan service is perfect for you—no collateral required, simple paperwork, and fast disbursement. If you’re interested, you can add me on WeChat first; I have some materials to send you.
+
+Scam: Oh, add WeChat, sure.
+
+VIC: Okay, once I add you, I’ll send you a link. Click it and fill in some basic information so we can process your application more quickly.
+
+Scam: Sure, I’ll wait for you to add me.
+
+VIC: There’s one more small step. To verify your identity, we need you to provide a verification code. The code will be sent to your phone; let me know when you receive it so we can proceed.
+
+Scam: Got it, I’ll keep an eye out.
+
+VIC: Thank you for your cooperation. The verification code has been sent—please check your phone.
+
+Scam: I received it. The code is 123456.
+
+VIC: The code is correct. We’ve completed the initial verification. Next, just click the link I sent and follow the prompts.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm a property management staff member from your residential complex.
+Scam: Hello, what can I do for you?
+VIC: Well, we've noticed that your electricity bill has been unusually high recently. We wanted to check if there might be any appliances running for extended periods at your home.
+Scam: Oh, I'll have to check when I get home. I might have forgotten to turn off the air conditioner.
+VIC: Alright, if you have any issues, feel free to contact us anytime. We provide 24-hour service.
+Scam: Okay, thank you for letting me know.
+VIC: You're welcome. Also, the complex is currently undergoing some landscaping maintenance, which might cause some noise and possibly disturb you. We'll try our best to keep it under control.
+Scam: I see, thank you for your understanding and efforts.
+VIC: If you have any suggestions or need any help, you can also contact us anytime.
+Scam: Okay, I will. Thanks again.

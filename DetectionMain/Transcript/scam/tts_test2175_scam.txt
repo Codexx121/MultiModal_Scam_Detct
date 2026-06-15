@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. Your credit card application has been approved, and we need you to provide some information to complete the activation process.  
+Scam: Oh, I see. What information do I need to provide?  
+VIC: Just give me your ID card number and the SMS verification code you received, and we can activate it quickly.  
+Scam: Okay, my ID card number is… and the SMS verification code is…  
+VIC: Thank you for your cooperation. Verification successful. For your account security, we recommend downloading our latest official app to enjoy more services.  
+Scam: How do I download your app?  
+VIC: You can simply click the link I sent you and follow the prompts to download it—very convenient.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great. If you have any questions, feel free to contact our customer service. Have a nice day, goodbye.  
+Scam: Thank you, goodbye.

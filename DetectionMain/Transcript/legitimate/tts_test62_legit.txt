@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the community property management. I noticed that your water and electricity bill hasn't been paid this month, so I wanted to remind you.  
+Scam: Oh, okay, I've been a bit busy lately and forgot.  
+VIC: No problem, you can come to the property office to pay whenever it's convenient, or you can pay online through our mini‑program.  
+Scam: How do I pay online?  
+VIC: Open WeChat, search for our community's property mini‑program, register, and you'll see the option to pay the water and electricity bill on the homepage.  
+Scam: Got it, I'll give it a try.  
+VIC: If you run into any issues, feel free to contact me and I'll help you sort it out.  
+Scam: Thanks, that puts my mind at ease.  
+VIC: You're welcome. Anything else I can help you with?  
+Scam: Nothing for now, thank you.

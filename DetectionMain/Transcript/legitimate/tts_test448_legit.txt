@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to know if your restaurant has any dishes suitable for vegetarians.  
+Scam: Of course we do. We have a variety of vegetarian options, such as vegetable salads, veggie spring rolls, and assorted stir‑fried vegetable dishes.  
+VIC: That sounds good. How much do those dishes cost?  
+Scam: Prices range from 20 to 40 yuan. You can check our menu for the exact figures; they're all listed there.  
+VIC: Okay, are you open right now?  
+Scam: We're open from 10 a.m. to 10 p.m., and we're currently operating.  
+VIC: Can I make a reservation for about five people around 7 p.m.?  
+Scam: Certainly, I'll take care of that. May I have your contact information?  
+VIC: Sure, my phone number is 1‑3‑4‑1‑2‑3‑3‑4, thank you.  
+Scam: All set. Your reservation is confirmed for five people at 7 p.m. See you then.

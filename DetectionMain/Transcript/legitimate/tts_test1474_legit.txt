@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: I'm at Eight Dimensions. I saw that you have a place for rent here. Could you give me a detailed introduction?
+Scam: Sure. This is a two-bedroom, one-living-room apartment with full furniture. The price is 3,500 per month, and utilities are paid separately.
+VIC: Are the facilities in this apartment complete?
+Scam: Yes, fully equipped. There's a kitchen, a bathroom, as well as air conditioning and a washing machine.
+VIC: When can I come to view the apartment?
+Scam: You can come this Saturday at 10 a.m. That time slot is quite convenient.
+VIC: Alright, I'll come by at 10 a.m. on Saturday.
+Scam: Great. Let's meet at the entrance of the residential complex, and I'll take you to see the apartment.

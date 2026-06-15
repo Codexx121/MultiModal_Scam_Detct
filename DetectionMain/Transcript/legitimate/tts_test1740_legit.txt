@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, this is Food Court. How can I help you?
+VIC: I'd like to make a reservation. Is 6:30 PM tonight available?
+Scam: Sure, how many people?
+VIC: Two people.
+Scam: Alright, a table for two has been reserved for you. Would you like to pre-order your dishes?
+VIC: No, we'll decide later. By the way, do you have private rooms?
+Scam: Yes, but they require advance booking. Would you like to reserve a private room?
+VIC: Not for now, thank you.
+Scam: Alright. If you have any other needs, feel free to contact us anytime. Enjoy your meal!

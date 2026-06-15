@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Hello, yes I can hear you. Hi.
+VIC: I'm a customer service representative from an e-commerce platform. I noticed that you have quite a few shopping points in your account that are about to expire. They'll be reset at midnight tonight. Have you not used them yet?
+Scam: Oh, really? I haven't been using my phone much lately, so I probably missed the text message. What can the points be redeemed for?
+VIC: The points can be redeemed for many items, such as electronics, daily necessities, and discount coupons. Is there anything you need?
+Scam: I've been looking to get a new phone recently. Can I use the points for that?
+VIC: Yes, you can. The points can be used to offset part of the cost, and the points in your account are enough to redeem a phone. You can log in to the platform to check when you have a chance.
+Scam: Alright, I'll take a look when I get home tonight. Also, how do the points accumulate?
+VIC: The points are accumulated through your regular purchases and participation in activities. Every time you make a purchase, the platform awards you corresponding points.
+Scam: I see, thanks for the reminder.

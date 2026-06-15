@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who am I speaking with?  
+VIC: Mr. Li, hello, I'm Manager Zhang from Huitong Bank. We've noticed some recent irregularities with your account at our bank and think you may need to use some funds.  
+Scam: Oh, really? I do need some cash flow at the moment.  
+VIC: That's great. We currently have a loan program for small and medium-sized enterprises—low interest, fast disbursement—perfect for someone in your situation.  
+Scam: Sounds good. How do I apply?  
+VIC: It's very simple. Just click this link and fill in some basic information, and we'll review it as soon as possible.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. Also, to speed up the review, you can pay a small processing fee first, which will prioritize your application.  
+Scam: Got it, I'll take care of that.  
+VIC: All right, Mr. Li, once you've completed the steps, please contact me to confirm. Wish you all the best.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Xiang Customer Service. I see you have a lot of membership points in your account that haven't been used yet.  
+Scam: Oh, really? I've never known what these points could be used for.  
+VIC: Yes, points can be redeemed for items in our store, such as electronics, home goods, and more.  
+Scam: What happens if they expire?  
+VIC: If the points are not used by the end of the month, they will be automatically cleared.  
+Scam: I see. Let me check what can be redeemed.  
+VIC: Sure, you can log in to your account to view the detailed product list. If you need help, feel free to contact me anytime.  
+Scam: Okay, thank you for the reminder. I'll take a look.  
+VIC: You're welcome. If you have any questions, you can consult us at any time. Have a pleasant redemption!  
+Scam: Okay, thanks. Goodbye.

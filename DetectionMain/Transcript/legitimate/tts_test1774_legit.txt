@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Zhang. I'd like to ask if your store has any new phone models available.
+Scam: Hello, Xiao Zhang. We have the latest phone models in stock. Which specific model are you interested in?
+VIC: I'd like to check out the latest smartphone. I've heard it has great performance.
+Scam: That's right. Our latest smartphone is equipped with the newest processor and large-capacity memory, making it perfect for gaming and multitasking.
+VIC: What's the price?
+Scam: The price of this phone is three thousand eight hundred yuan. If you purchase now, there's a special promotion where you can enjoy a 5% discount.
+VIC: With a 5% discount, how much would I save approximately?
+Scam: With a 5% discount, you'd save one hundred ninety yuan, bringing the actual price down to three thousand six hundred ten yuan.
+VIC: That sounds good. I've actually been needing to get a new phone recently.
+Scam: Great. If you decide to purchase, feel free to come to the store anytime. We also have other colors and configurations to choose from.
+VIC: Alright, thank you for the detailed introduction. I'll think about it and come by later. Goodbye!
+Scam: You're welcome. Feel free to contact me if you have any questions. Goodbye!

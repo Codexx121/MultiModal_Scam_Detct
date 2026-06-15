@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your haircut services.
+Scam: Hello, I'm happy to help you. What information would you like to know?
+VIC: I'd like to know how much your cheapest haircut package costs and what services it includes.
+Scam: Our cheapest haircut package is eighty yuan, which includes a basic haircut and shampoo service.
+VIC: Hmm, what if I want to get a styling done as well?
+Scam: If you'd like styling, the cost would increase to one hundred and twenty yuan, which includes a haircut, shampoo, and styling service.
+VIC: Okay, I'd also like to know what your business hours are.
+Scam: Our business hours are from 9 AM to 7 PM, and we're open on weekends as well.
+VIC: I'd like to come in this weekend. Do I need to make an appointment?
+Scam: We tend to have more customers on weekends, so I'd recommend booking in advance. You can let me know a specific time, and I'll arrange it for you.

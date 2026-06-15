@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have any activities suitable for the morning?
+Scam: Hello, we have a few morning activities, such as yoga classes and swimming classes. Which one would you like to know more about?
+VIC: How about the yoga class? What time is it?
+Scam: The yoga class is from 6:30 AM to 7:30 AM, led by an experienced instructor. It's great for relaxing your body and mind in the morning.
+VIC: How much does it cost?
+Scam: A single trial session is 50 yuan. If you get a monthly membership, it's even more affordable — only 300 yuan per month.
+VIC: That sounds good. Can I try it once first?
+Scam: Of course. You can come directly at 6:30 AM tomorrow morning for a trial session.
+VIC: Alright, thank you for the recommendation. I'll be there on time.
+Scam: You're welcome. Once you come here, you'll definitely have a unique experience. See you tomorrow!

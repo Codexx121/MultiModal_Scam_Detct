@@ -1,0 +1,4 @@
+VIC: Hello, this is Officer Zhang from the police department. I'm very sorry to bother you, but the situation is urgent—your family member may be in trouble. Could you tell me your family member's name? We need to verify the situation as soon as possible.  
+Scam: Hello, Officer Zhang. I understand this may be urgent, but I need to confirm your identity. Could you give me your badge number and the name of your precinct? That way I can verify it.  
+VIC: (in a hurried tone) Sorry, time is of the essence; we're dealing with a kidnapping case! Your son is currently in our custody, and the kidnappers are demanding a transfer of 500,000 yuan within an hour to release him! Don't worry about my identity right now—saving him is the priority!  
+Scam: (voice trembling) Oh my god, that's terrifying. But I still need to confirm, because this is so sudden. Can you tell me my son's name? Also, I need to contact him to confirm his safety.

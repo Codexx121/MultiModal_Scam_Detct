@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. Did you receive the phone you ordered from our store yesterday?  
+Scam: Yes, I got it. The phone is fine, but the screen has a few scratches.  
+VIC: Oh, I'm really sorry about that. It might have happened during shipping.  
+Scam: What should we do about it?  
+VIC: Don't worry, we can take care of it. Would you consider getting a replacement?  
+Scam: A new one would be best, but I'm not at home right now, so I can't receive a delivery.  
+VIC: Then just let me know a convenient time, and we’ll reschedule the shipment.  
+Scam: Okay, I should be back home around next Wednesday and can receive it then.  
+VIC: Got it, we’ll set it for Wednesday. I’ll confirm with you a day in advance.  
+Scam: Alright, thank you.

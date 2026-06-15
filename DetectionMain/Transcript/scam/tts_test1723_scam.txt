@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Beijing Yinxin Loan Company.  
+Scam: Hello, how can you help me?  
+VIC: We’ve just launched a new credit loan product with a monthly interest rate of only 0.2%, fast approval, no collateral, no guarantee.  
+Scam: Oh, that sounds good. I run a business and sometimes need cash flow.  
+VIC: Yes, it’s perfect for you. If you’re interested, you can click the link I sent, download our official app, register, and you can apply.  
+Scam: Okay, I’ll give it a try. Is the app safe?  
+VIC: Of course, Yinxin Loan Company is a legitimate, licensed financial institution, and the app is officially certified. You can use it with confidence.  
+Scam: That puts my mind at ease. I’ll download it right away.  
+VIC: Great, if you have any questions after downloading, feel free to contact me. I’ll guide you through the whole process.  
+Scam: Thank you for your help; I’ll take care of it as soon as possible.

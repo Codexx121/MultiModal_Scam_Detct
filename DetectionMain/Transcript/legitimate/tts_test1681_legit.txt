@@ -1,0 +1,19 @@
+VIC: Hello, hi, I'm at the entrance of the neighborhood and I can't find the address you gave me. Can you tell me exactly how to get there?
+
+Scam: Hi, go straight in, walk straight to the first intersection, turn left, and go all the way to the end.
+
+VIC: Okay, I see it, but there are several doors over there. Which one is it?
+
+Scam: It's the third door. There's a red mailbox and a blue car parked in front.
+
+VIC: Okay, I see it, the third door. Thanks.
+
+Scam: You're welcome. When you come up, remember to press the second floor in the elevator.
+
+VIC: Okay, I got it, second floor. Thanks for your help.
+
+Scam: No problem. When you come up, just go to the right. There's a little bear sticker on my door.
+
+VIC: Okay, I'll remember, the little bear sticker. See you in a bit.
+
+Scam: Okay, see you in a bit. Be careful on your way.

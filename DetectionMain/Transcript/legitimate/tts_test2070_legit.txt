@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hey, is the bicycle you have for sale still available?  
+Scam: Yeah, it’s still up. Would you like to come take a look?  
+VIC: Sure, I’m thinking of buying one. When would be convenient for you?  
+Scam: I’m free tomorrow afternoon. Would you be able to come then?  
+VIC: That works. I’ll be there around two o’clock. Is that okay?  
+Scam: Two o’clock is fine. Just come straight to my house.  
+VIC: Great. How much is the bike?  
+Scam: It’s 500 yuan. Since I’ve used it myself, I’m pricing it a bit lower.  
+VIC: Okay, I’ll bring cash.  
+Scam: Sounds good. When you arrive, we can take a closer look at the bike.

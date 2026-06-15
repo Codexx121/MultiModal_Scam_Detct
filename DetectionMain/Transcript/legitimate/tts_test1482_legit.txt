@@ -1,0 +1,10 @@
+VIC: Hello, I'm customer service from the food delivery platform. There seems to be an issue with your previous order that we need to confirm.
+Scam: Hello, what's the issue?
+VIC: Your order shows the address as No. 6 Commercial Street, but the phone number we have on file is linked to No. 23 Happiness Road. These two addresses don't match, so we need to confirm which one is correct.
+Scam: Oh, it should be No. 23 Happiness Road. I might have entered it incorrectly earlier.
+VIC: Alright, I'll update the address for you.
+Scam: Thank you. How long will it take to deliver after the change?
+VIC: Based on the current order status, it should take about forty minutes to arrive.
+Scam: Okay, I'll keep an eye out.
+VIC: No problem. If there are any changes, we'll notify you promptly.
+Scam: Alright, thank you for your help.

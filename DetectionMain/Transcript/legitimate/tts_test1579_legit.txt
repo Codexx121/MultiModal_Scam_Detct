@@ -1,0 +1,16 @@
+VIC: Hello, I'd like to inquire about your delivery service.
+Scam: Hello, I'm happy to serve you. How can I help you?
+VIC: I was wondering if you have any vegetarian meal sets?
+Scam: Yes, we have a variety of vegetarian meal sets. Would you like to know the specific details?
+VIC: Yes, could you tell me what dishes are included?
+Scam: Of course. Our vegetarian meal set includes stir-fried seasonal vegetables, Kung Pao tofu, steamed pumpkin, a vegetarian soup, and rice as well.
+VIC: That sounds great. How much does this set cost?
+Scam: The vegetarian meal set is thirty yuan, very affordable.
+VIC: Great. I'd also like to ask, approximately how long does delivery take?
+Scam: We promise to deliver within thirty minutes of placing your order. During peak hours, there may be a slight delay.
+VIC: Okay. If I place an order around 7 PM today, can you deliver it?
+Scam: Certainly. If you order at 7 PM, we will deliver on time. May I have your address?
+VIC: I live in Sunshine Community in Dongcheng District.
+Scam: Got it, Sunshine Community in Dongcheng District. We will deliver on time. Is there anything else you'd like to ask?
+VIC: No, that's all. Thank you for your help.
+Scam: You're welcome. Enjoy your meal. Goodbye!

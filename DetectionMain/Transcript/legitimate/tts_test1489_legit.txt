@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hi, hello, I'm doing well, how about you?
+VIC: I'm doing okay too, work has been pretty busy lately.
+Scam: Yeah, same here, I always feel like there's never enough time.
+VIC: By the way, are you free this weekend? Would you like to go hiking together?
+Scam: Hiking, that sounds great. I've been working out recently, let's go!
+VIC: Awesome, so how about we meet at the foot of the mountain at eight on Saturday morning?
+Scam: Sure, see you at eight. Remember to bring some water and snacks.
+VIC: Okay, I'll be prepared. See you then!
+Scam: See you then, be safe on the way.

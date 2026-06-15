@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from a courier company. You have a package with an incorrect address, and we need to reconfirm the recipient information. Please cooperate.  
+Scam: Oh, I see. What should I do?  
+VIC: To ensure smooth delivery, we need you to click a link to confirm the details. Could you give me your mobile number so I can send you the link?  
+Scam: Sure, my mobile number is 13700000000.  
+VIC: Got it, I'll send it right away. Please watch for the text message and click the link as soon as you receive it.  
+Scam: Okay, I'll check in a moment.  
+VIC: If you have any issues, feel free to contact me. My phone number is 13500000000.  
+Scam: Alright, thank you.

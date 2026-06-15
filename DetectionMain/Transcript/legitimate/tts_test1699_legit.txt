@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'm looking to buy a new phone recently. Could you recommend a few models for me?
+Scam: Hello, Xiao Ming, of course I can. What's your budget? Also, what aspects of a phone do you value most? For example, battery life, photography, or performance?
+VIC: My budget is around three thousand. I really enjoy taking photos and occasionally play some games, so both battery life and photography are quite important to me.
+Scam: Alright, based on your needs, I'd recommend you check out these phones: Brand A's Model One, which has an excellent camera, and Brand B's Model Two, which has great battery life and runs games very smoothly.
+VIC: That sounds good. Could you tell me about the prices and main specs of these two phones?
+Scam: Brand A's Model One is currently priced at three thousand and ninety yuan. It comes with a dual-camera setup of forty-eight megapixels and a four-thousand mAh battery, making it great for photography and everyday use. Brand B's Model Two is priced at three thousand two hundred yuan, with a five-thousand mAh battery and very strong performance, making it ideal for gaming.
+VIC: Are both of these phones in stock? Can I come to the store to check them out?
+Scam: Yes, both phones are in stock. You can visit our store on the third floor of the Electronics Mall downtown. We also have a promotional event this weekend, so feel free to come by.
+VIC: Great, I'm free this weekend, so I'll come by your store. Thanks for the recommendations!
+Scam: You're welcome, Xiao Ming. We look forward to your visit. If you have any other questions, feel free to reach out anytime. Have a great weekend!

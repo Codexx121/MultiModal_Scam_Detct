@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, I'd like to inquire about your restaurant's delivery service.
+VIC: Hello, of course. What would you like to know?
+Scam: I'd like to know about your delivery menu and prices, as well as your business hours.
+VIC: You can check our menu and prices on our official website, or you can simply tell me what dishes you're interested in and I can quote you the prices. Our business hours are from 11 a.m. to 9 p.m. every day.
+Scam: Great, do you have any signature dishes you'd recommend?
+VIC: Our signature dishes are the Roasted Duck and Garlic Crayfish, both very popular. Would you be interested?
+Scam: Sounds good, I'll try the Roasted Duck. Also, how long does your delivery usually take?
+VIC: Generally, it takes about 30 to 45 minutes from the time you place your order to delivery. The exact time may vary depending on order volume and traffic conditions.
+Scam: Okay, if I place an order at 6 p.m. today, can you deliver it?
+VIC: Absolutely, placing an order at 6 p.m. is no problem at all. We'll do our best to deliver on time. Would you like me to place the order for you?
+Scam: Yes, please. I'd like to order one Roasted Duck. Thank you.

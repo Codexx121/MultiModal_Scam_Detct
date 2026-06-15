@@ -1,0 +1,10 @@
+VIC: Hello, my food order from your place hasn't arrived yet.  
+Scam: Hi, I'm the delivery guy. I see your order has been prepared and is on its way. It should arrive in about fifteen minutes.  
+VIC: Okay, please try to get it here as soon as possible; I'm in a hurry.  
+Scam: No problem, I'll do my best to speed up. I'll also be careful on the road.  
+VIC: Stay safe on the road, thanks.  
+Scam: You're welcome. If you have any questions, feel free to contact me at 400-123-56.  
+VIC: Got it, thanks.  
+Scam: No problem, see you in a bit.  
+VIC: Okay, goodbye.  
+Scam: Goodbye.

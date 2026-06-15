@@ -1,0 +1,11 @@
+VIC: Hello, this is Four Seasons Restaurant. How can I help you?  
+Scam: Hello, I'd like to learn about your menu, especially any recommended dishes.  
+VIC: Sure, our signature dishes are the Spicy Hot Pot and the Steamed Sea Bass, both very popular.  
+Scam: Sounds good. How much are those dishes?  
+VIC: The Spicy Hot Pot is 68 yuan, and the Steamed Sea Bass is 98 yuan.  
+Scam: I'd also like to make a reservation for around 7 p.m.  
+VIC: Okay, a 7 p.m. reservation. How many people?  
+Scam: Two, thank you.  
+VIC: Got it, a table for two has been reserved for you. Is there anything else I can help with?  
+Scam: Nothing for now, thank you for your help. See you then.  
+VIC: Alright, see you then. Have a pleasant meal, goodbye.

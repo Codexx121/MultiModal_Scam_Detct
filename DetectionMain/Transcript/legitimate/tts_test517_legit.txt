@@ -1,0 +1,15 @@
+VIC: Hello, this is Happy Home Services, I'm customer service representative Xiao Li.  
+Scam: Hello, I'd like to inquire about your housekeeping services.  
+VIC: Sure, we offer daily cleaning, cooking, and home care among other services. Which kind of assistance do you need?  
+Scam: I'd like to know more about your daily cleaning service—what does it include and how much does it cost?  
+VIC: Our daily cleaning service includes sweeping, window cleaning, dishwashing, tidying rooms, etc. Prices vary depending on the duration and scope. For example, a basic two‑hour cleaning is 80 yuan.  
+Scam: Sounds good. How do I make a reservation?  
+VIC: You can book directly on our website, or tell me a convenient time and I can arrange it for you.  
+Scam: How far in advance should I book?  
+VIC: We recommend booking at least one day ahead so we can assign the right staff for you.  
+Scam: Okay, I'd like to schedule a cleaning for next Saturday.  
+VIC: Great, what time on Saturday works for you? We can provide service between 9 am and 11 am.  
+Scam: Is 9:30 am okay?  
+VIC: Yes, I'll book a cleaning for Saturday at 9:30 am, lasting two hours.  
+Scam: Thank you for your help.  
+VIC: You're welcome. If you have any other questions, feel free to contact me. Have a wonderful day!

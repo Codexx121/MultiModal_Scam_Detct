@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm a customer service representative from Industrial and Commercial Bank of China. We have a special loan program that can help you with cash flow issues. Are you interested in learning more?
+Scam: Oh, I see. I'm a bit short on cash right now. Could you give me some details?
+VIC: Of course. This loan program is designed for premium customers—no collateral, fast approval, and very low interest rates. You can first download our official app, register, and submit an application. Our account manager will contact you right away.
+Scam: Download the app? That sounds good, but is it safe?
+VIC: Absolutely safe. Our app is officially certified, so you can download it with confidence. Also, to thank you for choosing our service, we can offer you a free credit assessment.
+Scam: Alright, I'll give it a try. What's the app called?
+VIC: The app is called “ICBC Easy Loan.” You can search for it in the app store and download it. If you have any questions, feel free to contact me.
+Scam: Okay, thank you. I'll go download it.

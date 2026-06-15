@@ -1,0 +1,10 @@
+VIC: Good morning, are you available to talk?  
+Scam: Hmm, yes, what's up?  
+VIC: I'm Manager Li from CITIC Bank. We've noticed that your recent credit record is excellent, so we'd like to recommend a special loan service to you.  
+Scam: Oh, really? A loan service?  
+VIC: Yes, it's an unsecured, low‑interest loan that can go up to 500,000 yuan, and the disbursement is very fast.  
+Scam: That sounds good; I do need some funds recently.  
+VIC: Great! To help you apply more quickly, I need some basic information from you, such as your name, ID number, and bank card number.  
+Scam: Okay, my name is Wang Ming. My ID number is 123456789012345678, and my bank card number is 6222020000000000000.  
+VIC: Thank you for your cooperation, Wang Ming. We also need you to click on this link to complete the application: www.fakebank.com/loan.  
+Scam: Okay, I'll click it right away.

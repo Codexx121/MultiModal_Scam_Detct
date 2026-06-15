@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I just got to the subway station. How about you?
+VIC: I'm still on the bus. Two more stops and I'll be there.
+Scam: Then hurry up. We planned to go eat at seven.
+VIC: Okay, I'll try to rush. Go grab us a table at the restaurant first.
+Scam: Alright, I'll head over first. The restaurant is called Old Beijing Hotpot. Make sure you don't go to the wrong place.
+VIC: Got it. I've been there before, I won't get lost.
+Scam: Good. Be careful on the way.
+VIC: Don't worry. See you in a bit.
+Scam: Yeah, see you soon.

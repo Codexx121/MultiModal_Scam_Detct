@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Zhang?  
+Scam: Hello, it's me, Xiao Zhang. Hello, what can I do for you?  
+VIC: The phone I bought at your store yesterday has a problem. I'd like to know how I can return or exchange it.  
+Scam: Oh, you can just come to the store and see me, and we'll check what's going on.  
+VIC: Okay, I'm free this afternoon and can be at your store around three o'clock.  
+Scam: Sure, no problem. I'll be waiting for you at the store.  
+VIC: That's great, thank you.  
+Scam: You're welcome, that's what we should do.  
+VIC: By the way, where is your store located?  
+Scam: Our store is at the intersection of Guangming Road and Xingfu Street, easy to find.  
+VIC: Got it, see you then.  
+Scam: Okay, see you then.

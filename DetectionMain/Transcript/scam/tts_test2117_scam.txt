@@ -1,0 +1,10 @@
+VIC: Hello, this is the personal loan department of Industrial and Commercial Bank of China. Do you have any need for cash flow recently?  
+Scam: Hello, I don't have any cash flow needs.  
+VIC: I see, just checking. We have a low‑interest loan product that can be disbursed quickly without collateral. Are you interested in learning more?  
+Scam: I don't need that right now, thank you.  
+VIC: Alright, but please add me on WeChat so you can contact me directly if you ever need it. My WeChat ID is abcd1234.  
+Scam: Okay, I'll add you on WeChat.  
+VIC: Great. Once you add me, I'll send you a link where you can download our loan app; you'll get more offers after you register.  
+Scam: Sure, I'll take a look. Thanks.  
+VIC: You're welcome. Feel free to reach out with any questions. Have a nice day, goodbye.  
+Scam: Goodbye.

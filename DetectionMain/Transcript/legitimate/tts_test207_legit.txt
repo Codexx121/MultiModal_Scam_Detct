@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask when your store opens.  
+Scam: Hi, we open at 9 a.m. and close at 9 p.m. Feel free to drop by anytime.  
+VIC: Okay, I’ll be there around 10 a.m. Do you have parking?  
+Scam: Yes, there’s a small parking lot behind the store, and it’s free.  
+VIC: Great. I mainly want to see your new line of sneakers—could you tell me about them?  
+Scam: Of course. We just launched a new sneaker model in several colors; it’s very popular, so feel free to come try them on.  
+VIC: What’s the price range?  
+Scam: The new sneakers cost between 500 and 800 yuan, depending on the style and color.  
+VIC: Thanks for the info. See you then.  
+Scam: You’re welcome. We look forward to your visit. See you then.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Huamei Restaurant. You previously reserved a table for four at 7 p.m. tonight. Could you confirm if you still need the reservation?  
+Scam: Yes, we do. We'll still be coming tonight.  
+VIC: Great. Would you prefer our private dining room or a regular table?  
+Scam: We’d like a quiet setting, so we’ll take the private room.  
+VIC: Understood, the private room is reserved for you. Will you be arriving early? We offer complimentary parking.  
+Scam: We'll be there around 6:30 p.m., and we’ll use the parking service, thank you.  
+VIC: No problem. Our staff will greet you at the door. Is there anything else we can help with?  
+Scam: Nothing for now; I’ll contact you if anything comes up.  
+VIC: All right, travel safely. We look forward to your visit.  
+Scam: Okay, thanks, goodbye.

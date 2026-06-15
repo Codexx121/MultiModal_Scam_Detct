@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me clearly on your end?
+Scam: Yes, I can hear you very clearly. How about you?
+VIC: I'm good too. I just arrived at Exit D of the subway station. Where's the café you mentioned?
+Scam: Come out of Exit D, walk straight for about 200 meters, and you'll see it on your right-hand side. Look for a green sign.
+VIC: Okay, I see it. I'm heading over now.
+Scam: Alright, I'll wait for you inside. Grab a seat first.
+VIC: Go ahead and order a coffee. I'll be there in a moment.
+Scam: Sure, I'll hurry over. I ordered a mocha.
+VIC: Okay, I should be there in about ten minutes. The traffic's a bit heavy.
+Scam: No worries, safety first. Send me a message when you arrive.

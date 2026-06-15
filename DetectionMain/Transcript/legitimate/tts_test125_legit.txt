@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'd like to ask if your restaurant has any signature dishes?
+Scam: Our signature dishes include braised pork belly, steamed fish, and spicy stir-fry hot pot. These are all very popular among our customers.
+VIC: That sounds great. How about the prices?
+Scam: The braised pork belly is thirty-five yuan per serving. The steamed fish ranges from fifty to eighty yuan depending on the size. The spicy stir-fry hot pot is forty-five yuan per pot.
+VIC: Okay, I'd like to make a reservation for a table for four, around seven in the evening.
+Scam: Sure, a table for four has been reserved for you at seven in the evening. Please arrive on time.
+VIC: Great, so I can just come directly then?
+Scam: Yes, you can come directly. We'll have everything prepared in advance. If there are any changes, you can call us ahead of time.
+VIC: Okay, thanks. See you then.
+Scam: You're welcome. See you then. We hope you have a wonderful dining experience.

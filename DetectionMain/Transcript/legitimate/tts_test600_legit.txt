@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hello, I'm Xiao Zhang. I saw your job advertisement and would like to learn more.
+Scam: Hello, Xiao Zhang. We are indeed hiring. Which position are you interested in?
+VIC: I'm interested in the chef assistant position and would like to know the specific requirements and compensation.
+Scam: For the chef assistant role, we require basic kitchen experience. As for pay, the probationary salary is 4,500, and after becoming permanent it’s 5,000 to 6,000, with meals and accommodation provided.
+VIC: Oh, that sounds good. What are the working hours like?
+Scam: The work schedule is eight hours a day, one day off per week. Overtime may be required, and there is extra compensation for overtime.
+VIC: Got it. What materials do I need to prepare for the application?
+Scam: You can prepare a personal résumé and any relevant kitchen work certificates. If you have a health certificate, bring that as well.
+VIC: Okay, I’ll get everything ready. When can I come for an interview?
+Scam: You can come tomorrow afternoon at 2 p.m.; I’ll set up an interview time for you.
+VIC: Alright, tomorrow at 2 p.m. I’ll be there on time, thank you.
+Scam: You’re welcome. We look forward to your arrival. Goodbye.
+VIC: Goodbye.

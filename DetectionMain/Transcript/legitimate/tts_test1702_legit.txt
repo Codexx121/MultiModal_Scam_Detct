@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Wang. I'd like to inquire about your store's business hours.
+Scam: Hello, Xiao Wang. I'm customer service representative Xiao Li. Our store is open from 10 a.m. to 10 p.m.
+VIC: Um, I was wondering if you have any new product recommendations?
+Scam: Yes, we recently launched a spring-limited green tea that's been very popular. You can give it a try.
+VIC: Great. How can I purchase this green tea?
+Scam: You can place an order on our official website or through our WeChat mini-program, or you can also come directly to the store to buy it.
+VIC: Do you have a membership card? Are there any discounts for purchases?
+Scam: We do have membership cards. You can enjoy a 10% discount on your first purchase when you sign up, and after that, every purchase earns you points, which can be redeemed for gifts or discounts.
+VIC: That sounds great. Is it convenient for me to sign up for a membership card right now?
+Scam: Of course. You just need to provide your phone number, and we can set it up for you.
+VIC: Okay, my phone number is 137-1586-3919.
+Scam: Alright, I've processed your membership card. You can use it at the store anytime.

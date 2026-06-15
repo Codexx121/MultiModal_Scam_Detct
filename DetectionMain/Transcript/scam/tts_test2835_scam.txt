@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from the China Bank Credit Card Center. I’m calling to inform you that there is an incomplete refund pending in your account, and we need your cooperation to resolve it.  
+Scam: What refund? I have no idea.  
+VIC: It may have been a mistake made by a merchant when you made a purchase through one of our partner stores. We now need you to provide your bank card number so we can process the refund.  
+Scam: I see. How can I be sure you’re really a bank representative?  
+VIC: You can call our bank’s customer service hotline to verify, the number is 400-168-8666. I can also give you my employee ID, which is 12365.  
+Scam: Okay, then tell me, where did I recently shop?  
+VIC: According to our system, you made a purchase at Xingyao Mall, and one of those transactions may have an issue.  
+Scam: Oh, Xingyao Mall. I remember that. What should I do?  
+VIC: Just provide your bank card number and the verification code, and we’ll process the refund for you.  
+Scam: Alright, I trust you. My bank card number is 6226000000000000, and I’ll send you the verification code once I receive it.  
+VIC: Thank you for your cooperation. We’ll process the refund immediately after we receive the verification code, and you’ll receive the refund shortly.

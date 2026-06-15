@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, may I ask if you are Xiao Zhang?  
+VIC: Yes, who are you?  
+Scam: I'm Manager Li from Skyline Investment Company. We have a very good new project right now—high returns, low risk—perfect for an investor like you.  
+VIC: Oh, really? I've actually been looking to invest some money lately.  
+Scam: Great, our project is very trustworthy. To help you understand it better, you can click this link to download our app, which contains a lot of detailed information.  
+VIC: I'm not able to go online right now; could you give me a brief overview?  
+Scam: Of course. The project mainly invests in the new energy sector, with an expected annualized return of about 15%, and our company has a professional team managing it, so it's very safe.  
+VIC: Sounds good, but I’d still like to see the specific terms and risks first.  
+Scam: Completely understandable. You can add me on WeChat and I’ll send you the detailed materials; we can discuss any questions you have at any time.  
+VIC: Alright, I’ll add you on WeChat.  
+Scam: Perfect, my WeChat ID is tianji_invest. Let me know once you’ve added me and I’ll send the information right away.

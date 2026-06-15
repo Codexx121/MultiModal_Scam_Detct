@@ -1,0 +1,13 @@
+VIC: Hello, is this Xiao Zhang Home Services?  
+Scam: Hello, this is Xiao Zhang Home Services. Who are you looking for?  
+VIC: I'm Li Hua. I booked a cleaning service over the phone a few days ago, and I’d like to confirm the time today.  
+Scam: Sure, Mr. Li Hua, please hold a moment while I check the records.  
+VIC: Okay.  
+Scam: I’ve found it. You scheduled the service for tomorrow from 10 a.m. to 12 p.m., correct?  
+VIC: Yes, that’s the time.  
+Scam: Great, we’ll be at your door promptly at 10 a.m. tomorrow. Is there anything you need to prepare in advance?  
+VIC: No, that’s all, thank you. By the way, I have a cat at home—please make sure it doesn’t run around.  
+Scam: Understood, we’ll take care of that. If any issues arise, we’ll contact you beforehand.  
+VIC: Okay, thank you for your help.  
+Scam: You’re welcome, that’s what we’re here for. See you tomorrow!  
+VIC: See you tomorrow, goodbye!

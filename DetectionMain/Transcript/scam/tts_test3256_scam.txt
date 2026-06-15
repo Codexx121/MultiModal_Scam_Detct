@@ -1,0 +1,11 @@
+VIC: Hello, is this Xiao Zhang?
+Scam: Yes, who is this?
+VIC: I'm Xiao Liu, a customer service representative from Speedy Delivery. We found that one of your packages was lost during transit.
+Scam: Really? What should I do?
+VIC: Don't worry too much. To compensate you, we can offer a settlement, but first we need you to confirm your order details.
+Scam: Okay, I'll cooperate.
+VIC: Great. To speed up the process, you need to download our app and register an account so we can transfer the compensation directly to your account.
+Scam: Download the app? Where do I get it?
+VIC: You can download it from this link, http://fakesite.com. This link is only open to you and is very secure.
+Scam: Alright, I'll download it right away.
+VIC: Once you’ve downloaded it, contact me immediately and I’ll guide you through the remaining steps.

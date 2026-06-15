@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Li from China Telecom customer service. We’ve noticed some unusual network usage on your account recently, which could indicate a risk of malicious charges. Would you like to discuss this?
+
+Scam: Hmm, is that really happening?
+
+VIC: Yes, we’ve found that some users have had additional services installed on their accounts without their knowledge, leading to extra fees. To prevent this, we recommend downloading our official security‑scan software, which can check for and resolve these issues for free.
+
+Scam: Download software?
+
+VIC: Correct. This software is specifically tailored for our users and will help keep your account secure. Just click the link to download and install, then follow the on‑screen instructions.
+
+Scam: Send me the link?
+
+VIC: Sure, just a moment. I’ll send the link to your phone via text message. Once you receive it, please install it as soon as possible.
+
+Scam: Okay, I’ll wait.
+
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact me. We hope our service can help you resolve this issue.
+
+Scam: Alright, thanks.

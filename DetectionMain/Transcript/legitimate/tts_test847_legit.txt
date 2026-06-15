@@ -1,0 +1,10 @@
+VIC: Hello, hi.  
+Scam: Hey, hi. Where are you?  
+VIC: I just arrived at the parking lot entrance. Did you see it?  
+Scam: I saw it. Come in.  
+VIC: Okay, I'm coming in. Where are you?  
+Scam: Keep going straight. When you reach the first intersection, turn right. I'll be waiting there.  
+VIC: Got it. I'll go straight and then turn right.  
+Scam: Right. Keep going straight, but be careful—there's a dog here. Don't scare it.  
+VIC: Understood. I'll be careful. I'll let you know when I get there.  
+Scam: Okay, call me when you arrive.

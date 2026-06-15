@@ -1,0 +1,10 @@
+VIC: Hello, this is Customer Service Rep Xiao Li from the e-commerce platform. I noticed you have a large amount of shopping points in your account. They’re set to expire at midnight tonight—do you have any plans for them?  
+Scam: Oh, really? I hadn’t noticed. What can these points be used for?  
+VIC: These points can be used to offset cash! You have 39,000 points in your account, which is equivalent to over 390 yuan. They can be applied to many products.  
+Scam: I see. Let me check what I might need to buy.  
+VIC: Great! I’ve already sent you a redemption SMS. Take a look—if there’s anything you like, you can redeem it directly.  
+Scam: Okay, I’ll check it right away.  
+VIC: Also, once the points expire, they can’t be used anymore, so remember to redeem them soon!  
+Scam: Got it, thanks for the reminder.  
+VIC: You’re welcome! If you have any other questions, feel free to contact me anytime. Happy shopping!  
+Scam: Okay, thanks. Goodbye.

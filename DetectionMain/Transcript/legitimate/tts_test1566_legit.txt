@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'm calling to inquire about your housekeeping services. What kind of services do you offer?
+Scam: We offer a variety of housekeeping services, including but not limited to cleaning, nannying, elderly care, and more. What specific service are you looking for?
+VIC: I've been quite busy lately, and my house is a bit of a mess. I'd like to hire someone to help with the cleaning.
+Scam: Sure, cleaning is one of our specialty services. We have professional cleaners who can provide services tailored to your needs.
+VIC: What about the pricing?
+Scam: Generally, our cleaning service is charged by the hour at fifty yuan per hour. For a one-time deep clean, we can offer a quote based on the actual situation.
+VIC: Let me see if this weekend works. Can I make an appointment?
+Scam: Of course. You can contact us before Friday, and we'll arrange a cleaner according to your schedule.
+VIC: Alright, I'll get in touch on Friday. Thank you.
+Scam: You're welcome. We look forward to your call. Have a great day.

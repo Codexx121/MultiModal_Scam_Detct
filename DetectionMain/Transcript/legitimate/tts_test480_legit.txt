@@ -1,0 +1,10 @@
+VIC: Hello, have you found a car?
+Scam: Uh, no, thanks.
+VIC: No problem, just cancel it then.
+Scam: That's not it, I've already taken the car.
+VIC: Oh, how much did you actually pay?
+Scam: Fifty-seven.
+VIC: Then when I get there later, let's meet in person so there's no commission.
+Scam: Okay, no problem.
+VIC: Wait for me a moment.
+Scam: Sure, I'll wait for you right here.

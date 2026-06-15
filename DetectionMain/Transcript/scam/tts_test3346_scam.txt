@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank. There are large outstanding balances on your credit card that need to be addressed. Would you like to handle this now?  
+Scam: What? How did I not know about this?  
+VIC: Perhaps you haven’t reviewed your recent statement carefully. Your credit card had several large transactions last week, and we need to verify them.  
+Scam: Then why didn’t I receive a text notification?  
+VIC: It’s possible your SMS was blocked. For your account’s safety, we need you to provide the last three digits on the back of your card so we can verify your identity.  
+Scam: Can I give that over the phone? I’m a bit worried.  
+VIC: Of course. This is part of our identity verification process—no need to worry, we are the official customer service of Industrial and Commercial Bank.  
+Scam: Alright, I’ll give it to you.  
+VIC: Great. To further confirm, we need you to click this link and fill out some personal information. We’ll process it as soon as possible.  
+Scam: Okay, I’ll do it right away.

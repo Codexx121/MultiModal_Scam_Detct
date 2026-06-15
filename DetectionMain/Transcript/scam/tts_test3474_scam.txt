@@ -1,0 +1,11 @@
+VIC: Hello, is this Boss Li?  
+Scam: Yes, hello, who is this?  
+VIC: I'm Xiao Wang, a loan officer from Rural Commercial Bank. We noticed your company may have financing needs recently, so I'm calling to recommend our low‑interest loan service.  
+Scam: Oh, I don’t need that, thank you.  
+VIC: Boss Li, are you sure you don’t need it? This loan could help you expand your business, and our rates are very favorable—lower than any other bank’s.  
+Scam: I really don’t need it; I have sufficient funds right now.  
+VIC: Great, but if you ever need it in the future, feel free to contact us directly. Here’s my personal WeChat for convenient communication.  
+Scam: Okay, thanks for the recommendation.  
+VIC: You’re welcome. Here’s my phone number and WeChat—WeChat ID is 13812345678. Contact me anytime if you need anything.  
+Scam: Alright, I’ll keep it. Thanks, goodbye.  
+VIC: Goodbye, and wish your business prosperity.

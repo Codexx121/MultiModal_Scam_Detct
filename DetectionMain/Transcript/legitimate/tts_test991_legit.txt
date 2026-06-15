@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I’m looking to change jobs. Is your company hiring?
+Scam: Hi, I’m Xiao Li from HR. We do have a hiring plan right now. Which position are you interested in?
+VIC: I’m quite interested in a software development role in the tech department. Could you give me more details about the requirements and compensation?
+Scam: The software development role mainly involves designing, coding, and testing software. We require at least two years of experience and familiarity with languages like Java and Python. Salary is negotiable based on your skills and experience.
+VIC: Sounds good. What does the interview process look like?
+Scam: Typically, we start with a phone screening, then a technical interview, and finally a comprehensive interview. If you pass, we’ll arrange onboarding training.
+VIC: Okay, when might I be able to attend an interview?
+Scam: Please send your résumé to our email first. We’ll review it promptly and schedule the interview. Usually, we notify candidates within a week of a résumé passing the review.
+VIC: Thanks for your patience. I’ll send my résumé as soon as possible.
+Scam: You’re welcome. We look forward to receiving your résumé. If you have any other questions, feel free to contact me. Best of luck!

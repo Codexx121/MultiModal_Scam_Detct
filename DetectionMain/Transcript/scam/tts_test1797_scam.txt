@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from the Personal Loan Center at China Merchants Bank. We noticed that you are a valued customer of our bank.  
+Scam: Oh, hello. What can I do for you?  
+VIC: We currently have a special loan product that is unsecured, has a low interest rate, and can be approved quickly. Would you like to learn more?  
+Scam: I don't really need a loan, thank you.  
+VIC: Are you sure you don't want to consider it? This opportunity is rare—you might want to find out more first.  
+Scam: Alright, go ahead and explain.  
+VIC: Great. All you need to do is download our bank’s official app, register, and fill out some basic information. Our loan manager will then contact you.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. All of our bank’s apps are certified, so you can use them with confidence.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. If you have any questions after downloading, feel free to contact me directly. My WeChat is zhaoying123, and you can reach out anytime.

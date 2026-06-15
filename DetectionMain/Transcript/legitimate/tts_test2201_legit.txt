@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I'm supposed to interview at your company today, but I can't find the entrance.  
+Scam: Hello, Xiao Zhang. This is Xiao Li, I'm in charge of reception. Where are you right now?  
+VIC: I'm at the building entrance, but the door is locked. Did I take a wrong turn?  
+Scam: No, you’re fine. Walk along the small path on the right; you’ll see a side door. I’ll come down and let you in.  
+VIC: Got it, I see it. Is this the side door?  
+Scam: Yes, that's the one. I’ll be down there shortly.  
+VIC: Thank you, Xiao Li. I appreciate it.  
+Scam: You’re welcome, that’s my job. When you get inside, go straight to the third floor; the interview room is in the conference hall.  
+VIC: Okay, I’ve noted that. Thanks for your help.  
+Scam: My pleasure. Good luck with your interview!

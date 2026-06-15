@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service representative from Happy Shopping Mall.  
+Scam: Hello, what's going on?  
+VIC: Well, we found some issues with your previous order and we might need your help to resolve them.  
+Scam: What kind of issues?  
+VIC: Our system indicates that there may be some irregularities with your order. For the safety of your account, we need you to provide some information for verification.  
+Scam: What information do you need from me?  
+VIC: We need your bank card number and the verification code from your most recent transaction, so we can confirm that it is indeed your account.  
+Scam: That sounds suspicious. Are you really going to ask me for that information?  
+VIC: Rest assured, we are operating legitimately. This step is essential for your account security. If it’s inconvenient to give the details over the phone, you can click the link we sent you and fill it out online.  
+Scam: Okay, I'll give it a try.

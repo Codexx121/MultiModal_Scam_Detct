@@ -1,0 +1,19 @@
+VIC: Hello, hello, hello, this is Xiao Li from Shunfeng Express customer service. You have a package that was lost during transit, and we can issue a refund to you now. Is that convenient?
+
+Scam: Really? Thank you so much. I actually have a package that hasn't arrived yet.
+
+VIC: Yes, we have verified the situation. To process it quickly, we need you to provide your bank card number and a verification code so we can refund directly to your card.
+
+Scam: Okay, I'll give you my bank card number.
+
+VIC: Got it. Your bank card number has been received. Please open your phone’s text messages, check the verification code, and then tell me.
+
+Scam: I got it. The verification code is 123456.
+
+VIC: Thank you very much. We have processed the refund; it will be credited within 24 hours. By the way, we have a new membership promotion—registering as a member gives you more discounts. Are you interested?
+
+Scam: Oh, that sounds good. How do I register?
+
+VIC: It’s very simple. Just click this link, https://example.com, fill in the required information, and you’re done.
+
+Scam: Okay, I’ll register later. Thanks again for your help.

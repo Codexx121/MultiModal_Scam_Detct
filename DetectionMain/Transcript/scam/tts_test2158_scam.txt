@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang from the China Bank Customer Service Center. We have a new promotion available—would you like to hear about it?  
+Scam: Sure, go ahead. What’s the promotion?  
+VIC: We’ve just launched a high‑yield investment plan. All you need to do is download our app, register, and invest 1,000 yuan to earn a 10% annual return.  
+Scam: That sounds good. How do I download the app?  
+VIC: Great! Just click the link I’ll send you, then follow the prompts to download it.  
+Scam: Okay, I’ll try it.  
+VIC: After you download it, remember to register and link your bank card so you can receive the returns faster.  
+Scam: Link a bank card? Is that safe?  
+VIC: Absolutely safe. This is a legitimate bank program, and all funds are fully regulated.  
+Scam: Alright, I’ll give it a try. Thanks for the recommendation.

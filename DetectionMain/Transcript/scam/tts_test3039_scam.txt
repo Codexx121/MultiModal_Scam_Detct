@@ -1,0 +1,10 @@
+VIC: Hello, this is the Credit Department of the Bank of China. Have you ever received loan information from our bank?  
+Scam: No, is this real?  
+VIC: Absolutely. We have a special promotion right now with exceptionally low loan rates. Do you have any funding needs?  
+Scam: I actually do need some money recently. How do I apply?  
+VIC: Great, just download our bank’s official app, fill in some basic information, and you can apply.  
+Scam: Official app? How can I be sure it’s genuine?  
+VIC: You can scan the QR code I’ll send you to download it—completely safe, and there’s a new‑user discount for downloading now.  
+Scam: Alright, I’ll give it a try.  
+VIC: Okay, I’ll send you the QR code right away. After you download it, you can apply for the loan directly. If you have any questions, just contact me.  
+Scam: Got it, thank you.

@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Zhang, a loan advisor from Dongfeng Bank. We recently launched a low-interest loan service for car owners. Would you be interested in learning more?  
+Scam: Hi, I don’t have a need for a loan at the moment.  
+VIC: I understand. However, this service requires no collateral and the approval process is very fast. If you ever need liquidity, feel free to contact us.  
+Scam: How does it work exactly?  
+VIC: It’s very simple. First, scan the QR code I’ll send you via text, download our official app, and fill in some basic information. Once approved, the funds will be disbursed quickly.  
+Scam: What documents do I need to prepare?  
+VIC: Just provide photos of your ID card and driver’s license. After we review the information, we’ll get in touch with you.  
+Scam: Okay, I’ll give it a try. Thank you.  
+VIC: You’re welcome. If you encounter any issues during the process, feel free to contact us. Have a great experience!

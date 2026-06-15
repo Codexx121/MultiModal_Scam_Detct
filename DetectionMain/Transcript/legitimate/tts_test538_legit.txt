@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. Can you hear me over there?  
+Scam: I can hear you, your voice is quite clear.  
+VIC: Great, I just want to confirm the haircut appointment you made last week—it's tomorrow at 3 p.m., right?  
+Scam: Yes, that's correct, tomorrow at three.  
+VIC: Okay, just come by tomorrow. By the way, you mentioned wanting a new hairstyle last time; do you have any specific ideas?  
+Scam: I’d like a short cut—nothing too long, but not too short either, just something fresh.  
+VIC: Got it. We have several styles that would suit you. You can take a look then, or just tell me the look you prefer and we’ll design it for you.  
+Scam: Sure, I’ll decide when I get there.  
+VIC: All right, see you tomorrow. If anything changes, please call me in advance.  
+Scam: Okay, thanks, see you tomorrow.

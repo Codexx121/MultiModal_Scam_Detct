@@ -1,0 +1,10 @@
+VIC: Hello, this is online banking customer service. There is a problem with the item you recently purchased on our platform, and we need your cooperation to resolve it.  
+Scam: What problem?  
+VIC: Your order shows that the item was damaged during shipping. To avoid affecting your use, we need to process a refund for you.  
+Scam: How do I get a refund?  
+VIC: For quick and convenient processing, you can click the link we send you and fill in the relevant information. We will handle your refund request immediately.  
+Scam: Okay, how do I receive the link?  
+VIC: We will send the link to your phone via text message. Please keep an eye out for it.  
+Scam: Alright, I'll wait a moment.  
+VIC: Once you receive the link, please click it and fill in the information as soon as possible. If you encounter any issues, feel free to contact us at any time.  
+Scam: Okay, thank you.

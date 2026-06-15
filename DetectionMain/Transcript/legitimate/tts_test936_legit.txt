@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Who's this?  
+VIC: Hello, I'm Xiao Li from the community property management. Recently we've received reports from some residents that the hallway lights are out, and I wanted to ask if you've noticed this near your home.  
+Scam: Oh, yes, the bulb over my place is indeed broken, it's a bit inconvenient to walk at night.  
+VIC: Thank you for the feedback. We'll arrange for maintenance staff to inspect and replace it as soon as possible. Also, if you need any other assistance, feel free to contact us anytime.  
+Scam: Okay, thank you. By the way, my faucet is leaking a bit—can that be fixed together?  
+VIC: Of course, I'll note that as well. The maintenance team will come around 10 a.m. tomorrow. Does that time work for you?  
+Scam: 10 o'clock works; I'll be home then.  
+VIC: Great, it's set. If anything changes, we'll let you know in advance. Do you have any other questions?  
+Scam: Nothing for now, thank you.  
+VIC: You're welcome. If you have any issues, just contact us. Have a pleasant day, goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua. I noticed your hotpot restaurant has been getting a lot of buzz lately, and I'd like to find out your business hours.
+Scam: Hello, Li Hua, I'm Xiao Wang. It's my pleasure to serve you. Our business hours are from 10 AM to 10 PM, and on weekends we stay open until 11 PM.
+VIC: That's great. I'm planning to come on the weekend. Do you have any special events or promotions on weekends?
+Scam: Yes, we do. On weekends we have a buy-one-get-one-free deal, and we also offer complimentary side dishes — perfect for group gatherings.
+VIC: Sounds good. Do I need to make a reservation in advance?
+Scam: I'd recommend booking ahead. We get quite a lot of customers on weekends, and a reservation will guarantee you a table.
+VIC: Alright, I'd like to book a table for Saturday evening at 7 PM, for about six people.
+Scam: Got it — Saturday at 7 PM, a table for six. I've made the reservation for you. Please remember to bring your reservation details when you come.
+VIC: Great, thanks for your help. See you Saturday!
+Scam: You're welcome. We look forward to seeing you. See you Saturday!

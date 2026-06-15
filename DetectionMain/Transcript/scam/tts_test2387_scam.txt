@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, who is this?  
+VIC: Hi, I'm Xiao Li, a customer service representative from Huahai Investment Co. We noticed you might have an interest in investment and wealth management recently, and we were wondering if you'd like to learn more?  
+Scam: Oh, I see. I have been considering investment and wealth management, so I'm willing to listen.  
+VIC: Great! Our company has a high‑yield, low‑risk investment product that has already received very positive feedback in the market. To make it easier for you to learn the details, you can click the link we provide to download our official app, where you’ll find a detailed product introduction and live customer support.  
+Scam: Download the app? That sounds pretty legitimate. How do I do that?  
+VIC: It’s very simple. Just dial this phone number, add a #, and then enter 1234. Our system will automatically send you a text message containing the download link. After downloading, register and log in, and you’ll be able to see our investment product.  
+Scam: I see. I’ll give it a try.  
+VIC: Okay, just hold on a moment. I’ll send you the text right away. Once you receive it, download immediately. If you have any questions, feel free to call our customer service hotline.  
+Scam: Thank you for the recommendation. I’ll take a look.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from XX Bank. We recently launched a very good loan service and I’d like to see if you might be interested.  
+Scam: Oh, a loan? I’m doing fine right now, but feel free to tell me about it—maybe it’ll come in handy later.  
+VIC: This loan service is very flexible: no collateral, no guarantee, low interest, fast approval—perfect for small and medium‑sized business owners. All you need is a business license to apply.  
+Scam: Sounds good. Is the application process complicated?  
+VIC: Extremely simple. Just download our official app, fill in some basic information, upload your business license and ID, and you can apply online.  
+Scam: Download the app? What’s it called?  
+VIC: Our app is called “Financial Assistant.” You can find it in the app store by searching that name.  
+Scam: Okay, I’ll download it right away. Thanks.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. My phone number is 13612345678.  
+Scam: Got it. Thank you.

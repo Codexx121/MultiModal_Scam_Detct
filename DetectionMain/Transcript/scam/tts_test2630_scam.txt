@@ -1,0 +1,10 @@
+VIC: Hello, I'm a client manager at Rural Commercial Bank, my name is Li Hua. Do you currently have any need for cash flow?
+Scam: Hello, I don't have any funding needs at the moment.
+VIC: Oh, I see. By the way, we've just launched a low‑interest loan product that's very cost‑effective. Would you be interested in learning more?
+Scam: Low‑interest loan? That sounds good. Could you give me the details?
+VIC: Of course. To understand your needs more quickly, I can send you a link. You just click it and fill in your personal information, and a specialist will contact you.
+Scam: Okay, how can I receive the link?
+VIC: If it's convenient for you, you can add me on WeChat and I'll send the link there.
+Scam: Alright, what's your WeChat ID?
+VIC: My WeChat ID is LH123456. Add me and I'll send you the link.
+Scam: Okay, I'll add you.

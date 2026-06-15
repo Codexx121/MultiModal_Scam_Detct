@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from the Rural Commercial Bank. We have a very attractive loan product here—would you like to learn more about it?  
+Scam: Sure, go ahead. What kind of loan product is it?  
+VIC: This product requires no collateral or guarantee. All you need is your ID card and bank statements, and you can get a quick approval. The funds can be disbursed on the same day.  
+Scam: Sounds good. What’s the interest rate?  
+VIC: The annual interest rate is only 5%, and we also have a dedicated customer service team to provide you with one‑on‑one support.  
+Scam: How do I apply?  
+VIC: Just click on this link, fill out the required information, and our customer service staff will contact you immediately to guide you through the application process.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! I’ve already sent the link to your phone. Just click it and follow the prompts.  
+Scam: Thanks.

@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Hello, this is customer service from T Road Mall. Your order has a new update. May I have a moment to explain?  
+VIC: What’s the update?  
+Scam: Because of a system upgrade, we need you to reconfirm your information. Please click this link to complete the process.  
+VIC: Is the link safe?  
+Scam: Absolutely safe. It’s our official link, so feel free to click.  
+VIC: Okay, let me check.  
+Scam: Thank you for your cooperation. If you have any questions, feel free to contact me.  
+VIC: The link won’t open—what’s going on?  
+Scam: It might be a network issue. You could try downloading our official app; it’s more convenient.  
+VIC: Where do I download the app?  
+Scam: You can search for T Road Mall in the app store and download our official app.  
+VIC: Alright, I’ll give it a try.  
+Scam: Great. If you run into any problems, just let me know. Thanks for your support. Goodbye.

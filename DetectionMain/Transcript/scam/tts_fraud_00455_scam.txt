@@ -1,0 +1,3 @@
+VIC: Hello, I'm your bank customer service representative. Our system shows some unusual activity on your account, and to ensure your safety we need to verify some information as soon as possible. First, have you made any large transactions recently?  
+Scam: Huh? Unusual activity? I did use the mobile banking app to transfer money to a friend recently... should that be a problem?  
+VIC: Thank you for your cooperation. We noticed that transaction, but there appear to be some other unknown activities as well. For your safety, we need to confirm some details. Could you provide the date and time of your most recent login to your bank account? That will help us resolve the issue more quickly.

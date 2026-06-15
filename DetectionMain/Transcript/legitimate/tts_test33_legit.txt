@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'd like to ask about your restaurant's signature dishes.  
+Scam: Hello, Xiao Zhang, welcome. I'm server Xiao Li. Our signature dishes are spicy hot pot, sweet‑and‑sour spare ribs, and steamed fish. Which one are you interested in?  
+VIC: I'm interested in the sweet‑and‑sour spare ribs. How much does it cost?  
+Scam: The sweet‑and‑sour spare ribs are 35 yuan per serving, a moderate portion suitable for two to three people.  
+VIC: Okay, I plan to come this weekend. What are your opening hours?  
+Scam: We're open from 11 a.m. to 9 p.m., and on weekends we stay open until 10 p.m. You can choose a convenient time to visit.  
+VIC: Can I reserve a table for Saturday at 7 p.m.?  
+Scam: Certainly. Saturday at 7 p.m., I'll reserve a table for you. How many seats do you need?  
+VIC: Reserve two seats—for me and a friend.  
+Scam: Got it. Two seats on Saturday at 7 p.m. See you then.

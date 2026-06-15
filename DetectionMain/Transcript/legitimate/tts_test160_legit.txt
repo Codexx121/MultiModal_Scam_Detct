@@ -1,0 +1,16 @@
+VIC: Hello, I heard you have an apartment for rent.
+Scam: Yes, that's right. Which real estate agency are you with?
+VIC: I'm a local real estate agent. I'd like to learn more about the apartment.
+Scam: Sure. It's one bedroom and one living room, fully furnished, with a monthly rent of 2,500 yuan.
+VIC: Which neighborhood is the apartment in? Is transportation convenient?
+Scam: It's in the Xingfu Garden community, close to the subway station, so transportation is quite convenient.
+VIC: How are the surrounding amenities, like supermarkets, hospitals, and so on?
+Scam: There are large supermarkets and several small shops around the community, and the hospital is within walking distance. It's very convenient for daily life.
+VIC: In the photos I saw, the bedroom window seems to face north. Wouldn't the lighting be a bit poor?
+Scam: Yes, the bedroom window does face north, but the natural light is still decent. You won't need to turn on the lights during the day.
+VIC: Could I schedule a time to come see the apartment?
+Scam: Of course. When would be convenient for you?
+VIC: Would tomorrow at 3 PM work?
+Scam: Tomorrow at 3 PM works. I'll wait for you at the entrance of the community.
+VIC: Great, thank you. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

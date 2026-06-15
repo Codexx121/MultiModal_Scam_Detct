@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the RT-Mart supermarket entrance. Where are you?
+Scam: Hello, I'm over in the parking lot. Come out and turn right, walk straight when you see the big screen. I'll be waiting for you here.
+VIC: Okay, I'll be right there.
+Scam: Mm, I'm almost there too. Waiting for you.
+VIC: How much is the parking fee over there?
+Scam: The parking fee is five yuan per hour, but if you spend a hundred yuan or more on shopping, you get two hours of free parking.
+VIC: That's great. I bought some things, about a hundred and fifty yuan worth.
+Scam: Perfect then. Let's go to the checkout together, and then head to the parking exit to get the free parking voucher.
+VIC: Okay, I'll be right there.
+Scam: Okay, I'll be waiting for you here.

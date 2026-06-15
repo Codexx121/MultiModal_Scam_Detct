@@ -1,0 +1,9 @@
+VIC: Hello
+Scam: Hey, hi
+VIC: Hello, sorry to bother you at night. I'm from a courier company. You have a package that needs to be signed for, but we've already finished work here. Could I ask you to pick it up tomorrow morning?
+Scam: Sure, no problem. I'm free tomorrow morning. What time can I come?
+VIC: Any time between 9 am and 11 am works. Just come whenever it's convenient for you.
+Scam: Then I'll come at 10 am. Should I look for you directly then?
+VIC: Yes, when you arrive call this number and I'll come out to meet you.
+Scam: Okay, thanks. See you tomorrow.
+VIC: You're welcome. See you tomorrow, and stay safe on the way.

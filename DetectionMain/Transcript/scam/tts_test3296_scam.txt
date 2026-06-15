@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Binhai Dongfeng Bank. I have some good news for you.  
+Scam: Hello, what's the good news?  
+VIC: Our bank has recently launched a special loan program. If you need funds, you can enjoy ultra‑low interest rates and fast approval.  
+Scam: Oh, really? I actually need some cash flow right now.  
+VIC: Great, I can help you apply for the loan. However, to ensure the security of your information, you'll need to download our official bank app first, so we can complete the entire process within the app.  
+Scam: Okay, how do I download it?  
+VIC: Just search for our bank's name in your phone's app store, install it, and register using the invitation code I’m giving you. That will keep your information secure. The invitation code is 123456.  
+Scam: Got it, I’ll download it right away.  
+VIC: After you install it, remember to register with the invitation code, and I’ll guide you over the phone through the next steps of the application.  
+Scam: Okay, thank you for your help.

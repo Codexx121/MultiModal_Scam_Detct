@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, do you have something to discuss with me?
+VIC: Well, I saw your job posting online and would like to learn more.
+Scam: Sure, which position are you interested in?
+VIC: I'm looking at the maintenance technician role.
+Scam: For the maintenance technician, we need a solid background in mechanical repair. Do you have relevant experience?
+VIC: I previously worked at an auto repair shop and have some basics.
+Scam: That's good. Our work hours are eight hours a day, with meals and accommodation provided, and salary is negotiable.
+VIC: Sounds good. Is there overtime pay if I work extra hours?
+Scam: Yes, we will pay overtime according to national regulations.
+VIC: Okay, when can I come for an interview?
+Scam: You can come tomorrow at 9 a.m. We'll start with a brief interview.
+VIC: Alright, thank you. I'll be there on time tomorrow. Goodbye.
+Scam: Okay, see you tomorrow.

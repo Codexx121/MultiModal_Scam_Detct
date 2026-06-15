@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, do you have any good food delivery recommendations?
+Scam: Of course we do. We have all kinds of cuisines available for delivery, such as Sichuan, Cantonese, Northeastern Chinese, and more. Do you have any particular preference?
+VIC: I'm quite fond of Sichuan cuisine. Do you have any recommendations?
+Scam: We have a Sichuan restaurant called "Spicy Overload" that's very popular. Their boiled fish and kung pao chicken are absolutely delicious. Would you like to give it a try?
+VIC: Sounds great. How long does delivery usually take from that restaurant?
+Scam: Depending on your location, it generally takes about thirty minutes to an hour from the time you place your order to delivery. During peak hours, it might take a bit longer.
+VIC: Alright, I'll give it a try then. Thanks for the recommendation.
+Scam: You're welcome. I hope you enjoy your meal. Feel free to reach out anytime if you have any questions.

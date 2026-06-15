@@ -1,0 +1,10 @@
+VIC: Hello, I've just arrived at your shop entrance.
+Scam: Alright, come on in. I'll be waiting for you at the front desk.
+VIC: Okay, I see it. See you in a moment.
+Scam: Mm, see you in a moment.
+VIC: What's your cancellation policy for haircut appointments here?
+Scam: If you need to cancel an appointment, it's best to give us a day's notice so we can arrange time for other customers.
+VIC: What if something comes up last minute and I can't make it on the day?
+Scam: If something comes up last minute, try to let us know at least two hours in advance. We may charge a cancellation fee as compensation.
+VIC: Understood, thanks for explaining.
+Scam: You're welcome. Feel free to ask me if you have any questions.

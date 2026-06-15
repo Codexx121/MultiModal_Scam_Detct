@@ -1,0 +1,9 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank, ID number 123. We have noticed a large transaction on your account and suspect it may be risky, so we need your cooperation for an investigation.  
+Scam: Oh, really? How did I miss that?  
+VIC: To ensure the security of your account, we need you to provide your bank card number and verification code so we can verify the details.  
+Scam: Okay, how do I provide that?  
+VIC: You can click the link we sent in the text message, fill in the required information, and submit it. We’ll process it as soon as possible.  
+Scam: Alright, I’ll check it out right away.  
+VIC: Please handle it promptly. If you have any questions, feel free to contact me at any time.  
+Scam: Thank you.  
+VIC: You're welcome. Wishing you all the best.

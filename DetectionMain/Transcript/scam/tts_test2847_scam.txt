@@ -1,0 +1,11 @@
+VIC: Hello, this is the Credit Card Center of Huitong Bank. Your recent credit card usage has been excellent, and we have a special promotional offer we'd like to recommend to you.  
+Scam: Oh, really? What’s the offer?  
+VIC: Here’s the deal: we have a limited-time promotion. If you click the link we provide today, you can get a free credit card upgrade service and earn extra reward points.  
+Scam: Sounds good. How do I click the link?  
+VIC: It’s very simple. Just give me your credit card number, and I’ll immediately send the link to your phone. You just click the link to complete the process.  
+Scam: Okay, my credit card number is 1234567890123456.  
+VIC: Got it. Please wait a moment; you’ll receive a text message from Huitong Bank containing a link. Click it to complete the upgrade.  
+Scam: Alright, I’ll wait for the message.  
+VIC: Also, we have an investment and wealth‑management plan that’s been yielding great returns lately. If you’re interested, you can add me on WeChat and I’ll give you the details.  
+Scam: Adding on WeChat works too. How do I add you?  
+VIC: Add the WeChat ID huitongbank888 and include your credit card number in the note so I can quickly locate your information.

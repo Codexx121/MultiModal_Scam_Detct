@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: This is Xiao Zhang from XX Bank. We have a very good loan program right now—no collateral required, fast approval, high limits.  
+Scam: Oh, I don’t need a loan at the moment.  
+VIC: Mr. Li, the funding situation is very flexible right now; opportunities can arise in an instant. I can send you a link so you can review our loan product details.  
+Scam: A link? I’m not familiar with those. I’ll pass.  
+VIC: Mr. Li, the link is completely safe—it’s the official link from our bank. Click it, and it’s free; there’s no risk.  
+Scam: Alright, I’ll take a look.  
+VIC: Great, the link has been sent to your phone. Just open it and follow the prompts. If you have any questions, feel free to contact me.  
+Scam: Okay, thanks.

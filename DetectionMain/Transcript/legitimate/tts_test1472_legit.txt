@@ -1,0 +1,12 @@
+VIC: Hello, I ordered food from your restaurant and would like to confirm when it will be delivered.
+Scam: Hello, I'm the delivery driver. Your order is being prepared and should take about fifteen more minutes.
+VIC: Okay, so what time should I expect to receive it?
+Scam: Based on the current progress, you should receive your food in about forty-five minutes.
+VIC: I live in Qingyun residential area. Will there be any traffic congestion?
+Scam: The traffic around Qingyun residential area looks fine at the moment. I'll try to avoid peak hours to ensure on-time delivery.
+VIC: Okay, I'll be at home the whole time.
+Scam: Thank you very much for your patience. If there are any changes, I'll contact you in advance.
+VIC: By the way, I have another question. One of the dishes in my order needs extra spice. Can you confirm that?
+Scam: We've noted the extra spice request on your order. The chef will prepare it according to your preference.
+VIC: That's great, thank you for your help.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Enjoy your meal!

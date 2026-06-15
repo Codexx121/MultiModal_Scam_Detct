@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's signature dishes and your business hours.
+Scam: Our signature dishes include Kung Pao Chicken, Steamed Sea Bass, and Spicy Hot Pot, all of which are very popular. Our business hours are from 10 a.m. to 10 p.m., so you can come by anytime.
+VIC: I've heard that your Kung Pao Chicken is really delicious. I'd like to try it. How much does it cost per serving?
+Scam: Kung Pao Chicken is our restaurant's signature dish. It's thirty-eight yuan per serving. If you come now, we're also offering a 20% discount.
+VIC: That's great. I'm planning to come with friends this weekend. Do you have private rooms?
+Scam: Yes, we have private rooms of different sizes, and you can make a reservation in advance. What kind of private room would you need?
+VIC: There will be about six of us, so we need a private room that can seat six to eight people.
+Scam: Sure, we have private rooms for six to eight people. Which specific day this weekend?
+VIC: Preferably Saturday at 6 p.m. Is that okay?
+Scam: That works. Saturday at 6 p.m. I'll book a private room for six to eight people for you. See you then.
+VIC: Great, thank you. See you then.
+Scam: You're welcome. We look forward to your visit. Goodbye.

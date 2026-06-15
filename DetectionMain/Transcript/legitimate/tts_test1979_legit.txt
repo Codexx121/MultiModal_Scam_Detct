@@ -1,0 +1,10 @@
+VIC: Hello, where are you now?  
+Scam: Hi, I just arrived at the subway exit, I'll be there right away.  
+VIC: Okay, go straight out of the subway station, turn right and you'll see a big billboard.  
+Scam: I see the billboard, then what?  
+VIC: Keep going straight, after the second traffic light there's a small park on the left.  
+Scam: Got it, the small park, I'll watch for it.  
+VIC: Right, there's a coffee shop next to the park; let's meet there.  
+Scam: Sure, see you at the coffee shop entrance. What are you wearing?  
+VIC: I'm wearing a black jacket and a red hat, very noticeable.  
+Scam: Okay, black jacket and red hat, I'll be there soon.

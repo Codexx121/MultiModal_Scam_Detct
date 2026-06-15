@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm Li Tao, a client manager at Huaxia Bank. We noticed you’ve had large recent expenditures and might need cash flow. We have a special loan product that can provide you with a 300,000 yuan standby fund, with a very low monthly interest rate of just 0.5%, no collateral required, and fast disbursement.
+Scam: Oh, really? I’ve indeed been a bit short on cash lately.
+VIC: Yes, this product is perfect for you. You can add me on WeChat and I’ll send you some detailed information so you can see if you’re interested.
+Scam: Sure, can I add you on WeChat?
+VIC: Of course, my WeChat ID is LITAO123456. Once you add me, I’ll send the materials over.
+Scam: Okay, I’ll add you.
+VIC: Thank you. If you have any questions, feel free to contact me. Have a great day.
+Scam: Alright, thanks. Goodbye.
+VIC: Goodbye.

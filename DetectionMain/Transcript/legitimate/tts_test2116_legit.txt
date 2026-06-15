@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang. I'd like to inquire about your massage services.  
+Scam: Hello, Xiao Zhang. I'm a service representative from the massage center. How can I help you?  
+VIC: I'd like to know about your full-body massage service—how long it takes and how much it costs.  
+Scam: Our full-body massage typically takes one hour and costs 200 yuan.  
+VIC: Oh, that price seems reasonable. When can I book an appointment?  
+Scam: You can choose between 3:00 p.m. and 5:00 p.m. on either Wednesday or Friday this week. Those slots are usually free.  
+VIC: I'll take Friday at 3:00 p.m., is that okay?  
+Scam: Sure, Friday at 3:00 p.m. is reserved for you.  
+VIC: Great, thank you. How early should I arrive?  
+Scam: We recommend arriving 15 minutes early so you can relax and get the most benefit from the massage.  
+VIC: Okay, I'll be on time. Thanks for your help. Goodbye.  
+Scam: You're welcome. We look forward to seeing you. Goodbye.

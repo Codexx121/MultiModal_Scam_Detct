@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the community property management. I’d like to confirm whether the heating in your house has been turned on yet.  
+Scam: Hmm, yes, the heating in my house hasn’t come on yet. Is something wrong?  
+VIC: We checked on our end, and it might be that the valve in your house is closed. I’ll come over right away. Is anyone home?  
+Scam: Yes, I’m at home right now. Come over.  
+VIC: Okay, I’ll be there in about ten minutes. Just wait for me in the house.  
+Scam: Sure, I’ll wait.  
+VIC: By the way, have you paid your electricity bill recently?  
+Scam: The electricity bill? I paid it last month, so it should still be covered, right?  
+VIC: That’s good. If there’s any issue, I’ll help you once I arrive.  
+Scam: Alright, I’ll wait for you. Thanks.

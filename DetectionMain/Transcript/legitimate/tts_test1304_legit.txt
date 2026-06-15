@@ -1,0 +1,10 @@
+VIC: Hello, has my food delivery arrived?
+Scam: Hello, your food delivery has been sent downstairs. Are you in an office building?
+VIC: Yes, I'm in an office building, but I don't know exactly where to pick it up.
+Scam: Okay, hold on a moment. I'll have the delivery guy bring it to the front desk on the first floor. Just go to the front desk to pick it up.
+VIC: Okay, thank you for the trouble. I'll head down right away.
+Scam: You're welcome. When you get to the front desk, call the delivery guy and he'll bring it to you.
+VIC: Okay, thank you.
+Scam: You're welcome. Feel free to reach out if you need any other help.
+VIC: Okay, goodbye.
+Scam: Goodbye.

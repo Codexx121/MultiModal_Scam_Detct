@@ -1,0 +1,11 @@
+VIC: Hello, I'm customer service from the food court. You previously reserved a spot for a birthday party here. I'd like to confirm whether you still need this reservation.
+Scam: Oh, hello, yes, I remember I made a reservation, but when exactly was it for?
+VIC: The reservation is for this Saturday from 3 PM to 5 PM, a total of two hours.
+Scam: Alright, I remember now. That day should be fine.
+VIC: That's great. We'll have everything prepared in advance. You just need to bring the birthday cake and your guests.
+Scam: Okay, I'll prepare the cake myself. I'll leave the rest to you.
+VIC: No problem, we'll make sure everything goes smoothly. Also, if you have any special requests, like music, decorations, or anything like that, feel free to let me know in advance.
+Scam: That's great. I might need some balloon decorations and a music player. I'm not sure if you can provide those?
+VIC: Of course. We have a professional setup team that can provide all kinds of decoration services. Music equipment is also included.
+Scam: Perfect, then it's settled. Thank you for your help.
+VIC: You're welcome. Feel free to contact me anytime if you have any questions. I wish your birthday party a great success!

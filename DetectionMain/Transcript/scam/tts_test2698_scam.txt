@@ -1,0 +1,10 @@
+VIC: Hello, may I speak to Boss Zhang?  
+Scam: Yes, who is this?  
+VIC: I'm Manager Li, a client manager at Industrial and Commercial Bank of China. We’ve just launched a special loan product with a very low interest rate. Would you like to hear more?  
+Scam: Actually, I do have some funding needs right now. Could you give me the details?  
+VIC: Sure. This loan has an annual interest rate of only 3%, no collateral required, fast approval, and quick disbursement. You can download our bank’s official app, register, and apply— you’ll get a decision within minutes.  
+Scam: Sounds good. How do I download your app?  
+VIC: Just search “Industrial and Commercial Bank of China” in your phone’s app store, download the official app, register, and fill in the required information to apply for the loan.  
+Scam: Okay, I’ll give it a try. Anything else I should watch out for?  
+VIC: Nothing special—just make sure all the information you enter is accurate. If you have any questions, feel free to contact me; my phone number is 138‑1234‑5678.  
+Scam: Great, thank you for your help.

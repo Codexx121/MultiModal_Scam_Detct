@@ -1,0 +1,10 @@
+VIC: Hello, hello, this is Xiao Liu. I'm a loan officer at a certain bank.  
+Scam: Hi, what's up?  
+VIC: Well, our bank has just launched a very attractive loan program. The interest rate is only 1.5%, and you can pay it off over three years.  
+Scam: A loan, huh? I'm a bit tight on cash right now, but I'm also thinking about buying a car.  
+VIC: That's perfect—this loan program is ideal for you. You can start by downloading our official app, which has all the details.  
+Scam: Download an app? I'm not very tech‑savvy.  
+VIC: No worries. Just scan the QR code I send you with your phone, download and install the app, then register an account. You'll see all the information.  
+Scam: Oh, I see. I'll give it a try.  
+VIC: Great! I'll send the QR code to your phone. If you run into any problems during installation, just let me know.  
+Scam: Okay, thanks.

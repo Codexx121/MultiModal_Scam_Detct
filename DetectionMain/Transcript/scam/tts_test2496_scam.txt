@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, who are you?
+VIC: I'm Xiao Li, a client manager at Guangfa Bank. We have a new loan policy: merchants with a business license for at least six months can apply for a 300,000 RMB unsecured loan at a very favorable interest rate.
+Scam: Oh, really? How do I apply for the loan?
+VIC: It's very simple. Just download our Guangfa Bank app and follow the prompts to fill in the required information. A specialist will review your application.
+Scam: Download an app? I'm not very tech-savvy. Can you help me?
+VIC: Of course. I can send you a link. Just click it and you'll download the official app directly.
+Scam: Okay, I'll give it a try.
+VIC: Sure, just wait while I send you the link. Besides the loan, we also have other wealth‑management products, like high‑yield investment plans. Would you be interested in learning more?
+Scam: That sounds good. Can you give me more details?

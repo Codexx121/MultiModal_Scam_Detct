@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li. I'm looking to buy a phone and wanted some advice.  
+Scam: Hello Xiao Li, I'm Xiao Zhang from the phone store. Which phone are you interested in?  
+VIC: I've got my eye on a flagship model, but I'm not sure about its value for money.  
+Scam: That flagship does have great performance, but it's priced on the higher side. If your budget is limited, we also have some more cost‑effective options.  
+VIC: Could you recommend something?  
+Scam: Of course. We have a mid‑range phone that performs well and is more affordable—you might want to consider it.  
+VIC: How's the battery life on that mid‑range phone?  
+Scam: It has a large battery capacity, so a full day of normal use is no problem, and it charges very quickly.  
+VIC: Hearing that, I'm interested. Do you have it in stock?  
+Scam: Yes, we still have stock of that model. You can come by the store to see it, or I can reserve one for you.  
+VIC: I'm free this weekend, so I can drop by. Thanks a lot.  
+Scam: You're welcome. See you on the weekend—I hope you find a phone you like.

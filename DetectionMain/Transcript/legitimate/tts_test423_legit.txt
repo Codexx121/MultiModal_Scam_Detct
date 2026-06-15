@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'd like to place an order.  
+Scam: Hello, Xiao Zhang, welcome. What would you like to order?  
+VIC: I'd like a beef fried rice, a sweet‑and‑sour spare rib, and a bottle of Coke.  
+Scam: Got it: one beef fried rice, one sweet‑and‑sour spare rib, and a bottle of Coke. Is that everything?  
+VIC: Yes, that's correct.  
+Scam: Do you need delivery?  
+VIC: Yes, please deliver to Apartment Complex No. 23, Heping Road, Building 3, Unit 2, Room 502.  
+Scam: Okay, Heping Road, No. 23, Apartment Complex, Building 3, Unit 2, Room 502. We'll deliver within thirty minutes.  
+VIC: Great, thank you.  
+Scam: You're welcome. If you need anything else, just let us know. Enjoy your meal!

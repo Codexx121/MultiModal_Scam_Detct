@@ -1,0 +1,11 @@
+VIC: Hello, I am a customer service representative from XX Bank. I noticed an unusual transaction on your account just now and need you to confirm it immediately. For the safety of your funds, please provide your account information so we can verify it.
+
+Scam: Okay, thank you for the warning. That transaction was indeed not made by me. What information do I need to provide?
+
+VIC: Thank you very much for your cooperation. To resolve this issue quickly, please provide your full name, account number, and ID number so we can confirm that it is you making the request. We will take immediate action to protect your account once verification is complete.
+
+Scam: Oh, okay. My full name is Zhang Wei, my account number is 6214832109876543, and my ID number is 110105199801012345. Please help me resolve this as soon as possible; I’m a bit worried.
+
+VIC: Thank you for your cooperation. We have recorded the information you provided. Our technical team will address this issue immediately; please keep your phone line open so we can contact you further. Have a pleasant day!
+
+Scam: Okay, thank you for your help. I will wait for further notice from you. I hope the problem can be resolved quickly.

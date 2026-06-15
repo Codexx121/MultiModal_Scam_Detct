@@ -1,0 +1,10 @@
+VIC: Hello, how have you been lately?  
+Scam: Hi, I'm doing well, work has been busy recently. How about you?  
+VIC: I'm okay, just have some family matters and need to go back home soon.  
+Scam: Oh, what's going on at home? Do you need any help?  
+VIC: It's just the house renovation, I need to check on the progress. Thanks for your concern, I think it'll be fine.  
+Scam: Got it, home renovations are important, so it's good you can go see how it's going.  
+VIC: By the way, that new restaurant you mentioned last time, I'd like to try it this weekend. Are you free?  
+Scam: I should be free on the weekend. How about we meet at the restaurant at 5 p.m. on Saturday?  
+VIC: Sounds good, it's a plan. See you then.  
+Scam: Okay, see you then. Take care on the way.

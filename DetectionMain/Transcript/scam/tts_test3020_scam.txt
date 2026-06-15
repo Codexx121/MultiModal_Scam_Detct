@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from XX Investment Company's customer service. We have a high-yield investment product recently; would you be interested?  
+Scam: Investment? Sounds good. Can you give me more details?  
+VIC: Of course. This product offers an annualized return of up to 20%, and the risk is very low.  
+Scam: That's high. How do I participate?  
+VIC: Just download our app, register an account, and complete real-name verification, and you can start investing.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app has been certified by professional institutions, so you can use it with confidence.  
+Scam: Okay, how do I download it?  
+VIC: Click the link I sent you to download the app directly; the registration process is very simple.  
+Scam: Alright, I'll try it. Thanks for the recommendation.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Good luck with your investment.

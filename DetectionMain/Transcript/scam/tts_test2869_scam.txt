@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from ZTE Technology. We've recently received some feedback regarding a product you purchased on our platform and would like to verify the situation with you.  
+Scam: Hello, I haven't bought anything special lately.  
+VIC: Oh, that might be a system error. However, we have just launched a new promotion where you can enjoy a free product upgrade service. We just need your order number and phone number.  
+Scam: Really? That's great—I’ve actually been thinking about upgrading my device.  
+VIC: Excellent. To make it easier for you, you can click the link in the text message we sent you to download our official app, which will allow you to complete the upgrade more quickly.  
+Scam: Okay, I’ll check the message in a moment.  
+VIC: All right, please look out for the text. It might be mistakenly flagged as spam, so you may need to check your junk folder.  
+Scam: Hmm, okay, thanks for the heads‑up.  
+VIC: You're welcome. If you encounter any issues during use, feel free to contact our customer service. My phone number is 400‑123‑334. We hope you enjoy our premium service.  
+Scam: Got it, I’ll keep that in mind. Thank you.

@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I saw that your restaurant has a seafood combo. Could you tell me about it?
+Scam: Of course. Our seafood combo includes fish, shrimp, crab, plus a special salad and soup—perfect for seafood lovers.
+VIC: Sounds good. How much does it cost?
+Scam: The seafood combo is 298 yuan, and we’re currently running a promotion with a 10% discount.
+VIC: Do I need to make a reservation in advance?
+Scam: To ensure a great dining experience, we recommend booking ahead so we can reserve a table for you.
+VIC: Okay, I’d like to book for Saturday at 7 p.m. Is that possible?
+Scam: Absolutely, I’ve booked it for you. See you then!

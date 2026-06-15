@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'm looking to change jobs recently and saw that you have some job openings. Could you help me learn more about them?
+Scam: Hello, Xiao Li. I'm Xiao Zhang from the HR department. I'd be happy to help you. Which position are you interested in learning about?
+VIC: I saw an administrative assistant position. It says the candidate needs to be proficient in office software. I'm fairly skilled in that area. I'm not sure if I meet the requirements.
+Scam: Your situation sounds like it fits our requirements well. The administrative assistant role does require proficiency in office software. Do you have any relevant work experience?
+VIC: I previously worked in an administrative role at a company for two years, mainly handling document management and daily office tasks. I'm very familiar with office software.
+Scam: That's great. Your background is a good fit for this position. We could arrange an interview for you. How about this Friday at 10 a.m.?
+VIC: Friday at 10 a.m. works, but I have a meeting that day that will end around 11. Could we schedule the interview for 11:30 instead?
+Scam: Of course. Let's set it for 11:30. The location is our office, at XX Building, XX Road, XX Number.
+VIC: Great, 11:30. I've noted down the address. Thank you for your help, Xiao Zhang.
+Scam: You're welcome, Xiao Li. I look forward to meeting you. Have a great day.

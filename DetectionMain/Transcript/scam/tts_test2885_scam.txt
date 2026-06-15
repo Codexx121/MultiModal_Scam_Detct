@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Hua An Bank.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, our bank has recently launched a special promotional credit loan. Seeing that you have an excellent credit record, we’ve set aside a standby fund of 400,000 yuan for you.  
+Scam: Oh, I don’t need a loan.  
+VIC: I see. I also have a few other clients on WeChat who are in the same situation; you can add me on WeChat to learn more.  
+Scam: I’ll add you on WeChat and take a look.  
+VIC: Great, my WeChat is Hua An Customer Service Xiao Zhang. Once you add me, I’ll send you detailed information.  
+Scam: Okay, got it.  
+VIC: Also, we have a special promotion: if you apply for a loan through our app, you can enjoy an additional interest rate discount.  
+Scam: What’s the name of your app?  
+VIC: Our app is called “Hua An Finance.” You can search for it in the app store and download it.  
+Scam: Okay, I’ll give it a try.

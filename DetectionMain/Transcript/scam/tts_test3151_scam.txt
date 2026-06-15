@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello, who is this?  
+VIC: Hi, I’m Li Ming, a client manager at the Tianhe branch of the Agricultural Bank. I saw that you have a need for a property loan and wanted to see if you’re interested.  
+Scam: Oh, that’s right. I have been considering a loan, but I’m not very familiar with the process.  
+VIC: No problem. Our bank currently has a special loan program with very favorable rates. All you need is proof of the property, and you can get quick approval. You can also repay early with no fees.  
+Scam: That sounds good, but I’d like to know more details.  
+VIC: Sure. To make it easier for you, I’ll send you a link that contains a detailed introduction to the loan program. You can take a look.  
+Scam: Okay, I’ll check it out.  
+VIC: Thank you. The link has already been sent to your phone. Just open it and follow the prompts. If you have any questions, feel free to contact me.  
+Scam: Okay, thanks.

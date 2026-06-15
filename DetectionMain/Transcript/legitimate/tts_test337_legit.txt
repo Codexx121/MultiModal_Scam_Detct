@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: I'm looking to buy a new phone recently. Could you recommend one for me?
+Scam: Of course. What do you mainly use your phone for? Gaming, watching videos, or work?
+VIC: I mainly watch videos and play games occasionally, and sometimes handle work emails.
+Scam: Then I’d recommend a phone with great value for money. Its display is excellent, it runs games smoothly, and the battery life is solid.
+VIC: Sounds good. How much does this phone cost?
+Scam: It’s priced at 3,200 yuan, and there’s a free gift with purchase.
+VIC: A gift, huh? When can I come pick it up?
+Scam: You can either come to our store to collect it or have it delivered. The fastest delivery is tomorrow.
+VIC: I’ll go with delivery. Do you support cash on delivery?
+Scam: Yes, we do. We accept various payment methods, including cash on delivery.

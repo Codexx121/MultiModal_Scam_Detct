@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Ming. I bought a pair of shoes from your store earlier, and I just wanted to ask—there's a bit of a problem with them. Can I return or exchange them?
+Scam: Hello, Xiao Ming. Can you tell me what the specific issue is?
+VIC: The sole is coming unglued, and after walking a bit, my feet feel really uncomfortable.
+Scam: We can definitely help with that. When did you purchase them? And do you still have the receipt?
+VIC: I bought them last week, and I still have the receipt.
+Scam: Great. You can bring the receipt and the shoes to the store, and we'll take a look. If it's indeed a quality issue, we can exchange them for a new pair for you.
+VIC: Do I need to make an appointment? I'm free tomorrow—can I come by then?
+Scam: No appointment is needed. What time tomorrow works for you? We're open from 10 a.m. to 8 p.m.
+VIC: How about around 3 p.m. tomorrow? Would that work?
+Scam: That works. We'll see you at 3 p.m. tomorrow in the store.
+VIC: Great, thanks. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

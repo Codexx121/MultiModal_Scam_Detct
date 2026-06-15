@@ -1,0 +1,10 @@
+VIC: Hello, where are you?
+Scam: Hey, I'm at home. What's up?
+VIC: Oh, are you able to go out now? I'd like to treat you to dinner.
+Scam: Sure, where do you want to eat?
+VIC: I heard there's a new restaurant that's pretty good. Let's give it a try.
+Scam: Sounds good. Where is that restaurant?
+VIC: It's near the downtown plaza. I'll drive over and pick you up.
+Scam: That's great. What time will you come get me?
+VIC: Around 6:30. Does that work?
+Scam: Works for me. I'll wait for you at the gate of my complex at 6:30.

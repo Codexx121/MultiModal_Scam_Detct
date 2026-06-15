@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: Hi, do you have any apartments for rent?
+Scam: Yes, we do. What kind of apartment are you looking for?
+VIC: Well, I'm looking for a one-bedroom apartment, preferably with air conditioning.
+Scam: Sure, we have a one-bedroom apartment available. It's located in the city center, has air conditioning, and the rent is 2,500 yuan per month.
+VIC: 2,500 yuan? Could you go any lower?
+Scam: That's already a very competitive price. But if you sign a one-year lease, we might be able to offer a discount.
+VIC: Alright, let me see when I'd be available to come take a look.
+Scam: Sure, just let me know when works for you, and I'll arrange a time to show you the place.
+VIC: How about this weekend?
+Scam: That works. How about 10 a.m. this weekend?
+VIC: 10 a.m. works. I'll head over then.
+Scam: Great, see you then.
+VIC: Sounds good. Thanks. Goodbye.
+Scam: Goodbye.

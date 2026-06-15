@@ -1,0 +1,12 @@
+VIC: Hello, this is Hua Hua's World. I'm customer service Xiao Hua. I'd like to get your opinion.  
+Scam: Hi, how can I help you?  
+VIC: We noticed that you recently browsed some plants on our website. Have you made a decision to purchase?  
+Scam: Not yet, I'm still considering.  
+VIC: Oh, I see. We currently have a promotion: buy any three pots of plants and get a 20% discount, plus free delivery.  
+Scam: Really? That sounds good. Let me see what’s available.  
+VIC: Sure, just let me know which plants you’re interested in and I can check the inventory for you.  
+Scam: I’d like to see the blue trumpet tree and the violet.  
+VIC: Let me check. Hmm, both of those are in stock. Do you want to buy them together?  
+Scam: Yes, I’d like to buy those two.  
+VIC: Alright, I’ll place the order for you. Since it’s during the promotion, we’ll ship it out as soon as possible—usually within three to five days.  
+Scam: Okay, thank you for your help.

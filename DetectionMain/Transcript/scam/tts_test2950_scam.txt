@@ -1,0 +1,13 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: This is Xiao Zhang, the person who contacted you earlier. I have a very good investment opportunity here—would you be interested in learning more?  
+Scam: Investment? What is it?  
+VIC: Our current project is in the new energy sector. The returns are very high and the risk is very low. You only need to invest a small amount of money to earn a substantial return.  
+Scam: Sounds good, but how does it work?  
+VIC: It’s very simple. First, download our company’s app. After you register, a professional investment advisor will guide you through the process.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe. Our app is available on all major app stores. Just use this link to download—it’s very convenient.  
+Scam: Okay, I’ll think about it.  
+VIC: Take your time. If you decide to give it a try, remember to download the app as soon as possible—this opportunity is rare.  
+Scam: Okay, thanks.  
+VIC: You’re welcome. If you have any questions, feel free to contact me anytime—I’m always online.

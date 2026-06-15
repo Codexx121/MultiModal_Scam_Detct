@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to inquire about your hair cutting services.  
+Scam: Hello, Xiao Wang. I am a staff member at the barber shop. How can I help you?  
+VIC: I'd like to know how much you charge for a haircut and what your business hours are.  
+Scam: Our haircuts cost thirty yuan each, and we are open from 9 a.m. to 9 p.m. We also stay open on weekends.  
+VIC: Okay, I plan to get a haircut this weekend. Do I need to make an appointment?  
+Scam: We recommend booking in advance to guarantee a slot. You can book through our WeChat official account or simply call us.  
+VIC: Can I call tomorrow to make an appointment?  
+Scam: Of course. You can call at any time tomorrow; someone will be available to take your call.  
+VIC: Thank you for your help.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a great day.

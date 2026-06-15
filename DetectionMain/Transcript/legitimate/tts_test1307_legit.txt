@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Sunshine Flower Shop. You inquired about our bouquets before. We have some special promotions going on right now — would you like to hear about them?
+Scam: Hi, sure. Do you have any recommended bouquets lately?
+VIC: Our latest recommendation is a rose and lily combination. It's very popular and suitable for all kinds of occasions. Would you be interested?
+Scam: That sounds nice. How much does this combination cost?
+VIC: This bouquet is currently on sale. The original price was one hundred and eighty yuan, but now it's only one hundred and fifty yuan — a really great deal.
+Scam: Not bad. When would I need to come pick it up?
+VIC: You can either pick it up in-store or have it delivered. If it's convenient for you, you can come collect it tomorrow afternoon between three and five.
+Scam: Okay, I'll come by around four tomorrow afternoon.
+VIC: Great, see you tomorrow. Have a wonderful day. Goodbye.
+Scam: Thanks, goodbye.

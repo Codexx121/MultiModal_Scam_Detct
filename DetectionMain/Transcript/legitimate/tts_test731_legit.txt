@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service at the food court. I’d like to confirm the arrival time for the dinner reservation you made earlier.  
+Scam: Hi, I should be able to arrive around 6:30 p.m.  
+VIC: Okay, you booked a table for six people, correct?  
+Scam: Yes, six people.  
+VIC: Great. We’ll hold the reservation until 7:00 p.m. If you’re not there by then, the booking may be cancelled.  
+Scam: Understood, thank you for the reminder. We’ll definitely arrive on time.  
+VIC: Please let us know in advance if you have any special food requirements, such as needing child’s utensils or any allergies.  
+Scam: There’s a little one who will need child’s utensils; otherwise, no special requests.  
+VIC: Got it—we’ll have those ready. Also, we have some signature dishes you might want to check out beforehand; ordering directly when you arrive will be quicker.  
+Scam: Thanks for the suggestion. I’ll look at the official website shortly.

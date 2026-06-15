@@ -1,0 +1,11 @@
+VIC: Hello, how are you?
+Scam: Hello, I'd like to inquire about your repair services.
+VIC: Sure, what type of repair services would you like to know about?
+Scam: My washing machine at home is broken. I was wondering if you offer on-site repairs.
+VIC: Of course, we provide home appliance repair services. Could you tell me the brand and model of your washing machine?
+Scam: It's a Haier. I'm not sure about the exact model, but I think I bought it a few years ago.
+VIC: Alright, no problem. Let's register your information first so we can arrange for a technician to come to your home. Could you leave us a contact phone number?
+Scam: Sure, my number is 138-1238-901.
+VIC: Great, we'll arrange for a technician to come and inspect it within two working days. Will someone be home?
+Scam: Yes, I'll be home waiting for the technician. Thank you for your service.
+VIC: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, who are you?
+VIC: I'm Xiao Zhang. The clothes you bought from our store last time had an issue, so I'm here to see how we can fix it.
+Scam: Oh, Xiao Zhang, I remember you. Come on over, I actually have a few questions I want to ask.
+VIC: Sure, I'm almost at the community gate. Would you be able to meet me down there?
+Scam: Sure, sure, I'll go down right now. Just wait for me.
+VIC: Okay, I'll park my car and wait for you.
+Scam: Great, I'll be down in a moment.
+VIC: By the way, I brought some new clothes. You can try them on.
+Scam: Thanks a lot, I'll be down right away.

@@ -1,0 +1,16 @@
+VIC: Hello, can you hear me?
+Scam: I can hear you. Hello, what's up?
+VIC: I'm Xiao Li. Your friend Xiao Wang asked me to contact you, saying you want to buy a new car recently, right?
+Scam: Yes, I'm planning to switch cars. Do you have any recommendations?
+VIC: How much is your budget? Are you looking to buy a new car or a used one?
+Scam: I plan to buy a new car, with a budget of about 200,000 yuan.
+VIC: Then you might want to consider this latest family sedan. It has good specs and offers great value for money.
+Scam: Sounds good. How much would the registration fee and insurance cost for this model?
+VIC: The registration fee is a bit over 10,000 yuan, and insurance costs vary depending on the coverage you choose, roughly between 6,000 and 8,000 yuan.
+Scam: Okay, when can I come by to see the car?
+VIC: If it’s convenient for you, how about tomorrow at 3 p.m.? I’ll prepare the documents in advance.
+Scam: Tomorrow at 3 p.m. works. Send me the address.
+VIC: The address is Auto City Hall 3. I’ll add you on WeChat and send you the detailed address and directions.
+Scam: Okay, my WeChat is 1352 1779 8.
+VIC: Got it. I’ll add you right away. See you tomorrow!
+Scam: See you tomorrow, thanks!

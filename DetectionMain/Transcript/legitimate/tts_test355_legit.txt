@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hi, who are you?  
+VIC: I'm Li Hua. I was wondering if your store is open now?  
+Scam: Oh, Li Hua, we open at nine o’clock. Please wait a moment.  
+VIC: Okay, can I come around ten?  
+Scam: Sure, just come over when you’re ready.  
+VIC: By the way, is the blue jacket I looked at last time still available?  
+Scam: It should be, but I’ll have to check the inventory. I’ll confirm when you arrive.  
+VIC: Alright, I’ll come then.  
+Scam: Okay, drive safely.  
+VIC: Thanks, see you then.  
+Scam: Yeah, see you then.

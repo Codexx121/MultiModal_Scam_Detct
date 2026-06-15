@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. I made an appointment for a car maintenance yesterday. Can I come in today?
+Scam: Hello, Xiao Li, sure, we've already reserved a slot for you. What time will you be coming?
+VIC: Around 2 PM, is that okay?
+Scam: 2 PM is no problem. Remember to bring your vehicle registration and maintenance manual so we can serve you properly.
+VIC: Got it. Will I still receive a confirmation text message?
+Scam: Yes, we'll send you a confirmation SMS shortly. Please keep an eye out for it.
+VIC: Understood. By the way, how long will the maintenance take this time?
+Scam: A routine maintenance usually takes about one and a half to two hours, depending on the workload that day.
+VIC: I see. So I can come pick up my car around 4:30 PM, right?
+Scam: Picking up your car at 4:30 should be fine. If there are any changes, we'll contact you in advance.
+VIC: Alright, thanks. See you this afternoon then.
+Scam: You're welcome. See you this afternoon. Drive safely.

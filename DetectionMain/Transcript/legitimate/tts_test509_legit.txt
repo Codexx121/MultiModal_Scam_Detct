@@ -1,0 +1,10 @@
+VIC: Hello, I’m at the mall entrance. Can you see me?  
+Scam: Ah, I’ll be out in a moment. Which entrance are you at?  
+VIC: I’m at Gate 3. Hurry up and come out.  
+Scam: Okay, okay, I’ll be there right away.  
+VIC: Then hurry up. I’m waiting for you here.  
+Scam: Alright, I’ll be there soon. Just wait for me at the entrance.  
+VIC: Okay, I’ll be here waiting for you.  
+Scam: Did you see the security booth?  
+VIC: I saw it. I’m right next to the security booth.  
+Scam: Got it. I’ll be there in a moment.

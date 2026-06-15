@@ -1,0 +1,14 @@
+VIC: Hello, is this your takeout service?
+Scam: Yes, hello. How can I help you?
+VIC: I’d like to order some takeout. How long does delivery take?
+Scam: We usually deliver about thirty minutes after an order is placed, though the exact time may vary with order volume.
+VIC: Okay, I’d like to order beef fried rice and sweet‑and‑sour pork ribs, and could you add some pickled cabbage?
+Scam: Sure, beef fried rice and sweet‑and‑sour pork ribs with pickled cabbage. Got it.
+VIC: Do you have any coupons?
+Scam: Yes, first orders get a 5‑yuan discount, and there’s a promotion of 10 yuan off when you spend 50 yuan.
+VIC: That’s great—I’m exactly at 50 yuan, so I can get the 10‑yuan discount.
+Scam: Exactly, you’re eligible for the discount. May I have your address, please?
+VIC: My address is Unit 4, Building 3, Xìngfú Community.
+Scam: Got it. Your order will be delivered in about thirty minutes. Anything else I can help with?
+VIC: No, thank you.
+Scam: You’re welcome. Enjoy your meal, goodbye.

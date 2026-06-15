@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to order some takeout, but I'm not sure which place is good. Could you recommend one?
+Scam: Of course. What type of food are you looking for? For example, Chinese, Western, or fast food?
+VIC: I'd like to have some Chinese food. Are there any good options?
+Scam: There's a place nearby called Old Beijing Zhajiang Noodles. It tastes really good. You could give it a try.
+VIC: Old Beijing Zhajiang Noodles sounds great. How do I order?
+Scam: You can search for Old Beijing Zhajiang Noodles directly on a food delivery app, pick the dishes you like, and place your order.
+VIC: Alright, thanks for the recommendation. I'll go ahead and order now.
+Scam: You're welcome. Enjoy your meal!

@@ -1,0 +1,2 @@
+VIC: Hello, I'm your courier customer service representative. Our system shows that your package may contain prohibited items and we need your cooperation to handle it. Please provide your name and phone number so we can verify the information.  
+Scam: Hello, my name is Li Ming, and my phone number is 13812345678. But I haven't sent anything recently, so this must be a misunderstanding. How did you discover there are prohibited items?

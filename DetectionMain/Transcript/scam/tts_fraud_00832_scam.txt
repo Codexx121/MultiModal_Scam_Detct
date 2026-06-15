@@ -1,0 +1,6 @@
+VIC: Hello, I'm a customer service representative from XX Express. We found some issues with your package and need you to provide the order number so we can verify the situation.  
+Scam: Oh, really? I did receive a delivery recently, but I'm not sure what's wrong. I'll have to look for the order number, please hold on. How did you discover the problem?  
+VIC: Here's the situation: our security system detected an international check in your package involving a large amount of money. We need you to provide your identification information for verification to prevent any unnecessary loss. Please provide the order number and your ID number as soon as possible so we can handle it.  
+Scam: Oh, I see... I remember that check was sent to me by my son, saying I should go to the bank to cash it. (searching for the order number)  
+
+The order number is 123456789, and the ID number... it's a bit inconvenient to give, right? You're a legitimate courier company, aren't you?

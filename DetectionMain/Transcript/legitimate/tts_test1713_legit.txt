@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hey, how have you been lately?
+Scam: Pretty good, work's been a bit busy recently, how about you?
+VIC: Same here, I've been busy preparing to move lately.
+Scam: Oh, moving to a new place, that's great.
+VIC: Yeah, the new place is in the north part of the city, closer to the office.
+Scam: That's really convenient. Do you need any help with the move?
+VIC: Thanks, not for now, but I'll reach out if I need anything.
+Scam: Sure, let me know anytime if you need something.

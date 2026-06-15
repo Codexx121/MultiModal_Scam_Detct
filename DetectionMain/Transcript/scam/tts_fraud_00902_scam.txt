@@ -1,0 +1,7 @@
+VIC: Hello, this is the courier customer service center. We have found that your package is being held due to customs duties, and we need you to provide personal information so we can assist with the issue.  
+Scam: Hello, I’ve never encountered this before. What information do you need from me? I want to make sure there won’t be any problems.  
+VIC: We understand your concerns. We only need your name, contact number, and ID number so we can verify your identity and handle the customs matter. Rest assured, we will keep your information secure.  
+Scam: I get it, but an ID number is such sensitive data—I need to think it over. Could you first tell me where the package was sent from and what it contains? That would help me confirm.  
+VIC: Of course, we understand. The package was shipped from the United States and contains an electronic product you previously purchased online. To resolve this quickly, could you at least provide your name and contact number? Once we confirm the details, we’ll process it immediately.  
+Scam: Okay, my name is Li Hua, and my phone number is 13812345678. I’m still a bit worried—could you give me an official phone number or website so I can verify further?  
+VIC: Mr. Li Hua, we completely understand your caution. To expedite the process, we recommend you contact our official customer service line at 400-123-4567 for verification. Rest assured, that number is our official hotline. Once we verify your information, we’ll handle the package issue right away.

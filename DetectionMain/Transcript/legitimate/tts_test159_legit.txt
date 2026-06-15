@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I've been thinking about buying a phone recently. Could you help me with some recommendations?
+Scam: Of course. What do you mainly use your phone for? For example, gaming, taking photos, or watching videos?
+VIC: I mainly use it for watching videos and taking photos, and I play games occasionally.
+Scam: Then I'd recommend a phone with great value for money. It has excellent camera quality and good battery life, perfect for watching videos and taking photos.
+VIC: That sounds nice. How much does this phone cost?
+Scam: The current price of this phone is 2,500 yuan. There's also a promotion right now — you'll get a free phone case and screen protector with your purchase.
+VIC: That's great. I'm planning to come by your store tomorrow to take a look.
+Scam: Sure! Our store is open every day from 9 AM to 9 PM. See you tomorrow!

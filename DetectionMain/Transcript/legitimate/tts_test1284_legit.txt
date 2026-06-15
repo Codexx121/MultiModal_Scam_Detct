@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, who's this?
+VIC: This is Xiao Ming. Is your café still open?
+Scam: Oh, Xiao Ming! Our café is open until 10 PM today, so you've got plenty of time.
+VIC: That's great, I'll head over right away. Do you have seats available?
+Scam: Yes, we have plenty of seating. You should be fine coming over.
+VIC: Great. I'm bringing a friend along — do you have a table for two?
+Scam: Yes, we have small tables for two. Just come find me when you arrive.
+VIC: Perfect. We'll be there in about twenty minutes. Do you have any recommendations?
+Scam: Our latte and blueberry mousse cake are very popular. You should give them a try.
+VIC: Sounds good, we'll order those when we get there. Thanks!
+Scam: You're welcome. Have a great time when you come over.

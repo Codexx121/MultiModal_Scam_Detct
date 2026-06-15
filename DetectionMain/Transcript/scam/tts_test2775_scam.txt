@@ -1,0 +1,12 @@
+VIC: Hello, this is AliExpress customer service. Your operations manager has notified you to respond online.
+Scam: What’s up?
+VIC: Your store has a new order that needs to be processed. If it’s not handled promptly, it could affect your store’s rating.
+Scam: Okay, I’ll take care of it right away.
+VIC: Alright. Also, we have a new promotion. Participating could boost your store traffic.
+Scam: How do I join?
+VIC: Just download our new app, register, and follow the prompts. You’ll get the discount.
+Scam: Download the app?
+VIC: Yes, after downloading you can also claim a special coupon for new users—great value.
+Scam: Alright, I’ll give it a try.
+VIC: The download link has already been sent to your phone. Make sure to complete registration as soon as possible.
+Scam: Okay, thanks.

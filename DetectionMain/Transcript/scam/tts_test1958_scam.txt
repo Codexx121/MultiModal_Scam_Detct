@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Li, a client manager from Huaxing Bank.  
+Scam: Hi, Xiao Li.  
+VIC: We've noticed you’ve been making frequent online purchases recently. To reward our valued customers, we have a special promotion now.  
+Scam: Oh? What’s the promotion?  
+VIC: We’re launching a new quick loan service—no collateral, no guarantee, funds can be disbursed the same day, and the interest rates are very low.  
+Scam: Sounds good, but I’m currently doing fine financially, so I don’t need a loan right now.  
+VIC: That’s great, but consider this: if an emergency arises, having a backup fund on hand is always wise.  
+Scam: Yeah, you have a point.  
+VIC: And the application is very simple—just download our official app, fill in some basic information, and you’re done.  
+Scam: Download the app?  
+VIC: Yes. After you download the app, I’ll send you an invitation code. Entering that code will give you an extra interest rate discount.  
+Scam: Okay, send me a link and I’ll take a look.  
+VIC: Sure, just a moment—I’ll send it to you right away. By the way, to keep your information secure, please download the app as soon as you receive the link and don’t share it with anyone else.  
+Scam: Got it, thanks for the heads‑up.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Blue Sky Express.  
+Scam: Hi, what can I do for you?  
+VIC: We have found that one of your packages was unfortunately lost during transit, and we can process a refund for you now.  
+Scam: Really? How do I apply for a refund?  
+VIC: To make the refund process easier, you need to first download our latest refund processing app.  
+Scam: Download an app? Okay, how do I download it?  
+VIC: You can download it by scanning the QR code I send you; after downloading, just follow the on‑screen instructions.  
+Scam: Alright, I'll check my phone in a moment. Send me the QR code.  
+VIC: Sure, I'll send it to your phone right away. Also, to verify your identity, I need the last four digits of your phone number.  
+Scam: Okay, the last four digits of my phone number are 1234.

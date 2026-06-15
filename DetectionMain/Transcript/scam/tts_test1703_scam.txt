@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, this is a customer service representative from XYZ Express. I'm Xiao Zhang. You have a package that was returned because the address was incomplete. We need you to confirm some details.  
+Scam: Oh, really? I did do some online shopping recently; maybe I wrote the address wrong.  
+VIC: Yes, that's the situation. To confirm the information, please click the link we sent and fill in your detailed address and contact information so we can arrange for the shipment again.  
+Scam: Okay, I'll wait for the text message and check it later.  
+VIC: Sure, hold on a moment. I'll send it over right away. Also, to ensure your information is secure, we may need your ID number so we can verify your identity.  
+Scam: Oh, I see. I'll wait for the text and then let you know.  
+VIC: Thank you. Once you confirm the details, we can process everything quickly. Thanks for your cooperation.  
+Scam: Okay, thanks.

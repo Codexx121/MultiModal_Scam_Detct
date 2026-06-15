@@ -1,0 +1,11 @@
+VIC: Hey, how are you?  
+Scam: Hi, I'm doing pretty well, how about you?  
+VIC: I'm fine too, just been pretty busy with work lately.  
+Scam: Yeah, everyone’s been busy these days. Do you have time tonight? We could grab a meal together.  
+VIC: Sure, any good spots you’d recommend?  
+Scam: There’s a new restaurant that’s looking promising—heard the food’s great and the setting’s pretty elegant.  
+VIC: That sounds good. What time should we meet?  
+Scam: Let’s leave at 6:30 pm; we should get there around 7. How does that sound?  
+VIC: Okay, I’ll head out at 6:30 sharp. Send me the address so I can check the route ahead of time.  
+Scam: Sure thing, I’ll send it to you on WeChat. Stay safe on the way.  
+VIC: Thanks, you stay safe too. See you then.

@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have vegetarian barbecue?
+Scam: Yes, we have a variety of vegetarian barbecue, such as corn, eggplant, green peppers, etc., all very popular with customers.
+VIC: What about the price?
+Scam: Vegetarian barbecue is usually two yuan per skewer, and if you order several, you can get a discount.
+VIC: Okay, what time do you open?
+Scam: We open at 5 p.m. and stay open until 11 p.m.
+VIC: I'll probably come around 7 p.m.; is that okay?
+Scam: Of course, 7 p.m. is perfect. Just come over then.
+VIC: Great, thanks. See you tonight.
+Scam: You're welcome. See you tonight—we look forward to your visit.

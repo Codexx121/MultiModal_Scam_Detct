@@ -1,0 +1,10 @@
+VIC: Hello, this is a server from Huahua Restaurant. You reserved a table for tonight at 6:30. I'm calling to confirm — do you still need it?
+Scam: Oh yes, yes, I do. I was just busy and almost forgot about it.
+VIC: Alright, I'll go ahead and hold the reservation for you. Is there any special service or dishes you'd like us to prepare?
+Scam: Actually, my friend is a vegetarian. Do you have any vegetarian dishes you'd recommend?
+VIC: Of course! We have very popular options like stir-fried green beans, mushroom soup, and mushroom fried rice. They're all delicious.
+Scam: That's great! Could you order a mushroom soup and mushroom fried rice for us then?
+VIC: Sure, I've noted that down. Also, we have a special promotion today — if your bill reaches 500 yuan, you can enjoy a free dessert. How does that sound?
+Scam: Sounds good, let's give it a try. Do you have any recommended main courses?
+VIC: Our recommended mains are pan-seared salmon, steak, and roast duck — all very popular.
+Scam: Then let's have one pan-seared salmon and one roast duck.

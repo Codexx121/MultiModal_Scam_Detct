@@ -1,0 +1,12 @@
+VIC: Hello, I'm a customer service representative from an e-commerce platform. You purchased a smartwatch from us last month, and we currently have a new promotional offer. Would you like to hear about it?
+Scam: Sure, I was actually quite satisfied with my last purchase.
+VIC: That's great! This time we have a special discount offer. The smartwatch you previously purchased is eligible for an additional 200 yuan discount. Are you interested?
+Scam: That sounds good, but I'm not planning to get a new watch right now.
+VIC: I understand. However, this promotional offer also includes some accessories, such as watch bands and chargers — things that often need replacing. Would you consider those?
+Scam: Oh, I see. My watch band is actually getting pretty worn out. Do you have it in a color I'd like?
+VIC: Of course! This promotion includes a variety of colors, such as black, blue, and red. You can choose whichever you prefer.
+Scam: That works. I'll take the blue one.
+VIC: Great, I'll place the order for you right away — the blue watch band. Is your previous shipping address still valid?
+Scam: Yes, same address as before.
+VIC: Perfect, I'll process this for you now. You can expect delivery within three days. If you need anything else, feel free to contact our customer service anytime.
+Scam: Alright, thank you for your service. I'm looking forward to receiving the new watch band.

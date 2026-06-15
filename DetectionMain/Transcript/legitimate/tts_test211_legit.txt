@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. We agreed to meet today.  
+Scam: Hello, Xiao Li. I'm already on my way. Where should I wait for you?  
+VIC: I'm waiting at the park entrance. Did you see the park sign?  
+Scam: I see it. I should be there in about five minutes.  
+VIC: Got it, I see you. Your car's hazard lights are on. I'm waiting over here.  
+Scam: Okay, I'm coming right now. Please wait a moment.  
+VIC: No problem, I'll wait here. Take your time.  
+Scam: Thank you, I'm here. Do you see me?  
+VIC: I see you. I'm walking over to you.  
+Scam: Great, I'll wait for you here.

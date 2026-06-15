@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Wang. I noticed you haven't used your points at our store yet. Are you aware of that?  
+Scam: Oh, the points. I haven't paid attention to them. Can you tell me exactly how many I have?  
+VIC: You have 320 points, which you can redeem for small gifts or cash discounts.  
+Scam: That's pretty good. What gifts are available?  
+VIC: We have insulated mugs, small speakers, and some everyday items. Are you interested?  
+Scam: The insulated mug sounds nice. How do I redeem it?  
+VIC: You can come to the store directly, or I can handle the transaction in the system for you. Just come by when it's convenient.  
+Scam: Could you please handle it for me? I can come to pick it up tomorrow afternoon.  
+VIC: Sure, I'll record it. Just come by tomorrow afternoon.  
+Scam: Okay, thanks. See you tomorrow.  
+VIC: You're welcome. See you tomorrow.

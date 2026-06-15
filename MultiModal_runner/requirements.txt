@@ -1,0 +1,24 @@
+# MultiModal Scam Detection Runtime — Dependencies
+# All packages MUST be installed in the project venv (D:/ScamDetectProj/Scam/)
+# NEVER use system Python or global pip.
+
+# ── Core ML ────────────────────────────────────────────────────
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# ── Text Models ────────────────────────────────────────────────
+transformers>=4.30.0
+sentence-transformers>=2.2.0
+safetensors>=0.3.0
+
+# ── Audio Processing ───────────────────────────────────────────
+librosa>=0.10.0
+soundfile>=0.12.0
+
+# ── ASR ────────────────────────────────────────────────────────
+vosk>=0.3.45
+
+# ── Utilities ──────────────────────────────────────────────────
+numpy>=1.24.0
+tqdm>=4.65.0
+scikit-learn>=1.3.0

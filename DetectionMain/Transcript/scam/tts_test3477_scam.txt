@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank, my last name is Li.  
+Scam: Hello, what can I do for you?  
+VIC: We noticed that your recent loan application with our bank was rejected, but I can help you reapply through an internal channel without requiring any collateral.  
+Scam: Really? That’s great, I do need some cash flow right now.  
+VIC: Of course, but to verify your information, I need you to provide some personal details, including your ID number and bank account information.  
+Scam: I see. What do I need to do?  
+VIC: Just click the link I send you, fill in the relevant information, and we can start processing your application.  
+Scam: Okay, I’ll do that right away.  
+VIC: Great, if you encounter any problems during the process, feel free to contact me.  
+Scam: Thank you, I’ll complete it as soon as possible.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. How have you been lately?
+Scam: Hi Xiao Wang, I'm doing well, thanks. How have you been?
+VIC: I'm fine too, just a bit busy with work lately. Are you free this weekend? How about we go out to eat together?
+Scam: Sure, I'm pretty free this weekend. Any place you recommend?
+VIC: There's a newly opened restaurant that I've heard is good. We could give it a try.
+Scam: Sounds good. What time should we meet?
+VIC: Let's meet at the restaurant entrance at 5 p.m. Does that work for you?
+Scam: Okay, see you at five. Text me and I'll send you the restaurant address later.
+VIC: Got it, see you then. Take care on your way.
+Scam: Will do, see you on the road.

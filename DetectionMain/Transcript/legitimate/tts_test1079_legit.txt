@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I just got to the entrance of the neighborhood. Have you come out yet?
+VIC: Which entrance? There are several gates here. I can't find you.
+Scam: The main gate, the one with the guard booth.
+VIC: Oh, I'm coming out right now. Wait for me.
+Scam: Sure, I'll be right here waiting for you.
+VIC: Can you see me? I'm wearing a blue jacket.
+Scam: I see you. Walk this way. I'm right here.
+VIC: Okay, I'm coming over.
+Scam: Alright, be careful on your way.

@@ -1,0 +1,14 @@
+VIC: Hey, hello, is this Xiao Wang?
+Scam: Hello, it’s me. What’s up?
+VIC: I’m your friend Xiao Li. How have you been lately?
+Scam: I’m fine. Work’s been pretty busy recently. How about you?
+VIC: Same here. I’m preparing a project, so it’s a bit stressful.
+Scam: Hang in there. Are you free this weekend? Want to hang out?
+VIC: Sure, where should we go?
+Scam: If it’s convenient, let’s go to that hot‑pot place on Xinjiekou. I heard it’s good.
+VIC: Okay, I’ve heard of that hot‑pot spot. It’s pretty famous. What time should we meet?
+Scam: How about 5 p.m. in the afternoon?
+VIC: Sounds good. See you at five. Will you arrive early?
+Scam: Yeah, I’ll be ten minutes early. Don’t worry.
+VIC: Alright, see you then.
+Scam: See you then. Drive safely.

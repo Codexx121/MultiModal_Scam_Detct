@@ -1,0 +1,14 @@
+VIC: Hello, I saw a TV on your website and I'd like to inquire about it.
+Scam: Hello, I'm happy to help you. Could you tell me which model of TV you're interested in?
+VIC: It's the 55-inch smart TV, model T55Pro.
+Scam: Great, this TV is one of our best-selling products. It supports a variety of smart applications and also features voice control.
+VIC: Sounds good. What's the price of this TV?
+Scam: The price of this TV is 4,999 yuan. We currently have a promotion where you can enjoy a 300-yuan discount.
+VIC: If I place an order now, when can it be delivered?
+Scam: If you place an order now, we will arrange shipment within 24 hours. Generally, it will arrive within two to three days.
+VIC: Okay, do I need to schedule an installation time in advance?
+Scam: Yes, we recommend scheduling an installation time in advance. Our technician will come to your home at the appointed time.
+VIC: Alright, I'll place the order now and schedule the installation as well. Let's set the installation for next Saturday morning.
+Scam: Sure, I've noted that down for you. We will arrange for a technician to come for installation on Saturday morning. Is there anything else I can help you with?
+VIC: No, that's all. Thank you for your help.
+Scam: You're welcome. If you have any questions, please feel free to reach out anytime. Have a great day, goodbye.

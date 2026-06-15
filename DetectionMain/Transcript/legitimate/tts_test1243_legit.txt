@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'm Xiao Zhang. I was wondering, how do you make your roast duck?
+Scam: Hi, Xiao Zhang. Our roast duck is made using the traditional Beijing roast duck method. It's first marinated with a special blend of seasonings, then roasted in a hanging oven. The skin is crispy and the meat is tender — absolutely delicious.
+VIC: Hearing you describe it like that, I can barely resist wanting to eat it. Do you still have roast duck available today?
+Scam: Yes, we make our roast duck fresh every day to ensure the best flavor.
+VIC: That's great. I'd like to come to your restaurant tonight to eat. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance, especially on weekends and holidays when we tend to be quite busy. Could you let me know how many people and what time?
+VIC: Sure. I'd like to book a table for two, arriving around 7 PM.
+Scam: Alright, Xiao Zhang. I've reserved a table for two at 7 PM for you. See you then.
+VIC: Thank you, see you then.

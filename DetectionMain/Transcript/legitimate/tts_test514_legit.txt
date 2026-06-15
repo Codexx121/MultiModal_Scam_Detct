@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from the smart home store. I noticed you recently browsed our smart speakers on the website. Do you have any questions or need any assistance?  
+Scam: Hi, yes, I'm quite interested in your smart speakers, but I'm not familiar with their features. What can they do?  
+VIC: In addition to basic functions like playing music and setting alarms, our smart speakers can control home devices such as smart bulbs and air conditioners. They can also answer your questions and provide news, weather forecasts, and other information.  
+Scam: That sounds great. How's the sound quality?  
+VIC: For sound quality, we use a high‑end audio system, so whether you're listening to music or watching movies, you'll get clear and rich audio.  
+Scam: Okay, do you have any promotions right now?  
+VIC: If you purchase a smart speaker now, we can give you a 10% discount and a free smart bulb. The offer is only valid this week.  
+Scam: That sounds like a good deal. I'll think about it. If I decide to buy, how long does delivery take?  
+VIC: Once you place an order, we ship within 24 hours. In most regions across the country, delivery usually arrives within three days.  
+Scam: Thanks for the detailed information. I'll consider it.  
+VIC: You're welcome. If you have any questions, feel free to reach out. Have a great day!

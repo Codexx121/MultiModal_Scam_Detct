@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the community property management. I’d like to confirm that your plumbing repair appointment is scheduled for tomorrow at 9 a.m., correct?  
+Scam: Yes, it’s tomorrow at 9 a.m., no problem.  
+VIC: Great. Our technician will arrive on time. Please remember to leave the door open so the technician can enter.  
+Scam: Okay, I’ll be home waiting.  
+VIC: Also, if the weather is bad tomorrow and it rains heavily, we might need to reschedule. Is that okay with you?  
+Scam: If it rains heavily, let’s move it to the day after tomorrow. I’ll be home then as well.  
+VIC: Alright, we’ll set it for that. If anything changes, we’ll notify you in advance.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact us. Have a pleasant day, goodbye.  
+Scam: Goodbye.

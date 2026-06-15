@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I recently saw a phone on your website that I liked, and I'd like to learn more about its specifications and price.
+Scam: Hello, Xiao Li. I'm customer service representative Xiao Zhang. I'm happy to assist you. Which phone are you interested in?
+VIC: It's that latest flagship model, the black one.
+Scam: Sure, this flagship phone is one of our best-selling products recently, and the black version is currently in stock. It features a top-tier processor, large memory, and an ultra-high-definition camera. As for the price, the official website lists it at four thousand nine hundred and ninety-nine yuan.
+VIC: Oh, are there any discounts or promotions on that price?
+Scam: We currently have a limited-time promotion. If you place your order within this week, you can enjoy a ten percent discount and also have a chance to receive a complimentary gift.
+VIC: That sounds good. If I place my order now, approximately how long will it take to receive the phone?
+Scam: If you place your order now, we will ship it out as soon as possible. Generally, customers in urban areas can expect to receive it within two to three days after ordering, while remote areas may take an additional one to two days.
+VIC: Alright, I'll go ahead and place my order then. Thank you for your help.
+Scam: You're welcome. If you have any other questions, please feel free to reach out anytime. Happy shopping!

@@ -1,0 +1,10 @@
+VIC: Hello, I have a reservation at your restaurant for tonight at six o'clock, that's right.
+Scam: Hello, may I ask under what name the reservation is made?
+VIC: The reservation is under Zhang Wei, phone number is 136-1234-56.
+Scam: Okay, let me check. Hmm, found it. Mr. Zhang Wei, you booked for six o'clock, right? How many people?
+VIC: Yes, four people in total.
+Scam: Great, for four we have reserved a table by the window for you. Does that work?
+VIC: Yes, a window seat sounds nice.
+Scam: Perfect, just tell the front desk your reservation name when you arrive and we’ll have everything ready.
+VIC: Okay, thank you. One more question: do you have kids' meals?
+Scam: Yes, we have a special children's menu with a variety of healthy and tasty options. You can choose then.

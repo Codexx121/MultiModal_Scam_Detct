@@ -1,0 +1,3 @@
+VIC: Hello, I am a customer service representative from Speedy Express. Your package encountered some issues during transit, and we need some information from you to resolve it. Could you please provide your name and phone number?
+
+Scam: Hello, I’m Aunt Zhang. What information do you need from me? I usually receive my deliveries without any problems; this is the first time I’ve encountered such a situation.

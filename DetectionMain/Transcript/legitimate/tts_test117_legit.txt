@@ -1,0 +1,10 @@
+VIC: Hello, this is City Flower Shop. How can I help you?
+Scam: Hello, I'd like to order a bouquet for a friend. Do you have any recommendations?
+VIC: Of course. This season, roses and lilies are very popular. Is your friend male or female?
+Scam: Female, but I'm not sure what color she likes.
+VIC: In that case, we have a mixed-color bouquet that includes red roses, white lilies, and some decorative accent flowers. It looks both romantic and elegant. What do you think?
+Scam: That sounds nice. How much does this bouquet cost?
+VIC: The mixed bouquet is one hundred and eighty yuan. If you place your order now, we can also provide a free greeting card and gift wrapping.
+Scam: Great, I'll take that bouquet then. By the way, can you deliver it to the office at number one hundred, Friendship Road?
+VIC: Absolutely. We usually deliver within two hours of placing the order. You can choose a specific time window, such as ten to twelve in the morning, or two to four in the afternoon.
+Scam: I'll go with two to four in the afternoon. Thank you for your help.

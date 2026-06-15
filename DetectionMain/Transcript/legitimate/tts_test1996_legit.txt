@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li, the appointment customer service at your store.  
+Scam: Hi, Xiao Li. How can I help you?  
+VIC: I see that you booked a massage service on our platform a few days ago, but the exact time hasn't been confirmed yet. I just wanted to check with you.  
+Scam: Oh, right, I did make a booking. Do you have any availability this weekend?  
+VIC: For this weekend, we have openings on Saturday morning and Sunday afternoon. Which time slot would be convenient for you?  
+Scam: Sunday afternoon, what time would be possible?  
+VIC: We’re available from 3 pm to 5 pm on Sunday afternoon. Which time works best for you?  
+Scam: 3 pm works, let’s set it for 3 pm.  
+VIC: Okay, I’ve scheduled your massage for Sunday afternoon at 3 pm. Do you have any special requests or anything you need to prepare in advance?  
+Scam: No special requests, just hope the environment is a bit more comfortable.  
+VIC: Rest assured, we’ll arrange the best room and technician for you. When you arrive, just check in at the front desk with your name.  
+Scam: Okay, thank you for arranging that. See you then.  
+VIC: See you then. Have a pleasant weekend. Goodbye.

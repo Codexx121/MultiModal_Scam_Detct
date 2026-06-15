@@ -1,0 +1,11 @@
+VIC: Hello, this is Sunshine Restaurant. Would you like to reserve a table?  
+Scam: Yes, I'd like to book a window seat for two people tomorrow at 6:30 pm.  
+VIC: Got it—tomorrow at 6:30 pm, window seat, for two. May I have your name and contact information?  
+Scam: My name is Li Ming, and my phone number is 138‑0000‑0000.  
+VIC: Thank you, Mr. Li. Your reservation is confirmed. Do you have any special dietary requirements?  
+Scam: No special requirements, but my friend doesn't like spicy food. Could you arrange non‑spicy dishes?  
+VIC: Of course, we'll prepare non‑spicy dishes for you. We also have some specialty items—any particular ones you'd like to try?  
+Scam: A friend told me your steamed fish is excellent. Could we order one portion?  
+VIC: Absolutely, steamed fish is one of our signature dishes—you’ll love it.  
+Scam: Great, thank you. See you tomorrow.  
+VIC: You're welcome. See you tomorrow. Have a wonderful day.

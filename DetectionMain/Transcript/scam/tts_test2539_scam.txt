@@ -1,0 +1,17 @@
+VIC: Hello, this is Manager Li from Jingcheng Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We have a special loan offer—just 0.5% monthly interest, perfect for cash flow.  
+Scam: Oh, that sounds good, but I don't have any immediate need for funds.  
+VIC: Really, don't you want to consider it? The rate is very favorable, and there's an extra gift if you apply now.  
+Scam: Okay, tell me what the gift is.  
+VIC: If your application is approved, you'll receive a high‑end insulated mug customized by our bank, plus a free wealth‑management consultation.  
+Scam: Sounds nice. How do I apply?  
+VIC: Great! Just download our official app, register, go to the loan section, and fill in the required information.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. If you have any questions, feel free to contact me. Add me on WeChat for easier communication.  
+Scam: Sure, what's your WeChat ID?  
+VIC: My WeChat is jingchengbanker—add me.  
+Scam: Okay, I'll add you.  
+VIC: Thank you. If anything comes up, just let me know. Wishing you all the best.  
+Scam: Thank you, goodbye.  
+VIC: Goodbye.

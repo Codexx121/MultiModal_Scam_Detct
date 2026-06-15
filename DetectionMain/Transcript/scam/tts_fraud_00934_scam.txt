@@ -1,0 +1,7 @@
+VIC: Hello, this is the customer service center of XX Bank. We have detected possible unauthorized activity on your account and need you to cooperate immediately with a security verification. To ensure the safety of your funds, please provide the amount of your most recent transaction so we can verify it.
+
+Scam: Hello, I’d like to confirm first. Can you provide your employee ID and department name? Also, I remember banks generally do not ask customers for transaction amounts directly, which makes me a bit concerned.
+
+VIC: I understand your concerns. My employee ID is 12345, and I belong to the Customer Service Security Department of XX Bank. We do not casually request sensitive information from customers, but this is a special case. We are investigating a potential fraud case and need your cooperation. You can call our official customer service number at any time to verify, but please understand that time is critical; if not handled immediately, your account could face greater risk.
+
+Scam: Thank you for the explanation. However, I just checked on my phone and found that the official number of your bank is not the one displayed on this caller ID. As a retired teacher, I also regularly attend community anti‑scam seminars and know that in such situations the correct procedure is to hang up first and then call the official number to confirm. I have noted your employee ID and will contact the bank directly later to verify the situation.

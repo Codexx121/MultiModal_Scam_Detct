@@ -1,0 +1,14 @@
+VIC: Hello, this is a customer service representative from Speedy Delivery. Due to a system upgrade, there may be an issue with your package information, and we need your cooperation to resolve it.  
+Scam: Oh, is this real? I placed an order the day before yesterday.  
+VIC: It’s true. To ensure your package can be delivered smoothly, we need you to provide your phone number and a verification code so we can confirm your identity.  
+Scam: Okay, how do I give you that information?  
+VIC: You can click the link we sent you in a text message and follow the prompts.  
+Scam: A text link? I don’t see it.  
+VIC: It might have been blocked by your phone’s settings. Check your spam folder. If you still don’t see it, I can send it again.  
+Scam: Sure, send it again.  
+VIC: Okay, just a moment—I’ll send it now. Once you receive it, please handle it promptly, or your package may be returned.  
+Scam: Alright, I’ll check in a bit.  
+VIC: Also, to keep your information secure, we recommend downloading our official app. All operations can be completed there.  
+Scam: Download the app? Okay, I’ll try.  
+VIC: Great, thank you for your cooperation. If you have any questions, feel free to contact our customer service.  
+Scam: Okay, thanks. Goodbye.

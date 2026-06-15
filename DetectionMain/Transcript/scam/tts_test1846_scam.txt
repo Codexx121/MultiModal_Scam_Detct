@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Rural Commercial Bank. You previously consulted us about a loan—do you have any loan needs right now?  
+Scam: Oh, hello. I'm fairly well off at the moment and don't need a loan right now.  
+VIC: That's great. If you ever need cash flow in the future, you could consider our fast loan service—no collateral, no guarantee, and the interest rate is very favorable.  
+Scam: I see. How do I apply for a loan with you?  
+VIC: It's very simple. Just download our official app, fill in some basic information, and once approved, the funds will be transferred quickly.  
+Scam: Download the app? That sounds convenient, but how can I be sure the app is safe?  
+VIC: Our Rural Commercial Bank app is extremely secure. You can search for “Rural Commercial Bank” in your phone’s app store to download it, or use the link I’ll send you directly—I'll send the link to your phone shortly.  
+Scam: Okay, thank you. I'll look into it and get back to you if I need anything.  
+VIC: No problem. Feel free to contact me anytime if you have questions. My phone number is 138‑1234‑5678. Have a great day, goodbye!  
+Scam: Goodbye, thank you.

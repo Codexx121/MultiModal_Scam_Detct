@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who are you?
+VIC: I'm Xiao Li from the Credit Center of Rural Commercial Bank. We noticed you might have a cash‑flow need recently, so you could consider our startup loan service—low interest and simple procedures.
+Scam: Oh, really? I'm not in a hurry for money right now.
+VIC: I see. If you need it in the future, feel free to contact us. By the way, to make follow‑up easier, shall we add each other on WeChat?
+Scam: WeChat? Okay, I'll add you.
+VIC: Great, add this number. Once verified, I'll send you some loan product information, and you can ask me any questions directly.
+Scam: Okay, got it, thank you.
+VIC: You're welcome. If any of your friends also need funds, you can refer them to me—we have a special referral reward.
+Scam: Sure, I'll consider it, thanks.

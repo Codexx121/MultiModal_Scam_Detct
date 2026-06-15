@@ -1,0 +1,2 @@
+VIC: Hello, this is the XX Bank customer service center. We have noticed unusual transaction activity on your account. Have you made any large transfers recently?
+Scam: Hello. Yes, I did transfer some money recently, but it wasn't a large amount. How did you discover it?

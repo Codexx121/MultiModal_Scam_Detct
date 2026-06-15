@@ -1,0 +1,10 @@
+VIC: Hello, are you over at the Cultural Square?
+Scam: Yes, I just arrived at Cultural Square. How about you?
+VIC: I'm still at the subway station. Just wait for me a bit longer.
+Scam: Okay, when you get out, turn right and you'll see a large billboard.
+VIC: Got it. There's a small path next to that billboard, right?
+Scam: Yes, follow that path straight ahead, and when you reach the end you'll see me.
+VIC: Alright, I'll be there in about ten minutes. Wait for me over there.
+Scam: No problem, I'll be here. It's a bit cold, so dress warmly.
+VIC: Thanks, you do the same. See you in a bit.
+Scam: Okay, see you soon.

@@ -1,0 +1,14 @@
+VIC: Hello, this is the customer service manager from the bank. I'm calling to confirm your personal information. Is that convenient?  
+Scam: Sure, go ahead. What's the matter?  
+VIC: According to our system, you have an unprocessed loan application that needs confirmation of your loan intent.  
+Scam: I never applied for a loan. This must be a mistake.  
+VIC: Oh, I see. It might be a system error. However, if you ever have a funding need, we can offer you a low‑interest loan with no collateral, quick approval, and fast disbursement.  
+Scam: I don't need anything right now.  
+VIC: Alright. If you need it in the future, you can contact me directly. I have a special link that lets you apply instantly—very convenient.  
+Scam: Okay, thanks for the heads‑up.  
+VIC: You're welcome. By the way, we also have a wealth‑management product with stable returns and low risk. Are you interested in learning more?  
+Scam: I'm not very familiar with investing and not really interested.  
+VIC: I understand. Wealth management is actually simple. I can send you a link with a detailed introduction. Feel free to look it over when you have time.  
+Scam: Okay, send it.  
+VIC: Sure, I'll send it right away. Please keep an eye out. If you have any questions, feel free to contact me anytime. My WeChat ID is Xiao Li Finance—happy to help.  
+Scam: Okay, thanks.

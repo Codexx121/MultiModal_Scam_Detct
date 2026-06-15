@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. How have you been lately?
+Scam: Hi, Xiao Ming. I've been pretty good. How about you?
+VIC: I'm doing well too, just been a bit busy with work lately. By the way, are you free this weekend?
+Scam: I should be free on the weekend. Do you have any plans?
+VIC: Would you like to go hiking together? The weather forecast says the weather will be nice this weekend.
+Scam: Sure, hiking sounds great. Where should we go?
+VIC: How about Qingyun Mountain? The scenery there is nice, and it's not too far away.
+Scam: Qingyun Mountain is great. I remember there are several hiking trails there.
+VIC: Yes, we can go there first and pick a trail that suits us.
+Scam: Then it's settled. See you on the weekend!

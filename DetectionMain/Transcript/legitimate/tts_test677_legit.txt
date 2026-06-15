@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Oh, it's you.  
+VIC: Yeah, I was just passing by your neighborhood and wanted to drop by. Are you around?  
+Scam: Yeah, yeah, yeah. I just finished eating. Come over; we can chat for a bit.  
+VIC: Okay, I'll be there right away. Is your house key still under the stone at the door?  
+Scam: Yep, still at the old spot. Just grab it when you get here.  
+VIC: Got it. I'll be there in ten minutes. Wait for me, please.  
+Scam: No problem. Drive safely.  
+VIC: Alright, see you in a bit.  
+Scam: See you soon. Take it easy on the road.

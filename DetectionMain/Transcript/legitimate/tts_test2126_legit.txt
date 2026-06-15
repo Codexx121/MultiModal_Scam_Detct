@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu. I'd like to inquire about your haircut appointment service.  
+Scam: Hello, Xiao Liu, I'm Xiao Zhang from the barbershop. How can I help you?  
+VIC: I'd like to book a haircut for the weekend. Do you have any openings on Saturday afternoon?  
+Scam: Let me check. On Saturday afternoon we have openings at 3 p.m. and 4 p.m. Which time would you prefer?  
+VIC: The 4 p.m. slot works for me.  
+Scam: Great, I'll book you for 4 p.m. May I have your contact information?  
+VIC: Sure, my phone number is 555‑000‑0000.  
+Scam: Got it. We'll send you a text message to confirm the appointment.  
+VIC: Okay, thank you.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a great day!

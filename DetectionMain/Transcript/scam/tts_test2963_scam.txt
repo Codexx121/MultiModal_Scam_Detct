@@ -1,0 +1,11 @@
+VIC: Hello, this is Huayin Credit Center. I'm customer service Xiao Zhang. We have a loan product that’s especially suitable for you, offering unsecured, fast disbursement. Interested in learning more?  
+Scam: I’m curious, but I don’t really understand stuff like this.  
+VIC: No problem—I’ll explain in detail. First, you need to download our app, register an account, and fill in some basic information. Then you can apply for a loan.  
+Scam: Download an app? That sounds a bit complicated.  
+VIC: It’s actually very simple. Just click the link I’ll send you and follow the prompts. I guarantee the process is very convenient.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! I’ll send you the link right now. Also, to ensure your data is secure, we need you to provide a verification code that will be sent to your phone. Once you receive it, let me know, okay?  
+Scam: Okay, I’ll check my phone in a moment.  
+VIC: The verification code has been sent—please check.  
+Scam: I got it. Is it 123456?  
+VIC: That’s correct. Use that code to complete your registration, and then you can start applying for the loan.

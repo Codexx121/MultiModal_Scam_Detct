@@ -1,0 +1,10 @@
+VIC: Hello, this is a bank customer service representative. The bank card you are using currently has a benefit program that offers free wealth‑management consulting. Do you have time to learn more about it?  
+Scam: Sure, what are the benefits?  
+VIC: This promotion is specifically for high‑quality clients. By participating, you can earn a substantial return on your investment, and it’s completely risk‑free.  
+Scam: Sounds good. How do I participate?  
+VIC: It’s very simple. Just click the link I’ll send you, fill out your personal information, and our wealth‑management advisor will contact you immediately to provide one‑on‑one service.  
+Scam: Okay, I’ll click the link later.  
+VIC: Great, I’ll send it to you right away. Also, to ensure you can enjoy this benefit, remember to provide accurate and valid information.  
+Scam: Got it.  
+VIC: Excellent. If you have any questions, feel free to contact me at any time. Thank you for your cooperation, and I wish you a successful investment.  
+Scam: Thank you, goodbye.

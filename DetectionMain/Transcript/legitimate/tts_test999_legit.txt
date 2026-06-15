@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to ask if your store has any pretty dresses.  
+Scam: Hello, we have a variety of dresses. What style are you looking for?  
+VIC: I’d like something suitable for summer, with a fresh color.  
+Scam: Sure, we have a light blue floral dress that’s perfect for summer—breathable and comfortable.  
+VIC: Sounds good. How much does that dress cost?  
+Scam: The dress is currently on sale for 398 yuan.  
+VIC: 398 yuan? How do I purchase it?  
+Scam: You can place an order directly through our mini‑program, or come in to try it on before deciding.  
+VIC: Okay, I plan to visit tomorrow. What’s the exact address?  
+Scam: Our store is on the third floor of Happiness Square, right outside Happiness Station on Metro Line 2.  
+VIC: Got it, thanks for your help. See you tomorrow.  
+Scam: You’re welcome. We look forward to your visit. See you tomorrow.

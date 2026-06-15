@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to inquire about your restaurant's reservation service.  
+Scam: Hello, Mr. Xiao Wang, this is Meiwei Xuan Restaurant. How can I assist you?  
+VIC: I'd like to book a table for four at 7 p.m. tomorrow night.  
+Scam: Certainly, a table for four at 7 p.m. tomorrow. Do you have any special seating preferences, such as a window seat or a quiet spot?  
+VIC: A quieter spot would be best; we want to chat quietly.  
+Scam: Understood, I'll arrange a quiet corner for you. Any other special requests?  
+VIC: No, that's all, thank you. Also, I've heard your signature dishes are excellent—could you recommend a few?  
+Scam: Of course. Our signature dishes are braised pork, steamed sea bass, and spicy garlic chicken cubes, all very popular. I can have them ready for you when you arrive.  
+VIC: That sounds great; we'll order those. Should we also reserve some red wine?  
+Scam: We have a wide selection of red wines—dry, sweet, and semi-dry. You can choose according to your taste. If you're unsure, I can recommend a wine that pairs well with the dishes.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Huayang Bank. The loan you applied for has been approved and is ready for disbursement.  
+Scam: Manager Li, is that true? That's great—I really need the money.  
+VIC: Yes, but to ensure the security of your account, we first need you to pay a deposit. After that, we will transfer the full loan amount to your account.  
+Scam: A deposit? How much?  
+VIC: Just two thousand yuan. It's standard practice in the industry. I assure you this is the final step, after which you'll receive the full loan.  
+Scam: How do I make the payment?  
+VIC: You need to use our official app to complete the payment. I can send you a download link—it's very secure.  
+Scam: Okay, I'll wait for the link.  
+VIC: One moment, I'll send it right away. Once you receive it, please download the app and complete the payment as soon as possible so the loan can be credited smoothly.  
+Scam: Understood, thank you, Manager Li.

@@ -1,0 +1,15 @@
+VIC: Hello  
+Scam: Hmm  
+VIC: Hi  
+Scam: Hi, how can I help you?  
+VIC: I’d like to ask how much you charge for air‑conditioner repair services.  
+Scam: We charge based on the complexity of the issue. Simple problems are usually 100 yuan, while more complex ones can range from 300 to 500 yuan.  
+VIC: What if I need a technician to come to my place?  
+Scam: For on‑site service, we add a 50‑yuan call‑out fee.  
+VIC: Okay, how soon can you send someone over?  
+Scam: We typically arrange a visit within 24 hours of receiving the order.  
+VIC: I’m available tomorrow morning; can you schedule it then?  
+Scam: Sure, we’ll have a technician arrive around 9 a.m. tomorrow.  
+VIC: Great, I’ll note that. 9 a.m. tomorrow, thank you.  
+Scam: You’re welcome. If you have any other questions, just let me know. Goodbye.  
+VIC: Goodbye

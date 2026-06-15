@@ -1,0 +1,12 @@
+VIC: Hello, are you able to talk right now?  
+Scam: Hello, yes I can. What can I help you with?  
+VIC: I'd like to ask if you still have computers in stock over there.  
+Scam: Yes, we do. Which model are you interested in?  
+VIC: The laptop I looked at before, the one with an eight‑core processor.  
+Scam: That laptop is still in stock. Would you like more details, or would you like to place an order directly?  
+VIC: I’d like to get the details first, like the price and delivery time.  
+Scam: Sure, the price is 5,800 yuan, and if you order now it should arrive within three days.  
+VIC: If I order today, can you guarantee delivery within three days?  
+Scam: Yes, we promise to deliver to your home within 72 hours of ordering.  
+VIC: Okay, I’ll place the order.  
+Scam: Great, you can order through our website or by phone. If you have any questions, feel free to contact us.

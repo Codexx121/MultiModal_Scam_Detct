@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I booked a haircut with you yesterday, but today I found the time doesn't work for me.
+Scam: Okay, let me check your appointment. May I have your name and the scheduled time?
+VIC: My name is Wang Ping, and the appointment is at 3 p.m. today.
+Scam: Got it, Mr. Wang Ping, your appointment is at 3 p.m. today. When would you like to reschedule it?
+VIC: Could it be moved to 10 a.m. tomorrow?
+Scam: 10 a.m. tomorrow works; we have an opening. I'll change it to 10 a.m. tomorrow, is that okay?
+VIC: That's fine, thank you.
+Scam: You're welcome. If you have any questions, feel free to contact us. See you tomorrow!

@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: I just saw your menu and wanted to ask: is your beef noodle soup spicy?  
+Scam: Hello, we have several options for our beef noodle soup. You can choose non‑spicy, mild, or medium spiciness.  
+VIC: I'd like a non‑spicy one. Do you have a table available now?  
+Scam: Yes, would you like to come in right away or would you like to reserve a specific time?  
+VIC: About half an hour from now, is that okay?  
+Scam: Sure, we’ll reserve a spot for you. See you in about half an hour.  
+VIC: Thank you. Also, I’m bringing a child—do you have a child’s chair?  
+Scam: Yes, we have child chairs, so you don’t have to worry.  
+VIC: Great, thanks for the service. See you in half an hour.  
+Scam: Alright, see you in half an hour. Drive safely.

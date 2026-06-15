@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your haircut services. Can I make an appointment?
+Scam: Of course. When would you like to schedule it?
+VIC: Is this weekend possible?
+Scam: On weekends, our schedule is quite tight. Would you prefer Saturday or Sunday?
+VIC: Preferably Saturday afternoon. What times are available?
+Scam: On Saturday afternoon, we have openings at 3 PM and 5 PM. You can choose either one.
+VIC: I'll go with 3 PM then. How early should I arrive?
+Scam: Just arrive ten minutes early to make sure we can start on time.
+VIC: Alright, thank you. One more question — how much is a haircut?
+Scam: A regular haircut is 60 yuan. If you need additional services like a wash or styling, there may be extra charges.
+VIC: Got it. See you Saturday at 3.
+Scam: Great, see you Saturday at 3. See you then.

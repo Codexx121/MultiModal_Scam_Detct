@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Wang from the community property management. I'm calling to remind you that your water and electricity bill has been overdue for a month. Do you remember?
+Scam: Oh, really? Why haven't I received any notice?
+VIC: You might have been busy lately and missed it. We usually notify residents via text messages and community bulletin boards.
+Scam: Could you check my account and tell me exactly how much is owed?
+VIC: Sure, one moment while I look it up. It appears you currently owe 250 yuan for water and electricity.
+Scam: Got it. Can I pay this afternoon?
+VIC: Yes, you can come to the property office during business hours, or you can use our online payment platform, which is very convenient.
+Scam: Okay, thanks for the reminder. I'll take care of it this afternoon.
+VIC: You're welcome. If you have any questions, feel free to contact us. We hope this doesn't cause you any inconvenience.
+Scam: All right, thank you. Goodbye.
+VIC: Goodbye.

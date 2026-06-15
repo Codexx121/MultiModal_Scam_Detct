@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li from Ping An Bank. Have you previously inquired about our loan products?  
+Scam: Oh, really? I have a vague memory, but I'm a bit tight on cash right now, so I'm not sure if I should apply.  
+VIC: No problem, I understand your concerns. However, our current loan product is very attractive—just 0.12% monthly interest, and the approval process is fast; you could receive the funds on the same day.  
+Scam: That sounds good, but I'm not familiar with the loan process. How do I apply?  
+VIC: It's simple. Just provide your ID card, bank statements, and proof of income. We have dedicated relationship managers to help you.  
+Scam: Do I need to visit your bank?  
+VIC: No need. This is an online product. Just download our app, register an account, submit the documents, and you can apply online.  
+Scam: Download the app? What’s the name of your app?  
+VIC: Our app is called “Ping An Loan.” You can search for it in the app store, download it, register an account, and submit your documents. Our review team will process it as soon as possible.  
+Scam: Okay, I'll give it a try. After downloading the app, what information do I need to fill in?  
+VIC: Just enter your basic personal details, upload front and back photos of your ID card, your bank statements, and proof of income. Our system will automatically review them.  
+Scam: Got it, thanks for your help.  
+VIC: You're welcome. If you have any questions during use, feel free to contact our customer service. Good luck with your application.

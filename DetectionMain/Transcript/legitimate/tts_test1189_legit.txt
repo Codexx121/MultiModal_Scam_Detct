@@ -1,0 +1,15 @@
+VIC: Hello, I saw a phone on your website that I'm interested in and would like to inquire about it.
+Scam: Hello, I'm happy to help you. Which phone are you referring to?
+VIC: It's the latest Little Green Star flagship edition.
+Scam: The Little Green Star flagship edition is one of our best-selling products. What information would you like to know about it?
+VIC: I mainly want to ask if it's currently in stock.
+Scam: Let me check for you. Please hold on for a moment.
+VIC: Sure, thank you.
+Scam: We currently have it in stock. What color would you like?
+VIC: I'd like the blue one. Is that available?
+Scam: The blue one is also in stock. Would you like to place an order now?
+VIC: Sure, I'd like to know about your payment methods and delivery time.
+Scam: We support various payment methods, including online payment and cash on delivery. Typically, we ship within twenty-four hours of your order, and delivery usually takes three to five days.
+VIC: Then I'll place my order tomorrow. Thank you for your help.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day. Goodbye.
+VIC: Alright, goodbye.

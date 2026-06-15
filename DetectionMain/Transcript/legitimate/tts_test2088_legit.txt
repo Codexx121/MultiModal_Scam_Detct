@@ -1,0 +1,10 @@
+VIC: Hello, could you check if there are any train tickets left for tomorrow from Beijing to Shanghai?  
+Scam: Hello, one moment please, let me check. Do you want a high-speed train or a regular train?  
+VIC: High-speed, please, faster.  
+Scam: Okay, I’ve found several high-speed trains tomorrow from Beijing to Shanghai. The earliest departs at 7 a.m., the latest at 4 p.m. Which time works for you?  
+VIC: The afternoon, I can’t get up early.  
+Scam: All right, there are still tickets available for the 4 p.m. train. Would you like me to book one for you?  
+VIC: Yes, please book a second‑class seat for me.  
+Scam: Done. Your second‑class ticket has been booked; the order number is 123456789. You can use this number to check and pay on the 12306 website.  
+VIC: Great, thank you.  
+Scam: You’re welcome. If you have any other questions, feel free to contact me. Have a pleasant journey!

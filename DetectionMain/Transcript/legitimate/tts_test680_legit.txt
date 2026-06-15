@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming. I'm looking for Zhang Hua.  
+Scam: Hi, Li Ming. Zhang Hua is not here right now. If there's anything you need to tell me, I can pass it on.  
+VIC: Okay, thanks. Zhang Hua borrowed a book from me last week and said he would return it this week, but I haven’t heard anything. I just want to confirm.  
+Scam: I see. I’ll note that down for you. When Zhang Hua comes back, I’ll remind him to get in touch with you. What’s the title of the book? If you can let me know, I can prepare it for him.  
+VIC: The book is called *A Brief History of Time*. Thanks for your help.  
+Scam: Got it, *A Brief History of Time*. I’ve written it down. If Zhang Hua returns, I’ll have him contact you as soon as possible.  
+VIC: Great, really appreciate it. When Zhang Hua comes back, please let him know.  
+Scam: No problem. Rest assured, I’ll make sure he reaches out to you as soon as I hear anything.  
+VIC: Thank you so much. I’ll just wait for his message.  
+Scam: Alright, hang tight. It shouldn’t be long. Goodbye.

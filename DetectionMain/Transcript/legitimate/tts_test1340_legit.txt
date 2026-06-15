@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiaoming. I ordered a cake at your shop yesterday, and I'd like to pick it up today.
+Scam: Hello, Xiaoming. I'm Xiao Zhang from the dessert shop. You did indeed reserve a cake yesterday. What time are you planning to come by?
+VIC: I'll probably come around 3 PM. Will you be open at that time?
+Scam: Our business hours are from 9 AM to 9 PM, so 3 PM is no problem at all.
+VIC: That's great. Does the cake need to be prepared in advance?
+Scam: It's already been prepared for you. You can just pick it up when you arrive.
+VIC: Okay. How much is the cake?
+Scam: You ordered our shop's popular strawberry mousse cake. The price is 258 yuan.
+VIC: So I can just pay when I come to pick it up?
+Scam: Yes, you can pay when you come to collect it. We accept cash, WeChat Pay, Alipay, and various other payment methods.

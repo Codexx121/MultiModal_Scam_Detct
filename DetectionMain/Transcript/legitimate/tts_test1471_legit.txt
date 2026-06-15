@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I bought a washing machine at your store a few days ago, but today I found some problems with it.
+Scam: Oh, that's really troublesome. Could you tell me what the specific issue is?
+VIC: The washing machine makes a lot of noise during the wash cycle, and sometimes it stops working.
+Scam: That really shouldn't happen. We can send a technician to your home for an inspection. When would be convenient for you?
+VIC: That would be great. I'll be home all day tomorrow afternoon. Can you arrange it for tomorrow?
+Scam: Sure, our technician will come to your home around 3 PM tomorrow. Will someone be there?
+VIC: Yes, I'll be home waiting.
+Scam: Alright, I'll note that down. If there are any changes, we'll notify you in advance.
+VIC: Okay, thank you for your help.
+Scam: You're welcome, it's what we should do. If you have any other questions, feel free to contact us anytime.

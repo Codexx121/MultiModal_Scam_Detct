@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaoming. I saw a smartwatch on your website and would like to learn more about it.  
+Scam: Hi Xiaoming, I’m customer service Xiao Zhang. How can I help you?  
+VIC: I’d like to know how long the battery lasts on this watch.  
+Scam: The battery life of this smartwatch is about one week, so you won’t need to charge it frequently under normal use.  
+VIC: What health‑monitoring features does it support?  
+Scam: It supports heart‑rate monitoring, blood‑pressure monitoring, sleep‑quality analysis, step counting, and several other health‑monitoring functions.  
+VIC: Sounds good. I’m actually looking for a watch like this. Can you tell me the price?  
+Scam: The current price is 999 yuan. We also have a limited‑time promotion; you can check the website for details.  
+VIC: Thank you for your help. I’d also like to know how long delivery takes.  
+Scam: We usually ship within 24 hours of placing an order. In most domestic regions, delivery takes three to five days.

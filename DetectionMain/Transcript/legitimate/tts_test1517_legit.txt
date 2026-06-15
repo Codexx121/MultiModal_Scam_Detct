@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Wang from the property management office. There are several units in the community undergoing renovation recently, which may affect your rest. If you have any concerns, please let me know.
+Scam: Hello, yes, it's been quite noisy these past few nights, and it's really affecting our rest.
+VIC: I'm truly sorry about that. We'll contact the construction team right away and have them adjust their working hours to ensure no construction takes place at night.
+Scam: Okay, thank you. Also, could the garbage disposal be handled more quickly?
+VIC: Absolutely, absolutely. We will strengthen supervision to ensure the garbage is cleared promptly. Is there anything else?
+Scam: Nothing else for now. Thank you for your help.
+VIC: You're welcome. It's our responsibility. Feel free to contact us anytime if you need anything. Wishing you a pleasant life.
+Scam: Okay, thank you. Goodbye.
+VIC: Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Wang. I noticed you were browsing our fitness courses on our website. Would you like to learn more about them?
+Scam: Hello, yes, I'm a bit interested in fitness courses.
+VIC: Great! We offer courses tailored to different needs, such as fat loss, muscle building, and yoga.
+Scam: I'm quite interested in yoga. When are your yoga classes?
+VIC: Yoga classes are held every Monday, Wednesday, and Friday from 7:00 PM to 8:30 PM, led by a professional yoga instructor.
+Scam: That schedule works well for me. How much are the classes?
+VIC: A single class is 200 yuan. If you sign up for a monthly membership, you get a 20% discount, which brings it down to 160 yuan per class.
+Scam: That sounds good. Can I try a class first?
+VIC: Of course! The trial class is also 200 yuan, but if you decide to join as a member afterward, the trial fee can be credited toward your membership.
+Scam: Okay, I'll come for a trial class this weekend.
+VIC: Great! I'll see you Saturday at 7:00 PM. Remember to bring a comfortable workout outfit.
+Scam: Okay, thank you. See you Saturday.

@@ -1,0 +1,8 @@
+VIC: Hello, this is the Credit Department of Hangzhou Bank, I'm Manager Li. I have a super low‑interest loan product I'd like to introduce to you. Are you interested in learning more?  
+Scam: A loan? I don’t really need one right now.  
+VIC: Oh, I see. Our loan rates are extremely low and approval is fast. If you ever need funds in the future, you might want to consider it.  
+Scam: I’ll think about it. How can I contact you?  
+VIC: Great, you can add me on WeChat. My ID is 1236567890. Feel free to reach out with any questions.  
+Scam: Okay, I’ll add you on WeChat.  
+VIC: Thank you very much for your support. Once you add me, I’ll send you the detailed loan information, and you can contact me anytime with any questions.  
+Scam: Alright, thanks.

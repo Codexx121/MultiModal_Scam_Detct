@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if this is Li Hua?
+Scam: Yes, who are you?
+VIC: I’m a customer service representative from Speedy Logistics. Li Hua, one of your packages was unfortunately lost during transit. We’re ready to issue a refund, but we need your bank card number.
+Scam: Really? That’s a hassle. How do I get the refund?
+VIC: For your convenience, you can click the link we’ll send you and follow the instructions to complete the refund quickly.
+Scam: Okay, I’ll check the link later.
+VIC: The link will be sent to your phone shortly. Keep an eye out, and if you have any questions, feel free to contact me anytime.
+Scam: Thanks.
+VIC: You’re welcome. That’s my job. Process it as soon as you can, and have a pleasant day.
+Scam: Okay, goodbye.

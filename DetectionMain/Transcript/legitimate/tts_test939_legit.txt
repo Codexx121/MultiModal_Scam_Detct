@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'm looking for Xiao Wang.  
+Scam: Hi, Xiao Li. This is Xiao Wang. What's up?  
+VIC: Are you free this weekend? We're planning a hike and were wondering if you'd like to join.  
+Scam: A hike sounds good. When exactly?  
+VIC: Saturday at 9 a.m. at the park entrance. How does that sound?  
+Scam: Okay, I should be free that day. I can go. Do I need to bring anything?  
+VIC: Bring plenty of water, some light snacks, and sunscreen. If you have one, a trekking pole would be handy.  
+Scam: Got it. By the way, did you check the weather forecast for that day? It shouldn't rain, right?  
+VIC: I checked, and it looks like it'll be sunny. Still, bring a rain gear just in case.  
+Scam: Sounds good. It's a deal. See you Saturday!

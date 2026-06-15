@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. Do you do appliance repair?
+Scam: Hello, yes, we offer a variety of appliance repair services. How can I help you?
+VIC: My washing machine is broken. I was wondering if you could come and fix it at my home?
+Scam: Of course. Could you tell me what the specific issue is and provide your address?
+VIC: The washing machine suddenly stopped working while I was doing laundry. My address is No. 33 Changjiang Road residential complex.
+Scam: Alright, I've noted that down. Generally, we can arrange a technician to visit within one business day. Could you leave me your contact number?
+VIC: Sure, my number is 137-6545-3210.
+Scam: Great, we'll get in touch with you as soon as possible. Is there anything else I can help you with?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Goodbye.

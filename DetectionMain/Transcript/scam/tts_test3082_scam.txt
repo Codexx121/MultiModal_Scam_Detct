@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Who is this?  
+VIC: Hi, I'm Xiao Li from Tianhai Investment Consulting. I saw that you're looking for investment opportunities lately. We have a great project that can guarantee you stable monthly returns. Would you be interested in learning more?  
+Scam: Oh, really? I am interested. Can you tell me more about the project?  
+VIC: Of course. This project focuses on investing in new energy vehicles, which has a very bright outlook. Our company has a professional team handling operations, so it's very safe and reliable. If you're interested, you can click the link I sent you; it contains detailed information about the project, and you can also download our app for more details.  
+Scam: Okay, I'll take a look. Is the link safe?  
+VIC: Absolutely safe. Our company is a legitimate registered entity, so you can rest assured. After you click the link, if you have any questions, feel free to contact me and I'll help you out.  
+Scam: I'll give it a try.  
+VIC: Great! Give it a shot, and if you decide to invest, remember to select our dedicated customer service in the app for easier communication.  
+Scam: Okay, thanks.

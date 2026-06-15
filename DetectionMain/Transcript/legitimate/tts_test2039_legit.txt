@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to book a table for noon tomorrow, is that possible?
+Scam: Hello, of course. How many people will be joining?
+VIC: About five of us.
+Scam: Got it, I've reserved a table for five. Would you like to pre-order any specialty dishes?
+VIC: What do you recommend?
+Scam: Our signature dishes are braised pork, steamed fish, and Kung Pao chicken, all very popular.
+VIC: Then we'll have a portion of steamed fish and Kung Pao chicken.
+Scam: Sure, I've noted those two dishes. Anything else you need?
+VIC: Nothing for now, thank you.
+Scam: You're welcome. If you need anything else, just let us know. See you tomorrow!

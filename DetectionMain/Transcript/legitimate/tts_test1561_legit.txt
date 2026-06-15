@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your restaurant's signature dishes.
+Scam: Hello, our signature dishes include braised pork belly, steamed fish, and kung pao chicken, all of which are very popular with our customers.
+VIC: What are the prices for these dishes?
+Scam: The braised pork belly is thirty-eight yuan per serving. The steamed fish ranges from fifty to seventy yuan depending on the size, and the kung pao chicken is twenty-eight yuan per serving.
+VIC: I'd also like to know your business hours.
+Scam: Our restaurant is open from 10 a.m. to 10 p.m., and on weekends we extend our hours until 11 p.m.
+VIC: If I head over now, will there be any tables available?
+Scam: There are tables available at the moment, but we recommend making a reservation in advance to avoid waiting.
+VIC: Alright, then I'd like to reserve a table for four. I'll be there in about half an hour.
+Scam: Sure, we've reserved it for you. Just give your name when you arrive. We look forward to your visit.

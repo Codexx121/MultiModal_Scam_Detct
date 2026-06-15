@@ -1,0 +1,10 @@
+VIC: Hello, this is Zhongtian Bank, I'm client manager Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve noticed you’re a valued customer of our bank, and we have a special loan program we’d like to recommend to you.  
+Scam: A loan? I’m not looking for that right now.  
+VIC: This loan program is very favorable—no collateral, fast approval, and a low interest rate.  
+Scam: Sounds good, but how do I apply?  
+VIC: It’s simple. Just click the link I’ll send you, fill in some basic information, and we’ll process it quickly for you.  
+Scam: Sending a link? How do I know the link is safe?  
+VIC: We’re a reputable bank, you can rest assured. The link connects directly to our official system.  
+Scam: Alright, I’ll give it a try.

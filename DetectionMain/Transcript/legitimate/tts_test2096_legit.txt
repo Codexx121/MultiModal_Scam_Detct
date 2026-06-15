@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from the e-commerce platform. Your shopping points will be reset to zero at midnight tonight. You haven't used them yet, are you aware of this?  
+Scam: Oh, really? I haven't been online much lately, so I forgot about it.  
+VIC: Yes, those points can offset a lot of cash—almost enough to save you about 4,000 yuan. If you don't redeem them, they'll just go to waste.  
+Scam: What should I do? How do I redeem them?  
+VIC: I've already sent you a free redemption text message. Just click the link in the message, and you'll be taken directly to our redemption page.  
+Scam: Okay, I'll check the text. Besides products, is there anything else I can redeem?  
+VIC: Of course. Our platform offers many options, such as tobacco and alcohol, digital products, and various household items. Take a look and see what you need.  
+Scam: Where did these points come from?  
+VIC: These points are accumulated from your regular purchases or top-ups on our platform—essentially a reward we give you.  
+Scam: Got it, thanks for the reminder. I'll take care of it as soon as possible.  
+VIC: You're welcome. If you have any questions, feel free to contact us. Happy shopping!

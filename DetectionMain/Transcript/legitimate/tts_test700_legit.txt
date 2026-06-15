@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I saw a new phone on your website and would like to know more about it.
+Scam: Hello, Xiao Ming, I'm customer service representative Xiao Wang. I'm very happy to assist you. Which phone are you interested in?
+VIC: The one you recommend on the homepage—it looks pretty good.
+Scam: That's our latest flagship phone, with top‑of‑the‑line specs and excellent camera performance. What specific information would you like to know?
+VIC: Mainly the price and delivery time.
+Scam: The phone is priced at 3,999 yuan, and if you place an order now we’ll ship it within three business days.
+VIC: Okay, do you have it in stock?
+Scam: Yes, we have plenty of inventory, so you can purchase with confidence.
+VIC: How do I place an order?
+Scam: You can register an account on our website, select the phone you want, add it to the cart, and then proceed to checkout. If you need any help, feel free to contact me.

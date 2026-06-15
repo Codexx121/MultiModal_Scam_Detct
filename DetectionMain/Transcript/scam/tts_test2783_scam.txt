@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, I'm a customer service representative from XYZ Bank. I see that you previously applied for a loan on our platform, but it was not approved due to incomplete documentation. I can help you resubmit the required documents to ensure this time the approval goes through.  
+Scam: Oh, really? How do I do that?  
+VIC: It's simple. Just download our bank’s official app and follow the prompts to resubmit your documents.  
+Scam: Okay, how do I download the app?  
+VIC: You can search for our bank’s name in your phone’s app store and download the official app, or I can send you a direct download link.  
+Scam: Just send me the link then, that’s easier.  
+VIC: Sure, hold on a moment—I’ll send it right away. By the way, to ensure your personal information is secure, I’ll send you a verification code via SMS. Please tell me the code when you receive it so we can confirm it’s really you.  
+Scam: Okay, I’ll wait for your text.

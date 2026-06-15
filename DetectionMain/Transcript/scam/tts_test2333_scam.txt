@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from Construction Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We’ve just launched a special loan promotion that can give you a 300,000 yuan standby fund, unsecured and at a low interest rate.  
+Scam: I’ve never opened an account with your bank. How do I apply?  
+VIC: It’s simple—if you have a stable source of income, you can apply. I can send you a link; just click it and fill in the information, and you can apply quickly.  
+Scam: A link? Is it safe?  
+VIC: Absolutely safe, it’s the official link from our bank. Just click it and follow the prompts.  
+Scam: Alright, I’ll give it a try.  
+VIC: Okay, I’ll send it to you right away. After you fill out the information, we’ll review it as soon as possible. If you have any questions, you can contact me.  
+Scam: Got it, thank you.

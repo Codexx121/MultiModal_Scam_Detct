@@ -1,0 +1,11 @@
+VIC: Hello, this is a JD.com customer service representative. You recently purchased an item on our platform, but we found that there might be an issue with the logistics, and we need your cooperation to resolve it.  
+Scam: Oh, really? I did buy a piece of clothing a few days ago, but I haven't received any notice about a problem.  
+VIC: Here's the situation: we checked your order in our system and found an abnormal logistics record, possibly a lost delivery. To compensate you, we need you to provide some information so we can process a refund.  
+Scam: What information do I need to provide?  
+VIC: Just your name, mobile number, and bank card number. We'll transfer the refund to your bank card within 24 hours.  
+Scam: Okay, how should I provide that information?  
+VIC: You can add my dedicated customer service WeChat ID. I'll send you a QR code; scan it to add me, then send the information to me.  
+Scam: WeChat? I'm not very comfortable with that. Is there any risk?  
+VIC: Rest assured, all JD customer service WeChat accounts are real-name verified, so there’s no problem. If you’re still uneasy, you can add me first, and I’ll send you an identity verification document. Once you confirm it’s correct, you can provide the information.  
+Scam: Alright, send me the QR code and I’ll add you on WeChat.  
+VIC: Sure, just a moment—I’ll send it right away.

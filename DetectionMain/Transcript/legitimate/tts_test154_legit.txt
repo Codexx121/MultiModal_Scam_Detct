@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food delivery platform. I noticed you've ordered takeout from us a few times recently. How has your experience been?
+Scam: Pretty good, thanks.
+VIC: That's great to hear. By the way, we're running a new promotion right now. As long as you order from us for a week straight, you'll get one free takeout meal.
+Scam: Really? That's awesome.
+VIC: Yes, all you need to do is write "join the promotion" in the order notes, and our system will log it.
+Scam: Okay, I'll keep that in mind. Are there any other promotions?
+VIC: Yes, we also have a first-order discount for new users, but you've already used that one. Also, we have special discounts on select dishes every Wednesday, so keep an eye out for that.
+Scam: Okay, thanks for letting me know.
+VIC: You're welcome. Feel free to reach out anytime if you have any questions. We hope you'll continue to support our platform.
+Scam: Definitely will, thanks.

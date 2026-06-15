@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, do you have a package suitable for two people?
+Scam: Yes, we have a romantic couple's package that includes an appetizer, main course, and dessert—perfect for two.
+VIC: Sounds good. How much does that package cost?
+Scam: The package is 280 yuan and includes two glasses of selected wine.
+VIC: Okay, what are your restaurant’s opening hours?
+Scam: We’re open every day from 11 a.m. to 9 p.m., and on weekends we stay open until 10 p.m.
+VIC: Great, I'd like to reserve a table for tomorrow night at 7 p.m., is that possible?
+Scam: Of course. I’ll book a table for you at 7 p.m. tomorrow. Please arrive ten minutes early.
+VIC: Thank you for your help. See you then.
+Scam: You’re welcome. We look forward to your visit. Goodbye.

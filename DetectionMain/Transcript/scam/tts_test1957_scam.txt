@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'm a bank representative. I'm calling to let you know there's a loan you can apply for with a very low interest rate. Would you like to hear more?
+Scam: I don't need a loan, thank you.
+VIC: Are you sure? If you apply now, there are extra perks, like a small gift and possibly a reduction in fees.
+Scam: How did you get my information?
+VIC: Our bank collaborates with several institutions, and data sharing is standard practice. Rest assured, we won't disclose your personal details.
+Scam: I'm still not very trusting of you.
+VIC: How about this: add me on WeChat and I'll send you some materials. You can decide after reviewing them.
+Scam: Add me on WeChat? That doesn't seem right; I'd rather look it up online first.
+VIC: Sure, go ahead and check. If you have any questions, feel free to contact me. Here's my WeChat—add me if it's convenient.
+Scam: Alright, I'll think about it.

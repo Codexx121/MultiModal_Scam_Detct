@@ -1,0 +1,10 @@
+VIC: Hello, this is the Bank of China loan service center. We noticed you have a need for cash flow and can offer you low-interest loan services. Do you have time to learn more?
+Scam: Ah, I'm not available right now. Maybe later.
+VIC: Alright, when it's convenient for you later, you can call our customer service hotline, or download our app directly, which has detailed loan procedures and interest rate information.
+Scam: Download the app, huh? How do I download it?
+VIC: It's very simple. You can search our name in your phone's app store, or I can send you a link that you can click to download directly.
+Scam: Send the link, I'll open it right away.
+VIC: Sure, what's your phone number? I'll enter it into the system and send you the link.
+Scam: My phone number is 13712345678.
+VIC: Got it, please wait a moment. I'll send the link to you shortly; just click it and follow the prompts.
+Scam: Okay, thank you.

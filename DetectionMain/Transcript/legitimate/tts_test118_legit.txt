@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your barbecue service.
+Scam: Hello, I'm happy to help you. Our barbecue service is very popular. What would you like to know?
+VIC: I'd like to know your business hours. And do you have an outdoor barbecue area?
+Scam: Our business hours are from 11 AM to 10 PM, seven days a week. Yes, we do have an outdoor barbecue area, and it's especially popular when the weather is nice.
+VIC: Does the outdoor barbecue area need to be reserved in advance?
+Scam: The outdoor barbecue area does require advance booking, especially on weekends and holidays. You can let me know when you're planning to come, and I can check availability for you.
+VIC: I'd like to come this weekend, with about five people.
+Scam: Sure, for this weekend, both Saturday and Sunday are available. Which day works better for you?
+VIC: Sunday works for me, arriving around 3 PM.
+Scam: Great, Sunday at 3 PM. I'll reserve an outdoor barbecue area for a party of five. Please make sure to arrive on time, and feel free to contact us in advance if anything changes.
+VIC: Alright, thanks for your help. We'll be there on time. Goodbye.
+Scam: You're welcome. We look forward to seeing you. Goodbye.

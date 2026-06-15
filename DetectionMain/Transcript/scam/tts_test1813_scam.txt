@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a loan specialist from the bank, handling loan inquiries and processing.  
+Scam: Hello, I'm Mr. Li. How can I help you?  
+VIC: Mr. Li, we understand you might have a need for working capital. Our bank currently offers a low‑interest, fast‑approval loan product that would be perfect for you.  
+Scam: Really? I do need some funds to expand my small business.  
+VIC: Yes, Mr. Li, this product is well suited to your needs. To speed up the application process, I need you to first download our bank’s official app and then follow the prompts to fill in the required information.  
+Scam: Okay, I'll download it right away. What do I do after downloading?  
+VIC: After downloading, open the app, tap “Quick Loan” on the home screen, then enter your basic information and loan request. Once you submit, I’ll review it as soon as possible.  
+Scam: Sounds convenient. I’ll do it now. Do I need to prepare any documents?  
+VIC: Just have your ID card, business license, and the last year’s financial statements ready. You can upload those documents directly within the app.  
+Scam: Got it. I’ll prepare them. Thank you, Mr. Xiao Zhang.

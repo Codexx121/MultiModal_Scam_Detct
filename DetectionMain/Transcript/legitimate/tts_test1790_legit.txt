@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: I'd like to inquire about your haircut services. When can I make an appointment?
+Scam: Hi, our haircut service hours are quite flexible. You can let me know roughly what time slot you'd like to book, and I'll check availability for you.
+VIC: I was wondering if tomorrow at 3 PM would work?
+Scam: Tomorrow at 3 PM works. That time slot is still fairly open, so you're welcome to come then.
+VIC: Great, I'll come by tomorrow at 3 PM then.
+Scam: Sounds good. We'll be expecting you at the shop tomorrow at 3 PM. Please remember to bring your ID card, as we require registration here.
+VIC: Got it, thank you.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. Have a great day.

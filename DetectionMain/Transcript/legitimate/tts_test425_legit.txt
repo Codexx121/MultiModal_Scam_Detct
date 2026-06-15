@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: I saw that your store has a coffee machine. Could you tell me more about it?  
+Scam: Of course! This is our latest model. It’s very easy to use and comes with a variety of coffee modes.  
+VIC: How much does this coffee machine cost?  
+Scam: The price is 3,800 yuan, and we also offer a one‑year free warranty.  
+VIC: Oh, my finances are a bit tight right now. Can I pay in installments?  
+Scam: Yes, we support installment payments—up to twelve months, with a 30% down payment.  
+VIC: What documents do I need to prepare?  
+Scam: Just provide your ID card and bank card information. Once we approve your application, we can set up the installment plan.  
+VIC: Okay, I’ll think about it. Thanks for your help.  
+Scam: You're welcome. If you have any questions, feel free to ask anytime.

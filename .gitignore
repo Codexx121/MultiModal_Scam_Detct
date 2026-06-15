@@ -1,0 +1,54 @@
+# ============================================
+# Python virtual environments
+# ============================================
+.venv/
+venv/
+env/
+virtualenv/
+
+# ============================================
+# Python cache & build artifacts
+# ============================================
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ============================================
+# Jupyter Notebook checkpoints
+# ============================================
+.ipynb_checkpoints/
+
+# ============================================
+# Model checkpoints — upload to Hugging Face
+# ============================================
+DetectionMain/checkpoints/
+
+# ============================================
+# Pre-computed features / cached data — upload to Hugging Face
+# ============================================
+AudioMain/outputs/cached_features/
+
+# ============================================
+# Large model outputs / embeddings — upload to Hugging Face
+# ============================================
+FusionMLP/outputs/raw_embeddings.npz
+FusionMLP/outputs/*_fusion.npz
+
+# ============================================
+# VS Code settings
+# ============================================
+.vscode/settings.json
+
+# ============================================
+# Test audio files — upload to Hugging Face
+# ============================================
+MultiModal_runner/Tescases/*.wav
+
+# ============================================
+# OS files
+# ============================================
+Thumbs.db
+.DS_Store

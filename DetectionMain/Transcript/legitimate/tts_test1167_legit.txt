@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. Are you still hiring?
+Scam: Hello, Xiao Zhang. We are still hiring. Which position would you like to learn about?
+VIC: I'd like to know about the marketing promotion position. What are the requirements?
+Scam: The marketing promotion position mainly requires good communication skills and teamwork spirit, as well as some creative planning ability. Do you have relevant work experience?
+VIC: In my previous job, I was responsible for some small-scale marketing events and also participated in brand promotion projects. I felt fairly comfortable handling them.
+Scam: I see. Your experience sounds quite in line with our job requirements. You could send me your resume, and we can discuss further.
+VIC: Sure, I'll send it to you this afternoon. My contact name is Xiao Zhang.
+Scam: Got it, Xiao Zhang. I'll keep an eye out for your resume. If there are any questions, I'll contact you as soon as possible.
+VIC: Thank you. I hope I'll have the chance to join your team.
+Scam: We look forward to having you on board too. Have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to consult a customer service representative.  
+Scam: Hello, I’m a customer service representative. How can I help you?  
+VIC: I recently found a phone on your platform that I’m interested in. I’d like to know its exact specifications and price.  
+Scam: Sure. Could you tell me which model it is? That way I can look up more detailed information for you.  
+VIC: It’s the black one, model X10 Pro.  
+Scam: Okay, let me check. The X10 Pro is a hot seller on our platform. In terms of specs, it uses the latest processor with an octa‑core CPU, 8 GB of RAM, and 128 GB of storage. The screen is 6.5 inches with a resolution of 2000 × 1080. The front camera is 3.2 MP, and the rear camera is a 48 MP main sensor plus a 20 MP ultra‑wide lens. The battery capacity is 4,200 mAh and it supports fast charging. As for the price, it’s currently listed at 3,599 CNY on our platform.  
+VIC: Sounds good. Does your platform offer any after‑sales service for phones?  
+Scam: We offer a seven‑day no‑reason return policy and a free replacement within fifteen days. All products also come with a one‑year official warranty. If you encounter any issues while using the phone, feel free to contact our customer service at any time and we’ll resolve it as quickly as possible.  
+VIC: Thank you for the detailed information. I’ll think it over and decide.  
+Scam: You’re welcome. If you have any questions, feel free to ask. We hope our service satisfies you. Have a pleasant day. Goodbye!

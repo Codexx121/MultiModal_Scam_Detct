@@ -1,0 +1,12 @@
+VIC: Hello, I saw your listing for a single room for rent on 58.com and I'd like to learn more about it.
+Scam: Hello, yes, we do have a single room available for rent. Do you have any specific questions?
+VIC: Well, I'd like to know what the rent is for the room and what kind of facilities are inside.
+Scam: The rent is 1,200 yuan per month. The room comes with a bed, a desk, and a wardrobe. The bathroom is shared, but it's kept very clean.
+VIC: The bathroom is shared? How is the bathroom usage arranged?
+Scam: The bathroom is shared among three people, but we've all agreed to take turns cleaning it and keeping it tidy, so you don't need to worry about hygiene.
+VIC: Okay, can I come take a look at the room?
+Scam: Of course. You could come by this weekend. Would that work for you?
+VIC: Would this Saturday afternoon work?
+Scam: Sure, how about 3 PM on Saturday? I'll be waiting for you then.
+VIC: Great, I'll be there at 3 PM on Saturday. Thank you.
+Scam: You're welcome. Feel free to reach out if you have any other questions. See you on Saturday.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'm at the entrance of your community. Can you come out for a moment?
+Scam: Hi, Xiao Zhang. I'll be down in a moment, just wait a bit.
+VIC: Okay, I'll be here. Hurry down.
+Scam: Got it. I'll come out quickly, don't worry.
+VIC: Alright, I have a bit of business to attend to. Let me know when you arrive.
+Scam: Sure, I'll call you as soon as I get out.
+VIC: By the way, I brought you something. Remember to take it home.
+Scam: Sure, I'll remind you.
+VIC: So hurry down, I'll be waiting for you.
+Scam: I'll be down right away, don't worry.

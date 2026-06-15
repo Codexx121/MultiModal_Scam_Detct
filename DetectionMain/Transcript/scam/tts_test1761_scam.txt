@@ -1,0 +1,11 @@
+VIC: Hello  
+Scam: Hello, who is this?  
+VIC: Hi, I'm Xiao Zhang from the Tianhe branch of Agricultural Bank. We have a support program for small and medium-sized enterprises that you might be interested in.  
+Scam: Oh, what are the specific policies?  
+VIC: Here's the deal: our bank is offering an unsecured loan of 500,000 yuan with a very low interest rate and fast approval—perfect for your current situation.  
+Scam: Really? How do I apply?  
+VIC: You can click the link we provide, fill in some basic information, and our account manager will get in touch with you as soon as possible.  
+Scam: How do you send me the link?  
+VIC: Add me on WeChat and I'll send you the link there; it's more convenient.  
+Scam: Okay, what's your WeChat ID?  
+VIC: My WeChat is a123456789, please add me.

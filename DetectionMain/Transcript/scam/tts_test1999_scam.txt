@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Guangfa Bank. I'm Customer Service Manager Zhang. We noticed you’ve encountered some issues while using your credit card recently, so we’re reaching out to offer assistance.  
+Scam: Oh, really? I have indeed been having a problem—my credit card won’t go through.  
+VIC: Yes, we reviewed your account and found that your credit card may have been mistakenly blocked. To help resolve this, we need you to provide some information.  
+Scam: What information do you need from me?  
+VIC: Please give us the last four digits of your ID number and the security code on the back of your credit card; we need to verify them.  
+Scam: Sure, the last four digits of my ID are 1234, and the security code on the back of the card is 567.  
+VIC: Thank you for your cooperation; we’ve recorded that. To resolve the issue quickly, we recommend you download our official app, which can handle these matters faster.  
+Scam: Okay, how do I download it?  
+VIC: Just click this link. We’ll send you a text message containing the download link—very convenient and quick.  
+Scam: Got it, I’ve received the text. I’ll download it right away.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'm looking to buy a new phone—could you recommend one for me?  
+Scam: Hello, Xiao Zhang, of course. Do you have any specific requirements for the new phone? For example, budget range, preferred brand, or needed features?  
+VIC: My budget is around 5,000 to 6,000 yuan. I like photography, so I need a high‑resolution camera.  
+Scam: Got it. Based on that, I’d suggest you consider the latest Xiaomi model. Its camera is excellent, especially in low‑light conditions.  
+VIC: The new Xiaomi sounds good. How's the battery life?  
+Scam: It has a 4,000 mAh battery, which easily lasts a full day under normal use, and it supports fast charging.  
+VIC: That sounds like a fit for me. Is it in stock right now?  
+Scam: Yes, we have inventory. If you’re interested, I can reserve one for you.  
+VIC: Great, I’ll reserve one. How fast is your delivery?  
+Scam: We usually ship within 24 hours of ordering, and depending on your address, it should arrive in about two to three days.

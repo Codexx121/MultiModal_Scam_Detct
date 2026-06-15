@@ -1,0 +1,10 @@
+VIC: Hello, this is the food court customer service. You previously reserved a dinner at our restaurant, and there's one hour left until your reservation time. When roughly will you arrive?
+Scam: Hello, I just left the office and might be a bit late; I should be there around 7:30.
+VIC: Okay, please travel safely. We'll hold a table for you, just come straight over when you arrive.
+Scam: Alright, thank you, I'll be careful on the way.
+VIC: By the way, do you have any special dietary requirements? For example, not eating spicy food or any food allergies.
+Scam: I don't eat spicy food, everything else is fine.
+VIC: Got it, we'll keep that in mind. When you arrive, just look for our server and they'll take you to your reserved seat.
+Scam: Okay, thank you very much for the reminder, see you then.
+VIC: You're welcome, we look forward to your visit. Take care on the road.
+Scam: Alright, goodbye.

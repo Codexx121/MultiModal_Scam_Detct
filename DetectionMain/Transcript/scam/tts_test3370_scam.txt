@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager at Rural Commercial Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we’ve just launched a low‑interest loan product that’s perfect for cash‑flow needs. I wonder if you’d be interested in learning more?  
+Scam: I actually do have some funding needs right now. Could you tell me the details?  
+VIC: Of course. Our loan requires no collateral and the approval is fast. You can first download our bank’s official app, which has a dedicated loan section where you can see all the details.  
+Scam: Download the app? Is it safe?  
+VIC: Our bank’s app is very secure, there’s absolutely no risk—rest assured. In fact, I’ve prepared a special promo code for you so you can get an even lower rate. Just enter the code ABC123456 in the app and you’ll see the specifics.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. If you encounter any issues while using it, feel free to contact me directly. My phone number is 13800138000.  
+Scam: Alright, thank you.

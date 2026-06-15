@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, what can I do for you?
+VIC: This is Xiao Li from the neighborhood property management. I'm calling today to remind you that you still have 300 yuan in unpaid utility bills. You can come by and take care of it whenever it's convenient for you.
+Scam: Okay, I got it. I'll go this afternoon, around four o'clock, is that alright?
+VIC: Four o'clock works. Our property management center is open from 9 a.m. to 6 p.m. You can come find me directly when you arrive.
+Scam: Alright, I'll head over then. Also, the garbage collection area in the neighborhood has been a bit messy lately. Do you have any plans to address that?
+VIC: We've already taken note of the issue you raised. We're coordinating with the cleaning company to increase the frequency of cleaning, and we'll also step up waste sorting awareness campaigns.
+Scam: That's good to hear. I hope everyone can pay attention and help keep the environment clean.
+VIC: Absolutely. Thank you very much for your suggestion and support. We'll implement the improvements as soon as possible.
+Scam: Alright, thanks. See you this afternoon then.

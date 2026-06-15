@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello, who's this?
+VIC: This is Xiao Wang. Is it convenient for you to talk right now?
+Scam: Oh, Xiao Wang! I'm doing well, go ahead.
+VIC: I just saw your post about selling a used computer. Is that real?
+Scam: Yes, I do have a used computer for sale. Are you interested in taking a look?
+VIC: Yes, I'm planning to buy one, mainly for office work. How's the performance of yours?
+Scam: Pretty good. I mainly used it for office work and the occasional gaming, and it ran very smoothly.
+VIC: What about the price?
+Scam: Let me see... I originally bought it for over five thousand, and I'm looking to sell it for four thousand.
+VIC: Four thousand? That's a reasonable price. I'll come by tomorrow to check it out, and if everything looks good, I'll take it.
+Scam: Sure, what time tomorrow works for you?
+VIC: I'll come by around two in the afternoon. Is that okay?
+Scam: That works. See you tomorrow at two o'clock then.

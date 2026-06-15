@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li? I'm Manager Zhang from Huaxia Bank.
+Scam: Yes, hello Manager Zhang.
+VIC: The thing is, our bank has just launched a new wealth management product with high returns and low risk. I wonder if you'd be interested in learning more?
+Scam: Oh, really? What's it about?
+VIC: This product offers an annualized return of up to 10% and is principal-protected. If you're interested, you can click the link I’ll send you, download our official app, and after registering you’ll see the details.
+Scam: Sounds good, I can give it a try.
+VIC: Great, I’ll send you the link right away. Just click it and follow the prompts.
+Scam: Okay, I’ll wait for the link.
+VIC: Sure, please hold on. The link has been sent to you. Feel free to contact me anytime if you have questions.
+Scam: Thanks, I’ll take a look.

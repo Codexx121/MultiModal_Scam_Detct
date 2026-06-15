@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from an e-commerce platform. I'm calling because you have a large amount of points in your account that are about to expire.
+Scam: Oh, really? How come I didn't notice?
+VIC: Yes, you've accumulated two hundred thousand points in your account, which can be redeemed for approximately three thousand yuan worth of goods. If you don't use them by midnight tonight, they'll be reset to zero.
+Scam: Then I'd better check it out right away. How do I use these points?
+VIC: Open our platform's app, click on the points redemption section on the homepage, select the items you want, and use your points to offset the cost directly.
+Scam: Alright, I'll go take a look right now.
+VIC: Sure, feel free to contact me anytime if you have any questions. We have a wide variety of products available, including daily necessities, electronics, and food vouchers.
+Scam: That's really great. I'll see what's suitable. Thanks for the reminder.
+VIC: You're welcome. Feel free to reach out anytime if you have any questions. Happy redeeming!
+Scam: Alright, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, this is Taobao customer service. One of your packages was accidentally lost during transit. We can process a refund for you. Is that convenient?  
+Scam: Oh, really? What should I do?  
+VIC: Yes. To make it easier for you, you can click the link to download our official app; the refund will be faster that way.  
+Scam: Okay, how do I download it?  
+VIC: Just open your phone’s browser, enter this link, and follow the prompts to install it.  
+Scam: Alright, I’ll give it a try.  
+VIC: If you run into any problems during installation, feel free to contact me. Once it’s installed, register an account and submit your refund request, and we’ll process it as soon as possible.  
+Scam: Okay, thanks.

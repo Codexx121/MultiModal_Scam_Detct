@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: I'm Xiao Li from Alibaba's AliExpress customer service. The product you recently purchased on our platform has a quality issue, and we need to process a refund for you.
+Scam: Really? How do I apply for the refund?
+VIC: To make it easier for you, I can provide a refund link. Click the link and follow the prompts to complete the refund.
+Scam: Okay, which link are you referring to?
+VIC: The link is http://example.com/refund. Click it and enter your order number and payment information.
+Scam: Got it, I'll do it right away.
+VIC: Great, let me know once you've finished, and I'll handle the next steps.
+Scam: Sure, thank you for your help.
+VIC: You're welcome. If you have any questions, feel free to contact me. Have a nice day. Goodbye.
+Scam: Goodbye.

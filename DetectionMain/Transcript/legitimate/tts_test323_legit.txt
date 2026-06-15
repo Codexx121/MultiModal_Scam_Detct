@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hi
+VIC: Do you have any special dishes today?
+Scam: Today we have garlic broccoli and braised pork on special. Broccoli is 10 yuan per serving, braised pork is 15 yuan per serving.
+VIC: I'd like to reserve a window seat, if possible.
+Scam: Sure, our window seats are very popular. What time would you like to book?
+VIC: Around 7 p.m., roughly.
+Scam: Got it, I'll reserve a window table for two at 7 p.m. Is that okay?
+VIC: That works, thank you.
+Scam: You're welcome. Please arrive about ten minutes early and we'll have your seat ready.

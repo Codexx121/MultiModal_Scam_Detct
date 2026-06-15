@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Xiaoxiao?  
+Scam: Yes, it is. Who are you?  
+VIC: I'm a loan officer from Zhongnan Bank. I see you have an excellent credit record, so we can offer you an unsecured loan with a very favorable rate. Do you have any funding needs right now?  
+Scam: Really? That's great, I actually need some money at the moment.  
+VIC: Excellent. To speed up the loan approval, I need you to provide some personal information, including your ID number, bank account, and mobile phone number.  
+Scam: Okay, how should I give you that information?  
+VIC: You can fill it out on our official website, or just click the link I’m sending you—that's more convenient and faster.  
+Scam: Alright, I’ll click the link right away.  
+VIC: Good. After you click the link, just follow the prompts. If you have any questions, feel free to contact me. Wish you a smooth process!  
+Scam: Thanks, I’ll get started now.

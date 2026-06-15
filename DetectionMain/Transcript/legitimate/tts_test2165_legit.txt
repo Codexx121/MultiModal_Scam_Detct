@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Meituan Waimai. There is a small issue with your delivery order that needs to be confirmed.  
+Scam: Hello, what’s the problem?  
+VIC: While your order was in transit, the rider discovered that the restaurant you ordered from currently does not have the dish you requested; they recently updated their menu.  
+Scam: Oh, what should we do?  
+VIC: The restaurant suggests replacing it with another dish of the same price range. Would you agree?  
+Scam: Then just give me a similar dish, as long as the price is about the same.  
+VIC: Okay, I’ll contact the restaurant right away to arrange that. Please hold on a moment while we confirm the details of your order again.  
+Scam: Alright, thank you.  
+VIC: You’re welcome—this is what we’re here for. If you have any other requests or suggestions, feel free to let me know at any time.  
+Scam: No, that’s all for now. Thanks.

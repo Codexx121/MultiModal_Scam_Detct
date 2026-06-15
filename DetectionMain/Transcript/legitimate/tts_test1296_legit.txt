@@ -1,0 +1,14 @@
+VIC: Hello, can I make an appointment for a haircut at your place?
+Scam: Hello, yes, of course. We have some openings available right now. What time would you like to book?
+VIC: What services do you offer?
+Scam: We offer basic haircuts, perms, hair coloring, and more. Do you have any specific needs?
+VIC: I'd like to get a short haircut. Do I need to make an appointment?
+Scam: Yes, to ensure the quality of our service, we do require an appointment. You can pick a time, and I'll help you arrange it.
+VIC: How about the weekend?
+Scam: Weekends tend to be busier, but let me see if I can fit you in. Which day specifically?
+VIC: How about Saturday afternoon?
+Scam: Sure, we have an opening at 3 PM on Saturday. Does that work for you?
+VIC: That works, let's go with Saturday at 3 PM then.
+Scam: Great, Saturday at 3 PM. I'll send you a confirmation text beforehand. Is there anything else I can help you with?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. We look forward to seeing you. Goodbye.

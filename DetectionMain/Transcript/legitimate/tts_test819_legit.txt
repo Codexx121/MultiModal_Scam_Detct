@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask how to make a haircut appointment.  
+Scam: Hello, you can book directly by phone or come to the shop; just provide your preferred time and name.  
+VIC: How far in advance should I book?  
+Scam: We recommend booking one to two days ahead so we can schedule you.  
+VIC: Okay, is tomorrow at 2 PM okay?  
+Scam: Yes, tomorrow at 2 PM. We offer a variety of haircut services—do you have any special requests?  
+VIC: I’d like a short, fresh cut.  
+Scam: Got it, we’ll assign a stylist who specializes in short hair. Anything else I can help with?  
+VIC: No, that's all, thank you.  
+Scam: You're welcome, see you tomorrow.

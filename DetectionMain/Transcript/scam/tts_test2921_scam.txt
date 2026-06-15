@@ -1,0 +1,10 @@
+VIC: Hello, this is Shenzhen Bank, I'm client manager Xiao Li.  
+Scam: Hello, Xiao Li, what can I do for you?  
+VIC: The thing is, we've noticed your company's recent performance is excellent, and we'd like to recommend a special corporate loan service.  
+Scam: Oh, a loan? I currently have sufficient funds.  
+VIC: This loan service is very flexible, with a limit up to two million, a very favorable interest rate, and you can repay early at any time with no fees.  
+Scam: Sounds good, but I need to think it over.  
+VIC: Sure, I understand. To make it easier for you to get more information, I have a dedicated link that you can click to view the detailed loan plan directly.  
+Scam: A link? How do I click it?  
+VIC: You can receive the link via SMS, or just add me on WeChat and I'll send it to you.  
+Scam: Okay, I'll add you on WeChat.

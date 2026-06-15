@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Good afternoon, this is a customer service representative from Huaxing Bank. We have detected some irregular activity on your recent transactions with us and need your cooperation to verify the details.  
+Scam: What irregular activity?  
+VIC: It appears there are suspicious transactions on your account. To prevent any loss of funds, we need you to provide some information.  
+Scam: What information do you need?  
+VIC: Please provide your bank card number and the verification code so we can proceed with the next step of verification.  
+Scam: Okay, my card number is 625086765 and the verification code is 3692.  
+VIC: Thank you for your cooperation. We are now processing your issue. By the way, we have a high‑yield investment project—would you be interested in learning more?  
+Scam: Yes, I’m interested. Can you give me more details?  
+VIC: Of course. To make it easier for you, you can click this link or download our app, which contains detailed investment information.  
+Scam: Okay, I’ll download it right away.

@@ -1,0 +1,10 @@
+VIC: Hello, is this Boss Li?  
+Scam: Hello, yes, who am I speaking with?  
+VIC: I'm Manager Wang from Shanghai Investment Consulting Co. We’ve just launched a high‑return investment product that’s perfect for small‑ and medium‑sized business owners. Would you like to hear more?  
+Scam: Oh, an investment product—how does the return look?  
+VIC: This product can achieve an annualized return of up to 12 %, with very low risk. Many clients have already earned solid profits from it.  
+Scam: Sounds good, but I’m not very familiar with this kind of investment. How does it work?  
+VIC: It’s simple. Just download our official app, register an account, and you can start investing. If it’s inconvenient now, I can send you a link to check later.  
+Scam: Send the link, I’ll look at it later.  
+VIC: Sure, give me a moment and I’ll send it over. Also, on the registration page in the link, you must fill in your real information so we can provide you with the best service.  
+Scam: Okay, thank you.

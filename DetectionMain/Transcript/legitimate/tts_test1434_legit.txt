@@ -1,0 +1,10 @@
+VIC: Hello, I saw one of your new energy vehicles online and would like to learn more about it.
+Scam: Hello, I'm happy to help you. What specific information would you like to know about the new energy vehicle?
+VIC: I'd like to know the approximate range of this model and how long it takes to charge.
+Scam: This new energy vehicle has a range of approximately four hundred kilometers. In fast-charging mode, it takes about one hour to charge up to eighty percent, while slow charging takes about eight hours.
+VIC: That sounds good. What's the price of this vehicle?
+Scam: The selling price is around two hundred thousand, but we currently have a promotional campaign, so you can enjoy a certain discount.
+VIC: What exactly is the discount?
+Scam: The specific discount amount depends on the configuration you choose. You can come to the store for a detailed discussion, or leave your contact information, and our sales consultant will get in touch with you.
+VIC: Okay, let me add your WeChat first, and we can talk in detail later.
+Scam: Sure, here's my WeChat ID. Add me, and we can stay in touch anytime.

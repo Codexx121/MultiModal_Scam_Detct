@@ -1,0 +1,14 @@
+VIC: Hello, this is the Shenzhen Bank Loan Center. We offer low-interest loan services. I was wondering if you currently have any funding needs?  
+Scam: Hello, I don't have any needs in that area right now.  
+VIC: I understand. However, if you ever need it in the future, you might consider our bank’s loan services. To make it easier for you to consult later, may I add you on WeChat?  
+Scam: Sure, you can add me on WeChat.  
+VIC: Great! May I add you with this WeChat ID?  
+Scam: Sure, go ahead.  
+VIC: Okay, I’ll note “Xiao Li” as the remark. Please approve the request shortly.  
+Scam: Okay, okay.  
+VIC: By the way, we also have a small investment and wealth management app that contains many high-quality investment projects with good returns. You might want to download it and take a look.  
+Scam: Oh, fine, I'll download it.  
+VIC: Thank you very much. If you have any questions, feel free to contact me anytime.  
+Scam: Okay, thanks.  
+VIC: You're welcome. Have a pleasant day, goodbye.  
+Scam: Goodbye.

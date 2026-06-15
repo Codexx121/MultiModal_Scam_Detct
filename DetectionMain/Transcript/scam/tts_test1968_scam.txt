@@ -1,0 +1,15 @@
+VIC: Hello, this is the Bank of China Financial Customer Service Center, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I do for you?  
+VIC: We've noticed that you've been using our credit card recently, and we want to inform you about a new promotional offer.  
+Scam: What promotion?  
+VIC: We have a high-limit credit card upgrade service that can give you a lower interest rate and a higher credit limit.  
+Scam: Sounds good, how do I apply?  
+VIC: It's very simple—you just need to click this link, fill in the required information, and we'll review it as soon as possible.  
+Scam: A link? How do you send it to me?  
+VIC: I can send you a text message with the link; just click on it.  
+Scam: Okay, go ahead and send it.  
+VIC: Sure, I'll send it right away. Also, you can download our official app for more convenient operation.  
+Scam: What's the app called?  
+VIC: The app is called "Bank of China Financial Assistant"; you can search for it in the app store.  
+Scam: Okay, I'll give it a try.  
+VIC: Thank you. If you have any questions, you can contact me directly. Have a great day!

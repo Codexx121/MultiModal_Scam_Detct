@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to reserve a table for 7 p.m. tomorrow.  
+Scam: Hello, we can help you book a table. How many people will be in your party?  
+VIC: There are four of us.  
+Scam: Got it, a reservation for four has been arranged for 7 p.m. tomorrow, correct?  
+VIC: Yes, and could you tell me what dishes you recommend?  
+Scam: Our recommended dishes are the signature beef, steamed sea bass, and garlic broccoli—all highly praised by our guests.  
+VIC: They all sound great; I'll try them then. By the way, do you offer free parking?  
+Scam: We have a partner parking lot nearby that provides free parking for you, as long as your bill reaches 200 yuan.  
+VIC: Okay, I'll make sure to bring the car tomorrow. Thanks a lot.  
+Scam: You're welcome. If you need anything else, feel free to contact us. We look forward to your visit!

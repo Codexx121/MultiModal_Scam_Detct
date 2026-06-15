@@ -1,0 +1,11 @@
+VIC: Hey, can you hear me?
+Scam: Yeah, I can. My signal's pretty good. How about you?
+VIC: I'm good too. By the way, I was wondering if you’re free this Sunday?
+Scam: Sunday? I should be free. What’s up?
+VIC: We’re planning a picnic out in the suburbs. Want to join us?
+Scam: Sounds good, I’d love to. What time are we leaving?
+VIC: We’re meeting at the subway station at 9 a.m. and then heading out together.
+Scam: Alright, 9 a.m. meetup. Do I need to bring anything?
+VIC: Bring some snacks, water, and a simple lunch. We’ll have a barbecue on our side.
+Scam: Got it, I’ll get ready. See you Sunday!
+VIC: See you Sunday. Drive safe.

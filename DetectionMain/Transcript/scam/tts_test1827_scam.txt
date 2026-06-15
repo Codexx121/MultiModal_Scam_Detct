@@ -1,0 +1,10 @@
+VIC: Hello, this is the loan service center of Shenzhen Development Bank. You previously inquired about our loan products, and our loan policies have recently been adjusted. We can offer you lower interest rates and more flexible repayment options.  
+Scam: Hello, I don't have any loan needs at the moment.  
+VIC: Oh, that's a real pity. But did you know that this policy adjustment is aimed at better serving our existing customers? Since you’ve taken a loan with us before, we have a special offer: just click the link and you can see the detailed loan plan.  
+Scam: I'm not comfortable going online, and honestly I'm not interested in loans.  
+VIC: That's really unfortunate, but if you change your mind, you can contact me anytime. My phone number is 12345678901. Also, to make it easier for you to learn about our services, I can send the link to your phone—just a tap and you’ll have all the information.  
+Scam: Fine, you can send it to me to take a look.  
+VIC: Sure, I’ll send it right away. Once you receive it, please take a look, and feel free to contact me with any questions.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. I hope our service can help you. By the way, we also have a dedicated app you can download; after registering, there are even more offers waiting for you.  
+Scam: I’ll check out the app as well.

@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Yeah, the new phone you ordered has arrived. When can you come pick it up?  
+Scam: Oh, okay. I'm free this afternoon. Can I come by to pick it up?  
+VIC: Sure. What time in the afternoon works for you?  
+Scam: Around three o’clock.  
+VIC: Alright, we’ll be waiting for you at the shop at three.  
+Scam: Okay, thanks. Also, when will the headphones I ordered yesterday be shipped?  
+VIC: Your headphones have already been scheduled for shipment; they should arrive tomorrow.  
+Scam: That’s great, thanks for your help.

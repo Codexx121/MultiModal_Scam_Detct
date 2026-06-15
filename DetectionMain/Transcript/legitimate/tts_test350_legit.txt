@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from the e‑commerce platform. Your shopping points are set to expire tonight at midnight. Haven't you used them to redeem any products yet?  
+Scam: No, I haven't. Why didn't I receive any SMS reminder about the points?  
+VIC: Oh, the text might have been blocked by your phone. Those points are accumulated from your regular purchases and can be used to offset cash payments.  
+Scam: How do I use these points?  
+VIC: You can select items on our platform and apply points to deduct the corresponding amount—it's very convenient.  
+Scam: But I haven't seen anything I like.  
+VIC: We currently have many promotions—electronics, home goods, apparel, and shoes all have great discounts. Feel free to take a look.  
+Scam: What happens if the points expire?  
+VIC: If you don't use them before midnight tonight, they'll be cleared. I recommend you log in to the platform as soon as possible to check and use them.  
+Scam: Okay, I'll check right away. Thanks for the reminder.  
+VIC: You're welcome. If you have any other questions, just contact me. Happy shopping!

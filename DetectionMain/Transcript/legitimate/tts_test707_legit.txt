@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the subway exit.  
+Scam: Hey, hi, I just got off the subway. Did you see me?  
+VIC: I didn't see you. What are you wearing?  
+Scam: I'm in a blue jacket and wearing a hat.  
+VIC: Oh, I see you now. Walk a little to the left.  
+Scam: Got it, I see you, coming over right away.  
+VIC: Hold on a sec, let me check the time. We still need to hurry to dinner.  
+Scam: Okay, I know. There's a nice restaurant over there; let's eat there.  
+VIC: Sure, I've been to that place before, it's good.  
+Scam: Then let's go there. Let's move.

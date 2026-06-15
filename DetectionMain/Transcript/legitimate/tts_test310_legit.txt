@@ -1,0 +1,11 @@
+VIC: Hello, this is City Gourmet Restaurant. Have you ever dined with us before?  
+Scam: Oh, hi. I’ve been here once; it was pretty good.  
+VIC: Great! We’ve just launched some new dishes and would love to invite you to try them. Do you have any time soon?  
+Scam: Hmm, I might be busy this week. How about next week?  
+VIC: Next week we’re free Monday through Friday, both at noon and in the evening. Which slot works best for you?  
+Scam: Tuesday night might work, but I need to confirm the exact time.  
+VIC: Could you give me a rough time? I can reserve a table in advance.  
+Scam: Around seven o’clock, but it might be a bit later.  
+VIC: No problem. We’ll hold a seat for you until half‑past seven. If you arrive a little late, just let one of our servers know.  
+Scam: Okay, thanks. See you then.  
+VIC: You’re welcome. Looking forward to your visit. Goodbye.

@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, is there something you need?
+VIC: Oh, right, I wanted to ask if you need housekeeping services for your newly moved‑in home.
+Scam: Yes, we do. We just moved in and a lot of things are still unpacked.
+VIC: What specific services do you need?
+Scam: Mainly cleaning and organizing, plus the kitchen and bathroom cleaning.
+VIC: Okay, we can provide a full post‑move‑in cleaning package, including deep cleaning of the kitchen and bathroom.
+Scam: How is the price calculated?
+VIC: It depends on the area and the exact requirements. For a house around 100 square meters, our package is 500 yuan.
+Scam: Got it. When can you come?
+VIC: We usually need a one‑day advance appointment. Is tomorrow convenient?
+Scam: Tomorrow afternoon works. Around what time will you arrive?
+VIC: We'll try to be there before 2 p.m. Does that work?
+Scam: Yes, that’s fine. I’ll be waiting for you.

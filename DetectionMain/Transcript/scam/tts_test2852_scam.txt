@@ -1,0 +1,10 @@
+VIC: Hello, this is the Tianhe Branch of the Agricultural Bank of China. I am your client manager, Xiao Li.  
+Scam: Hello, what can I do for you?  
+VIC: We have noticed some irregular activity on your account recently. For your financial security, we need your cooperation to verify a few details.  
+Scam: Oh, what do I need to do?  
+VIC: Please log in to our bank’s official app and follow the prompts to confirm your identity information.  
+Scam: Okay, I’ll download it right away.  
+VIC: Thank you for your cooperation. After downloading, please complete the identity verification as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Okay, I understand.  
+VIC: By the way, if you have any questions, you can add me on WeChat. My WeChat ID is 13800000000, and I’ll be available to help you anytime.  
+Scam: Okay, thank you.

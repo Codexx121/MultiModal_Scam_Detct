@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li. We just stocked a new batch of electronic products at our store. I wanted to ask if you'd be interested in taking a look.  
+Scam: Hello, Xiao Li. I'm actually planning to replace my phone soon. Do you have any recommendations?  
+VIC: We’ve just received several high‑value‑for‑money phones, ranging from flagship to mid‑range models. Do you have any specific requirements regarding price or brand?  
+Scam: My budget is around 3,000 yuan. I’d prefer a well‑known brand with good battery life and camera performance.  
+VIC: For about 3,000 yuan, we have a phone from brand X with excellent specs—large battery, great photo quality, and there’s a current promotion. Are you interested?  
+Scam: Sounds good. What color and storage options does this phone have?  
+VIC: It comes in black, blue, and white, and you can choose either 128 GB or 256 GB. Which configuration do you prefer?  
+Scam: I’d like the blue, 256 GB version. Are there any discounts for buying it now?  
+VIC: The blue 256 GB model is part of a special promotion: you get a 10% discount and a free case plus a screen protector—very cost‑effective.  
+Scam: Great, I’ll go ahead and buy it. Do you support cash on delivery?  
+VIC: Absolutely. You can choose cash on delivery; we’ll ship within three days and notify you of the exact delivery time.  
+Scam: Okay, I’ll wait for your notice. Thanks for the recommendation, Xiao Li.  
+VIC: You’re welcome. Feel free to contact me with any questions. Hope you enjoy it. Goodbye!

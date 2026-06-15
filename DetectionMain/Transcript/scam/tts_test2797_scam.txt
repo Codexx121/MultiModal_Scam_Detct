@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Liu, a customer service representative from Huaxing Bank. Do you have any recent funding needs?  
+Scam: Hello, I do have a funding need, but I'm not very familiar with the loan process.  
+VIC: No problem, we have a dedicated fast-loan channel. You just need to provide some basic information, and we can approve quickly and disburse the funds promptly.  
+Scam: What information do I need to provide?  
+VIC: You only need to give your ID number, mobile phone number, and bank card details, and we’ll handle the rest quickly.  
+Scam: I see. How can I be sure you’re legitimate?  
+VIC: We have a proper business license; you can click this link to view our qualification certificates.  
+Scam: Okay, I’ll take a look.  
+VIC: After you click the link, the page will show detailed information, and there’s an online customer service representative to answer any questions.  
+Scam: I see it now. How do I apply?  
+VIC: Click the “Apply” button on the page, fill in your information, and we’ll review it as soon as possible. If we need any additional documents, we’ll contact you.  
+Scam: Alright, I’ll give it a try.

@@ -1,0 +1,13 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is Xiao Zhang. I previously introduced you to our company's investment and wealth‑management projects. We now have a new high‑yield product, and I’d like to know if you’re interested.  
+Scam: Oh, are there any special offers?  
+VIC: Yes. This product is specifically for our existing clients. The first fifty investors will receive an extra ten percent return, and the minimum investment is only ten thousand yuan.  
+Scam: Sounds good. How do I get involved?  
+VIC: Great! Just download our app, register an account, and then purchase the product through the app.  
+Scam: Download the app? Where do I get it?  
+VIC: Just click this link and you can download it.  
+Scam: Okay, I’ll try it.  
+VIC: If you run into any problems during the download, feel free to contact me. Also, to ensure your funds are safe, I need you to provide a verification code. I’ll text it to you, and you’ll tell me the code.  
+Scam: Sure, I’ll wait for the text.  
+VIC: The code has been sent. Please check.

@@ -1,0 +1,3 @@
+VIC: Hello, I'm your bank security advisor. I'm calling because we've detected unusual activity on your account and need you to confirm some information to protect your funds.  
+Scam: Oh, really? That's scary. I haven't used this card much lately—can you tell me what's going on?  
+VIC: Our system shows multiple out-of-area transactions on your account in the past 24 hours. To ensure your account's safety, we need to verify your identity immediately. Could you please provide your ID number?

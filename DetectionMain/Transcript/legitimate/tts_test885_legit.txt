@@ -1,0 +1,10 @@
+VIC: Hello, is this a Volkswagen 4S dealership?  
+Scam: Hello, yes, this is a Volkswagen 4S dealership. How can I help you?  
+VIC: I’m looking to buy a new car and would like to learn about the Volkswagen Lavida models you have.  
+Scam: Sure, the Volkswagen Lavida is a very popular model here. It offers excellent fuel economy and spacious interior. Would you like details on the specific configurations and pricing?  
+VIC: Yes, I’d like to know the base configuration and price for this model.  
+Scam: The base Lavida comes with a 1.5L naturally aspirated engine, a manual gearbox, reverse radar, a multifunction steering wheel, and more. The base model is priced at 119,800 yuan.  
+VIC: That sounds good. Do you have any in stock? I plan to come by this weekend.  
+Scam: We currently have stock available, so you can come in for a test drive. For this weekend, you could choose Saturday at 10 a.m. or 2 p.m. Which time works better for you?  
+VIC: Saturday at 10 a.m. works. I’ll be there.  
+Scam: Great, we’ll be waiting for you at 10 a.m. on Saturday. If you have any other questions, feel free to contact our customer service. Have a nice day, goodbye!

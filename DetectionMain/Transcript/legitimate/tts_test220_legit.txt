@@ -1,0 +1,10 @@
+VIC: Hello, I'm a server at the fast‑food restaurant. You previously ordered from us, and I have some promotions to share with you.  
+Scam: Hi, what promotions do you have?  
+VIC: We’re currently offering a combo that originally costs 120 yuan, but now it’s only 80 yuan, plus a free side dish.  
+Scam: Oh, that sounds good. When does this promotion end?  
+VIC: It runs until the end of this month. If you’re interested, you can place an order anytime through our app.  
+Scam: Okay, I’ll check it out right now.  
+VIC: Great! If you run into any problems while ordering, feel free to contact me. My phone number is 400‑123‑456.  
+Scam: Thanks for the heads‑up. I’ll order shortly.  
+VIC: No problem. Looking forward to your order—enjoy your meal!  
+Scam: Thanks, goodbye.

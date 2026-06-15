@@ -1,0 +1,14 @@
+VIC: Hello, is this Xiao Ming Fast Food?
+Scam: Hello, yes, this is Xiao Ming Fast Food. How can I help you?
+VIC: I'd like to learn about your menu, especially your specialty dishes.
+Scam: Sure, our specialties are Kung Pao Chicken, Fish-Fragrant Shredded Pork, and Mapo Tofu, all very popular.
+VIC: How much is a serving of Kung Pao Chicken?
+Scam: Kung Pao Chicken is 30 yuan per serving, and if your order exceeds 100 yuan you can enjoy a 10% discount.
+VIC: Oh, I see. I want to place a reservation for tonight for about eight people. Do you offer delivery?
+Scam: Absolutely, we provide free delivery and will include a complimentary hot and sour soup.
+VIC: Great, I'll order around 6 p.m. tonight. Can you deliver on time?
+Scam: No problem, we'll make sure it arrives before six. Please give me your address in advance.
+VIC: My address is Unit 2, Building 3, Tian'an Community.
+Scam: Got it, Unit 2, Building 3, Tian'an Community. We'll deliver on time. Anything else you need?
+VIC: No, that's all, thank you.
+Scam: You're welcome. Enjoy your meal, goodbye.

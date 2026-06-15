@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from the e‑commerce platform. I’d like to remind you that the shopping points in your account are about to expire.  
+Scam: Oh, really? I had no idea I had points.  
+VIC: When you shopped with us before, the system automatically awarded you some points.  
+Scam: Why didn’t I get a notification?  
+VIC: It’s possible your email or phone settings are filtering them. No worries—you can log in now to check your points.  
+Scam: Okay, I’ll log in and see.  
+VIC: Once you’re logged in, you can view the point details in your account information. If you have any questions, feel free to contact me.  
+Scam: What can I do with the points?  
+VIC: You can redeem them for products or use them as cash discounts on our platform—very convenient.  
+Scam: I’ll go check right away. Thanks.  
+VIC: You’re welcome. If you need anything else, just let me know. Happy shopping!

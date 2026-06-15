@@ -1,0 +1,19 @@
+VIC: Hello, this is the customer service of the car rental company. You previously booked a Passat from us. Has there been any change to your pickup time?  
+Scam: Hello, no changes. I’m currently handling the certification of my driver’s license.  
+VIC: Okay, we will deliver the car to the pickup location before 6 p.m. You don’t need to arrive early.  
+Scam: Will you deliver the car to the pickup location first?  
+VIC: Yes, we will arrive at the pickup location ahead of time and wait for you.  
+Scam: Alright, as long as it arrives before 6 p.m. that’s fine.  
+VIC: Also, I need to remind you of the usage rules. When we hand over the car, the fuel tank is full, and you must return it full as well.  
+Scam: I understand that.  
+VIC: Additionally, we offer a travel protection service, similar to insurance, which can reduce out‑of‑pocket costs you might incur during the rental period.  
+Scam: Does the fee I paid when renting not include insurance?  
+VIC: The fee covers the vehicle cost and basic service fee, but it does not include travel protection. If you don’t purchase travel protection and an incident such as a scratch occurs, you will be responsible for repair costs up to 1,500 yuan.  
+Scam: Got it. If it exceeds 1,500, will you cover the excess?  
+VIC: Yes, any amount over 1,500 will be handled through insurance.  
+Scam: Okay, I understand. The rental terms are similar to before.  
+VIC: If you need any changes or additional services, you can let me know before pickup.  
+Scam: Thank you. I’ll finish the driver’s license certification first.  
+VIC: Once the certification is complete, I’ll deliver the car to the pickup location.  
+Scam: That’s fine, just deliver it there.  
+VIC: No problem, see you then.

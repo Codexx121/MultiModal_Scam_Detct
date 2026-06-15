@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang from Huaxin Bank. There's a big-spending promotion on your credit card—would you like to hear about it?  
+Scam: Sure, go ahead.  
+VIC: Great, we have a limited-time offer: if you purchase selected items through the link we recommend, you get a 50% discount plus a fancy gift. Are you interested?  
+Scam: Sounds good, how does it work?  
+VIC: Very simple—just click the link I send you, choose the product, and pay with your credit card.  
+Scam: Okay, send me the link.  
+VIC: Will do. To ensure your information is secure, I need your mobile number so we can send the link.  
+Scam: My phone number is 13812345678.  
+VIC: Got it, 13812345678. I’ll send the link right away. Once you receive it, open it as soon as possible—the promotion is only good for one day.  
+Scam: Okay, thanks.

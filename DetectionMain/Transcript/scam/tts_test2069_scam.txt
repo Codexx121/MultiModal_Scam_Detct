@@ -1,0 +1,11 @@
+VIC: Hello, this is Shenzhen Bank, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed you recently applied for a loan with our bank. Do you need urgent cash flow?  
+Scam: I never applied for a loan.  
+VIC: It might be a system error, but if you need funds we can offer an unsecured loan with no waiting for approval.  
+Scam: Really? What do I need to do?  
+VIC: Just download our bank app, register an account, and fill in some basic information to apply.  
+Scam: Download the app? Where do I get it?  
+VIC: You can scan the link I send you to download it directly.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, if you encounter any issues during the process, feel free to contact me.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Zhang Weiqiang, a client manager from China Construction Bank.  
+Scam: Hi, what can I do for you?  
+VIC: We recently launched a very attractive credit loan with a very low interest rate—just 0.02%.  
+Scam: Oh, I'm not really interested in a loan.  
+VIC: That's a shame. This loan is perfect for friends who need cash flow.  
+Scam: No, thank you.  
+VIC: If you ever have any funding needs, feel free to contact me. I have a link with detailed information about the loan.  
+Scam: A link? I'm not comfortable opening links.  
+VIC: That's unfortunate, but you can also download our bank’s official app to learn more.  
+Scam: Okay, I’ll consider it. Thank you.

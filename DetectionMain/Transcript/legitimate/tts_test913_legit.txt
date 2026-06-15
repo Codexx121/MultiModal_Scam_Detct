@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the park entrance and I can't find the way. Could you give me directions?  
+Scam: Hello, you're at the park entrance, right? Go to the right, and at the first intersection turn left. Keep going straight and you'll reach your destination.  
+VIC: Right, then left at the first intersection. Okay, I'll give it a try.  
+Scam: That's right. If you come to a large fountain, it means you're on the right track.  
+VIC: A fountain? Got it, thanks.  
+Scam: You're welcome. Anything else I can help with?  
+VIC: Not for now. I'll contact you if anything comes up.  
+Scam: Sure, feel free to reach out anytime. Have a great day.  
+VIC: Thanks, goodbye.  
+Scam: Goodbye, have a wonderful day.

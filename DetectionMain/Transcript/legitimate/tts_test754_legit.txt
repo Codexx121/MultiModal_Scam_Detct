@@ -1,0 +1,10 @@
+VIC: Hello, this is the hair salon, I'm customer service representative Xiao Li. You previously booked a haircut service for tomorrow at 2 p.m.; could you confirm if that time works for you?  
+Scam: Hello, tomorrow at 2 p.m. is fine, thanks for the reminder.  
+VIC: Great, when you come tomorrow, please remember to bring your membership card. We have special discounts for members.  
+Scam: Sure, I’ll bring my membership card. Also, could you tell me roughly how much this haircut will cost?  
+VIC: Based on your last cut and style, the fee should be around 360 yuan. If you want any additional treatment services, there may be extra charges.  
+Scam: Got it, I’ll just come by tomorrow then.  
+VIC: Yes, when you arrive tomorrow you can go straight to the front desk and we’ll take care of you. One more thing: if your schedule changes, please let us know an hour in advance to avoid any inconvenience.  
+Scam: Okay, I’ll keep that in mind. Thanks for the reminder.  
+VIC: You’re welcome. Have a great day, see you tomorrow.  
+Scam: Alright, see you tomorrow. Goodbye.

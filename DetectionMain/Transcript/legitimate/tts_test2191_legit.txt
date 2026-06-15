@@ -1,0 +1,14 @@
+VIC: Hello, I'd like to book a table for tomorrow at noon.  
+Scam: Hi, which restaurant are you booking at?  
+VIC: Your place, the new French restaurant.  
+Scam: Okay, tomorrow at noon, how many people?  
+VIC: Four.  
+Scam: Four people, would you like a window seat?  
+VIC: If possible, that would be best.  
+Scam: Sure, we can arrange a window seat for you. Do you have any special dietary requirements?  
+VIC: No special requests, just a bit lighter dishes.  
+Scam: Got it, we’ll keep the flavors mild. May I have your name and contact details to confirm the reservation?  
+VIC: My name is Li Hua, phone number 1-3-4-5-6-7-8-9-0.  
+Scam: Thank you, Mr. Li. Your reservation is confirmed for tomorrow at noon, four people, window seat. We’ll have everything ready in advance. If you need anything else, feel free to contact us.  
+VIC: Thank you.  
+Scam: You're welcome. Enjoy your meal. Goodbye.

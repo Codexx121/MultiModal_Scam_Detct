@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, I'm a client manager from Dongguan Bank. I saw that you recently have a loan need. We have a low‑interest loan product that’s perfect for you. Would you be interested in learning more?  
+Scam: A loan, huh? What are the conditions?  
+VIC: Our loan product is very flexible—no collateral, no guarantor, and the fastest approval is same‑day disbursement. All you need to do is provide some basic personal information to apply.  
+Scam: How do I apply?  
+VIC: It’s very simple. Just click this link, fill out the required information, and our customer service team will contact you as soon as possible.  
+Scam: A link? How do you send it to me?  
+VIC: You can receive the link via SMS, or you can add me on WeChat and I’ll send it to you.  
+Scam: WeChat? Add you on WeChat?  
+VIC: Yes, adding me on WeChat is more convenient. My WeChat ID is dlbank888. You can add me right away and we can communicate anytime.

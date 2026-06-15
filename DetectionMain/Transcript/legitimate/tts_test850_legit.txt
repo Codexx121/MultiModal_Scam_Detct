@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I want to buy a phone and saw your store has a promotion, so I’d like to inquire.  
+Scam: Hi Xiao Li, I’m Xiao Zhang from customer service. How can I help you?  
+VIC: I’m interested in a particular phone, but I’m not sure if it’s in stock. Could you check for me?  
+Scam: Of course. Could you tell me the exact model?  
+VIC: It’s the latest flagship, black, with a 12‑plus 256‑GB configuration.  
+Scam: Got it. I’ll check right away. Please hold on a moment.  
+VIC: Okay, thank you.  
+Scam: I’ve found it. The phone is still in stock, but the quantity is limited. If you’re interested, I’d recommend placing an order soon.  
+VIC: That’s great. I’d also like to know if there are any current promotions for purchasing.  
+Scam: Buying this phone now qualifies you for a discount on the total price, and you’ll also earn store points that can be used on your next purchase.

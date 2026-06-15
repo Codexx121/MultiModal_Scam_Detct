@@ -1,0 +1,10 @@
+VIC: Hello, this is Mr. Zhu. I came here last time looking for a cleaning job. I was wondering if there are any positions available for me now?
+Scam: Oh, Mr. Zhu, hello. I remember you. You came in last time for the supervisor position. You're fifty-nine years old, right?
+VIC: That's right, I'm fifty-nine. Although I'm a bit older, I'm in good spirits and I'm not afraid of hard work.
+Scam: Well, the supervisor position might not be a good fit for you, as it requires some management experience and physical stamina. However, we do have some general cleaning positions available. Would that work for you?
+VIC: Sure, sure. I've done cleaning work before, so I can handle that.
+Scam: Great. Would you be able to come to our company for an interview? We can arrange that for you.
+VIC: Yes, I'm free tomorrow morning. I can come around ten o'clock.
+Scam: Alright, I've noted that down. Tomorrow morning at ten, just come directly to our company reception and someone will take care of you.
+VIC: Great, thank you. See you tomorrow then.
+Scam: You're welcome. See you tomorrow. Have a safe trip.

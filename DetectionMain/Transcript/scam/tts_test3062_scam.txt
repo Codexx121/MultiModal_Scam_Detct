@@ -1,0 +1,19 @@
+VIC: Hello, this is a customer service representative from East China Bank. We’ve noticed that your activity on our platform has been quite high recently, and we’d like to know if you have any funding needs.
+
+Scam: Oh, hello. I don’t have any funding needs, thank you.
+
+VIC: That’s fine, but we currently have a very good loan program with a very low interest rate and fast approval. Would you consider it?
+
+Scam: Hmm, that sounds good. How does it work exactly?
+
+VIC: It’s very simple. You just need to download our app and fill in some basic information, and we’ll review it quickly.
+
+Scam: Download the app? Where do I download it from?
+
+VIC: You can just click this link, and we’ll send it to your phone. After you click it, you can download it.
+
+Scam: Okay, I’ll give it a try.
+
+VIC: Great! If you have any questions after downloading, feel free to contact me. My phone number is 13812345678.
+
+Scam: Okay, thank you.

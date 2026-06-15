@@ -1,0 +1,16 @@
+VIC: Hello?  
+Scam: Oh, hi.  
+VIC: Hi, I'm Xiao Wang. I just passed by your store and saw a job posting at the entrance. I’d like to ask a few questions.  
+Scam: Oh, hello, Xiao Wang. Yes, we are indeed hiring new staff.  
+VIC: What positions are you mainly looking to fill?  
+Scam: Mainly cashiers and sales associates. They’ll be responsible for greeting customers, handling cash, stocking shelves, and other related tasks.  
+VIC: What are the working hours like?  
+Scam: We run a two‑shift system. The morning shift is from 9 a.m. to 5 p.m., and the evening shift is from 3 p.m. to 10 p.m.  
+VIC: And what about the pay?  
+Scam: Base salary plus commission. The base is 3,000 yuan per month, and the commission is based on sales.  
+VIC: Sounds reasonable. What documents should I bring for the interview?  
+Scam: Just bring your ID card and résumé; we’ll get a quick sense of your background.  
+VIC: Okay, can I come in for an interview at 3 p.m. tomorrow?  
+Scam: Sure, 3 p.m. tomorrow. We’ll meet at the store.  
+VIC: Great, thanks. See you tomorrow.  
+Scam: See you tomorrow. Goodbye.

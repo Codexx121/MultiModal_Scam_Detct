@@ -1,0 +1,12 @@
+VIC: Hello, is this a good time to talk?
+Scam: Hello, yes, what can I do for you?
+VIC: I'm calling to ask about your fried chicken combo at your store. I heard it's really delicious.
+Scam: Yes, that's right, our fried chicken combo is very popular. We have the original flavor and a spicy version. Which one would you like to try?
+VIC: I'd like to try the spicy one. Can the spice level be adjusted?
+Scam: Of course. Our fried chicken comes in mild, medium, and extra spicy. You can choose according to your preference.
+VIC: Then I'll go with medium spicy. What are your business hours?
+Scam: We open at 11 AM and close at 10 PM. When would be a good time for you to come by?
+VIC: I can come by around 5 PM today. Do I need to make a reservation in advance?
+Scam: No, you can just come directly. However, if it's busy, you might have to wait a little.
+VIC: Alright, thank you. I'll head over around 5 PM then.
+Scam: Great, see you then. Hope you'll love our fried chicken.

@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hello, this is Xiao Zhang. I just bought a piece of clothing from your store, but when I got home, I found the size doesn't fit. I'd like to exchange it for a larger size. Is that possible?
+VIC: Hello, Xiao Zhang, of course. What item did you buy, and what size was it?
+Scam: It's the blue T-shirt, size M. I'd like to exchange it for a size L.
+VIC: Sure, we have size L in stock. You can come directly to the store to exchange it, or we can also mail it to you. Which option is more convenient for you?
+Scam: I'd prefer to come to the store. What's the address?
+VIC: Sure, our store is on the third floor of the downtown plaza. When you come, just head up to the third floor and look for us.
+Scam: Got it. I'll come by around 2 PM this afternoon, if that works?
+VIC: That works. We'll be in the store at 2 PM waiting for you. Just come find us then.
+Scam: Great, thanks. See you then.
+VIC: You're welcome. See you then.

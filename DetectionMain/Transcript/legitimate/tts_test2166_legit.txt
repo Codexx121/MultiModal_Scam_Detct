@@ -1,0 +1,12 @@
+VIC: Hello, this is Zhang Ming. I bought a sofa from your company before, and I need to inquire about after-sales service.  
+Scam: Hello, I’m customer service specialist Xiao Wang. How can I help you?  
+VIC: The sofa I have has a problem lately—the seat cushion has collapsed a bit. I’d like to know if you offer repair services.  
+Scam: Yes, we do. We provide on-site repair service. Please give me your address and contact details, and we’ll arrange a technician to visit as soon as possible.  
+VIC: Okay, the address is Room 302, Unit 1, Building 3, Xìngfú Community, and the phone number is 13800138000.  
+Scam: Got it. We usually schedule a visit within two business days. Please keep your phone available.  
+VIC: I see. What if I’m not at home these next few days?  
+Scam: You can let us know your exact schedule in advance, and we’ll try to arrange the visit according to your availability.  
+VIC: That’s great. I’ll be home between 3 p.m. and 5 p.m. tomorrow; can you arrange to come during that window?  
+Scam: Sure, we’ll do our best to schedule the visit within that time frame. If anything changes, we’ll contact you beforehand.  
+VIC: Thank you for your help. I look forward to your service.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. Have a pleasant day. Goodbye.

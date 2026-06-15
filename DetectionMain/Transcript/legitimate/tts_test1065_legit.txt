@@ -1,0 +1,10 @@
+VIC: Hello, I'm a server at this restaurant. Is there anything I can help you with?
+Scam: Hello, I'd like to know what your signature dishes are and how much they cost.
+VIC: Our signature dishes are braised pork belly and steamed fish. The braised pork belly is thirty-five yuan per serving, and the steamed fish is fifty yuan per fish.
+Scam: Those dishes sound great. What are your restaurant's hours of operation?
+VIC: We're open every day from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+Scam: Great, I'm planning to come by on Saturday evening at 7 p.m. Do I need to make a reservation in advance?
+VIC: Weekends tend to be quite busy, so I'd recommend booking ahead to make sure you get a table.
+Scam: Then I'd like to reserve a table for four right now, if that's okay?
+VIC: Of course. I've reserved a table for four at 7 p.m. on the weekend for you. See you then.
+Scam: Great, thank you for your help. See you then.

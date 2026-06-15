@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I just got off the plane. Are you waiting for me at the airport?
+Scam: Oh, yes, I'm waiting for you at the airport. Have you gotten off the plane?
+VIC: Yeah, I just got off. I'm waiting for my luggage right now.
+Scam: Alright, after you get your luggage, go directly to the parking garage, level B3, section H. I'll be waiting for you there.
+VIC: Okay, B3, section H. I've got it. About how long will it take to get there?
+Scam: It should take about fifteen minutes after you get your luggage. I'll be waiting here.
+VIC: Then I'll call you when I get there, so you don't have to wait the whole time. Is that okay?
+Scam: Sure, call me when you arrive. That way I can head down ahead of time.
+VIC: Okay, see you in a bit. Be careful on the way.
+Scam: Alright, stay safe. See you soon.

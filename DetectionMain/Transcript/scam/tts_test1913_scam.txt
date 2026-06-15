@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a credit manager at Agricultural Bank. We have a special opportunity for customers in Dongguan who have social security or housing fund contributions—a low‑interest credit loan with an interest rate of just 0.02. Do you have any funding needs right now?  
+Scam: Hello, I don’t have any needs at the moment.  
+VIC: Oh, I see. Actually, this loan is very advantageous. If you ever need cash flow, you can consider it. We also have a dedicated app that lets you check the loan status anytime.  
+Scam: An app? That sounds convenient.  
+VIC: Yes, it’s very convenient. You can scan the QR code I sent to download the app, and after registering you’ll get many promotional offers.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. After you download it, if you encounter any problems you can contact me anytime. Also, we’ll need some personal information, such as your ID number and bank account, for verification.  
+Scam: Alright, I understand.  
+VIC: Thank you for your cooperation. Once the verification is approved, we’ll disburse the funds as soon as possible. Feel free to reach out with any questions, and have a pleasant day.  
+Scam: Thanks, goodbye.

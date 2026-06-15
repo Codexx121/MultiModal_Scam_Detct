@@ -1,0 +1,4 @@
+VIC: Hello, I am a wealth management advisor from XX Investment Company. Our company has recently launched a guaranteed investment product with an annualized return of up to 20%. Would you be interested in learning more about it?  
+Scam: Oh, that sounds great! I actually have a bit of spare money right now and I'm not sure how to invest it. A 20% return sounds pretty good—could you give me a detailed introduction?  
+VIC: It seems you are still cautious about investing. That's fine; if you become interested in the future, feel free to contact me anytime. Have a pleasant day! Goodbye.  
+Scam: Alright, goodbye. Thank you, and I'll reach out if I need anything.

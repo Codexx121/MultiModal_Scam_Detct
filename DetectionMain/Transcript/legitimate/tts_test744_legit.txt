@@ -1,0 +1,10 @@
+VIC: Hello, hi.  
+Scam: Hello, how can I help you?  
+VIC: I'd like to know if you have any coats suitable for winter.  
+Scam: Yes, we have a variety of coats that are both warm and stylish. Are you looking for a long or a short style?  
+VIC: Long, preferably wool.  
+Scam: Great, we have some wool coats that are very warm. Do you have any color preference?  
+VIC: Black, it’s easier to keep clean.  
+Scam: We have black long wool coats in stock, priced at 680 yuan. You can come in to try them on.  
+VIC: Can I come over right now?  
+Scam: Of course, we’re open now. Our address is 108 Xingfu Road. Welcome!

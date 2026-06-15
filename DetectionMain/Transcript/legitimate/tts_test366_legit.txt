@@ -1,0 +1,15 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I'm Xiaoming. I saw a phone in your store that caught my eye and I’d like to ask a few questions.  
+Scam: Hi Xiaoming, what can I help you with? Which phone are you interested in?  
+VIC: It’s the newest smartphone you have. I read online that it has great features.  
+Scam: Yes, that model is one of our best‑sellers. It has a high‑resolution display and the latest processor, making it perfect for everyday use and gaming.  
+VIC: Sounds good. How much does it cost?  
+Scam: The price is 3,800 yuan. We’re running a promotion right now, and you could also receive a free gift with purchase.  
+VIC: Oh, a free gift? What is it?  
+Scam: The gift includes a phone case and a 100‑yuan accessory voucher—quite a bargain.  
+VIC: Okay, I’ll think about it. If I decide to buy, can I just come straight to your store?  
+Scam: Absolutely. Feel free to visit anytime. If you’re sure you want to buy, you can call ahead to reserve a slot and avoid waiting in line.  
+VIC: Thanks. I’ll consider it and get back to you.  
+Scam: You’re welcome. If you have any questions, just let us know. We look forward to seeing you. Goodbye!  
+VIC: Goodbye.

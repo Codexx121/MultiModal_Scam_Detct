@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello.
+VIC: Hi, this is Xiao Wang from the Credit Center at China Construction Bank. We recently launched a special loan program and I’d like to see if you have any funding needs.
+Scam: Hmm, I don’t really need a loan right now.
+VIC: Oh, I see. But if you ever do, we can offer very flexible repayment options and attractive interest rates. May I add you on WeChat? You can contact me anytime if you need anything.
+Scam: Sure, you can add me on WeChat.
+VIC: Great! My WeChat ID is my phone number, 13800138000. Please add me.
+Scam: Okay, I’ll add you.
+VIC: Thank you. If you ever have any funding needs, feel free to reach out. I won’t bother you further. Goodbye.
+Scam: Goodbye.

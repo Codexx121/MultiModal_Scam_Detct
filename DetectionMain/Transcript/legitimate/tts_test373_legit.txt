@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to ask if you have any rooms for rent over there?  
+Scam: Hello, yes, we have rooms for rent. Where are you now?  
+VIC: I’m at the bus stop here, around the city square.  
+Scam: Okay, if you’re near the city square, walk straight along the main road and turn right at the second traffic light.  
+VIC: Oh, right, turn right at the second traffic light, and then?  
+Scam: Then you’ll see a bank. Next to the bank is a small alley; walk straight down that alley and you’ll reach the place.  
+VIC: Okay, is the room a single or a shared one?  
+Scam: We have both single rooms and shared rooms. The single room rents for 1,500 yuan per month, and the shared room is 800 yuan.  
+VIC: Does the room have air conditioning and internet?  
+Scam: Yes, every room is equipped with air conditioning and internet, so you can relax.  
+VIC: Alright, I’ll come by later to take a look.  
+Scam: Sure, give me a call when you’re on your way; I’ll be here waiting.

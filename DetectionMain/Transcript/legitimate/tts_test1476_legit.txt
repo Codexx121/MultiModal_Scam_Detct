@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I saw a smartwatch from your store online and would like to know more details.
+Scam: Sure, the smartwatch is our latest product. It can connect to your phone, monitor health data, and offers multiple sports modes.
+VIC: What is the price of this watch?
+Scam: The smartwatch is nine hundred and ninety-nine yuan. If you purchase now, you can also enjoy a discount of one hundred yuan.
+VIC: When can I receive the product?
+Scam: If you place an order now, we will ship it within twenty-four hours. Generally, it will arrive within three to five days.
+VIC: Okay, I'll think about it. Thank you.
+Scam: You're welcome. If you have any other questions, feel free to ask anytime.

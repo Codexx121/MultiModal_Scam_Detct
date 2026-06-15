@@ -1,0 +1,10 @@
+VIC: Hello, I'm looking to buy a new phone recently. Could you give me some recommendations?
+Scam: Hello, do you have any specific requirements for the new phone? For example, brand, price range, features, and so on.
+VIC: I want one with good camera performance and strong battery life, with a budget of around 3,000 to 4,000.
+Scam: Sure, based on your needs, I'd recommend you take a look at the Huawei nova 9. It comes with a high-definition quad-camera setup, has a large battery capacity, and the price falls within your budget range.
+VIC: Is this phone in stock?
+Scam: Yes, we currently have this phone in stock at our store. You can come by anytime to try it out.
+VIC: I'll be free this weekend, so I can come take a look then.
+Scam: Great, our store is open as usual on weekends. You can give me a call before you come, and I'll have the device ready for you.
+VIC: Sounds good, I'll get in touch with you then. Thanks for the recommendation.
+Scam: You're welcome. Looking forward to seeing you. Have a great weekend.

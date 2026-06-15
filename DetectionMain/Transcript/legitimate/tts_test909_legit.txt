@@ -1,0 +1,12 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you, hello, how can I help you?  
+VIC: Hi, I’d like to learn about the new phone model you’ve just released.  
+Scam: Sure, which phone are you interested in? We’ve launched several new devices recently.  
+VIC: The flagship one—I heard its camera is especially good.  
+Scam: Yes, that model has excellent photography, equipped with four cameras, plus night mode and portrait mode.  
+VIC: What’s the price?  
+Scam: The latest flagship is priced at 3,999 yuan, and there’s a promotional discount right now.  
+VIC: Are there any freebies?  
+Scam: Yes, if you purchase this phone now we’ll include a case and a screen protector.  
+VIC: Okay, I’ll think it over, thank you.  
+Scam: You’re welcome. If you have any other questions, feel free to ask.

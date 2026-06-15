@@ -1,0 +1,10 @@
+VIC: Hello, I'm here to deliver food. Are you at building 39?  
+Scam: Yes, I'm at building 39. What's up?  
+VIC: I can't find your building. Could you tell me exactly where it is?  
+Scam: Sure. Enter through the main gate, then turn left. At the first intersection, turn right and you'll see building 39.  
+VIC: Got it, I see the main gate and I'm heading inside.  
+Scam: If you still can't find it, call me and I'll come out to meet you.  
+VIC: Okay, I'm almost there. Be ready to come out.  
+Scam: Will do, I'll wait for you. Stay safe.  
+VIC: Thanks, see you in a bit.  
+Scam: See you soon.

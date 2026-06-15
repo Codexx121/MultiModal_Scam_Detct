@@ -1,0 +1,12 @@
+VIC: Hey, how are you?  
+Scam: Hi, I'm doing pretty well. How about you?  
+VIC: I'm fine too. How's everything lately?  
+Scam: I've been pretty busy, a lot of work. How about you?  
+VIC: Same here, the project has been tight lately, a bit tiring.  
+Scam: Then you should take care of yourself and not overwork.  
+VIC: Thanks, I'll keep that in mind. By the way, are you free this weekend?  
+Scam: I should be free. Got any plans?  
+VIC: I was thinking of going hiking to relax. How does that sound?  
+Scam: Sounds good. What time should we leave?  
+VIC: Let's aim for 8 a.m. Does that work?  
+Scam: Sure, then we'll meet on Saturday morning.

@@ -1,0 +1,13 @@
+VIC: Hello, hello, this is Xiao Li from the East China Financial Services Center. Do you have any need for working capital recently?  
+Scam: Oh, what's going on?  
+VIC: Well, we’ve just launched a no‑collateral, low‑interest credit loan service. If you’re interested, you can learn more first. I have a detailed information packet that I can send you.  
+Scam: Information? How do I get it?  
+VIC: Just click this link and fill out a few basic details. A dedicated account manager will then contact you with a detailed loan proposal.  
+Scam: A link? Is it safe?  
+VIC: Rest assured, we’re a legitimate financial institution. The link is completely safe; once you click it, you’ll see our official page.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, here’s the link: [fictional link]. Please click it.  
+Scam: The link opened, and it asks for personal information. Is that safe?  
+VIC: Absolutely safe. Your information will only be used to review your loan application and will not be disclosed to third parties. Please feel comfortable filling it out.  
+Scam: Okay, I’ve finished filling it out.  
+VIC: Thank you very much. An account manager will contact you within 24 hours. If you have any questions, you can also reach me directly at: [fictional phone number].

@@ -1,0 +1,12 @@
+VIC: Hello, how are you?
+Scam: Hi, I'm doing pretty well, and you?
+VIC: I'm doing alright too. How have things been lately?
+Scam: Work's been pretty busy, but I'm managing. How about you?
+VIC: Same here. I'm planning to move soon, so I've been quite busy.
+Scam: Oh, moving? Do you need any help?
+VIC: Thanks, but no need. Friends are coming to help me.
+Scam: That's good then. Moving is a big deal — hope everything goes smoothly.
+VIC: Thanks. Hey, are you free this weekend? How about we grab a meal together?
+Scam: Sure! Let's meet up this weekend. You pick the place.
+VIC: Alright, let's go to that new restaurant that just opened — I heard it's pretty good.
+Scam: Great idea, it's a plan then.

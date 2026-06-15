@@ -1,0 +1,10 @@
+VIC: Hello, is this Boss Li?  
+Scam: Yes, who am I speaking with?  
+VIC: Oh, I'm Xiao Zhang, a client manager at Bank of China. We’ve just launched an unsecured loan product with a very low interest rate, fast approval, and a maximum loan amount of 500,000. I was wondering if you have any cash‑flow needs?  
+Scam: Really? I’m a bit tight on cash right now. Could you give me more details?  
+VIC: Of course. I can send you a link; just click it and fill in some basic information. We’ll review it quickly, and if approved, the funds can be transferred as soon as the same day.  
+Scam: That’s great, I’m waiting for the cash flow. How do you send me the link?  
+VIC: I’ll send you a text message with the link. Just click it—very simple. Could you provide your mobile number?  
+Scam: Sure, my number is 12345678901.  
+VIC: Got it, Boss Li. I’ll send the text right away. Please check it and click the link as soon as you receive it. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

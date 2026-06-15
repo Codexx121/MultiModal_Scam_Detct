@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the community service center. You had inquired about our weekend movie screening event. Are you interested?
+Scam: Oh, hello, yes, I'm quite interested in this event.
+VIC: Great! This weekend we'll be hosting an outdoor movie night at the community center, and we'll be screening *Zootopia*. What time would you like to come?
+Scam: Around seven o'clock, would that work?
+VIC: Sure, seven o'clock is exactly when the movie starts. Just come on over. Is there anything else I can help you prepare?
+Scam: If possible, could you prepare a cushion for me? Sitting on the ground might not be very comfortable.
+VIC: No problem, we'll have a cushion ready for you. Also, would you like me to bring you some snacks and drinks?
+Scam: That would be great. Could you bring some popcorn and cola? Thank you.
+VIC: Sure, we'll have both popcorn and cola ready. Don't worry. See you this weekend, and remember to wear a mask and take care of yourself.
+Scam: Okay, thanks for the reminder. See you this weekend.

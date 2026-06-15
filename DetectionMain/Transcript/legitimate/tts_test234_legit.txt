@@ -1,0 +1,14 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to learn about your haircut services. Do you have appointment slots?  
+Scam: Of course, which day would you like to book?  
+VIC: How about next Friday afternoon?  
+Scam: Sure, next Friday afternoon we have a few slots: 3 pm–5 pm and 6 pm–8 pm. Which works for you?  
+VIC: The 6 pm–8 pm window is more convenient. Can I book for 6:30?  
+Scam: Yes, 6:30 works. I'll make the reservation for you.  
+VIC: Thanks. Also, do you offer wash‑cut‑blow services?  
+Scam: Yes, wash‑cut‑blow is a basic service here, priced at 120 yuan.  
+VIC: Got it. So I can just come over on Friday?  
+Scam: Yes, just arrive at 6:30 on Friday. If anything changes, let me know in advance.  
+VIC: Okay, thanks. See you Friday.  
+Scam: See you Friday, and travel safely.

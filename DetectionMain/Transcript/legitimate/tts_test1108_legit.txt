@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your fitness classes. What types do you offer?
+Scam: We offer yoga, swimming, aerobics, strength training, and other classes. Which one interests you?
+VIC: Yoga sounds good. When does the yoga class start?
+Scam: Yoga classes are available every day, from 9 to 10 AM and 5 to 6 PM. You can choose a time that works for you.
+VIC: What about the pricing?
+Scam: The drop-in trial rate is 50 yuan. If you get a membership card, we have monthly, quarterly, and annual options at more discounted prices.
+VIC: Okay, I'd like to try it once first. Can I make a reservation?
+Scam: Of course. If it's convenient for you, we can book you into tomorrow's 9 AM class.
+VIC: Tomorrow at 9 AM works. Do I need to arrive early?
+Scam: I'd suggest arriving 10 minutes early so you can warm up and get ready.
+VIC: Okay, thanks for the advice. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a great day.

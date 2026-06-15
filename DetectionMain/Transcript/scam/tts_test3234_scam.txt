@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: Hi, this is Ping An Bank. I'm your client manager, Xiao Li. We have a special investment product with an annual yield of up to 10%. Would you be interested in learning more?  
+Scam: Is there really something that good?  
+VIC: Yes, this product is specifically prepared for high‑quality clients like you, a seasoned investor. To ensure security, I recommend you first download our bank’s official app, which will make it easier to view the product details.  
+Scam: Download the app? Is that really safe?  
+VIC: Of course. Our bank’s app has undergone strict security certification. Just scan this QR code to download it directly.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! After you download it, remember to register an account, then you can contact me and I’ll give you a detailed introduction to the product.  
+Scam: Okay, thank you.

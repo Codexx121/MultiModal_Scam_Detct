@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager at Northern Bank. We’ve just launched a very favorable loan program—would you be interested in learning more?  
+Scam: Hello, Manager Zhang. My cash flow is fine right now, so I don’t need a loan at the moment.  
+VIC: I see. Still, the interest rate on this loan is extremely low and the process is simple. If you ever need it later, feel free to contact me.  
+Scam: Okay, thank you, Manager Zhang. How can I reach you if I need it?  
+VIC: You can add me on WeChat; my WeChat ID is the same as my phone number, 13800138000, so you can contact me anytime.  
+Scam: Got it, I’ve noted it. Thanks for the recommendation.  
+VIC: You’re welcome. If you have any questions, just let me know—I’ll do my best to help. By the way, our bank also has a special wealth‑management product with very attractive returns. Would you like to hear about it?  
+Scam: A wealth‑management product sounds good. Could you give me a brief overview?  
+VIC: Certainly. The product invests in stable assets, carries low risk, but yields much higher returns than ordinary deposits. Add me on WeChat and I’ll send you some materials to review.  
+Scam: Sure, I’ll add you on WeChat. Thank you.

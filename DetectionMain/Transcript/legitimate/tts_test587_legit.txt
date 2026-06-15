@@ -1,0 +1,10 @@
+VIC: Hey, are you at home?  
+Scam: Yeah, I'm home. What's up?  
+VIC: I just got to the building below yours. Come down and pick me up?  
+Scam: Sure, hang on a sec, I'm going down now.  
+VIC: Okay, I'll be waiting at the door.  
+Scam: Alright, wait over there for a moment, I'll be right there.  
+VIC: Yeah, hurry up, I'm a bit cold.  
+Scam: Got it, I'll grab a jacket and head down.  
+VIC: Then where are you? I can't see you.  
+Scam: I'm coming down from the north side; just walk a bit in that direction.

@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello.
+VIC: Hey, I was wondering, are you hiring kitchen staff over there?
+Scam: Yes, we are. How old are you?
+VIC: I'm twenty-four. I've worked in a kitchen before, so I have some experience.
+Scam: Okay. Where did you work before?
+VIC: I worked at a small restaurant and also at a barbecue joint.
+Scam: Hmm, that sounds fine. Can you come in the morning?
+VIC: Sure, I can come in the morning.
+Scam: Great. Add me on WeChat first, and we can discuss the details.
+VIC: Okay, I'll add you. What's your WeChat ID?
+Scam: My WeChat ID is the lowercase letter "a" followed by the numbers 2, 3, 4, 5. Add me.

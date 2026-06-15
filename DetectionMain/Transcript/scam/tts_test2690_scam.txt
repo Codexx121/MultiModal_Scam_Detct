@@ -1,0 +1,10 @@
+VIC: Hello, this is the Wealth Management Center. I'm Manager Li. We recently launched a high-yield investment product. Are you interested in learning more?  
+Scam: Is an investment product reliable?  
+VIC: Absolutely reliable. This product was carefully crafted by our senior team, guaranteeing stable returns and very low risk. You can start with a small investment to try it out.  
+Scam: How do I proceed?  
+VIC: First, click the link I sent you to download our official app. After registering, you can start investing.  
+Scam: An official app? Is it safe?  
+VIC: Completely safe. We are a legitimate wealth management company, and the app has undergone rigorous security testing. You can use it with confidence.  
+Scam: Okay, I'll give it a try.  
+VIC: Great. If you have any questions after downloading, feel free to contact me. Happy investing!  
+Scam: Thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. How have you been lately?
+Scam: Hi, Xiao Wang. I'm doing well, thanks. What have you been up to?
+VIC: I've been preparing a project recently, so I've been pretty busy, but it's manageable. By the way, would you like to go see a movie together this weekend?
+Scam: A movie? That sounds nice. Do you have any recommendations?
+VIC: There's a sci-fi film called *Interstellar* that's been really popular lately. I think it would be great for us to watch together.
+Scam: *Interstellar* sounds good, but I haven't checked the ratings yet. Have you seen it?
+VIC: I have. The ratings are pretty high—over eight out of ten—and the special effects are excellent.
+Scam: Alright, I'll trust your recommendation. What time should we meet?
+VIC: The movie starts at two in the afternoon. How about we meet at the cinema entrance at half past one?
+Scam: Half past one, sure, no problem. See you then.

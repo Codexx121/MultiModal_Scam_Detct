@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I'm Manager Zhang from Suhui Finance. Is it convenient for you to talk right now?  
+Scam: Yes, go ahead.  
+VIC: We have a low‑interest loan product that's especially suitable for individual merchants. Do you have any need for working‑capital financing?  
+Scam: That sounds good. How do I apply?  
+VIC: It's very simple. Just provide some basic personal and store information, and we can arrange a loan for you. To make it easier, you can download our company’s app, which has a quick‑apply feature.  
+Scam: An app? How can I be sure it’s safe?  
+VIC: We are a legitimate financial institution and all data is encrypted during transmission, so it’s very secure. Just scan the QR code on your phone to download it. I’ll send you a link right away.  
+Scam: Okay, I’ll wait. Send it.  
+VIC: Sure, just a moment. I’ll send you a text message; once you receive it, just follow the instructions.  
+Scam: Okay, thanks.

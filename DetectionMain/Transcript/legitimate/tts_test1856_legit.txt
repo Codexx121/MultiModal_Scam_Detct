@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Ele.me. You’ve placed orders on our platform before, and I’d like to ask if you have any feedback on our service.  
+Scam: Oh, your service is pretty good, just that the last delivery was a bit late.  
+VIC: Thank you very much for your feedback. We’ve already strengthened the scheduling of delivery staff. By the way, do you have any new takeout needs recently? We have many promotional offers right now.  
+Scam: Hmm, I’ve been quite busy with work lately, so I might need to order food. Any recommendations?  
+VIC: On our platform there are several highly rated restaurants, such as Lao Beijing Zhajiang Noodles and Sichuan Kitchen. They have a wide variety of dishes and great flavors. You could give them a try.  
+Scam: Okay, I’ll take a look. By the way, do you have any full‑reduction promotions?  
+VIC: Yes, we do. Currently we have a ¥10 discount on orders over ¥50, and a ¥20 discount on orders over ¥100, plus new users can receive a ¥50 coupon.  
+Scam: That’s a good deal; I’ll use it next time I order. Thanks for the recommendation.  
+VIC: You’re welcome. If you have any questions, feel free to contact us anytime. Have a pleasant meal, goodbye.  
+Scam: Okay, goodbye.

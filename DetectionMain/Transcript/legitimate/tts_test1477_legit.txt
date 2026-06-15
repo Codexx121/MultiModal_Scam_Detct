@@ -1,0 +1,10 @@
+VIC: Hello, is this Xiao Li's fast food restaurant?
+Scam: Hello, yes it is. How can I help you?
+VIC: I'd like to order a beef rice and a portion of sweet and sour pork ribs. Can you deliver to our office?
+Scam: Sure, could you tell me your specific address and contact number?
+VIC: The address is Technology Building, 23 Xingfu Road, and the phone number is 12345678910. About how long will it take to deliver?
+Scam: We usually deliver within 30 minutes of receiving the order. For your address, it should take about 40 minutes.
+VIC: Alright, thanks for the hard work. Do I need to pay in advance?
+Scam: No, you can choose cash on delivery. We accept both cash and mobile payment.
+VIC: Great, I'll just wait for the food then. Thank you!
+Scam: You're welcome, thank you for your order, and enjoy your meal!

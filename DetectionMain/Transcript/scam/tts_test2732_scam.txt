@@ -1,0 +1,15 @@
+VIC: Hello, this is the Bank of China Financial Customer Service Center. I’m Xiao Li, your dedicated customer service representative.  
+Scam: Hello, which bank are you from?  
+VIC: I’m from the Bank of China. We’ve detected some potentially unsafe activity on your account and need your cooperation to verify it.  
+Scam: Really? What should I do?  
+VIC: Please don’t worry. To ensure your funds are safe, we need you to provide some information for identity verification.  
+Scam: Okay, what information do I need to give?  
+VIC: Please provide your ID card number, bank card number, and the mobile verification code.  
+Scam: Is that safe?  
+VIC: Absolutely safe. This is a legitimate bank procedure, and all information will be processed within our secure system.  
+Scam: Alright, I trust you.  
+VIC: Thank you for your cooperation. To expedite the verification, please click this link and fill in the required information.  
+Scam: I clicked it. It’s a webpage—what do I need to enter?  
+VIC: Please enter your bank card number, password, and the verification code to complete the identity check.  
+Scam: Okay, I’m entering it now.  
+VIC: Thank you for your cooperation. We’ll resolve your issue as quickly as possible.

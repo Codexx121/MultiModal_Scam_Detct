@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any yoga classes suitable for beginners?
+Scam: Yes, we have a basic yoga class that's perfect for beginners.
+VIC: How often is this class held?
+Scam: Twice a week, every Tuesday and Friday evening from 7 to 8 PM.
+VIC: Do I need to make a reservation in advance?
+Scam: Yes, to ensure everyone has enough space for practice, we recommend booking in advance.
+VIC: Okay, can I book a spot for next Tuesday's class?
+Scam: Of course, I'll book next Tuesday's class for you. Could you please provide your name and phone number?
+VIC: My name is Li Hua, and my phone number is 138-0013-8000.
+Scam: Alright, Li Hua, I've booked your spot. Remember to arrive at the yoga studio ten minutes early on the day.

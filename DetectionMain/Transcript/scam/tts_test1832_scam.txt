@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Agricultural Bank. Have you recently received any loan promotional messages from our bank?  
+Scam: No, I haven't been paying much attention to those lately.  
+VIC: Well, you're very lucky then. We currently have a special loan offer with extremely low interest rates and a simple, fast application process. Are you interested in learning more?  
+Scam: Oh, a loan, huh? My cash flow is okay right now, but hearing you say that does pique my interest a bit.  
+VIC: Great. To make it easy for you to apply, I can send you a link. Just click the link and follow the prompts, and you can complete the application quickly and conveniently.  
+Scam: Okay, how can I receive the link?  
+VIC: Just give me your mobile number, and I'll text you the link right away. Click it and you'll be taken to the application page.  
+Scam: Sure, my phone number is 13800138000.  
+VIC: Got it, I'll send the text right now. Please keep an eye out for it.  
+Scam: Okay, thank you.

@@ -1,0 +1,16 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I consulted you last time about air‑conditioner repair.
+Scam: Oh, you’re the customer who asked about air‑conditioner repair last time, right? How can I help you?
+VIC: Yes, I’d like to confirm how much it would cost to repair it if my AC isn’t cooling.
+Scam: We need to do an on‑site inspection first to see what the problem is. Generally, for minor issues like cleaning or refrigerant recharge, the cost is around 200 yuan. For major faults that require part replacement, it could be higher, roughly between 500 and 1,000 yuan.
+VIC: I see. If parts need to be replaced, do you offer a warranty?
+Scam: Yes, we provide a warranty on replaced parts, typically lasting six months to a year, depending on the specific part.
+VIC: Okay, I’d like to schedule an on‑site inspection. When could you arrange it?
+Scam: We can schedule it for tomorrow afternoon. Does that work for you? If you need it in the morning, we might have to push it to the day after tomorrow.
+VIC: Tomorrow afternoon is fine. Around what time will your technician arrive?
+Scam: Our technician will be at your place around 2 p.m. tomorrow afternoon. Please stay at home.
+VIC: Got it, thank you. Is there anything I need to prepare in advance?
+Scam: You don’t need to prepare anything; just keep the air‑conditioner power off. We’ll take care of the rest.
+VIC: All right, understood. Thanks for your help, see you tomorrow.
+Scam: You’re welcome, see you tomorrow. Have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaoming. A friend recommended your restaurant, and I'd like to know what your signature dishes are.
+Scam: Hello, thank you for calling our restaurant. Our signature dishes are braised pork belly in Shanghainese style, steamed hairy crabs, and garlic broccoli — all very popular.
+VIC: That sounds great. I'm planning to come this weekend. What are your business hours?
+Scam: We open every day at 11 a.m. and close at 9 p.m. Weekends tend to be a bit busier, so we recommend making a reservation in advance.
+VIC: Alright, I'd like to book a table for four. What time would be best?
+Scam: You could choose between noon and 1 p.m., or between 6 p.m. and 7 p.m. These two time slots tend to be less crowded, so the experience will be better.
+VIC: Then I'd like to book a table for 6:30 p.m. Is that okay?
+Scam: Of course. Your name is Xiaoming, correct? I'll reserve the table for you.
+VIC: Great, thank you. What should I do if I'm running late due to traffic?
+Scam: No problem. You can contact us in advance, and we'll do our best to hold your table. If anything changes, feel free to reach out to us anytime.

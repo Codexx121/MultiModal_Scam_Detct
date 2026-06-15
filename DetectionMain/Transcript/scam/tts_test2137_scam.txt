@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the bank. Our records show that you are a valued customer of our bank.  
+Scam: Hello, what can I help you with?  
+VIC: We have recently launched a special loan product with a very low interest rate, simple procedures, and fast approval.  
+Scam: Oh, how do I apply?  
+VIC: You can add me on WeChat first, and I’ll send you the detailed information and the application process.  
+Scam: WeChat? I’m not very comfortable adding it.  
+VIC: Adding on WeChat is easy and makes communication more convenient. If that’s still inconvenient for you, you can also click this link and fill out the information directly.  
+Scam: A link? Is it safe?  
+VIC: Absolutely safe. This is the official link of our bank—just click it, there’s no problem.  
+Scam: Alright, I’ll give it a try.

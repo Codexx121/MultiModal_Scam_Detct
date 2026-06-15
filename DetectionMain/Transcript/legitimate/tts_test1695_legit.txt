@@ -1,0 +1,12 @@
+VIC: Hello, this is customer service from the food delivery platform. You placed an order on our platform today, but there's been a slight delay with the delivery. I wanted to check if you've received your meal yet?
+Scam: Oh, not yet. I'm still waiting. When do you think it will arrive?
+VIC: We sincerely apologize for the inconvenience. Based on the current delivery status, it should arrive in about twenty minutes.
+Scam: Alright, I'll wait a bit longer then. Thanks for letting me know.
+VIC: You're welcome. We'll do our best to speed up the delivery. If you have any issues, feel free to contact us anytime.
+Scam: Okay, thanks.
+VIC: Do you have any suggestions or feedback about our service?
+Scam: Hmm, I think your delivery time could be improved a bit, but everything else is pretty good.
+VIC: Thank you very much for your feedback. We'll make a note of your suggestion and work on improving.
+Scam: Okay, thanks. I'll reach out once the food arrives.
+VIC: Alright, enjoy your meal. Goodbye.
+Scam: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello, who is this?  
+VIC: Hi, I’m a customer service representative from Tianan Mall. We need to confirm some details about a recent purchase you made on our site.  
+Scam: Oh, okay. I did buy a few items recently.  
+VIC: We’ve noticed an issue with your order and need you to click the link we’ll send you to confirm.  
+Scam: A link? Can you tell me what the problem is?  
+VIC: It appears there was a payment failure. To avoid any disruption, we need you to confirm it as soon as possible.  
+Scam: How do I confirm?  
+VIC: Just click the link we’ll send you and follow the instructions on the page.  
+Scam: Okay, I’ll keep an eye out for the link. Thank you.

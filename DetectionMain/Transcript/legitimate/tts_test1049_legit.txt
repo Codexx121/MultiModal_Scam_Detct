@@ -1,0 +1,10 @@
+VIC: Hello, I've been driving around near your place and can't find parking spot number seven.
+Scam: Hello, you're looking for parking spot number seven in the parking lot, right?
+VIC: Yes, I've driven around several times and still couldn't see it.
+Scam: Parking spot number seven is in the back lot of the parking area. Go straight from the entrance, then turn left, and you'll see a courtyard.
+VIC: Oh, it's in the back lot?
+Scam: Yes, parking spot number seven is at the very back of the courtyard.
+VIC: Got it, I'll head over right away.
+Scam: Alright, there's a sign near the parking area. Just follow the sign and you'll find it.
+VIC: Okay, thanks for your help.
+Scam: You're welcome, feel free to contact me if you have any questions.

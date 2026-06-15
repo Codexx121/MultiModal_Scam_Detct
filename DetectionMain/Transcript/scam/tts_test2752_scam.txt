@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from the local courier company.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we found that a package of yours got lost in transit. To compensate for your loss, we need to process a refund for you.  
+Scam: Really? How do I go about that?  
+VIC: We need you to provide your bank card number so we can transfer the refund directly to your account.  
+Scam: Sure, my card number is...  
+VIC: Great, we also need a verification code that our system sent to your phone to confirm your identity.  
+Scam: Okay, I’ve received it, the code is...  
+VIC: Thank you very much. We’ve processed it, and the refund will arrive within twenty‑four hours. Please keep an eye on your account.  
+Scam: Alright, thanks.

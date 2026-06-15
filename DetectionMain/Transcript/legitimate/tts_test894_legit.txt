@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hello, how are you?  
+VIC: I'm Xiao Ming. How have you been lately?  
+Scam: I'm doing well, thank you. What have you been up to?  
+VIC: I've been preparing a project, so I've been pretty busy. How about you? Do you have time to grab a meal?  
+Scam: Sure, I've been wanting to chat with someone lately. When should we meet?  
+VIC: How about this weekend? I saw a new restaurant with good reviews; we could try it out.  
+Scam: The weekend works. Which day exactly?  
+VIC: Saturday at six in the afternoon. Does that work for you?  
+Scam: Yes, Saturday at six. I'll be there on time. What's the name of the restaurant?  
+VIC: The restaurant is called "Shi Wei Xuan," located at 30 Xingfu Road. Remember to book a table in advance.  
+Scam: Got it, I'll make the reservation beforehand. Thanks, see you then.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Liu Fruit Store.  
+Scam: Hi, I’d like to ask how much you charge per pound for your imported mangoes?  
+VIC: Imported mangoes are currently 25 yuan per pound, very fresh. Would you like to try some?  
+Scam: Hmm, I’d like to buy five pounds. Do you have any in stock right now?  
+VIC: Yes, we just received a new shipment and the quality is excellent. When would it be convenient for you to pick them up?  
+Scam: I should be able to come around four in the afternoon. Is that okay?  
+VIC: No problem. We’ll have someone here at four. Just come straight over.  
+Scam: Alright, I’ll be there in the afternoon. Thank you.  
+VIC: You’re welcome. We have other fruits as well; you can take a look when you arrive.  
+Scam: Okay, thanks. See you then.  
+VIC: See you then. Safe travels.

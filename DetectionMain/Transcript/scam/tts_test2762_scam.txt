@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Zhang?
+Scam: Hmm, yes, it's me. Who are you?
+VIC: Hi, this is Xiao Li. You previously purchased that smart watch on our platform. Our customer service team found an irregular order and needs your cooperation to resolve it.
+Scam: Oh, really? How did I not know about it?
+VIC: It's true. There might have been a system glitch. For your account security, we need you to download our latest official app to verify your identity.
+Scam: Download the app? How do I do that?
+VIC: It's very simple. Just scan this QR code with your phone, and you can download it directly.
+Scam: Okay, I'll give it a try.
+VIC: Great. After you install it, remember to log in with your phone number and the email you used during registration, then follow the prompts.
+Scam: Okay, I'll do that right away.
+VIC: Excellent. If you have any questions, feel free to contact me. My phone number is 13800000000.
+Scam: Okay, thank you.

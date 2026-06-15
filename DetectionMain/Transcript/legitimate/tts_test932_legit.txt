@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from the e‑commerce platform. I’d like to confirm the status of your order.  
+Scam: Hi, I did place an order recently. Is there a problem?  
+VIC: Your order is currently being processed. I just want to confirm that your shipping address is correct.  
+Scam: Sure, could you double‑check it for me? The address is 800 Century Avenue, Pudong New District, Shanghai.  
+VIC: I see the address as 800 Century Avenue, Pudong New District, Shanghai. That’s correct.  
+Scam: Right, no issues.  
+VIC: Great. By the way, are you aware of our current points promotion?  
+Scam: Points promotion? What’s it about?  
+VIC: For every 100 yuan you spend, you earn ten points. These points can be redeemed for items on the platform or used as cash discounts.  
+Scam: Oh, I see. How do I check my points?  
+VIC: Log in to our app, go to your personal center, and click on “Points Management.” You’ll be able to view and use your points there.  
+Scam: Thanks for the reminder. I’ll check it out.

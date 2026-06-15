@@ -1,0 +1,10 @@
+VIC: Hey, where are you?  
+Scam: I'm almost there, just wait for me at the door.  
+VIC: Okay, I'll go down right away.  
+Scam: Yeah, give me a call when you arrive.  
+VIC: Sure, are you there yet?  
+Scam: Not yet, I just left the house, will be there in a bit.  
+VIC: Alright, be careful on the way.  
+Scam: Okay, wait at the door too, I'll call you when I get there.  
+VIC: Sure, I'll wait for you.  
+Scam: Alright, see you soon.

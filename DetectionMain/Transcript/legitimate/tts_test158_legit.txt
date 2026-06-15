@@ -1,0 +1,11 @@
+VIC: Hello, this is Happy Restaurant. I'm server Xiao Zhang. How can I help you?
+Scam: Hello, I'd like to know what your signature dishes are.
+VIC: Our signature dishes are braised pork belly, steamed sea bass, and garlic broccoli. They're all very popular with our customers.
+Scam: The braised pork belly sounds good. How much is it?
+VIC: The braised pork belly is thirty-eight yuan per serving. The portion is quite generous and suitable for two to three people to share.
+Scam: Great. I'd also like to know your restaurant's business hours.
+VIC: Our restaurant is open every day from 10 a.m. to 10 p.m., all year round with no days off.
+Scam: Would it be okay if I come by around 7 p.m.?
+VIC: Of course. However, that time slot can get quite busy, so I'd recommend making a reservation in advance.
+Scam: Alright, then I'd like to reserve a table for four. Thank you.
+VIC: Sure, I've made the reservation for you. See you this evening. Please be safe on your way!

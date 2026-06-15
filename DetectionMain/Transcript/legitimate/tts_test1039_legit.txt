@@ -1,0 +1,10 @@
+VIC: Hello, this is Happy Food Court. Would you like to know about our signature dishes?
+Scam: Hi, do you have any recommended dishes?
+VIC: Our signature dishes are Spicy Stir-Fry Pot and Steamed Sea Bass, both very popular.
+Scam: Sounds great. What are your business hours?
+VIC: We're open every day from 10 AM to 10:30 PM. When would be convenient for you to come?
+Scam: I'm planning to come tonight at 7 PM. Do I need to make a reservation?
+VIC: Of course. How many people will be dining?
+Scam: Two people, and we'd like a window seat.
+VIC: Alright, I'll reserve a window-side table for two. See you tonight!
+Scam: Great, thank you. See you tonight!

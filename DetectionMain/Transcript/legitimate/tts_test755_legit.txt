@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Ming. I wanted to ask if your place has been rented out yet?
+Scam: Hello, Xiao Ming, it hasn't been rented yet. How can I help?
+VIC: That's great. I have a friend who's currently looking for a place, and I'd like to see if yours would be suitable.
+Scam: Sure, my place is fully equipped—with air conditioning, a water heater, and a large bed.
+VIC: Sounds good. If my friend wants to keep a pet, like a kitten, would that be okay?
+Scam: A kitten should be fine as long as it's kept clean.
+VIC: Okay, my friend might stay for a year or two and wants to use all the furniture in the house without moving it out.
+Scam: No problem, the furniture is brand new, so you can use it with confidence.
+VIC: Great, would it be convenient for my friend to come see the place tomorrow afternoon?
+Scam: How about 3 p.m. tomorrow afternoon?
+VIC: 3 p.m. works. See you then. Thanks.
+Scam: Alright, see you tomorrow. Goodbye.

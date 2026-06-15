@@ -1,0 +1,10 @@
+VIC: Hello, I just saw your restaurant's delivery service and wanted to ask, what time do you start delivering?  
+Scam: Hello, we start delivering at 10 a.m. and finish at 9 p.m. What time do you need?  
+VIC: That's great, I'll place an order right now. How long will it take to arrive?  
+Scam: Based on your location, it should take about 30 to 40 minutes, though there may be a slight delay during peak hours.  
+VIC: Okay, I've placed the order. Please deliver it as soon as possible.  
+Scam: No problem, we'll process your order promptly. Anything else I can help with?  
+VIC: No, that's all, thank you.  
+Scam: All right, enjoy your meal. If you have any issues, feel free to contact us.  
+VIC: Okay, thanks, goodbye.  
+Scam: Goodbye.

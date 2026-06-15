@@ -1,0 +1,10 @@
+VIC: Hello, yes, I'd like to learn more about your restaurant.  
+Scam: Hello, I'm a server here. How can I help you?  
+VIC: I saw you have a weekend special. Could you give me the details?  
+Scam: Of course. This weekend we have a buy‑one‑get‑one offer: order any main dish and you get a snack or dessert for free.  
+VIC: Sounds good. What are your opening hours?  
+Scam: We're open daily from 11 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.  
+VIC: Great, I'd like to come around 7 p.m. Do I need to make a reservation?  
+Scam: We recommend reserving in advance, especially on weekends, as the restaurant can get busy. Shall I make a reservation for you?  
+VIC: Yes, please book a table for four.  
+Scam: Done, your reservation is confirmed. Remember to bring the reservation details when you arrive. We look forward to seeing you!

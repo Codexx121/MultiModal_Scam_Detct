@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from this pet store. We're currently running a promotional sale on a brand of cat food, and I was wondering if you might be interested in cat food?
+Scam: Hello, I have a cat at home, so I'm quite interested in cat food. What's special about this particular brand?
+VIC: This cat food is one of our store's best-selling products. It's made with natural ingredients, contains no additives at all, and is especially gentle on a cat's digestive system. It also comes in a variety of flavors, such as chicken and fish, so it can satisfy different cats' taste preferences.
+Scam: Hearing you describe it, I'm quite interested. How much does this cat food cost?
+VIC: The original price is one hundred and eighty yuan per bag, but with the current promotion, it's only one hundred and fifty yuan. Plus, if you buy two bags, we'll throw in a cat toy for free — a really great deal.
+Scam: That sounds good. I'd like to try one bag first, and if my cat likes it, I'll consider buying two bags.
+VIC: Sure, I'll go ahead and note that down for you. I'll send you a coupon shortly that you can use directly when you make your purchase. Is there anything else I can help you with?
+Scam: No, that's all. Thank you. I'll go take a look in a moment.
+VIC: You're welcome. If you need any help, feel free to reach out anytime. Happy shopping, and goodbye.
+Scam: Sure, goodbye.

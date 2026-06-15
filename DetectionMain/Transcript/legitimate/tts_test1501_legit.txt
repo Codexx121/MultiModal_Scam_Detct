@@ -1,0 +1,12 @@
+VIC: Hello, is this the Volkswagen customer service?
+Scam: Hello, yes, this is the Volkswagen Customer Service Center. How may I help you?
+VIC: I'd like to inquire about something. I bought a Volkswagen Passat a few days ago, but I've noticed a small issue with the vehicle. I'd like to learn about the warranty policy.
+Scam: Sure. Could you tell me the specific model of your vehicle and the problem you're experiencing? That way I can provide you with more accurate assistance.
+VIC: I bought the 2019 Passat, and recently I've noticed the air conditioning isn't cooling very well.
+Scam: I understand. Regarding the air conditioning not cooling properly, this is typically covered under the warranty and can be repaired free of charge. You can bring your purchase invoice and vehicle to the nearest authorized Volkswagen service center for inspection and repair.
+VIC: Do I need to make an appointment, or can I just go directly?
+Scam: To save your time, we recommend making an appointment in advance. You can schedule one through our official website or by calling our customer service hotline. We'll arrange a suitable time for you.
+VIC: Okay, I'm free tomorrow morning. Can I book a 10 AM appointment for tomorrow?
+Scam: Certainly. I've booked a repair service for you at 10 AM tomorrow. Please remember to bring your vehicle and relevant documents. If you have any questions, feel free to contact us anytime.
+VIC: Okay, thank you for your help. See you tomorrow.
+Scam: You're welcome. Wish you all the best. See you tomorrow.

@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang Hua?  
+Scam: Who are you?  
+VIC: I'm Li Ming, a loan officer from Huitong Bank. We have a low‑interest loan program that's perfect for you and can help you with short‑term cash flow.  
+Scam: I've actually been having some cash‑flow problems lately. Can you tell me more?  
+VIC: Of course. This loan is very simple—no collateral required, just your identification information, and the funds are disbursed quickly. To see the details, you can click the link I’m sending and download our official app, which contains a full description and the application process.  
+Scam: Download an app? Is it safe?  
+VIC: Absolutely. Our app is officially certified, and you can contact me directly if you have any issues after downloading. Plus, to show our goodwill, we’ll give you a small gift once you download and register.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, I’ll send you the link right away. Let me know once you’ve downloaded it, and we’ll continue our conversation.  
+Scam: Okay, thank you.

@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is Xiao Liu. I'm a customer service representative from XX Bank. We noticed that you have a recent need for funds, and our bank currently has a special credit loan offer with a monthly interest rate of only 0.02%. Are you interested?  
+Scam: Oh, really? I do need some cash flow right now.  
+VIC: Yes, this loan product is a great fit for you. However, to verify your identity, I need you to provide some personal information, including your ID number and bank card number.  
+Scam: Okay, how do I provide that information?  
+VIC: You can click this link and fill in the relevant details. We’ll review it as soon as possible.  
+Scam: A link? How do I know it’s safe?  
+VIC: Rest assured, this is our official link and it’s secure. You can try clicking it first to see the page content. If you have any questions, feel free to contact me.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great. After you click, just follow the prompts on the page. If you run into any problems, let me know. Good luck with your application!

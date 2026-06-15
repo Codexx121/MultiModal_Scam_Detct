@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hello, I'm a customer service representative from Industrial and Commercial Bank of China, employee ID 01234. We recently launched a high‑yield investment product with an annualized return of up to 10%. Are you interested in learning more?  
+Scam: That return sounds good, but is it safe?  
+VIC: Very safe. We're a state‑owned big bank with a solid reputation. Plus, this product is a limited‑time offer, and joining now comes with extra gifts. All you need to do is download our official app, register, and complete real‑name verification, and you can start investing.  
+Scam: How do I know your app is the official one?  
+VIC: You can download it directly from the link I’ll provide; it goes straight to the bank’s official website download page, absolutely safe.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, I’ll send you the link right away. Remember to save the link first before clicking—it’s safer that way.  
+Scam: Okay, thanks.

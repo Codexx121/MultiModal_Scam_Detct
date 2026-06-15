@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiaoming. I saw your store's promotional information. Is there a promotion on that smart wristband right now?
+Scam: Hello, Xiaoming. Yes, the smart wristband is indeed on promotion right now. The original price was 1,500 yuan, but now it's 20% off, so it's only 1,200 yuan.
+VIC: Oh, I see. How's the waterproof performance of this wristband?
+Scam: This wristband has everyday water resistance. You can wear it while washing your hands or in the rain, but we wouldn't recommend wearing it while swimming.
+VIC: Got it. Can it connect to a phone?
+Scam: Of course. It supports Bluetooth connectivity and can connect to both Android and iPhones. It can also receive phone notifications.
+VIC: Great. I'll come to your store to take a look. Your address is at the Digital Plaza in the city center, right?
+Scam: That's right. We're on the third floor of the Digital Plaza in the city center. We also have professional staff here who can give you a detailed introduction.
+VIC: Perfect. I'll be there in about half an hour. Are you still open?
+Scam: We're open until 9 PM, so arriving in half an hour is no problem at all. See you then.
+VIC: Great, thanks. See you then.
+Scam: You're welcome. See you then, and be safe on the road.

@@ -1,0 +1,13 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'd like to ask, do you currently have any openings in your children's room?
+Scam: Yes, yes, we do have some openings in our children's room at the moment.
+VIC: That's great. Which floor is the children's room on?
+Scam: The children's room is on the third floor. The environment is quite nice, and there's a dedicated play area.
+VIC: Oh, that sounds really good. I'm planning to bring my child to take a look this weekend. Would that be okay?
+Scam: The weekend works. What time would be convenient for you?
+VIC: I can probably get there around 2 PM.
+Scam: Great, I'll be waiting for you at the front desk then. If anything changes, remember to call me in advance.
+VIC: Okay, thank you for your help.
+Scam: You're welcome. We look forward to your visit. Goodbye.
+VIC: Goodbye.

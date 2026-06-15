@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I recently found a coffee machine on your website that I'm interested in, and I'd like to know more about its usage.
+Scam: Sure, you’re talking about the coffee machine from the XYZ brand, right?
+VIC: Yes, that brand. How is the user experience?
+Scam: This coffee machine is very convenient to use, the operation is simple, and it’s also easy to clean.
+VIC: How much does it cost?
+Scam: The price is 2,500 yuan, and we currently have a promotion on our website.
+VIC: Oh, is there any after‑sales service?
+Scam: We offer a one‑year warranty. If you encounter any problems while using it, just contact our customer service and we’ll resolve it as soon as possible.
+VIC: Okay, I’ll think about it. Thanks for your help.
+Scam: You’re welcome. Feel free to ask if you have any questions. Have a great day.

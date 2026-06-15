@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hi, this is Xiao Xiang, customer service from the Rewards Mall. We noticed that the membership points in your account have never been used, and tonight all the points are going to expire and be reset to zero. Did you not know about this?
+Scam: Oh, really?
+VIC: Yes, these points were all accumulated through your mobile payments. You currently have over 260,000 membership points in your account, which you can use directly to redeem products in the mall.
+Scam: Over 260,000? That many?
+VIC: That's right. The points can be used to offset cash directly. You can redeem items like premium liquor gift boxes, branded bedding sets, and even electronics such as HD TVs and smartwatches.
+Scam: So how do I redeem them?
+VIC: You can go to our Rewards Mall, pick out the items you like, and redeem them directly with your points. If you redeem now, I can help you apply for a special privilege — your remaining points will be kept, and you'll also receive an after-sales gift pack with free returns and exchanges.
+Scam: That sounds great, I'll go check it out right now.
+VIC: Great, I'll be waiting for your good news. Remember to hurry — after midnight tonight, the points will be reset to zero.
+Scam: Okay, thanks for the reminder. I'll take care of it as soon as possible.
+VIC: You're welcome. Feel free to contact me anytime if you have any questions. Have a great day. Goodbye.
+Scam: Goodbye.

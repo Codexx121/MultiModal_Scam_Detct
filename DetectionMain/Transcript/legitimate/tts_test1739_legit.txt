@@ -1,0 +1,10 @@
+VIC: Hello, are you there?
+Scam: I'm here, what's up?
+VIC: I'm thinking of heading to the park later. Do you know how to get there?
+Scam: I know the way. Go straight from here, turn right at the intersection, and keep going until you reach the second traffic light — turn left there, and you'll see the park entrance.
+VIC: Got it. How long does it take?
+Scam: About ten minutes or so on foot. If you take a taxi, it'll only be a few minutes.
+VIC: I'll take a taxi then, that's faster.
+Scam: Sure, you can call a ride on your phone. It's pretty convenient.
+VIC: Alright, thanks. See you at the park.
+Scam: Sounds good, see you in a bit. Be safe on the way.

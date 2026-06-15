@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I saw you have a smart watch in your store and I'd like to know more about it.  
+Scam: Sure, this smart watch can monitor heart rate, blood pressure, and sleep quality. Which aspect would you like to know about?  
+VIC: I want to know how long the battery lasts.  
+Scam: Under normal use, the battery lasts about seven days; if you use GPS or other features frequently, it may be a bit shorter.  
+VIC: How much does it cost?  
+Scam: The current price is 999 yuan, and we have a promotion that gives you a 100‑yuan discount.  
+VIC: Sounds good, I'll think about it. Do you support cash on delivery?  
+Scam: Absolutely. After you place the order, we’ll ship it within one business day, and you can inspect the goods before paying.

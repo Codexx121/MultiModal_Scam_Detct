@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hey, is your store still open? I'm nearby and would like to buy something.  
+Scam: Yes, it’s open. Come by and take a look—there’s a promotion going on right now.  
+VIC: That’s great. I saw you have a new watch model; could you tell me about it?  
+Scam: Of course. This watch is our latest design, featuring a stainless‑steel strap and water‑resistance up to 50 meters—perfect for everyday wear.  
+VIC: Sounds good. How much does it cost?  
+Scam: The price is 999 yuan, and during the promotion you’ll get a 10% discount.  
+VIC: A 10% discount—that’s a good deal. I’ll be free this afternoon; can I come by?  
+Scam: Absolutely. I’ll be in the store all day, so feel free to drop by anytime.  
+VIC: Okay, I’ll be there around 3 p.m. See you then.  
+Scam: Sounds good. I’ll have the watch ready for you.

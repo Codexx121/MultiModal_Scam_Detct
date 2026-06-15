@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhou. I saw your store’s promotion recently and would like to learn more.  
+Scam: Hi, Xiao Zhou. I’m a customer service representative from the store. Which product are you interested in?  
+VIC: I’m interested in the new smart watch. Can you tell me more about it?  
+Scam: Of course. This smart watch not only has a stylish design but also offers health monitoring, message notifications, location tracking, and more—perfect for everyday use.  
+VIC: Sounds good. What’s the price?  
+Scam: The original price is 1,999 yuan, but we’re currently running a promotion. During the promotion, you can get a 10% discount.  
+VIC: A 10% discount still makes it pretty reasonable. If I order now, how long will it take to arrive?  
+Scam: We offer express delivery. Typically, you’ll receive it the day after you place the order. If you choose the expedited service, you could get it the same day.  
+VIC: Okay, I’ve decided to buy. What information do I need to provide?  
+Scam: You can place the order through our official website or mobile app. Just fill in the shipping address and select a payment method to complete the purchase. If you have any questions, feel free to contact me.  
+VIC: Got it, thanks for the detailed explanation. I’ll place the order now.  
+Scam: You’re welcome. If you have any further questions, feel free to reach out. Happy shopping!

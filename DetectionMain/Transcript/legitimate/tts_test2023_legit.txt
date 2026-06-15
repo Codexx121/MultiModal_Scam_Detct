@@ -1,0 +1,12 @@
+VIC: Hey, can you hear me?
+Scam: I can hear you. The sound on your end is a bit low.
+VIC: Oh, that explains it. I have something I’d like to ask about.
+Scam: Sure, go ahead. What can I help you with?
+VIC: The faucet in my house is broken. Could you come over and fix it?
+Scam: I can do that. I’m free this weekend. Would Saturday or Sunday work better for you?
+VIC: Sunday, I’m out on Saturday.
+Scam: Alright, I’ll come over at 2 p.m. on Sunday. Does that work?
+VIC: That’s fine. I live at 32 Peace Road. Just ring the doorbell when you get there.
+Scam: Got it. 2 p.m. on Sunday at 32 Peace Road. I’ll contact you if anything comes up.
+VIC: Thanks. Talk to you later.
+Scam: No problem. See you then. Bye.

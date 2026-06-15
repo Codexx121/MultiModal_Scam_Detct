@@ -1,0 +1,11 @@
+VIC: Hello, this is the Jiangcheng Bank Customer Service Center, I'm customer service manager Li Wen.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we noticed you have an incomplete loan application with our bank recently, and we wanted to see if you have any new financing needs.  
+Scam: Oh, I never applied for a loan.  
+VIC: Your information may have been used by someone else; we can help you resolve it quickly, guaranteed safe and risk‑free.  
+Scam: Let me find out more first.  
+VIC: Sure, we have a new product—just fill in some simple information and you can get a loan quickly.  
+Scam: How do I apply?  
+VIC: Just click this link and fill in the relevant details.  
+Scam: Okay, I'll give it a try.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me. Have a great day, goodbye.

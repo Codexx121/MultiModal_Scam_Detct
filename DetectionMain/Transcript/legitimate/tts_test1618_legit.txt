@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming. I just ordered takeout from your restaurant. Why hasn't it been delivered yet?
+Scam: Hello, I'm the delivery driver. Your food has been delivered to the entrance of your residential complex. Could you come down to pick it up?
+VIC: I'm at home. Could you please bring it up to my building?
+Scam: Sure. Which building, which unit, and which floor are you on?
+VIC: I'm in Building 3, Unit 2, 6th floor. Just bring it to the elevator lobby and I'll come down to get it.
+Scam: Okay, I'll be right there. How many minutes will it take you to come down?
+VIC: About five minutes. Thank you.
+Scam: You're welcome. When you get to the elevator lobby, just give me a call. I'll wait for you.
+VIC: Okay, see you in a bit.
+Scam: Alright, see you soon.

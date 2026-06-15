@@ -1,0 +1,10 @@
+VIC: Hello, I just got off the subway and I'm a bit lost.  
+Scam: Hi, which exit are you at?  
+VIC: I'm at Exit A, I saw a big billboard up ahead.  
+Scam: Walk straight along the billboard, then turn left at the first traffic light.  
+VIC: Okay, what after I turn left?  
+Scam: After you turn left you'll see a coffee shop, then walk another 200 meters and you'll be there.  
+VIC: Got it, how long will it take me to get there?  
+Scam: About ten to fifteen minutes; if you walk faster it will be quicker.  
+VIC: Thanks for your help, I'll get there as soon as possible.  
+Scam: You're welcome, stay safe on the way.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of Huitong Bank. I'm customer service manager Li Hua. May I speak with General Manager Wang?  
+Scam: Yes, that's me.  
+VIC: Good day, General Manager Wang. We’ve noticed you’ve had some recent loan needs with our bank, so we’ve prepared a special offer for you.  
+Scam: Oh, really? That’s great.  
+VIC: Yes, we have an unsecured, uncollateralized loan product with fast disbursement, perfect for small and medium‑sized business owners.  
+Scam: Sounds good, but I’ve encountered a lot of scams before.  
+VIC: I completely understand your concerns. To make it easier for you to learn more, you can click this link to download our official app.  
+Scam: How do I know the app is safe?  
+VIC: You can verify the bank’s authorization logo inside the app; we’re a legitimate bank with no risk. To assist you more quickly, you can also add me on WeChat—we have dedicated one‑on‑one service.  
+Scam: Alright, I’ll give it a try. What’s the WeChat ID?  
+VIC: My WeChat ID is htbank001. Add me and I’ll send you the detailed information. Thank you for your cooperation, General Manager Wang.

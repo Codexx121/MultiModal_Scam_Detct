@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'm Xiao Ming. I've been looking for a job recently and saw that your company is hiring programmers. I'd like to learn more about it.
+Scam: Oh, hello. I'm Xiao Li, the recruitment specialist. Which area are you most interested in?
+VIC: I'm more interested in backend development, especially projects using Java.
+Scam: Great, we happen to have a Java developer position available. It requires at least two years of work experience. Do you meet that requirement?
+VIC: I've been working for two and a half years, mainly doing Java development, along with some Spring framework applications.
+Scam: Not bad, your experience fits our needs well. We can arrange an interview for you. When would be convenient?
+VIC: I'm free this Thursday afternoon. Can we schedule it then?
+Scam: Sure, let's set it for Thursday at 2 PM. Just arrive ten minutes early.
+VIC: Alright, I'll be there on time at 2 PM this Thursday. Thanks for arranging it.
+Scam: You're welcome. Good luck with your interview. See you Thursday.

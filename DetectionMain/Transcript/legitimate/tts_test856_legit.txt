@@ -1,0 +1,10 @@
+VIC: Hello, I'm from Meituan Waimai. Which elevator did you come up on?
+Scam: I'm at home right now. Have you arrived yet?
+VIC: I'm inside the community. Is it the elevator next to the supermarket?
+Scam: Yes, the one behind the supermarket. It's a bit closer.
+VIC: Behind the supermarket? I see a classroom there. Do you enter from there?
+Scam: No, the elevator near the classroom is farther away. There's a direct elevator behind the supermarket; you should use that one.
+VIC: Got it. I see the "Shentian Jiajia" supermarket. Just to confirm, is it the one behind the supermarket?
+Scam: Yes, that's the one behind the supermarket.
+VIC: Found it. This is Elevator 3. Got it.
+Scam: Right, Elevator 3. Go ahead.

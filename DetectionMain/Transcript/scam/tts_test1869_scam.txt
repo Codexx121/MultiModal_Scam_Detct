@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, who is this?
+VIC: Hello, I'm Manager Li from Northeast Bank. The loan you applied for with us has been approved, and we can disburse three hundred thousand yuan to you.
+Scam: Really? That's great; I do need some cash flow right now.
+VIC: Yes, to make the process easier, you can click the link I sent you to download our official app and follow the instructions.
+Scam: Okay, I'll download it right away.
+VIC: Hold on, to verify your identity I need a verification code. It will be sent to your phone; let me know once you receive it.
+Scam: Got it, I'm waiting.
+VIC: The code has been sent, please check.
+Scam: I got it, the code is 1 2 3 4 5 6.
+VIC: Thank you, we've verified it successfully. Now please download the app and register. Once registration is complete, contact me and I can guide you through the final disbursement steps.
+Scam: Okay, I'm downloading it now.

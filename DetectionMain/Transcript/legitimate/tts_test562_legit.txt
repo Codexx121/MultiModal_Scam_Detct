@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li, a server at Gourmet Restaurant. How was your dining experience with us before?  
+Scam: Hello, Xiao Li, it was fine, pretty good.  
+VIC: Great, thank you for the compliment. We've recently launched a few new dishes—would you be interested in trying them?  
+Scam: New dishes sound nice, what are they?  
+VIC: We've added signature roast duck, steamed grouper, and our special spicy crayfish, all carefully prepared by our head chef.  
+Scam: All sound appetizing. Can I make a reservation?  
+VIC: Of course. When would you like to come? We open at 6 p.m., and weekends can be a bit busy.  
+Scam: I'd like to come this weekend at 7 p.m., for two people.  
+VIC: Got it—this weekend at 7 p.m., for two. Your reservation is confirmed; just check in at the front desk and give your name.  
+Scam: Okay, thanks, Xiao Li. See you then.  
+VIC: You're welcome. We look forward to your visit. See you!

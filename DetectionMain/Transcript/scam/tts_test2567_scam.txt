@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: I'm Zhang Ming, a client manager at Huaxia Bank. We’ve just launched a low‑interest loan product. I was wondering if you might need any financing at the moment?  
+Scam: Oh, um, not right now.  
+VIC: Great, but if you ever do need one, feel free to contact me. We also have a dedicated app—have you downloaded it yet?  
+Scam: I haven’t downloaded it.  
+VIC: Then go ahead and download it; it’s very easy to use, and applying for a loan is straightforward. I have an exclusive link you can check out right now if you’d like.  
+Scam: A link? How do you send it to me?  
+VIC: Add me on WeChat and I’ll send you the link directly—that’s more convenient.  
+Scam: Sure, I’ll add you on WeChat.

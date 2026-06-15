@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Are you still hiring over there?
+Scam: Yes, we are. Which position are you interested in?
+VIC: I'd like to learn more about the customer service specialist position. What's the compensation like?
+Scam: The base salary for a customer service specialist is 3,500, plus commissions. On average, you can earn between 4,000 to 5,000 per month.
+VIC: What are the working hours like?
+Scam: Working hours are from 9 AM to 6 PM, with a one-hour lunch break in between.
+VIC: Is there any overtime?
+Scam: There may be occasional overtime, but the company pays overtime according to national regulations.
+VIC: What about benefits?
+Scam: We provide social insurance and a housing fund, as well as holiday benefits. Employees receive gifts on their birthdays, and after working for one year, you're entitled to paid annual leave.
+VIC: That sounds good. When can I come in for an interview?
+Scam: If it's convenient for you, you can come to the company for an interview tomorrow at 10 AM. The location is the 3rd floor of XX Building.

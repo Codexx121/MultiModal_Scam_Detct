@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. Is that Li Hua?
+Scam: Yes, you're Xiao Wang. How have you been lately?
+VIC: Not bad, work's been pretty busy recently. How about you?
+Scam: Same here, but at least the family's all doing well.
+VIC: That's good to hear. By the way, are you free this weekend? I'd like to invite you out for a meal.
+Scam: Sure, where should we go?
+VIC: There's a new restaurant that just opened with pretty good reviews. Want to give it a try?
+Scam: Sounds good. When were you thinking?
+VIC: How about Saturday evening at six?
+Scam: Great, see you Saturday then.

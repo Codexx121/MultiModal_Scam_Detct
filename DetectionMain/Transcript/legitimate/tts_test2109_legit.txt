@@ -1,0 +1,12 @@
+VIC: Hello, I'm the user who bought the smartwatch from your store yesterday.  
+Scam: Hello, what's the problem?  
+VIC: After I got home yesterday, I noticed the watch screen has an issue—it sometimes turns off automatically.  
+Scam: I see. Don't worry; this could be due to low battery or a system setting.  
+VIC: I've already charged it, but it still won't work, and I checked the settings—everything seems fine.  
+Scam: You might try restarting the watch; sometimes a reboot can fix temporary glitches.  
+VIC: I've already restarted it, but there's no improvement.  
+Scam: In that case, if it's convenient for you, bring the watch to our store and we'll take a look to see what's wrong.  
+VIC: When can I come by?  
+Scam: You can come around 10 a.m. tomorrow. It's not too busy at that time, so we can get it sorted out quickly.  
+VIC: Okay, thanks. I'll be there at 10 a.m. tomorrow.  
+Scam: Great, see you tomorrow. Drive safely.

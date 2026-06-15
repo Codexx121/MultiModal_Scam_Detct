@@ -1,0 +1,6 @@
+VIC: Hello, I am a customer service representative from XYZ Bank. I have noticed some suspicious transactions on your account. To ensure the safety of your funds, we need to conduct an urgent verification of your account. Are you available to proceed now?  
+Scam: Hi, I did use my bank card to make some purchases recently, so there might be some anomalies. What exactly does this urgent verification involve? What do I need to do?  
+VIC: Thank you for your cooperation. To resolve this quickly, I need you to provide the last four digits of your bank card and your ID number so we can confirm your identity and verify whether these transactions are legitimate. Please provide them as soon as possible so we can take appropriate action.  
+Scam: Okay, here it is. The last four digits of my card are 5678, and my ID number is 4100199901010101. Is that enough? Will you handle this promptly?  
+VIC: Thank you very much for your cooperation. We have recorded this information and will immediately verify your account. If any issues are found, we will contact you at the first opportunity. Rest assured, we will resolve this matter quickly. If you have any other questions, feel free to call our customer service hotline. Have a pleasant day.  
+Scam: Okay, thank you. I hope you can resolve this issue soon. Goodbye.

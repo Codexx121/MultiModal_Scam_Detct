@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. You recently have a loan application that needs to be verified.  
+Scam: Oh, really? I don’t think I applied for a loan.  
+VIC: It may have been applied for by a friend or family member on your behalf. For security reasons, we need you to provide some personal information for verification.  
+Scam: How can I be sure you’re actually a bank representative?  
+VIC: You can call our official number back to confirm: 021-666-08866. You can also click the link we sent you to verify your identity directly.  
+Scam: Okay, I’ll check the link.  
+VIC: The link has been sent to your phone. Please complete the verification within ten minutes, otherwise the information will expire.  
+Scam: I’ve received it, it looks official. I’ll open it right away.  
+VIC: Great. If you have any questions, feel free to contact me. After clicking the link, follow the prompts and fill in the required information.  
+Scam: Okay, thank you.

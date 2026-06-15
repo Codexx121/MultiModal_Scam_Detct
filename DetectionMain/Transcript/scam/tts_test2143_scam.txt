@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, this is. What can I do for you?  
+VIC: I’m a customer service representative from SuDa Express. Regarding a package you sent a couple of days ago, we suspect it may have been lost during transit.  
+Scam: Oh? What should I do?  
+VIC: Don’t worry. To compensate you, we can issue a refund and offer additional compensation. For convenience, just click the link we’ll provide and fill in the required information.  
+Scam: Okay, how do I get that link?  
+VIC: You can follow our official WeChat account and reply with the keyword “compensation,” and you’ll receive the link.  
+Scam: Got it, I’ll try that.  
+VIC: Great. If you have any questions, feel free to contact me. My WeChat ID is SuDa Customer Service Xiao Zhang.  
+Scam: Thank you for your help. I’ll get in touch.

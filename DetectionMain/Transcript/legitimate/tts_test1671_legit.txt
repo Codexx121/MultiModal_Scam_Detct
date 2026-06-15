@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I booked a car maintenance appointment at your shop and wanted to confirm the time.
+Scam: Hello, I'm customer service rep Xiao Li. Your appointment is tomorrow at 2 PM, correct?
+VIC: Yes, 2 PM. But I wanted to ask, how long does the maintenance usually take?
+Scam: Normally, a basic maintenance takes about an hour and a half. If there are additional services, it might take a bit longer.
+VIC: Okay, so when can I pick up my car?
+Scam: If everything goes smoothly, it should be done by around 4 PM.
+VIC: Alright, I'll come pick it up at 4 then. Also, do I need to prepare anything in advance?
+Scam: No special preparation needed. Just make sure the car can start normally, and we'll take care of everything on our end.
+VIC: Okay, thanks for your help.
+Scam: You're welcome. Feel free to contact us anytime if you have questions. See you tomorrow.

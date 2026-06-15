@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: I saw your restaurant's promotion and I'd like to inquire about your set menu prices.
+Scam: Hello, we have a variety of set menus to choose from. Could you let me know what kind of service you're looking for?
+VIC: I'm looking for a set menu suitable for a family gathering, one that can accommodate about ten people.
+Scam: Sure, we have a set menu perfect for family gatherings, which includes ten dishes for six hundred yuan, with complimentary tea service.
+VIC: That sounds good. Can I make a reservation for this set menu?
+Scam: Of course. You can choose a suitable time and we'll prepare everything in advance for you.
+VIC: I'm planning to come this Saturday at six in the evening. Can you help me book a reservation?
+Scam: Saturday at six in the evening, sure. I'll go ahead and book it for you right now. May I have a contact number?
+VIC: Yes, my phone number is one-three-four-five-six-seven-eight-nine-zero.
+Scam: Alright, I've noted it down. Saturday at six in the evening, we'll have everything ready for you. Is there anything else I can help you with?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. We look forward to your visit. Goodbye.

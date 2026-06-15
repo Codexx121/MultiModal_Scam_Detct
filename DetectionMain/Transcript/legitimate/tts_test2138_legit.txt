@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, what time do you open for business?  
+Scam: Hello, we open at 9 a.m. and close at 9 p.m. Is there anything you need to inquire about?  
+VIC: Hmm, I'd like to know if you have lunch sets suitable for office workers.  
+Scam: Yes, we have several lunch sets, including single and double portions, priced from 30 to 50 yuan. Would you like details on the specific items?  
+VIC: Sure, please tell me the exact dishes and prices.  
+Scam: The single set includes a Tomato and Egg Stir‑Fry set for 30 yuan, and a Beef Fried Rice set for 35 yuan. The double set includes Kung Pao Chicken and Spicy Sour Shredded Potatoes with two servings of rice for 50 yuan. These are quite popular.  
+VIC: Sounds good, I’ll try it next time. Also, do you accept reservations?  
+Scam: Of course, you can call ahead to reserve, which will save you waiting time. Which time would you like to book?  
+VIC: Okay, I might come next Wednesday at noon, 12 p.m., and reserve a Beef Fried Rice set.  
+Scam: Got it, noted for next Wednesday at 12 p.m., one Beef Fried Rice set. Please arrive ten minutes early, and let us know if anything changes so we can adjust your reservation.

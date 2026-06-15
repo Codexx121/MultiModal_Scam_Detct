@@ -1,0 +1,12 @@
+VIC: Hello, this is someone from a certain bank. We’ve recently launched a special loan product with a great promotion. I wonder if you’d be interested in learning more about it?  
+Scam: Hello, a loan? I’ve already applied for loans at several banks before, and I’m still repaying them, so I don’t really need another one.  
+VIC: Oh, I see. Which bank’s loan do you have? I can help you compare rates and terms to see if there’s a better deal.  
+Scam: I have loans with China Construction Bank and Industrial and Commercial Bank of China. The rates are decent, and I don’t plan to switch for now.  
+VIC: Got it. What’s your current loan interest rate?  
+Scam: It’s around 4 %.  
+VIC: Our loan rates can go as low as 3 %, and the repayment options are flexible—you can pay early without any penalty.  
+Scam: That sounds good, but I’m not clear on the exact process.  
+VIC: I can add you on WeChat and walk you through the details, and even get you a discount code to lower the rate directly.  
+Scam: Alright, let’s add each other on WeChat. What’s your WeChat ID?  
+VIC: Sure, my WeChat ID is 113111123. Add me and note that it’s from a certain bank.  
+Scam: Okay, I’ll add you right away.

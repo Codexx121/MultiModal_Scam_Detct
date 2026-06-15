@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming. I ordered a birthday cake at your store and I'd like to confirm if it's ready yet.
+Scam: Hello, Li Ming. I'm a server at the Sweet House. Your cake is ready. When would be a convenient time for you to pick it up?
+VIC: That's great. I'd like to come by around four o'clock this afternoon. Is that okay?
+Scam: Sure, at four o'clock we'll have the cake ready and waiting for you.
+VIC: Great. Do I need to call again to confirm when I come by this afternoon?
+Scam: No need, just come straight over. We'll have your order on file.
+VIC: Thank you so much. The cake is chocolate flavored, right?
+Scam: Yes, chocolate flavored, with the strawberry decoration you specially requested. It looks really beautiful.
+VIC: Hearing you say that, I can't wait to see it. Thank you for your service. See you this afternoon.
+Scam: You're welcome. We look forward to your visit. See you this afternoon.

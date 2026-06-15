@@ -1,0 +1,10 @@
+VIC: Hello, I'm Manager Li from Northern Bank. We recently launched a brand-new loan service that's perfect for small and medium-sized business owners.  
+Scam: Hi, my financial situation is fine for now; I don't need a loan at the moment.  
+VIC: That's great to hear. But our services go beyond just loans—we also offer a range of other financial products, such as credit card rewards redemption and investment products. Are you interested in any of those?  
+Scam: Hmm, I'm somewhat interested in investment products. Could you give me more details?  
+VIC: Of course. We have a very popular investment product with an annualized return of up to 10%, and the risk is very low. If you're interested, you can click the link I send you for more information.  
+Scam: A link? Just tell me directly; I'm not in a position to click a link right now.  
+VIC: Alright, I'll explain it directly. This product is a limited-time offer and must be purchased through our exclusive app. Have you downloaded our app?  
+Scam: Not yet. Do I need to download your app?  
+VIC: Yes, downloading our app is very convenient. Just search for “Northern Bank” in your phone’s app store. After downloading, register an account, and you can purchase this investment product.  
+Scam: Okay, I'll give it a try. Thanks for the recommendation.

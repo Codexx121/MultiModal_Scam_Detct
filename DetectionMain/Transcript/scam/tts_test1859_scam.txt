@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Wang?
+Scam: Yes, hello.
+VIC: Mr. Wang, I’m Xiao Zhang, a customer service representative from SuGou Net. Our records show that there’s an issue with one of your orders, and we need your cooperation to resolve it.
+Scam: What’s the problem?
+VIC: One of your packages was unfortunately lost during transit. To compensate for your loss, we’re prepared to issue a refund and additional compensation. Could you please provide your bank card details?
+Scam: Okay, what do I do next?
+VIC: Just click on this link and follow the prompts to fill in the required information.
+Scam: Is that link safe?
+VIC: Absolutely safe, Mr. Wang. We’re a legitimate company, so you can trust us. If it’s inconvenient, you can also download our official app and complete the process through the app.
+Scam: I’ll download the app then.
+VIC: Sure. You can download our official app via this link. After downloading, contact online customer service, and they’ll guide you through the remaining steps.
+Scam: Okay, thank you.

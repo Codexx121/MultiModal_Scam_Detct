@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, that's me.  
+VIC: I'm a loan officer at the bank, and I have a great loan opportunity I'd like to tell you about.  
+Scam: Oh, a loan—I've actually been needing some funds lately.  
+VIC: Perfect, our interest rates are low and the process is simple; we just need some basic information.  
+Scam: What do I need to do?  
+VIC: Just click this link and fill out your personal details, and a specialist will get in touch with you.  
+Scam: A link? How do I know it's safe?  
+VIC: Don't worry, we're a reputable bank. This link goes to our official website and is completely safe.  
+Scam: Alright, I'll give it a try.

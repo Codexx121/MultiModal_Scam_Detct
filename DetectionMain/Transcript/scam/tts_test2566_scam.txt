@@ -1,0 +1,21 @@
+VIC: Hello, this is the client manager from Agricultural Bank of China Tianhe Branch. We currently have an investment and wealth management project for high-quality clients with very attractive returns. Would you be interested in learning more?
+
+Scam: Hi, I do have some spare money lately, so I’d like to hear about the project.
+
+VIC: Great! This project is a perfect fit for you. To ensure the safety of your funds, I’ll need some personal information first, such as your ID number and bank account details, so we can conduct a risk assessment.
+
+Scam: I see. How should I provide that information?
+
+VIC: You can just tell me directly, or click the link I’ll send you and fill in the details online.
+
+Scam: Okay, what link do I need to click?
+
+VIC: Hold on, I’ll send it to you right away. After you click the link, just follow the prompts to complete the information.
+
+Scam: Alright, I’ll wait for the link.
+
+VIC: The link has just been sent to your phone. Please check it.
+
+Scam: Got it, I’ll look at it right away. Thanks.
+
+VIC: You’re welcome. If you have any questions, feel free to contact me anytime.

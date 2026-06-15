@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Wang from the customer service team at China Bank Consumer Finance. You previously inquired about our loan services. I was wondering if you currently have any funding needs?  
+Scam: Yes, but I have also applied for a loan at another bank and am still waiting for approval.  
+VIC: Oh, in that case we can offer you a faster service. No approval wait time—just provide some basic information and the funds can be released immediately.  
+Scam: Really? That sounds great. What information do I need to provide?  
+VIC: You just need to download our app, fill in some basic details, and we’ll confirm the information with you over the phone. Once confirmed, the money will be transferred to you right away.  
+Scam: Okay, how do I download your app?  
+VIC: You can download it using this link: [fictional link]. Follow the on‑screen instructions after downloading.  
+Scam: Alright, I’ll download it right away. Thank you for your help.  
+VIC: You’re welcome. If you have any questions, feel free to contact me anytime. Good luck with the process. Goodbye.

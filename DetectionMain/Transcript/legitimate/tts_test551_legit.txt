@@ -1,0 +1,10 @@
+VIC: Hello, this is a waiter from the restaurant. You booked a table for tonight at 6 p.m., correct?  
+Scam: Yes, I made the reservation. Do you still have any seats available?  
+VIC: Yes, we have a spot reserved for you by the window, offering a view of the lake outside.  
+Scam: That's great! I'm very satisfied with that location.  
+VIC: Have your friends arrived yet?  
+Scam: Not yet. They should be a little late.  
+VIC: Alright, we'll prepare some tea for you while you wait. When your friends arrive, just bring them over.  
+Scam: Thank you. I'll head to the parking lot and wait for them.  
+VIC: The parking lot is behind the restaurant. You can drive straight there. If you need anything, just let our staff know.  
+Scam: Got it. Thanks for your help.

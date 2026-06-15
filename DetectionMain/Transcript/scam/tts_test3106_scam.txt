@@ -1,0 +1,11 @@
+VIC: Hello, this is the Zhongxing Bank Customer Service Center, I'm customer service manager Li Hua.  
+Scam: Hello, Zhongxing Bank, what can I help you with?  
+VIC: The thing is, we've noticed that your credit card points are about to expire, and you can redeem some very affordable items. Are you interested?  
+Scam: Really? What can I redeem?  
+VIC: You can redeem household items, such as premium tableware, appliances, and also some coupons.  
+Scam: Sounds good, how do I redeem them?  
+VIC: Just click the link I sent you, go to our redemption platform, choose the items you like, and enter your credit card information to complete the redemption.  
+Scam: Okay, what should I watch out for?  
+VIC: Just make sure your credit card information is accurate, then follow the prompts. If you have any issues, you can contact our customer service at any time.  
+Scam: Got it, I'll give it a try. Thanks.  
+VIC: You're welcome, enjoy your redemption. If you have any other questions, feel free to contact us.

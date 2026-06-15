@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Have you run into any troublesome issues lately?  
+Scam: Not really, nothing major. How about you?  
+VIC: Great! I have some good news that could help you solve potential problems. Interested in hearing?  
+Scam: Sure, go ahead.  
+VIC: Our company has just launched a new investment product with very high returns and low risk. If you're interested, I can give you a detailed introduction.  
+Scam: Sounds good. How do I get involved?  
+VIC: Just download our app, register an account, and you can start investing right away. I can send you a link so you can download directly.  
+Scam: Okay, send me the link.  
+VIC: Sure, just a moment. I’ll send it to you now. For safety, it’s best to click the link on your phone; it might get blocked on a computer.  
+Scam: Got it. I’ll download it shortly. Thanks.

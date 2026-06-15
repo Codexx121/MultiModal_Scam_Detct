@@ -1,0 +1,9 @@
+VIC: Hello, this is a customer service representative from Tiancheng Bank, I'm Xiao Wang. Our bank has launched a new wealth management product with very attractive returns. Are you interested in learning more?  
+Scam: Hmm, I don't have time right now. Is this product reliable?  
+VIC: Absolutely reliable. This product is launched directly by the bank, and already hundreds of customers have participated, all giving very positive feedback.  
+Scam: So how do I proceed?  
+VIC: Just click the link I send you, download our wealth management app, and after registering you can view the detailed information—it's very convenient.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I'll send you the link right away. Once you receive it, please download it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Wish you successful investing, and contact me anytime if you have any issues.

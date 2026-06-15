@@ -1,0 +1,10 @@
+VIC: Hello, I just arrived at your store entrance.  
+Scam: You’re here. Let me see… yes, I see you. Walk a bit forward and stop at the entrance.  
+VIC: Okay, I see you.  
+Scam: Stay here, I’ll come over and open the door for you.  
+VIC: Alright, thank you.  
+Scam: No problem, you’re just in time. We’re having a promotion today.  
+VIC: Really? I was just about to check out your new models.  
+Scam: Sure, follow me and I’ll show you a few.  
+VIC: These styles look great. How much is this one?  
+Scam: This model was originally 500 yuan, but today it’s discounted to 400.

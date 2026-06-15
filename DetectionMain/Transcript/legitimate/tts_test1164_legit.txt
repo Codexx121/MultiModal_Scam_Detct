@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, I'm waiting for you next to the public restroom in the parking lot.
+VIC: Okay, I'll be right there. Are you next to the public restroom in the parking lot?
+Scam: Yes, right by the parking lot exit, next to a public restroom.
+VIC: Alright, I'll be there in about five minutes. Wait for me there.
+Scam: Okay, I'll be waiting for you here.
+VIC: How's the weather over there? It's a bit hot today.
+Scam: It's pretty hot here too. Remember to bring some water when you come over.
+VIC: Okay, thanks for the reminder. See you in a bit.
+Scam: Okay, see you soon.

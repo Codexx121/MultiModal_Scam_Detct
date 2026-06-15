@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Wang from a financial consulting firm. We understand you may have a need for cash flow recently, and we can help you.  
+Scam: Oh, really? I've indeed been having some financial difficulties lately.  
+VIC: Great, we happen to have a loan product—no collateral, fast disbursement. You just need to provide some basic information.  
+Scam: What documents do I need to prepare?  
+VIC: It's simple, just your ID information and bank card number, and you need to pay a service fee of one thousand yuan first. That's to ensure the loan's security.  
+Scam: A service fee? That doesn't sound reasonable.  
+VIC: This is standard practice in the industry, meant to protect both parties' interests. You can rest assured. If you agree, I can send you a payment link right away.  
+Scam: Okay, I'll give it a try.  
+VIC: All right, I'll send it to you now. Just click the link and follow the instructions to complete the payment.  
+Scam: Okay, I'll check it in a moment.

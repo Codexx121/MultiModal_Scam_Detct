@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Liu. I'd like to ask if you have any recommended routes for a weekend outing.  
+Scam: Hello, Xiao Liu. We have several good routes. Are you looking to experience natural scenery or urban culture?  
+VIC: I want to experience natural scenery, preferably a place with both mountains and water.  
+Scam: Sure, I recommend a place called Qingyun Mountain. The mountains are clear and the waters are beautiful—perfect for a short weekend trip.  
+VIC: Qingyun Mountain sounds nice. Is it easy to get there?  
+Scam: Transportation to Qingyun Mountain is quite convenient. You can take a dedicated bus line from the city center directly, or take a taxi; it takes about forty minutes.  
+VIC: How often does the dedicated bus run?  
+Scam: The bus runs roughly every thirty minutes, from 6 am to 6 pm.  
+VIC: Great, thanks for the recommendation. I'll go check out Qingyun Mountain this weekend.  
+Scam: You're welcome. Have a great time! If you have any other questions, feel free to contact me.

@@ -1,0 +1,10 @@
+VIC: Hello, is this shop still open?  
+Scam: Hello, yes, we’re still operating.  
+VIC: Do you have any vegetarian set meals?  
+Scam: Yes, we have several different vegetarian sets. Would you like to see the menu?  
+VIC: Sure, could I take a look?  
+Scam: Of course, I’ll send an electronic menu to your phone right away; just a moment.  
+VIC: Okay, thanks. By the way, do you accept online payments?  
+Scam: We do. We accept WeChat Pay and Alipay—very convenient.  
+VIC: Great, I’ll come over later.  
+Scam: Alright, see you then. Welcome!

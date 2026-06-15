@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. Have you recently considered applying for a loan?  
+Scam: Hello, I currently have enough funds and am not thinking about a loan right now.  
+VIC: That's great, but our new loan product has a very low interest rate—only 0.25%—and the approval process is fast and convenient.  
+Scam: Sounds good, but I really don't need one at the moment.  
+VIC: Understood. If you need one in the future, feel free to contact us. By the way, we also have an investment product with very high returns. Are you interested in learning more?  
+Scam: Investment product? That sounds a bit interesting; could you give me details?  
+VIC: Of course. This investment product is managed by a professional team, and its historical returns are very stable. You can start with a small amount to try it out.  
+Scam: How does it work?  
+VIC: Just download our app, register, and you can start funding your investment. I can send you a link; click it to download the app, and enter the referral code ABCD1234 during registration to enjoy a new‑user discount.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you have any questions after downloading, you can contact me anytime. My phone number is 13800138000. Wish you successful investing!

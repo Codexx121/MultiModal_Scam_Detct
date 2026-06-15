@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have any new laptops in stock?
+Scam: Yes, we just launched several new laptop series, and the performance is quite good.
+VIC: What about the price?
+Scam: Prices vary by configuration, ranging from 5,000 to 10,000. What specific configuration are you looking for?
+VIC: I mainly use it for office work and occasional gaming, so I hope the performance isn’t too poor.
+Scam: Got it. I recommend this mid‑range model; it offers great value and can handle both office and entertainment needs.
+VIC: Okay, is this model in stock?
+Scam: Yes, if you place an order now, it can ship tomorrow.
+VIC: Then please place the order for me. The delivery address is 100 Xingfu Road, Chaoyang District, Beijing.
+Scam: Sure, I’ll process that for you right away. I’ll double‑check the address you provided.

@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from a certain online marketplace. Your order has encountered an issue and we need your cooperation to resolve it.  
+Scam: What’s the problem? How do I handle it after placing the order?  
+VIC: There was an anomaly during the payment step. You need to click the link to re‑confirm your payment details, otherwise the order will be cancelled.  
+Scam: Okay, what do I do?  
+VIC: Just click the link and follow the prompts.  
+Scam: Send me the link, please.  
+VIC: Sure, hold on a moment—I’ll send it to you right away. By the way, do you have any cash‑flow needs lately? We can offer low‑interest loan services.  
+Scam: Loans? I’m not familiar. How does it work?  
+VIC: It’s very simple. Just download our official app, register, fill in the required information, and you’ll get a quick loan approval.  
+Scam: I see. I’ll give it a try.

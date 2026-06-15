@@ -1,0 +1,11 @@
+VIC: Hello, I'm a client manager from Dongguan Bank. We have a rural credit loan with low interest and a two-year term. Are you interested in learning more?
+Scam: Oh, a loan, I do need some cash flow right now. What are your loan terms?
+VIC: Our loan terms are very favorable—no collateral, no guarantee, fast approval, quick disbursement. You just need to provide your ID and bank card, and we can start the process.
+Scam: Sounds good, what do I need to do?
+VIC: Just click this link and fill in your personal information, and our specialist will contact you as soon as possible.
+Scam: Okay, I'll give it a try.
+VIC: Great, after you click the link, remember to save the page. If you have any issues, feel free to contact me.
+Scam: Got it, thank you.
+VIC: You're welcome. Do you have any other questions?
+Scam: No, that's all. I'll go check it out.
+VIC: Alright, good luck, and contact me anytime if you have any problems.

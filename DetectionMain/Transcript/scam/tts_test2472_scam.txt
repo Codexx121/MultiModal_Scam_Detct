@@ -1,0 +1,10 @@
+VIC: Hello, I'm the customer service representative for your Taobao order. Your package encountered an issue during transit and we need to process a refund through our official channel. Could you cooperate with us?  
+Scam: Sure, how should we proceed?  
+VIC: To ensure the security of your information, we need you to download our official processing software. This is the safest method.  
+Scam: What software do I need to download?  
+VIC: Just open your phone's app store, search for "Secure Delivery Assistant," install it, and then follow the prompts to complete the refund.  
+Scam: Okay, I'll download it right away.  
+VIC: After installing, remember to register with your phone number. Once registration is successful, I'll send you a verification code. Enter that code into the app, and the refund process will be complete.  
+Scam: Got it, I'll wait for your code after I install it.  
+VIC: All right, just a moment—I’ll send you the verification code now. After installation, be sure to check your messages.  
+Scam: Okay, thank you.

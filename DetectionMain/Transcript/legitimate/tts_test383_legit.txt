@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: Hi, I found a phone on your website that I like, but I don’t know the exact model and specs. Could you look it up for me?  
+Scam: Of course, please tell me the name of the phone or send the link, and I’ll check it for you.  
+VIC: Sure, it’s this one, called the Interstellar Explorer S10.  
+Scam: The Interstellar Explorer S10 is our latest model, equipped with the newest processor, a 64‑megapixel camera, and a 4,000 mAh battery with fast‑charging support.  
+VIC: Sounds good. What’s the price?  
+Scam: It’s priced at 3,999 yuan, and we currently have a limited‑time promotion. If you order now, you can get a 300‑yuan discount.  
+VIC: Oh, that’s a good deal. How long does delivery take?  
+Scam: We ship the day after you place the order, and in most regions across the country it arrives within three to five days.  
+VIC: Okay, thanks for your help. I’ll think it over before ordering.  
+Scam: No rush. If you have any questions, feel free to reach out. Have a great day, goodbye!

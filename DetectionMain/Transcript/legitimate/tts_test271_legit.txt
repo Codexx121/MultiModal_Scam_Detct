@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li. I made a reservation for a table at noon tomorrow and wanted to confirm it.  
+Scam: Hello, Xiao Li, which time slot did you book?  
+VIC: It's for 12:00 p.m., a table for four.  
+Scam: Got it. Your 12 p.m. reservation for four is confirmed. Please try to arrive a bit early; it gets pretty busy at lunch here.  
+VIC: Sure, I’ll be there ten minutes early. Also, we’d like to order a few signature dishes—could you have them ready in advance?  
+Scam: No problem. Which dishes would you like prepared ahead of time?  
+VIC: I’d like to pre‑order your signature fish‑flavored shredded pork, Kung Pao chicken, and a vegetarian dish. Thanks for handling that.  
+Scam: Okay, we’ll have those dishes ready so they can be served as soon as you arrive. Anything else you need?  
+VIC: That’s all for now. Thank you for the arrangements.  
+Scam: You’re welcome. If you have any questions, just let us know. Have a great day. Goodbye.  
+VIC: Goodbye, thank you.

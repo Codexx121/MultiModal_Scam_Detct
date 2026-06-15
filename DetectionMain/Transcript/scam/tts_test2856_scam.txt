@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Alibaba Financial Center. We have a special promotion right now—are you interested in learning more?  
+Scam: Sure, what promotion do you have?  
+VIC: This time we’re offering low‑interest loans for small and micro merchants—high limits, fast approval, and no collateral required. As long as you have a business license, you can apply.  
+Scam: Sounds good, but how do I apply for this loan?  
+VIC: It’s very simple. Just download our official app, follow the instructions to fill in the required information, upload your business license and other necessary documents, and once approved, the funds will be transferred to you the same day.  
+Scam: Download the app? How do I know it’s real?  
+VIC: You can search for “Alibaba Financial” in the app store and download it. Our app is officially certified, safe, and reliable. You can also download it via the link on our official website for extra assurance.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! If you encounter any issues during the download, feel free to contact our customer service at any time—we’ll guide you through the whole process.  
+Scam: Okay, thank you.

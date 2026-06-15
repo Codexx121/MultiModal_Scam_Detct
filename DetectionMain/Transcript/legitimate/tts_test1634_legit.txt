@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service representative Xiao Li from the e-commerce platform. I noticed that you have a large number of points in your account that have never been redeemed. The points will be reset to zero tonight at midnight.
+Scam: Oh, really? How come I didn't notice that?
+VIC: Yes, the points can be used to offset cash. You have 268,000 points in your account, which can be redeemed for goods worth nearly 4,000 yuan.
+Scam: I see. So what can I exchange these points for?
+VIC: You can redeem items such as tobacco, alcohol, daily necessities, mobile phones, electronics, and more. You can also directly use them to offset cash.
+Scam: How do I go about doing that?
+VIC: I've already sent you a redemption text message. Just click the link in the SMS, enter the mall, select the items you want, and follow the instructions.
+Scam: Okay, I'll go check it out right away. Is there anything else I should be aware of?
+VIC: That's all. Please redeem them as soon as possible. If you have any other questions, feel free to contact me anytime.
+Scam: Thanks for the reminder. I'll take care of it as soon as possible.

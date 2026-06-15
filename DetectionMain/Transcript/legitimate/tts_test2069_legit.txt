@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from Some Appliance Company. We recently launched a new product line—would you be interested in learning more?  
+Scam: Hi, I'm quite interested in appliance products. What do you recommend?  
+VIC: We just released a smart air purifier that's perfect for home use. It not only cleans the air but also has a sterilization function.  
+Scam: Sounds good. How much does this air purifier cost?  
+VIC: Its price is 2,500 yuan. If you buy now, you can enjoy a 10% discount.  
+Scam: A 10% discount does make it more attractive. What are the dimensions of this purifier? What size of room is it suitable for?  
+VIC: The purifier measures 40 cm long, 30 cm wide, and 60 cm high—ideal for rooms up to 30 square meters.  
+Scam: Is it noisy? I sleep lightly at night and don’t want it to disturb me.  
+VIC: It has a sleep mode that reduces noise to almost inaudible levels, making it perfect for nighttime use.  
+Scam: Alright, you’ve convinced me. I’d like to buy one. How do I place an order?  
+VIC: You can order directly through our official website, or visit one of our physical stores. If you’d like, I can arrange home delivery for you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from Huatai Bank. I saw that you previously applied for a loan, and we now have a low-interest loan product that would be perfect for you. Do you have time to learn more about it?  
+Scam: I don't need it right now, thank you.  
+VIC: Are you sure you don't need it? This product is very popular right now, the approval process is fast, and it doesn't require collateral. All you need to do is provide some basic information.  
+Scam: How do I go about it?  
+VIC: It's very simple. Just download our official app, register, and fill out the details. We'll review it as soon as possible.  
+Scam: Download the app? What’s the app called?  
+VIC: The app is called “Huatai Loan.” You can find it in the app store. After downloading, remember to register with this number, and I’ll send you a verification code.  
+Scam: Okay, I'll give it a try.  
+VIC: The verification code has already been sent to your phone. Please check it. If you have any questions, feel free to contact me. My phone number is 13800138000.  
+Scam: Thank you, I’ll check it.

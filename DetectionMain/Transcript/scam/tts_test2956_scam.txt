@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, I'm a client manager from Huaxia Bank. We recently launched a very attractive credit loan. Are you interested in learning more?  
+Scam: Oh, I do have a bit of cash flow needs right now.  
+VIC: Great! Our loan product has a very low interest rate, fast approval, and no collateral required. As long as you have a stable source of income, you can apply.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: You'll need your ID card, proof of income, and bank statements. To speed up the approval, you can first scan this QR code, download our loan application app, and fill in some basic information.  
+Scam: Okay, I'll download it right away.  
+VIC: After downloading, you can upload the required documents in the app. If you have any questions, feel free to contact me. My phone number is 400-123-345.  
+Scam: Okay, thanks.

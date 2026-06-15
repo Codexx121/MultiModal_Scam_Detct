@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, yes it is.  
+VIC: I'm a client service manager at Huatian Bank, Mr. Li. You previously applied for a 300,000 corporate loan with us, and now we have a new promotional policy with lower rates and simpler procedures. Are you interested in learning more?  
+Scam: Oh, well… I have enough cash at the moment, so I don’t need a loan right now.  
+VIC: Mr. Li, this is a rare opportunity, and this time we’re also offering added value services, such as free financial management consulting, which would be very beneficial for your business. You only need to provide some basic information, and we can process it for you.  
+Scam: I see, let me think about it.  
+VIC: Sure, Mr. Li. To make it easier for you to get more details, I have a dedicated app that contains a full overview of this loan program. You can download it and our customer service specialist will answer any questions you have.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, Mr. Li. The app is called “Huatian Loan.” You can search for it in your phone’s app store and download it. After installing, register an account and enter the invitation code “HT1234,” and you’ll be able to see all the details.  
+Scam: Alright, thank you.

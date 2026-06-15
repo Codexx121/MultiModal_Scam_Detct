@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: I saw a listing on 58.com and I'd like to know more about it
+Scam: Sure, how long are you looking to rent for?
+VIC: About a year. Could you show me the place?
+Scam: Of course, are you free to come by now?
+VIC: I can be there in about half an hour. Could you give me the address again?
+Scam: Sure, the address is Building 3, First Floor, Xingfu Community. Give me a call when you arrive.
+VIC: Great, thanks. I'll contact you then.
+Scam: You're welcome. See you then.

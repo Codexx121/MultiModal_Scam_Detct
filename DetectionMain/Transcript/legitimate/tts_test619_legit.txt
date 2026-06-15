@@ -1,0 +1,19 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to ask if you offer a weekly rental for electric bikes here?
+Scam: Yes, we do offer a weekly rental for electric bikes.
+VIC: For the weekly rental, do I have to charge it myself, or can I swap the battery?
+Scam: We offer two options: you can charge it yourself, or you can go to a designated location to swap the battery.
+VIC: I’d like to rent the type that allows battery swapping outside. Do you have that?
+Scam: Our current electric bikes are 48 V, while most external swap stations are 60 V, so they’re not very compatible.
+VIC: Do you have any 48 V swap stations then?
+Scam: We don’t have 48 V swap stations at the moment, but you can choose to charge it yourself, which is more convenient.
+VIC: Can you provide a charger then?
+Scam: Yes, we’ll provide a charger with the bike, so you can charge it anytime.
+VIC: Alright, I’ll go with the self‑charging option.
+Scam: Okay, how long would you like to rent it for?
+VIC: I’d like to rent it for a week.
+Scam: The weekly rate is 300 yuan. Would you like to book now?
+VIC: Yes, I’d like to book right away.
+Scam: Sure, I’ll register you and will send a text message to confirm the details shortly. Thank you!
+VIC: Okay, thank you.

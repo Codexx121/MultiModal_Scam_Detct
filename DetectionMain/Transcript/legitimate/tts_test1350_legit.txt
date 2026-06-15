@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Lin. I'd like to ask if I can make an appointment for vehicle maintenance here?
+Scam: Hello, Xiao Lin, yes, we do provide vehicle maintenance services here.
+VIC: Great, so do I need to book a time in advance?
+Scam: Yes, to ensure the service goes smoothly, we recommend that you make an appointment ahead of time.
+VIC: I was thinking of coming by tomorrow at 2 PM, would that work?
+Scam: Tomorrow at 2 PM works, but could you please confirm your vehicle information? We'll need your license plate number.
+VIC: Sure, the license plate number is Jing A12345.
+Scam: Got it noted — Jing A12345, tomorrow at 2 PM. We'll have everything ready for you.
+VIC: One more question — is the first maintenance free of charge?
+Scam: Yes, the first maintenance is free, but you'll need to provide proof of purchase from when you bought the vehicle.
+VIC: Alright, I understand. Thanks for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a great day.

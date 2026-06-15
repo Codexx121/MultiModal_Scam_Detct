@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, this is the Great Wall Bank. I'm client manager Xiao Li. I see your company has been expanding rapidly lately, and I wanted to find out if you have any funding needs.  
+Scam: Oh, hello. We haven't considered that yet, thank you.  
+VIC: That's a pity. We do have a special loan program with a very low interest rate, no collateral required, and a quick approval process. Are you interested?  
+Scam: Sounds good, but how does it work exactly?  
+VIC: It's very simple. Just download our app, complete the registration, submit some basic information, and a specialist will contact you to guide you through the rest of the process.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. Our app is certified. You can find it in the mobile app store by searching for “Great Wall Finance.” It's very convenient.  
+Scam: Okay, I'll give it a try.

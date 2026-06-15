@@ -1,0 +1,19 @@
+VIC: Hello, this is the UnionPay Consumer Service Center. I'm customer service specialist Xiao Li. We recently discovered that your credit card may be at risk of unauthorized use, and we need your cooperation for a security verification.
+
+Scam: Really? What should I do?
+
+VIC: To protect your funds, we need you to provide the last three digits of the security code on the back of your card, as well as a photo of both sides of your ID card. This will allow us to further verify your identity.
+
+Scam: Is that really safe? I'm worried about information leakage.
+
+VIC: There's no need to worry. Our UnionPay Consumer Service Center has strict information security and confidentiality measures. Your information will only be used for this security verification.
+
+Scam: Okay, how do I send it to you?
+
+VIC: You can add my personal WeChat. The ID is LianYunAnQuan. After you add me, send the documents privately, and I’ll process it as soon as possible.
+
+Scam: Alright, I’ll add you on WeChat right away.
+
+VIC: Great. After you add me, remember to note your name so we can handle it promptly.
+
+Scam: Got it, thank you.

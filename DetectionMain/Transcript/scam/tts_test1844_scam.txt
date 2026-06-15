@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, it is.  
+VIC: Mr. Zhang, I'm Manager Li from Huahai Investments. Our company has just launched an investment product with very high returns and low risk. I wonder if you'd be interested in learning more?  
+Scam: An investment product? Could you give me the details?  
+VIC: Of course. This product is designed specifically for premium clients like you. The minimum investment is only 10,000 yuan, and the annualized return can reach 15%, with principal and interest guaranteed.  
+Scam: Sounds good. How does it work?  
+VIC: You just need to download our official app, register an account, and you can purchase directly. To ensure the safety of your funds, we’ll also need some personal information, such as your ID number and bank account details.  
+Scam: I see, I'll go download your app right now.  
+VIC: Great, Mr. Zhang, that's a wise choice. If you encounter any issues during the download, feel free to contact me anytime.  
+Scam: Okay, thank you for the recommendation.

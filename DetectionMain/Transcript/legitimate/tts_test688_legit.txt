@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hey, how are you?  
+VIC: Hi, I'm Xiao Li. I'm looking to buy a house and saw that you have one for sale. I'd like to ask a few questions.  
+Scam: Hello, Xiao Li. I'm Xiao Zhang, a real estate agent. How can I help you?  
+VIC: I'd like to know if the 600,000 yuan house you have can be discounted a bit.  
+Scam: Sure, we can lower the price a little. How about 570,000 yuan?  
+VIC: 570,000 is still a bit high. Could it be lower, say 550,000?  
+Scam: 550,000 is a bit hard, but we could go down to 560,000. What do you think?  
+VIC: 560,000 is something I could consider, but I’d like to understand the surrounding property prices first.  
+Scam: Okay, the prices in the area are pretty similar right now. 560,000 is quite reasonable. You might want to think it over.  
+VIC: I'll think about it. If I decide to buy, I'll get in touch.  
+Scam: Sure, feel free to contact me anytime. If you have any questions, just let me know.

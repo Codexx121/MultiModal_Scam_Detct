@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, is that you?
+VIC: Yeah, where are you?
+Scam: I'm at the train station, getting ready to come visit you guys.
+VIC: Okay, do you know how to get here?
+Scam: I know a bit, but I'm still not entirely sure. Could you come pick me up?
+VIC: Sure, which exit should I meet you at?
+Scam: I'm at Exit 3, the one where you can see a big clock.
+VIC: Okay, I'll be there in twenty minutes. Wait for me.
+Scam: Okay, thanks. Be careful on the way.

@@ -1,0 +1,6 @@
+VIC: Hello, I'm a customer service representative from your bank. I noticed that your account may have encountered suspicious activity and need you to confirm some information immediately to protect your account security.
+Scam: Hi, really? Is there a problem with my account? What should I do?
+VIC: Yes, we detected some abnormal login attempts. To ensure your account's safety, I need you to provide some basic information, such as your full name and date of birth. Only then can we continue to verify and resolve the issue.
+Scam: Okay, I understand. But how do I know you're actually a bank representative? You've never called me before.
+VIC: This is one of our new security measures, given the recent rise in online scams. I can give you my employee ID, but first, to confirm your identity, please tell me the first four digits of your ID number so we can proceed with the protection process.
+Scam: Hmm, I get what you're saying, but I think I'll hang up and go to a bank branch to verify in person. Safety first, you understand?

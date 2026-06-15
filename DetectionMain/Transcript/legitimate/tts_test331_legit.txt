@@ -1,0 +1,16 @@
+VIC: Hello, this is Xiao Zhang. Your delivery service was excellent yesterday, and I'd like to place another order.  
+Scam: Hello, this is Xiao Wang from delivery customer service. Happy to help you. What would you like to order?  
+VIC: I'd like a beef fried rice, a tomato scrambled egg dish, and a sweet‑and‑sour spare rib.  
+Scam: Got it, we have plenty of stock for those items. Would you like any drinks with that?  
+VIC: Two glasses of iced black tea, please.  
+Scam: Two iced black teas. Are you a returning customer? We have member discounts.  
+VIC: I am a returning customer. Can I get the member discount?  
+Scam: Of course. What's your membership account number?  
+VIC: My membership account is 123456.  
+Scam: Okay, 123456, I've found your member info. Members get a 5% discount.  
+VIC: Great, how much will I need to pay for this order?  
+Scam: The original total is 120 yuan. After the 5% discount, the amount due is 114 yuan.  
+VIC: Okay, let me confirm the address—it's the same as last time, right?  
+Scam: Yes, the previous address is Room 402, Unit 3, Building 12, Xingfu Community.  
+VIC: That's correct. Please deliver as soon as possible, thank you.  
+Scam: Sure, we'll arrange delivery promptly. It should arrive within about 30 minutes. Thank you for your order, and enjoy your meal.

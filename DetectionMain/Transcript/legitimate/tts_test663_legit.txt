@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your hair services. Could you tell me about them?
+Scam: Of course. We offer haircuts, perms, coloring, and other services, plus professional stylists who provide personalized hair design.
+VIC: Okay, I want to book a haircut. How much does it cost roughly?
+Scam: The price for a haircut varies with the complexity of the style, generally between 100 and 200 yuan. Do you have a particular style in mind?
+VIC: I want a short, fresh cut.
+Scam: Got it. For a short cut, our stylist will design something that suits your face shape and needs. It will be about 150 yuan.
+VIC: Sounds good. When can I come in?
+Scam: How about tomorrow at 3 p.m.? It's a quieter time, so you'll enjoy a more comfortable environment.
+VIC: Tomorrow at 3 p.m. works, I'll book it.
+Scam: Great, I've scheduled a haircut for you tomorrow at 3 p.m. See you then. Have a nice day!

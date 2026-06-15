@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hey you
+VIC: What should we do about that order of yours?
+Scam: Hmm, let me check. Don't worry for now.
+VIC: I'll send you a message then; see what documents the service desk needs.
+Scam: Okay, send it. I'll get back to you shortly.
+VIC: Got it, please keep an eye out for it.
+Scam: Sure, I'll look at it right away.
+VIC: Thanks, and feel free to contact me if any issues arise.
+Scam: No problem, don't worry.

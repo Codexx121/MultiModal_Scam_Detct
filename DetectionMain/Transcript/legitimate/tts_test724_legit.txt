@@ -1,0 +1,11 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I was wondering if you have any new sports shoes here.
+Scam: Yes, we just received a new batch of sports shoes. Which brand would you like to know about?
+VIC: I'd like to see Nike. Do you have the latest Nike shoes?
+Scam: Yes, we have the newest Nike sports shoes, and there's a limited-time promotion. You can come to the store to take a look, or I can send you a link so you can check them online.
+VIC: Where is your store located? I'd like to see if it's close to my home.
+Scam: Our store is on the third floor of the Xingfu Shopping Center. Take bus Route 2 to Xingfu Square Station, get off, and walk five minutes.
+VIC: Okay, I'll go there this afternoon. Thanks.
+Scam: You're welcome. We look forward to your visit. If you have any questions, feel free to contact me. Goodbye!
+VIC: Okay, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I just ordered takeout from your store—has it arrived yet?  
+Scam: Hi, Xiao Zhang. I'm the delivery guy. Your takeout has arrived and is now on the takeout table on the first floor.  
+VIC: Okay, how do I find that takeout table?  
+Scam: After you enter the main door, the long table on your right holds many takeout orders. Just look for your order number.  
+VIC: Got it. One more question—my order is for the 15th floor. Can you deliver it upstairs?  
+Scam: I'm sorry, but by policy we can only deliver to the first‑floor takeout table. You could ask a colleague to bring it up for you.  
+VIC: I see. Next time I'll discuss it with you before ordering.  
+Scam: Sure, you can contact us in advance before your next order and we'll try to accommodate.  
+VIC: Thanks for understanding.  
+Scam: You're welcome. If you have any questions, feel free to reach out. Enjoy your meal!

@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?
+Scam: Hello, I can hear you.
+VIC: Hi, I'm a customer service representative from your local supermarket. We noticed you haven't been shopping with us recently, so we're giving you a call.
+Scam: Oh, do you have any promotions going on?
+VIC: Yes, we're having our anniversary sale this week. Many items are on discount, and there's also a gift-with-purchase offer for orders over a certain amount.
+Scam: Can I enjoy these discounts if I come by?
+VIC: Of course. As long as you come in today, you can enjoy an additional 5% discount just by mentioning this phone call.
+Scam: What time does your supermarket close?
+VIC: Our store is open from 8 AM to 10 PM. You can come by whenever it's convenient for you.
+Scam: Okay, I'll probably come by around 8 PM.
+VIC: Great. We'll be waiting for you at the store. Hope you find everything you're looking for.

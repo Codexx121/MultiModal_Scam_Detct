@@ -1,0 +1,11 @@
+VIC: Hello, have you recently made any online purchases?  
+Scam: Yes, what's up?  
+VIC: I'm a customer service representative from the courier company. Your package was lost in transit, but we can process a refund for you.  
+Scam: Really? What do I need to do?  
+VIC: Just click this link and fill out your personal information, and we can handle the refund.  
+Scam: Okay, I clicked it. What next?  
+VIC: After you complete the information as prompted on the page, a staff member will contact you to process the refund.  
+Scam: Do I need to provide my bank card details?  
+VIC: Yes, to ensure the refund reaches you smoothly, you need to provide your bank card information.  
+Scam: Okay, I've filled it out.  
+VIC: Great, a staff member will contact you shortly. If you have any questions, feel free to reach out to me.

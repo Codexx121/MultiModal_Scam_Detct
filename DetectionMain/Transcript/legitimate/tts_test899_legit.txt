@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food delivery platform. Your order is ready; can you pick it up?  
+Scam: Hi, I'm still at work. Could you deliver it to the company entrance?  
+VIC: Sure, just give me the exact address and I'll notify the rider to bring it over.  
+Scam: Okay, the address is New Century Building; the front desk will receive it for me.  
+VIC: Got it, New Century Building. I'll have the rider deliver it to the front desk. It should take about twenty minutes, so please keep an eye out.  
+Scam: Alright, thanks. Also, could you confirm that nothing is missing from the order?  
+VIC: Sure, let me check. Your order includes two beef fried rice, one sweet‑and‑sour pork ribs, and one hot and sour soup, correct?  
+Scam: Yes, that's all.  
+VIC: Okay, I've confirmed everything. Your order is complete, and the rider will deliver it to you as soon as possible.  
+Scam: Great, thank you for your help.

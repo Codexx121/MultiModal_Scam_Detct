@@ -1,0 +1,10 @@
+VIC: Hey, hello, are you Xiao Zhang?  
+Scam: Yeah, that's me. Who are you?  
+VIC: I'm Xiao Li. We agreed to go to the library together today to review, right?  
+Scam: Yeah, yeah, yeah. I just got off the subway. Where are you?  
+VIC: I just arrived at the library entrance. Did you see the big glass door?  
+Scam: I saw it. Which way should I go?  
+VIC: Walk straight along the right side of the road. When you reach the end, you'll see the library entrance.  
+Scam: Okay, I'll be there in a moment. Go ahead and hold a spot for me.  
+VIC: No problem. Come over quickly; I've already put my backpack on the table.  
+Scam: Thanks. See you in a bit!

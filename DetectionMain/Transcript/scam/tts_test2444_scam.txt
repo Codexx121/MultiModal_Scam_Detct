@@ -1,0 +1,16 @@
+VIC: Hello, hello.  
+Scam: Hello.  
+VIC: Hi, I'm Xiao Li from the Agricultural Bank's Credit Center, and I specialize in providing low‑interest loan consultations for high‑quality clients.  
+Scam: Hi, how did you get my contact?  
+VIC: We have the latest client data, and it shows you may have a funding need recently.  
+Scam: Oh, really?  
+VIC: Yes, we’re launching a loan product with low interest, fast approval, no collateral—perfect for a client like you.  
+Scam: Sounds good, but I don’t have a pressing need for funds right now.  
+VIC: That’s a pity. But if you ever need it, feel free to contact me; I can give you priority.  
+Scam: Alright, it does sound convenient.  
+VIC: By the way, to make it easier to reach me, could you add my WeChat? My WeChat ID is the same as my phone number, ending in 9208.  
+Scam: Sure, I’ll add you.  
+VIC: Great! After you add me, I’ll send you a link with detailed information about the loan and some of my current promotions.  
+Scam: Okay, got it.  
+VIC: Alright, I won’t bother you further. Contact me anytime if you need anything. Bye.  
+Scam: Okay, bye.

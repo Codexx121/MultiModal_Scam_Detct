@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the loan department of a certain bank. Do you have any recent cash flow needs?  
+Scam: Hello, I don't have any funding needs, thank you.  
+VIC: Alright, but I have a particularly good opportunity—no collateral, low interest, fast approval. Would you consider it?  
+Scam: Sounds nice, but I'm not quite sure how you operate.  
+VIC: It's very simple. You just need to download our bank's app, register, and fill in your personal information. Then a specialist will contact you to complete the subsequent process.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. We're a legitimate bank, and the app is certified. You can rest assured.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, if you have any questions after downloading, you can contact me. My phone number is 123-6060. I hope our service can help you.  
+Scam: Okay, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service representative from Alibaba. We’ve detected some issues with your recent purchases on our platform and need to process a refund. Is now a good time?
+Scam: What issues? I haven’t shopped on your platform recently.
+VIC: The situation is that we suspect your account may have been compromised. Someone used it to buy items, and we need your cooperation to process a refund to protect your funds.
+Scam: What should I do then?
+VIC: To handle this quickly, I need you to provide a verification code. I’ll send you a text message right away; once you receive it, tell me the code and we can proceed immediately.
+Scam: Okay, I’ll wait for the text.
+VIC: All right, please hold on. The message has been sent successfully; please check your phone.
+Scam: Got it, the code is 1 2 3 4 5 6.
+VIC: Thank you, we’re processing it now. Please wait a moment. Once completed, the refund will be returned directly to your payment account.
+Scam: Okay, thanks.

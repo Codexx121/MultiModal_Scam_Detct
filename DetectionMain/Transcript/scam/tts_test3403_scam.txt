@@ -1,0 +1,15 @@
+VIC: Hello, hi  
+Scam: Hello, who are you?  
+VIC: I'm Xiao Zhang, an old friend of yours. How have you been lately?  
+Scam: Xiao Zhang? I don't recall having a friend named you.  
+VIC: Ah, I've been so busy—just changed jobs, now I'm at an investment firm, and I thought you might need some good investment advice.  
+Scam: Oh, investing, huh? I'm pretty swamped right now, no time to think about that.  
+VIC: I see. Our company just launched a fantastic project with very high returns and low risk. It wouldn't hurt to take a look.  
+Scam: What exactly is the project?  
+VIC: It's a brand‑new digital‑currency investment plan. You invest a small amount and can earn a huge return, and the process is extremely simple.  
+Scam: Sounds good, but I don't really understand it.  
+VIC: No problem, I can handle the operations for you. Just download our company's app, register an account, and follow my instructions.  
+Scam: Got it. What's the app called?  
+VIC: It's called “Wealth Expressway.” After you download it, be sure to register using my referral code so we both benefit.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, let me know once you've downloaded it and I can help you get started quickly.

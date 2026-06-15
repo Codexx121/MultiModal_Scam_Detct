@@ -1,0 +1,3 @@
+VIC: Hello, this is the customer service department of the courier company. We have found that your package has been held up due to customs issues, and we need you to provide your identity information for verification and processing.  
+Scam: Oh, really? I have indeed recently ordered some items online, so it could be that package. What information do you need from me?  
+VIC: We need your name, ID card number, and contact details. In addition, you will need to pay a customs duty fee of 300 yuan in order to release the package.

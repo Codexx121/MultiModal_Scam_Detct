@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li, a client manager from Industrial and Commercial Bank of China.  
+Scam: Hello, what can I do for you?  
+VIC: We have a very attractive investment opportunity right now with a high return rate. Would you like to hear more about it?  
+Scam: Investment? That sounds good. Can you give me some details?  
+VIC: Of course. This project is a joint launch by our bank and a well‑known investment firm, and it’s very safe. All you need to do is download our app; after you register, you’ll see all the details.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. You can trust the reputation of our bank. And to give you extra peace of mind, we’ll provide a link—you just click it to download, it’s very convenient.  
+Scam: How will I know that the link is really from your bank?  
+VIC: Rest assured, the link is officially provided by our bank and there’s no problem with it. After you download, you can contact me directly through the app, and I’ll help you with any questions.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! After you download, remember to get in touch with me and I’ll give you a detailed introduction to the project. Feel free to reach out anytime if you have any doubts.

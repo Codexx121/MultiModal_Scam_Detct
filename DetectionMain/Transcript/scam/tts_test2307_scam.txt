@@ -1,0 +1,10 @@
+VIC: Hello, is this Manager Li?
+Scam: Yes, this is me.
+VIC: Good afternoon, Manager Li. I’m a customer service representative from SF Express. I’m calling about a package you recently reported missing.
+Scam: Oh, really? I do have a package that I never received.
+VIC: Yes, we’ve confirmed that your package was lost during transit. To compensate for your loss, we’re prepared to issue a refund.
+Scam: That’s great, I’ve been waiting for that package.
+VIC: We’ll need your bank account details so we can transfer the refund to you as soon as possible.
+Scam: Okay, I’ll give you the information.
+VIC: Also, to verify your identity, we’ll need a text message verification code. We’ll send it to you right away.
+Scam: Sure, I’ll keep an eye out for the message.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaoming. I saw your job posting online and would like to learn more about the specific duties and compensation.  
+Scam: Hi Xiaoming, I'm glad you're interested in our position. Which job posting did you see?  
+VIC: It's the sales role. I saw that you require a college diploma and that relevant work experience is preferred.  
+Scam: That's correct. Our sales position does have those requirements. The role mainly involves market development and client maintenance. As for compensation, we offer a base salary plus commission; the exact amount can be negotiated based on your abilities.  
+VIC: What are the working hours?  
+Scam: The work schedule is Monday to Friday, 9 a.m. to 6 p.m., with weekends off. We also provide five social insurances and one housing fund, year‑end bonus, and other benefits.  
+VIC: Sounds good. How do I apply for this position?  
+Scam: You can send your resume to our email at hr@example.com. We will arrange an interview within a week of receiving your application.  
+VIC: Okay, I'll prepare my resume right away. Thank you for the detailed information.  
+Scam: You're welcome. If you have any other questions, feel free to contact me. Good luck with your interview!

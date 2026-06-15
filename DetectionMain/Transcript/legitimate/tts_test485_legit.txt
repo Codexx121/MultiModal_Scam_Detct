@@ -1,0 +1,15 @@
+VIC: Hello, this is Xiao Zhang. I'm looking for Li Hua, is he there?  
+Scam: Hi, Xiao Zhang. Li Hua isn’t here; I’m his roommate Xiao Wang. Do you need me to pass on something?  
+VIC: Oh, I see. Li Hua asked me to check the train tickets for tomorrow’s trip to Suzhou. Is he free to look at the info now?  
+Scam: He’s in the library right now and might not be back for a while. Send the information to me, and I’ll forward it to him later.  
+VIC: Okay, thanks a lot. I’ll look it up first and send it to you once I have it.  
+Scam: No problem. Just send it to me on WeChat when you’re done; the number’s still the same.  
+VIC: Got it. How have you guys been lately?  
+Scam: Not bad. I’ve been preparing for final exams, so it’s a bit busy. How about you? Any new updates?  
+VIC: Pretty good. I just started a new job and am still getting used to it.  
+Scam: How’s the new job? Are you still adjusting?  
+VIC: It’s going well. The coworkers are friendly, but there’s a lot to do. Take it slow.  
+Scam: Yeah, take your time and get familiar. When you’re free, let’s chat more and maybe meet up.  
+VIC: Sure, once Li Hua’s matter is sorted out, we’ll find a time to hang out.  
+Scam: Sounds good. I’ll wait for your message. When Li Hua comes back, I’ll let him know about the train tickets.  
+VIC: Thanks, I appreciate it.

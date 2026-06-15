@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have a 2019 blue sedan.
+Scam: Yes, we have a 2019 blue sedan, 60,000 km, in excellent condition.
+VIC: What's the current price for that car?
+Scam: It's priced at 330,000, but the price is negotiable.
+VIC: 330,000 is a bit pricey. Can you make it cheaper?
+Scam: I can apply for a discount and see if we can bring it down to 325,000.
+VIC: 325,000 is acceptable. When can I come see the car?
+Scam: You can come tomorrow morning, around 10 o'clock. I'll be here waiting.
+VIC: Okay, see you tomorrow.
+Scam: Alright, see you tomorrow. Drive safely.

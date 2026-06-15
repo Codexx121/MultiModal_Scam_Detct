@@ -1,0 +1,10 @@
+VIC: Hello, this is the Dongguan Bank Customer Service Center, I'm client manager Xiao Li.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we've noticed your credit record is excellent, and we'd like to invite you to join our newly launched credit loan program—no collateral, fast disbursement, perfect for you.  
+Scam: Oh, that sounds nice, but I don't have any funding needs right now.  
+VIC: I understand. However, opportunities like this don't come around often; you might want to learn more in case it becomes useful later. I can add you on WeChat so you can contact me whenever you need.  
+Scam: Sure, go ahead.  
+VIC: Great, my WeChat ID is LX123456789; please add me. Also, here's a link—click it to learn more about the loan details and enjoy a new‑customer discount.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent, the link is http://example.com/loan; click it, and we also have a professional customer service team online to answer any questions you have.  
+Scam: Thanks, I appreciate it.

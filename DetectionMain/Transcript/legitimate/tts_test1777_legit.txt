@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, I'm at the entrance of the neighborhood. Are you almost here?
+VIC: Almost, almost. I just got out of the subway station. Walk straight ahead, then turn left, and wait for me at the second intersection.
+Scam: Okay, got it. Be careful on your way.
+VIC: Mm, dress warmly, it's pretty cold outside today.
+Scam: Okay, I'm wearing a down jacket. You stay warm too.
+VIC: Alright, see you in a bit.
+Scam: See you soon. Be careful on the road.
+VIC: Mm, you too.
+Scam: Okay, bye.

@@ -1,0 +1,13 @@
+VIC: Hello, may I ask if this is Li Qiang?
+Scam: Yes, who are you?
+VIC: I’m a loan manager at Agricultural Bank. We’ve just launched a low‑interest loan product and I’d like to see if you have any funding needs.
+Scam: A loan? I don’t really need one, thanks.
+VIC: I understand. It’s still worth a quick look—interest is very low, just 0.2%, and the paperwork is very simple.
+Scam: Sounds good, but I have enough cash on hand right now.
+VIC: That’s fine. If you ever need it, you can download our bank’s app. It has detailed information on loan products and the application process.
+Scam: Download the app? What’s the benefit?
+VIC: After downloading, you’ll get extra perks, like a fee waiver on your first loan application. Plus we have a dedicated customer‑service team online to answer any questions.
+Scam: I’ll give it a try. How do I download it?
+VIC: Just search for the Agricultural Bank app in your phone’s app store, install it, register an account, and you’ll see all the loan details.
+Scam: Okay, I’ll try it. Thanks for the information.
+VIC: You’re welcome. If you have any questions, feel free to contact me. Best of luck.

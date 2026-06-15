@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager from the Rural Commercial Bank.  
+Scam: Hi, what's going on?  
+VIC: We’ve noticed that your company might need some working capital recently. We have a loan product specifically designed for businesses—low interest and fast approval.  
+Scam: Oh, really? I do need some funds.  
+VIC: That’s great! To make it easier for you to learn the details, you can click the link we sent you. It contains a full description of the loan product.  
+Scam: Okay, let me take a look.  
+VIC: Also, to speed up the approval process, you’ll need to download our official app and fill in some basic information.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. We’re a legitimate bank, so there’s no problem. Plus, applying through the app gives you an extra interest discount.  
+Scam: Alright, I’ll give it a try.

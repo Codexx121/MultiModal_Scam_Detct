@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li. Do you guys have any new hotpot set meals available?
+Scam: Hello, yes, we've recently launched some new-flavored hotpot set meals. Are you interested?
+VIC: I'm quite interested. Could you tell me more about them?
+Scam: Of course. The new set meals feature a tomato-based broth as the highlight, along with spicy and clear broth options. All the ingredients are carefully selected, so you can choose according to your taste.
+VIC: Sounds good. How much are they?
+Scam: The tomato broth set meal is eighty yuan, including one pot of broth and six selected ingredients. The spicy and clear broth set meals are seventy yuan each.
+VIC: Great, I'd like to order a spicy set meal. When can I come to eat?
+Scam: Our business hours are from 11 a.m. to 9 p.m. When would be convenient for you?
+VIC: Can I come around 7 p.m.?
+Scam: Of course. I'll reserve a spot for you. See you tonight!
+VIC: Great, thanks. See you tonight!

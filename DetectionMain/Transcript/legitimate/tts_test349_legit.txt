@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I just bought a smart band at your store and would like to ask about how to use it.  
+Scam: Hello, Xiao Zhang, I'm customer service Xiao Li. Feel free to ask me any questions you have.  
+VIC: Sure, I just started using it and found some features I don't know how to enable. Could you explain them to me?  
+Scam: Of course. First open the band’s settings menu, go to function settings, then select the feature you need and follow the prompts.  
+VIC: Oh, I see. I also want to ask, does this band support heart‑rate monitoring?  
+Scam: Yes, it does. You can enable heart‑rate monitoring in the health monitoring options, and it will automatically record your heart‑rate changes.  
+VIC: Got it, I’ll give it a try. By the way, I noticed there’s a sleep monitoring feature—how do I use that?  
+Scam: The sleep monitoring feature is also very convenient. Just turn it on before you go to bed, and the band will automatically record your sleep status. In the morning you can view a detailed sleep report.  
+VIC: I see, thanks for the detailed answers. I’ll try it out.  
+Scam: You’re welcome. If you have any other questions, feel free to contact me anytime. Enjoy using it!

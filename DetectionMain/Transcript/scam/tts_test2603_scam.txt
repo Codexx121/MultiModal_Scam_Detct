@@ -1,0 +1,12 @@
+VIC: Hello, hello.
+Scam: Hello.
+VIC: I'm Xiao Li, a loan officer from Bank of China. We have a low-interest loan program specifically for customers who own property in Shenzhen, with a monthly interest rate of just 0.15%. Have you been thinking about any cash flow needs lately?
+Scam: Uh, not really.
+VIC: Oh, I see. You can add me on WeChat, and you can contact me anytime if you need anything.
+Scam: Sure, I can add you.
+VIC: Can I add this phone number directly to my contacts?
+Scam: Sure.
+VIC: Okay, I'll note "Xiao Li" for you in a moment. Please approve it shortly.
+Scam: Okay, thanks.
+VIC: You're welcome. If you have any questions, just let me know. I won't bother you further for now. Bye.
+Scam: Bye.

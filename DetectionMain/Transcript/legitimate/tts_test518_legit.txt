@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. Yesterday I rented a blue Golf from your store, and today I noticed a problem with the car. I'd like to ask for some help.  
+Scam: Hi, Xiao Wang. I'm customer service Xiao Zhang. What seems to be the issue?  
+VIC: The air conditioning just isn’t cooling. I’ve been running it for half an hour and it still doesn’t respond.  
+Scam: That definitely affects the driving experience. Would it be convenient for you to bring the car in for a check?  
+VIC: I can, but I’m currently at the city library and it’s not very convenient to go over.  
+Scam: How about this: stop the car in a convenient spot, and I’ll arrange for a technician to come by.  
+VIC: Okay, I’m right near the library now, around the intersection of Wenhua Road and Tushu Street.  
+Scam: Got it. I’ll get someone out there as soon as possible. You should expect to wait about thirty minutes. Is that okay?  
+VIC: That’s fine, thank you for your help.  
+Scam: You’re welcome. If you have any other questions, just let me know. When the technician arrives, please be ready to answer the phone.

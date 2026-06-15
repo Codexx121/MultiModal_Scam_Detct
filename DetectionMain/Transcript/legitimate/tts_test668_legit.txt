@@ -1,0 +1,10 @@
+VIC: Hello, I saw your rental listing on 58.com, I'd like to learn more.  
+Scam: Hello, yes, I do have a place for rent. What information would you like?  
+VIC: I want to know how much a single room near the bus stop costs per month?  
+Scam: The single room at that location rents for 400 yuan per month, and the deposit is also 400.  
+VIC: 400? How are the utilities and property fees calculated?  
+Scam: Utilities are charged based on actual usage, and the property fee is 30 yuan per month.  
+VIC: If I decide to rent, when can I view the property?  
+Scam: Anytime works. When would be convenient for you to come?  
+VIC: I’m free this afternoon, around 4 p.m. I can come then.  
+Scam: Okay, I’ll wait for you at the entrance of the complex at 4 p.m.

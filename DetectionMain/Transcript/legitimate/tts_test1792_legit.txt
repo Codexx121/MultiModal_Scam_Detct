@@ -1,0 +1,10 @@
+VIC: Hello, this is your delivery guy. Your food is almost here. Can you come down and pick it up?
+Scam: Hello, that was fast! I'll be right down.
+VIC: Great, I'll wait for you at the community entrance. Be careful on your way down.
+Scam: Okay, thanks. By the way, I noticed there's a security booth at the entrance. Could you leave the food there and wait for me?
+VIC: The security booth might not be staffed, and I'm worried the food will get cold. I'd rather wait for you to come down and get it yourself.
+Scam: Alright then, I'll try to hurry.
+VIC: Okay, come down quickly. I'm waiting here.
+Scam: Okay, I'll be right there.
+VIC: Great, text me when you arrive and I'll bring it to you right away.
+Scam: Okay, thanks.

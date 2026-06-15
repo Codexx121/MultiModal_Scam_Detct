@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I was wondering if you have any good restaurant recommendations over here?  
+Scam: Hi, Xiao Li. What type of food are you looking for? Chinese, Western, or some local specialties?  
+VIC: Hmm, I'd like some Chinese food, preferably something a bit special, for a friends’ gathering.  
+Scam: I’d recommend you try Laojie Taste. The atmosphere is nice there, and the dishes are quite distinctive.  
+VIC: Sounds good. What are their signature dishes?  
+Scam: Their signature dishes include braised pork, steamed fish, and dry‑pot bullfrog— all highly rated by customers.  
+VIC: Great, those dishes sound delicious. Do I need to book in advance?  
+Scam: It’s best to book ahead, especially on weekends when it gets busy. I can help you make a reservation.  
+VIC: That would be great. We’re planning to go around 7 p.m. on Saturday.  
+Scam: Sure thing, I’ll book it for you. Just show up with your name when you arrive. Enjoy your meal!

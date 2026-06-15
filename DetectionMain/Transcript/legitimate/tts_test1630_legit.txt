@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang. I'd like to bring my family to your shop this Saturday to get our hair done. I'd like to make an appointment first and see if the timing works for you.
+Scam: Hello, Xiao Zhang. I'm Xiao Li from the hair salon. It's my pleasure to serve you. What time were you thinking of coming in?
+VIC: We were planning to come around 2 PM. I'm wondering if you have any openings at that time?
+Scam: 2 PM works. We have availability at that time. How many hours of service will you need?
+VIC: It should be two people, and each person will probably need a little over an hour. Mainly we want to get a haircut and then do some hair treatment.
+Scam: Got it. So for two people, that's about three hours total. No problem, we can arrange that. Would you like to pay a deposit in advance?
+VIC: Do I need to pay a deposit? If so, how do I pay it?
+Scam: To secure your appointment, we usually charge a thirty-yuan deposit. You can pay via WeChat Pay — I'll send you a payment QR code.
+VIC: Alright, please send me the QR code and I'll pay right away. Also, if something comes up and I need to cancel the appointment, how far in advance do I need to notify you?
+Scam: Once I receive the deposit, I'll send you a confirmation. Regarding cancellations, if you need to cancel or change the time, please let us know at least one day in advance so we can accommodate other customers.
+VIC: Okay, I'll keep that in mind — one day's notice. Thank you for your help. See you Saturday.
+Scam: You're welcome. See you Saturday. We look forward to serving you. Have a great day!

@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I recently saw a smart watch on your platform that I'm interested in and would like to ask some questions.  
+Scam: Hello, Xiao Ming, this is customer service Xiao Wang. I'm happy to assist you. What information would you like to know about the smart watch?  
+VIC: I'd like to know the battery life of the watch and what features it supports.  
+Scam: The smart watch lasts about a week on a single charge and supports heart‑rate monitoring, sleep analysis, step counting, message notifications, and other functions.  
+VIC: Sounds good. How much does it cost?  
+Scam: The price is 999 yuan. We also have a promotion: spend 1,000 yuan and get 100 yuan off.  
+VIC: Okay, I'll think about it. By the way, what's your after‑sales policy?  
+Scam: Our after‑sales policy offers a seven‑day no‑reason return or exchange, and free repairs for any issues within fifteen days.  
+VIC: I see, I'll consider it further. Thanks for the information.  
+Scam: You're welcome. If you have any other questions, feel free to reach out. Have a great day, goodbye.

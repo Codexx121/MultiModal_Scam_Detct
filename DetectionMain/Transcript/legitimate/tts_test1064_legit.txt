@@ -1,0 +1,19 @@
+VIC: Hello, this is the property management customer service for your residential community. I'm calling to inform you that the water supply pipes in the community will be undergoing maintenance soon, and there may be a temporary water outage.
+
+Scam: Oh, I see. When exactly will the water be shut off?
+
+VIC: According to our schedule, the water outage is expected to be between 9 AM and 4 PM tomorrow. We'll try to complete the repairs as quickly as possible to minimize the impact on everyone.
+
+Scam: Alright, I'll prepare some water in advance then. Is there anything else I should be aware of?
+
+VIC: Yes, there may be some noise during the maintenance, so please take soundproofing measures in advance. Also, after the water supply is restored, the water quality might be a bit cloudy at first, so it's recommended to let it run for a while before using it.
+
+Scam: Understood, thank you for the heads-up.
+
+VIC: You're welcome. If you have any other questions, feel free to contact the property management anytime, and we'll do our best to help you.
+
+Scam: Alright, thank you.
+
+VIC: No problem. Have a wonderful day. Goodbye!
+
+Scam: Goodbye!

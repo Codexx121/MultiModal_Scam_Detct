@@ -1,0 +1,15 @@
+VIC: Hello, this is a client manager from the Credit Department of City Bank.  
+Scam: Hi, where are you from?  
+VIC: I'm from City Bank. I saw that you had previously shown interest in our small loan services, and I wanted to find out if you have any funding needs.  
+Scam: I do need some cash flow right now. How much can you offer?  
+VIC: We can provide up to 300,000 in credit, with a very favorable interest rate—just 0.15%.  
+Scam: That's a very low rate. What conditions do you require?  
+VIC: The requirements are very simple. Just provide your ID and bank statements. Once we approve, the funds can be disbursed the same day.  
+Scam: How long does the approval take?  
+VIC: Typically, the review takes only one to two hours—very fast.  
+Scam: Sounds good. How do I apply?  
+VIC: You can click the link we send you, fill out the application form, or simply download our app for a more convenient process.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I'll send you the link and the app download address right away. If you have any questions, feel free to contact me.  
+Scam: Thanks, I'll wait for your message.  
+VIC: Okay, have a pleasant day. Goodbye.

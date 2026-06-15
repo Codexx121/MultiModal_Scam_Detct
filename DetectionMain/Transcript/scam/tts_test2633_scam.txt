@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Bank of China. You previously inquired about one of our credit loan products, and we now have a promotion that can help you get a quick approval—no collateral, low interest rate.  
+Scam: Really? I could use some money right now to take care of a few things.  
+VIC: Of course, but to ensure security, I need you to first download our bank’s official app and complete identity verification and the loan application through the app.  
+Scam: Okay, I’ll download it right away.  
+VIC: Thank you for your cooperation. After downloading, open the app, click the “Quick Loan” button on the home page, and follow the prompts. If you have any questions, feel free to contact me.  
+Scam: Got it, thank you for your help.  
+VIC: No problem. To speed up the approval process, I suggest you receive a verification code on the phone number reserved by the bank to confirm your identity.  
+Scam: Understood, I’ll do that now.  
+VIC: The verification code will be sent to your phone immediately. Once you receive it, please enter it promptly to complete the verification. If you have any questions, feel free to contact me.  
+Scam: Okay, I’ll keep an eye out. Thank you for your patient guidance.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service from the food court. You previously ordered a meal here. I'd like to ask if you were satisfied with our restaurant's service and dishes.
+Scam: Hello, it was okay, but I did have to wait a bit long that day.
+VIC: I'm very sorry for the wait. Our peak hours can indeed be a bit slow. However, to thank you for your patience, we'd like to offer you a free dessert. What do you think?
+Scam: A free dessert? That sounds great. Can I use it next time I come?
+VIC: Of course. Just show your phone number when you come next time to claim it. Is there anything else I can help you with?
+Scam: Do you have any seafood dishes? My friend wants to eat seafood.
+VIC: We have a seafood platter, steamed prawns, and garlic scallops. All of these are highly rated by our customers. You can give them a try.
+Scam: They all sound good. I'll consider them next time I come. Thanks for the recommendations.
+VIC: You're welcome. I hope you and your friend can come enjoy our food next time. If you have any other questions, feel free to call us anytime.
+Scam: Okay, thanks. Goodbye.
+VIC: Goodbye. We look forward to your next visit.

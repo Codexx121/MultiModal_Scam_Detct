@@ -1,0 +1,10 @@
+VIC: Hello, where are you?
+Scam: Hey, I just got off the subway. Where are you?
+VIC: I'm waiting for you at the bus stop up ahead. Do you see the bus stop?
+Scam: I see it, I'm on my way.
+VIC: Okay, I'll wait here for you.
+Scam: Hold on, I'll be there right away.
+VIC: Yeah, hurry up, I'm waiting here.
+Scam: Got it, I'll speed up.
+VIC: Call me when you arrive; I'm a bit cold.
+Scam: Will do, I'll call you as soon as I get there.

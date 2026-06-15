@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to ask about an issue with my electric scooter battery.
+Scam: Hello, Xiao Wang. Regarding the battery issue you mentioned, could you tell me more specifically what's happening?
+VIC: I just replaced the battery in January, and today I found the scooter has no power again.
+Scam: This could be a battery drain issue. Have you checked the scooter's electrical circuit recently?
+VIC: No, I haven't. I just didn't drive it for two days — it was working fine last Friday.
+Scam: I see. Then you should contact after-sales service as soon as possible to see if it's a battery problem.
+VIC: There's no after-sales service point near me. What should I do?
+Scam: You can contact the manufacturer's customer service first. They'll provide you with a solution.
+VIC: Okay, I'll try contacting customer service. Thanks for your advice.
+Scam: You're welcome. I hope your issue gets resolved soon.

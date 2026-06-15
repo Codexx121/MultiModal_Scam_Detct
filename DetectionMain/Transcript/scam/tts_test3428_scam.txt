@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. Have you recently applied for a loan with us?  
+Scam: Hi, yes, I applied, but I haven’t received any updates.  
+VIC: I’ve checked on my end, and your application has been approved. However, we need you to prepay a fee before the loan can be disbursed.  
+Scam: A fee? How much is it?  
+VIC: Yes, according to our policy, you need to prepay a fee of 3,000 yuan to secure the loan. You can pay it through our official app.  
+Scam: The official app? How can I be sure it’s legitimate?  
+VIC: You can search for our official app in the app store. The name is “ICBC Loan Service.” After downloading, you can transfer the amount directly—it's very secure.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact me at 400-100-1000. Wishing you a smooth loan process.  
+Scam: Thank you.

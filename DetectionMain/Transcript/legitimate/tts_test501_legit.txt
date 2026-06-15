@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Where are you?  
+VIC: I'm at the subway exit. Come over quickly.  
+Scam: Okay, I'm on my way.  
+VIC: Did you bring an umbrella? It might rain today.  
+Scam: I didn't, but the forecast said it's sunny.  
+VIC: That's fine, let's go straight to the mall.  
+Scam: Sure, do you want to browse clothes first or go straight to the movie?  
+VIC: Let's watch the movie first; I've already bought the tickets.  
+Scam: Great, I'll hurry over.

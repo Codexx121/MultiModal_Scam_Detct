@@ -1,0 +1,13 @@
+VIC: Hello, this is Xinwei Restaurant. How may I help you?
+Scam: Hello, I'd like to know what your signature dishes are.
+VIC: We have several signature dishes, such as Spicy Hot Pot, Steamed Sea Bass, and Kung Pao Chicken, all very popular.
+Scam: Sounds good. What are the prices?
+VIC: The Spicy Hot Pot is 68 yuan, the Steamed Sea Bass is 98 yuan, and the Kung Pao Chicken is 45 yuan.
+Scam: Okay, I'd also like to know your opening hours.
+VIC: Our restaurant is open from 10 a.m. to 10 p.m., and we stay open until 11 p.m. on weekends.
+Scam: I plan to come at 7 p.m. Do I need to reserve a table in advance?
+VIC: We recommend reserving ahead, especially on weekends when it gets busy. May I make a reservation for you?
+Scam: Yes, please reserve a table for four. Thank you.
+VIC: Done. I've booked a four‑person table for you at 7 p.m. Please bring the reservation phone number so we can verify it.
+Scam: Great, thanks for your help. See you then.
+VIC: You're welcome. We look forward to your visit. Goodbye.

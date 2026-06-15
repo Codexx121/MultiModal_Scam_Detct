@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hi, who are you looking for?
+VIC: I'm looking for Li Ming. Is he there?
+Scam: Oh, Li Ming has gone out. Is there anything I can help pass along?
+VIC: He asked me to book a haircut appointment for tomorrow. Do you happen to be able to contact a barbershop?
+Scam: Sure, I know a good barbershop nearby. I'll go ahead and book it for you.
+VIC: That's great, thank you.
+Scam: You're welcome. What time would work for the appointment?
+VIC: Would 3 PM tomorrow work?
+Scam: 3 PM is fine. I'll go arrange it right now.
+VIC: Great, sorry for the trouble.
+Scam: No problem at all. Once the appointment is set, I'll let Li Ming know.

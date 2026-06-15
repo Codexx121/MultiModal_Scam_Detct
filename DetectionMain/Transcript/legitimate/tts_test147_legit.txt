@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I bought some clothes from your store before and there's a bit of an issue. I'd like to inquire about your return and exchange policy.
+Scam: Hello, Xiao Zhang. I'm customer service representative Xiao Li. I can help you with this issue. Could you tell me what specific problem you encountered?
+VIC: The color of the clothes I received is quite different from what was shown on the website. I'd like to know if I can exchange it for the same style in a different color.
+Scam: Of course. We support a seven-day no-questions-asked return and exchange policy. You can send the clothes back to us first, and then choose the color you prefer for the exchange.
+VIC: Who will cover the shipping cost for the return?
+Scam: If it's due to a product quality issue, we will cover the shipping cost. If it's due to personal preference, the shipping cost will need to be covered by you.
+VIC: I see. So what do I need to do?
+Scam: You can log in to our website, apply for a return or exchange in the order details, fill in the relevant information, and submit it. Once we approve it, we'll provide you with the return address and important notes.
+VIC: Alright, thank you for your help. I'll follow the steps you mentioned.
+Scam: You're welcome. If you have any other questions, feel free to reach out anytime. Have a great day, goodbye!

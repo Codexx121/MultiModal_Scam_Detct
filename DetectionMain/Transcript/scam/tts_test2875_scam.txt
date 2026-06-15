@@ -1,0 +1,10 @@
+VIC: Hello, I'm Manager Zhang from Rural Commercial Bank. We have a very good loan program right now, and I'd like to know if you're interested.  
+Scam: A loan? I'm a bit short on cash at the moment, but let's hear the details.  
+VIC: Sure, this loan is very flexible, unsecured, and the interest rate is low—perfect for your current situation.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: You only need to provide your ID card and bank statements; I'll handle the rest. If it's convenient, you can download our dedicated app, which has the full application process.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is officially certified. After you download it and fill in the information, I'll guide you through the whole process.  
+Scam: Alright, I'll give it a try. What's the app called?  
+VIC: The app is called “EasyLoan.” You can search for it in the app store and download it. If you have any questions, feel free to contact me. My phone number is 555-5554.  
+Scam: Okay, thank you, Manager Zhang. I'll download it right away.

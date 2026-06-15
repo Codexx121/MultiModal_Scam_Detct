@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, this is me.  
+VIC: I'm Xiao Li, a client manager at CITIC Bank. We have a loan service that would be perfect for your company.  
+Scam: Oh, really? What are the terms?  
+VIC: Based on our assessment, your company qualifies for a loan of 1.8 million.  
+Scam: That sounds good. How do I apply?  
+VIC: It's simple—you just need to download our bank's app and fill out the required information, and the application will be complete.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely. Our bank's app is nationally certified and very secure. You can use it with confidence.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you have any questions after downloading, feel free to contact me. My phone number is 13588888888.  
+Scam: Okay, thanks.

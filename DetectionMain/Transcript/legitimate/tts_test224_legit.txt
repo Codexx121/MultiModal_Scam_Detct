@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hi.  
+VIC: I'm from the community management office. I was wondering if you have scheduled a water and electricity maintenance appointment at your home?  
+Scam: Not yet. I've been a bit busy lately and forgot about it.  
+VIC: You can contact us at any time to book an appointment. Our technician will come to inspect.  
+Scam: Okay, how soon can I get an appointment?  
+VIC: Usually, within one to two working days after booking, the technician can come.  
+Scam: That's great. I'm free this Saturday; can I book for Saturday morning?  
+VIC: Saturday morning works. Just leave your contact details, and we'll notify you in advance.  
+Scam: Okay, my phone number is 13800000000.  
+VIC: Got it. See you Saturday morning.  
+Scam: Thank you.

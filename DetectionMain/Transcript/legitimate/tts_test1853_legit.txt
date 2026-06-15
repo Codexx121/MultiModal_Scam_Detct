@@ -1,0 +1,12 @@
+VIC: Hello, I just saw on your website that you have a pair of blue sneakers, and I’d like to learn more about them.  
+Scam: Hi, these blue sneakers are our newest model and very popular. What information would you like to know?  
+VIC: I’d like to know the price and whether the sizes I need are available.  
+Scam: The sneakers cost 399 yuan, and we currently have sizes 39 to 44 in stock.  
+VIC: That’s great, I wear a 40. Are your shoe sizes standard?  
+Scam: Our shoe sizes are very standard, so you can shop with confidence. That size fits most people.  
+VIC: I usually worry about return and exchange policies when shopping online. What’s your policy?  
+Scam: We support a seven‑day no‑reason return/exchange. As long as the item is unused and the tags are intact, you can contact us within seven days to arrange a return or exchange.  
+VIC: That puts my mind at ease. I plan to place an order today—what’s the latest time I can order to still guarantee shipping tomorrow?  
+Scam: If you place your order before 5 p.m. this afternoon, we can guarantee shipping tomorrow.  
+VIC: Okay, I’ll place the order right away. Thank you for the detailed answers.  
+Scam: You’re welcome. If you have any questions, feel free to ask anytime. Happy shopping!

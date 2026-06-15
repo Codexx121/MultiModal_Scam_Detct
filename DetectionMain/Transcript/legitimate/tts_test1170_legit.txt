@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang from the repair shop. I was wondering if your store offers Mercedes-Benz repair services?
+Scam: Hello, Xiao Zhang. We mainly focus on car detailing and interior services here. We don't offer repair services.
+VIC: Oh, I see. What services do you offer then?
+Scam: We offer car waxing, sealant coating, interior cleaning, seat cover replacement, and things like that.
+VIC: I have a Mercedes-Benz that needs interior cleaning. Can you do that?
+Scam: Of course. We have professional cleaning tools and materials, and the results are excellent.
+VIC: What about the pricing?
+Scam: Interior cleaning depends on the size of the car and how dirty it is. It's usually between five hundred and eight hundred.
+VIC: Okay, when can I come in?
+Scam: You can come tomorrow morning. We open at nine, and making an appointment in advance will ensure we have a spot for you.
+VIC: Great, I'll come by tomorrow morning at ten. Thank you!
+Scam: You're welcome. See you tomorrow!

@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your haircut services. What are your business hours?
+Scam: We're open from 9 AM to 8 PM, and we're open on weekends as well.
+VIC: How far in advance do I need to make an appointment?
+Scam: We recommend booking at least one day in advance to ensure we have a suitable time slot for you.
+VIC: Okay, I'd like to book an appointment for 3 PM the day after tomorrow. Is that possible?
+Scam: Sure. Is this your first time visiting us?
+VIC: Yes, it's my first time.
+Scam: Great. Just come in and mention your appointment when you arrive, and we'll have everything ready for you.

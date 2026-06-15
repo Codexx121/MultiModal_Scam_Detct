@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Hua, a client manager at Nanhu Rural Commercial Bank. We have launched a very favorable loan product—are you interested in learning more?  
+Scam: Hello, I don't need a loan right now, thank you.  
+VIC: Understood. Our loan product is very flexible, requires no collateral, and the approval process is fast. If you ever need it, you can contact us at any time.  
+Scam: I'll think about it first, thanks for the recommendation.  
+VIC: Sure, I can send you a detailed brochure and an application link. Take a look when you have time—what do you think?  
+Scam: That works, send it over and I'll check it out.  
+VIC: Great, I'll send it to your phone shortly. If you have any questions, feel free to call our customer service hotline.  
+Scam: Okay, thank you.  
+VIC: You're welcome. I hope our service can help you. Have a great day, goodbye.  
+Scam: Goodbye.

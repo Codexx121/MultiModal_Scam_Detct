@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaoyun from Intelligent Customer Service. Are you satisfied with the product you recently purchased on our platform?  
+Scam: Hmm, it's pretty good, thank you.  
+VIC: That's great to hear. By the way, are you aware that we currently have a points redemption promotion?  
+Scam: Points redemption promotion? I haven't heard about it.  
+VIC: Yes, you accumulate points with every purchase, and those points can be exchanged for various items such as electronics, home goods, and more.  
+Scam: Oh, how can I check my points?  
+VIC: You can log in to our platform and view your points in the Points Management section of your personal center. Right now, your points can be redeemed for many products.  
+Scam: When do the points expire?  
+VIC: Points are valid for two years, but to encourage timely use, we will remind you at the end of each quarter.  
+Scam: Okay, I'll take a look. Thanks for the reminder.  
+VIC: You're welcome. If you have any questions, feel free to contact our customer service at any time. Have a pleasant shopping experience!

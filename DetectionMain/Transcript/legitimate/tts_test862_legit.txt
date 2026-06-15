@@ -1,0 +1,16 @@
+VIC: Hello?  
+Scam: Oh.  
+VIC: Hi, how are you?  
+Scam: Yeah, what did you say?  
+VIC: I saw that you have a second‑hand bicycle for sale.  
+Scam: Oh, right, there's an old bike for sale.  
+VIC: How much?  
+Scam: Three hundred yuan, it's still in decent condition.  
+VIC: Can you lower the price? I'm a student.  
+Scam: Hmm, how about two hundred and fifty yuan? I can't go lower than that.  
+VIC: Okay, I'll come by this weekend to take a look.  
+Scam: Sure, does 9 a.m. on Saturday work for you?  
+VIC: Yes, where is your house?  
+Scam: It's near Guangming Road; I'll send you my location when we meet.  
+VIC: Okay, thanks.  
+Scam: No problem, see you Saturday.

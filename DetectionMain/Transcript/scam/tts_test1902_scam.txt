@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Guangming Bank. We currently have a special credit loan promotion with low interest and fast approval. Do you have any loan needs at the moment?  
+Scam: I don't have any loan needs right now, thank you for calling.  
+VIC: Oh, I see. That's a pity. By the way, have you ever encountered a refund issue while shopping online?  
+Scam: Yes, but usually I can resolve it directly on the platform.  
+VIC: That's great. Sometimes the platform's processing can be slow, though. Our bank offers a dedicated refund service that can handle these matters quickly. Just provide your bank card information, and we can process the refund for you. Would you like to learn more?  
+Scam: Sounds good, but I'm not sure exactly how it works.  
+VIC: It's very simple. Just click the link we send you, fill in the required information, and we can complete the refund within twenty-four hours.  
+Scam: Alright, I'll give it a try.  
+VIC: Okay, you will receive a text message with a link shortly. Please keep an eye out for it. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

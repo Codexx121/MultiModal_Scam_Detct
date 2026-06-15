@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm Xiao Li. I'd like to speak with a customer service representative at your store to inquire about your services.
+Scam: Hello, Xiao Li. I'm Xiao Wang, a customer service representative. How can I help you?
+VIC: Do you have any haircut appointments available at your store?
+Scam: Yes, we do. What time slot would you like to book?
+VIC: Preferably tomorrow afternoon, around four o'clock.
+Scam: Sure, tomorrow afternoon at four o'clock. That time slot is available for booking.
+VIC: How early should I arrive?
+Scam: We suggest arriving fifteen minutes early so you can have a glass of water and relax beforehand.
+VIC: Okay, I'll be there at 3:45 tomorrow afternoon.
+Scam: Great, see you tomorrow. We hope you have a wonderful experience.

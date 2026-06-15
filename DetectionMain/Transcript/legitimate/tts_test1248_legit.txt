@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, what can I do for you?
+VIC: I'd like to inquire about your restaurant's business hours.
+Scam: Our restaurant is open from 10 a.m. to 10 p.m., with no break in between.
+VIC: Great, do you have any signature dishes?
+Scam: We have signature roast carp, steamed fish, and spicy stir-fry hot pot, all of which are very popular.
+VIC: That sounds great. I'm planning to come tomorrow at noon. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance, especially on weekends and holidays, as it tends to be quite busy.
+VIC: Okay, then I'd like to reserve a table for four.
+Scam: Sure, I've reserved a table for four for you at noon tomorrow. Just come directly at that time.
+VIC: Perfect, thank you for your help.
+Scam: You're welcome. We look forward to your visit. Goodbye!

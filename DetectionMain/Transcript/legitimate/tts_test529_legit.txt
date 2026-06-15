@@ -1,0 +1,12 @@
+VIC: Hey, hello! I'm Xiao Zhang. How have you been lately?  
+Scam: Hi, Xiao Zhang. I'm doing pretty well. Work has been a bit busy recently. How about you?  
+VIC: I'm okay. I heard you recently switched companies. How's it going?  
+Scam: Yes, the new environment is pretty good. The colleagues are friendly, but there are more projects.  
+VIC: That's good to hear. How are you adapting?  
+Scam: It's fine. Take it slow and learn more. By the way, are you free this weekend? Want to grab a meal together?  
+VIC: Sure. I have something on Saturday afternoon, but I should be free in the evening.  
+Scam: Great, let's meet on Friday night then. How about the new Italian restaurant that just opened?  
+VIC: Sounds good. I haven't been there yet. Shall we meet at 7 p.m. on Friday?  
+Scam: Okay, see you Friday at 7 p.m. I'll arrive early to reserve a spot.  
+VIC: Alright, stay safe and don't rush on the way.  
+Scam: Got it. See you Friday. Bye.

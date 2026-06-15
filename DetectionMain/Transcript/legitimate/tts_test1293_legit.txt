@@ -1,0 +1,14 @@
+VIC: Hello, I'm Xiao Ming. I'd like to inquire about your plumbing materials.
+Scam: Hello, Xiao Ming. I'm a salesperson at the store. You can call me Xiao Zhang. What specific information would you like to know?
+VIC: I'd like to learn about your piping materials, especially regarding durability and pricing.
+Scam: Our piping materials are all made from high-quality materials, very durable, and the prices are quite reasonable. What project are you planning to use them for?
+VIC: I'm planning to use them for a kitchen renovation at home. Do you have any recommendations?
+Scam: For household use, I'd recommend our PVC pipes. They're corrosion-resistant, easy to install, and reasonably priced.
+VIC: PVC pipes sound good. How much do they cost approximately?
+Scam: The PVC pipes are twenty yuan per meter. If you'd like, I can help you calculate the total cost in detail.
+VIC: Sure. I'll need about thirty meters. Could you calculate the total price for me?
+Scam: Sure. Thirty meters of PVC piping would come to six hundred yuan in total. If you place your order now, we can also offer free home delivery.
+VIC: That's great. I'll take thirty meters of PVC pipes then.
+Scam: Alright, I've recorded your order. We'll arrange shipment as soon as possible. Is there anything else I can help you with?
+VIC: Nothing else for now. Thank you for your help.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day!

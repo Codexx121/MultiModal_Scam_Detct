@@ -1,0 +1,10 @@
+VIC: Hello, are you there?
+Scam: Yeah, what's up?
+VIC: I was thinking of going to that café near your place this afternoon. Do you know how to get there?
+Scam: Sure, when you come out of the subway station, turn left. At the second traffic light, turn right and walk straight for about 500 meters. The café will be on your right-hand side.
+VIC: Got it. What time does the café open?
+Scam: I think it opens at 9 in the morning. What time are you heading over?
+VIC: I'll probably go around 2 in the afternoon. I'll call ahead to confirm the opening hours in case anything's changed.
+Scam: Yeah, sounds good. If you can't find the place when you get there, just give me a call.
+VIC: Okay, thanks. Wait for my call.
+Scam: Sure, take care on the way. We'll talk more when we meet.

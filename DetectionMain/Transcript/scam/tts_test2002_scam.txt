@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Li, a JD.com customer service representative.  
+Scam: Hello, what can I help you with?  
+VIC: We found that the phone you recently purchased has a quality issue, and we’re ready to process a return and refund for you.  
+Scam: Really? That’s great.  
+VIC: Yes, to make it convenient for you, I need you to provide the order number and your bank card information.  
+Scam: Sure, my order number is 1234567, and the bank card number is 6222080001.  
+VIC: Got it, we’ve recorded that. For security, please click the link we’ve provided to complete identity verification.  
+Scam: Okay, I’ll click it right away.  
+VIC: Please open the SMS on your phone, click the link inside, and enter the verification code to complete the verification.  
+Scam: Alright, I see the link and have clicked it.  
+VIC: Great, verification successful. Now please wait patiently; the refund will be credited within 24 hours.  
+Scam: Okay, thank you for your help.  
+VIC: You’re welcome. If you have any other questions, feel free to contact us. Have a nice day, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the food court. You previously made a dinner reservation with us, correct?
+Scam: Yes, that's right. I reserved a table for 7 PM.
+VIC: Great, we've held the spot for you. Do you have any special seating preferences? For example, by the window or in a quiet corner?
+Scam: Preferably somewhere quiet. We're here to celebrate a birthday.
+VIC: Understood, we'll arrange a quiet corner for you. Also, we have a special birthday package. Would you be interested?
+Scam: Are there any special offers?
+VIC: Yes, the birthday special package not only includes a selection of fine dishes but also comes with a complimentary glass of red wine and a small birthday cake.
+Scam: That sounds great. Let's go with the special package then.
+VIC: Wonderful. When you arrive, please let the front desk know in advance, and we'll have everything ready for you. Is there anything else I can help you with?
+Scam: Nothing else for now. Thank you for your service.

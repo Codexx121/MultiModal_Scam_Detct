@@ -1,0 +1,10 @@
+VIC: Hello, what's the weather like over there right now?  
+Scam: Hi, the weather here is nice, sunny, just a bit hot. How about yours?  
+VIC: It's a bit overcast here, and it even drizzled. I'm planning to go somewhere today, not sure what to wear.  
+Scam: On a cloudy day, you could wear a long‑sleeve shirt with a light jacket, which will help you handle temperature changes.  
+VIC: Hmm, good idea, thanks for the suggestion. By the way, are you free this weekend? I'd like to go see a movie together.  
+Scam: I'm free this weekend. What kind of movie are you thinking of?  
+VIC: Do you like action movies? I heard a new one just came out and the reviews are pretty good.  
+Scam: Action movies sound great, we can check the reviews before deciding.  
+VIC: Okay, I'll look up the reviews first and let you know later.  
+Scam: Sounds good, you decide, I'm fine with whatever you choose.

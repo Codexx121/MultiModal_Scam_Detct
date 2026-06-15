@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is Xiao Zhang from the bank’s credit center, handling credit assessments for high‑quality clients. I was wondering if you have any current funding needs?  
+Scam: Oh, not at the moment.  
+VIC: Alright, just keep it in mind. We have a product with a high credit limit, low interest rate, and very simple application procedures. If you ever need it, feel free to contact me.  
+Scam: Okay, thanks.  
+VIC: No problem. By the way, I have a link for you—just click it and you’ll see a detailed overview of the loan product, which should help you learn more.  
+Scam: I see, let me take a look.  
+VIC: Sure, just click the link. If you have any questions, you can call me directly at 130123456.  
+Scam: Got it, thanks. I’ll check it out.

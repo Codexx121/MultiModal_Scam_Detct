@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'd like to ask how to arrange a haircut appointment at your place.
+Scam: Hello, Xiao Zhang. I'm the customer service representative here. What time would you like to book?
+VIC: I was wondering if there's any availability at 4 PM on Saturday?
+Scam: Let me check. Saturday at 4 PM—yes, that time slot is available.
+VIC: That's great. How early should I arrive?
+Scam: We suggest arriving ten minutes early to complete the registration.
+VIC: Okay, so I'll arrive at 4:10 on Saturday. Do I need to bring anything?
+Scam: You don't need to bring anything. We provide all the necessary supplies here.
+VIC: Alright, thank you for your help. See you on Saturday.
+Scam: You're welcome. See you Saturday, and have a wonderful day.

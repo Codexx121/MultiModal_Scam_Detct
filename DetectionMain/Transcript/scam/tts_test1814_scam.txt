@@ -1,0 +1,12 @@
+VIC: Hello, I'm Li Hua, a client manager from Huaxia Bank.  
+Scam: Hello, what's going on?  
+VIC: We've noticed some unusual activity in your account with us. To ensure your account's security, we need your cooperation.  
+Scam: Oh, really? What do I need to do?  
+VIC: First, please provide your ID number so we can verify your personal information.  
+Scam: Your ID number? That's a bit risky. How can I be sure you're actually a bank employee?  
+VIC: Rest assured, I am a legitimate bank employee. To prove it, I'll send you a text message. Once you receive it, tell me the verification code, and we can proceed.  
+Scam: Okay, I'll wait for the text.  
+VIC: Alright, the text has been sent. Please check it and then give me the verification code.  
+Scam: Got it, the code is 123456.  
+VIC: Thank you for your cooperation. Next, please download our official bank app so you can manage your account more conveniently.  
+Scam: Sure, I'll download it right away.

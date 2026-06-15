@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, does your restaurant serve vegetarian dishes?
+VIC: Yes, we have a variety of vegetarian dishes, such as stir-fried seasonal vegetables, dry-fried green beans, and salt-and-pepper eggplant.
+Scam: That's great. I'd like to book a private room for four people. Would 7 PM tonight work?
+VIC: Sure, the private room is booked for you at 7 PM. Would you like us to start preparing half an hour in advance?
+Scam: Sure, we might arrive a bit earlier, around 6:30 PM.
+VIC: No problem, we'll have everything ready by 6:30. By the way, do you have any special dietary requirements? For example, avoiding spicy food or any allergies?
+Scam: One of my friends can't handle spicy food, but there are no other special requirements.
+VIC: Understood, we'll keep that in mind. See you tonight at 6:30. Enjoy your meal!
+Scam: Thank you, goodbye!

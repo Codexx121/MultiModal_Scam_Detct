@@ -1,0 +1,10 @@
+VIC: Hey, can you hear me clearly?  
+Scam: I can hear you. What can I help you with?  
+VIC: I just ordered takeout from your restaurant, but it hasn't arrived yet.  
+Scam: Okay, please hold on a moment while I check the status of your order.  
+VIC: Alright, thank you.  
+Scam: Which phone number did you use to place the order?  
+VIC: 1357901.  
+Scam: Got it. Your order has been handed over to the delivery person and is expected to arrive in about thirty minutes.  
+VIC: Thirty minutes? I'm in a hurry to eat.  
+Scam: I'm very sorry. I'll contact the delivery person to speed things up. Please wait a little longer; we apologize for the inconvenience.

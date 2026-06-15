@@ -1,0 +1,10 @@
+VIC: Hello, this is Yida Mall customer service. May I ask if you are Mr. Liu?  
+Scam: Yes, who is this?  
+VIC: Your order was shipped yesterday, but the logistics team reports that your address may not be deliverable. We need you to confirm it.  
+Scam: What should I do?  
+VIC: To ensure your order can be delivered smoothly, you can click the link we sent you to update your address information.  
+Scam: How do I know if that link is safe?  
+VIC: Rest assured, it is an official link and very secure. If you’re still uneasy, you can first add our customer service WeChat; we’ll guide you through the process.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. Our customer service WeChat ID is yida_customer. Add it and let me know, and I’ll have a specialist contact you.  
+Scam: Okay, thank you.

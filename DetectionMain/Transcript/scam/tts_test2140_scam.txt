@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the Credit Department of Industrial and Commercial Bank of China, employee ID 1234.  
+Scam: Hello, what can I do for you?  
+VIC: We have recently launched an unsecured loan product with a very favorable interest rate. I wonder if you might be interested in learning more about it?  
+Scam: Hmm, I do need some cash flow lately. Could you give me the details?  
+VIC: Sure, this loan product offers a maximum amount of up to 500,000 yuan, no collateral required, and the funds can be disbursed on the same day once approved.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: Just your ID card, proof of income, and bank statements—very simple. To make it easier for you, I can send a link; just click it and fill in your information, and we’ll review it as soon as possible.  
+Scam: Okay, I’ll fill it out once I receive the link.  
+VIC: Great, your phone number is 8888‑8888, right? I’ll send the link right away.  
+Scam: Alright, thank you.

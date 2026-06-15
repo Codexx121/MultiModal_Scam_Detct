@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm Xiao Liu. I'm looking for a place to get a haircut. Do you have any recommendations?
+Scam: Hey Xiao Liu, I know a good spot called Trendy Hair House. The atmosphere and service are both great.
+VIC: Oh, Trendy Hair House sounds nice. Where is it?
+Scam: It's on the street next to the downtown plaza. If you come out of the station and walk along the main road for about five minutes, you'll get there.
+VIC: Got it. When would be a good time for me to go?
+Scam: They usually open at 9 a.m. and close at 6 p.m., a bit later on weekends. You could aim for around 3:30 p.m.; it won't be too crowded then.
+VIC: Can I go tomorrow at 3 p.m.?
+Scam: Sure, that's fine. Appointments there are free, so just give them a call in advance to confirm the time—that's more convenient.
+VIC: Okay, thanks for the advice. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a great mood. Bye.

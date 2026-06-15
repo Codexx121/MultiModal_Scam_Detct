@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the loan customer service at XX Bank. Do you currently have any need for cash flow?
+Scam: Hi, not at the moment, but could you tell me what specific offers you have?
+VIC: Of course. We have a special promotion right now—just provide some basic information and you can enjoy our ultra‑low‑interest loan service, with no collateral required.
+Scam: Sounds good. What do I need to do?
+VIC: It's simple. Just click the link I’ll send you, fill in the required details, and our staff will review your information as soon as possible.
+Scam: Okay, I’ll consider it. Could you send me the link?
+VIC: Certainly, just a moment—I’ll send it right now.
+Scam: Alright, thank you.
+VIC: You’re welcome. After you receive the text message, be sure to click the link promptly to complete the process. If you have any questions, feel free to contact me.
+Scam: Got it, I’ll keep an eye on it. Thanks for your help.

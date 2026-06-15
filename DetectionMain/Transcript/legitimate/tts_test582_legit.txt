@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm right over at the Guolian supermarket. Have you seen the Guolian supermarket?
+VIC: I see it, but I can't find you. Where exactly are you?
+Scam: I'm at the parking lot outside the supermarket. Check if your GPS is pointing to this spot.
+VIC: My GPS says I'm at Guolian supermarket, but there doesn't seem to be a parking lot here.
+Scam: Keep walking a bit further. The parking lot is behind the supermarket, next to a few parked cars.
+VIC: Okay, I'll keep looking.
+Scam: Yes, keep walking. Turn into the little path behind the supermarket, and the parking lot will be there.
+VIC: Got it. I see the parking lot. Are you waiting for me at the entrance?
+Scam: Yes, I'm waiting right here at the entrance. See you in a moment.

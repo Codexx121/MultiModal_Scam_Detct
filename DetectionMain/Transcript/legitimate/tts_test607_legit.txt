@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, are you looking for rental information?  
+VIC: Yes, I saw you have a place for a little over a thousand. Is it still available?  
+Scam: Yes, that unit hasn't been rented yet.  
+VIC: Great, can I come by tomorrow to take a look?  
+Scam: Sure, any time between 10 a.m. and 12 p.m. tomorrow works.  
+VIC: Okay, is the rent of a little over a thousand inclusive of the property fee?  
+Scam: It includes the property fee, but not the heating cost. Heating is billed separately in winter.  
+VIC: I see. How much would the heating cost be per month?  
+Scam: It depends on the weather and your usage, but typically it’s around two to three hundred a month.  
+VIC: Got it, thanks. I’ll be there on time tomorrow.  
+Scam: Sounds good, see you tomorrow.

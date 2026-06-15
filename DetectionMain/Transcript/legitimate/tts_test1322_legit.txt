@@ -1,0 +1,10 @@
+VIC: Hello, is your store still open?
+Scam: Hello, we're open right now. How can I help you?
+VIC: I was wondering if your store has any new spring clothing in stock?
+Scam: Yes, we just received a new shipment of spring clothing with quite a few styles. You're welcome to come by and take a look.
+VIC: That's great. What time do you close?
+Scam: We close at 9 PM. It's still early, so feel free to come by anytime.
+VIC: Okay, I'll probably be there in about an hour or so. Do you have parking?
+Scam: Yes, we have a free parking lot right in front of the store. It's very convenient.
+VIC: Great, I'll head over shortly. Thanks for your help.
+Scam: You're welcome. We look forward to seeing you. See you soon.

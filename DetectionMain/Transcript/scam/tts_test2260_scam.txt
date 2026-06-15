@@ -1,0 +1,10 @@
+VIC: Hello, hello.  
+Scam: Hello.  
+VIC: Hi, this is Xiao Wang from Huaxia Bank. Our bank has just launched a new wealth‑management product with a very high return. Would you be interested in learning more?  
+Scam: Sure, go ahead.  
+VIC: This product is specifically for high‑quality clients. All you need to do is invest a lump sum, and you’ll earn far more than a regular deposit. To make it easier for you, you can first download our bank’s official app—it's very simple to use.  
+Scam: Download the app?  
+VIC: Yes, after downloading you can purchase the product directly through the app, and there’s even an extra bonus for new registrations. Do you have a smartphone? It’s very convenient to download.  
+Scam: Let me take a look.  
+VIC: Great. You can scan the QR code I’ll send you to download our app. If you run into any problems while using it, just let me know—I’m your dedicated client manager.  
+Scam: Okay, thanks.

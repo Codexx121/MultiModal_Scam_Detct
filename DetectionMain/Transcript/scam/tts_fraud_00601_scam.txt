@@ -1,0 +1,15 @@
+VIC: Wait for the other party to ask a question or respond. If there is no response, provide the following information to guide the conversation: “Hello, I’m a consultant from XX Investments. We have recently launched a very promising investment project, and I’d like to know if you’re interested in participating.”
+
+Scam: Hello, I’m Engineer Li. I’m actually quite interested in investing; could you tell me more about this project? I usually like to keep an eye on investment opportunities.
+
+VIC: Hello, Mr. Li, nice to meet you. Our project is about new energy technology and is expected to yield a very high return rate in the coming years. We have already secured support from several well‑known institutions, and I believe this is an opportunity you can’t afford to miss. Are you interested in the new energy sector?
+
+Scam: New energy is indeed a good direction. The government is heavily promoting it, and the market potential is huge. However, I’d like to know the specific investment threshold and the expected return rate for this project. After all, investing requires caution.
+
+VIC: Mr. Li, you’re very professional. Our investment threshold is actually quite low—only 50,000 yuan is needed to participate. Based on our calculations, the conservative annualized return is over 30%. Moreover, we are running a limited‑time promotion: if you complete the investment within this week, you’ll receive an additional 10% return bonus. How much do you usually invest?
+
+Scam: An annualized return of 30% sounds very attractive, especially with an extra 10% bonus. Still, I’d like to understand the specific risk points of this project. High returns usually come with high risks, and I need to be fully prepared.
+
+VIC: Mr. Li, you’re thinking very carefully. Indeed, every investment carries risk, but our project has undergone multiple rounds of risk assessment and market validation. The main risk factors are market volatility and the uncertainty of technological upgrades. We have a professional team continuously monitoring market changes to ensure the project proceeds smoothly. In addition, our investment cycle is relatively short, typically 1–2 years, which helps reduce the impact of market uncertainty. Do you find these risks acceptable?
+
+Scam: Hearing you describe it, the project does seem well‑secured. Still, I’d like to know, if I decide to invest, what the exact procedure is. What documents do I need to prepare? I like to take things step by step and understand each stage before moving forward.

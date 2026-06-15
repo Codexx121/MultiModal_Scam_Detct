@@ -1,0 +1,2 @@
+VIC: Hello, I am your bank security advisor. We have detected unusual activity on your account and need to verify your identity immediately to prevent potential risks. Could you please provide your full name and date of birth?  
+Scam: Oh, really? I haven't used my bank account much lately. Can you tell me what the unusual activity is? I'm a bit concerned.

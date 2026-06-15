@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a client manager from Construction Bank. Are you currently considering a loan?  
+Scam: Yes, I do have some funding needs right now. Do you have any good loan products to recommend?  
+VIC: We do. We have a low‑interest loan that's perfect for you—fast approval and a high limit. All you need to do is download our official app, register, and you'll see the details.  
+Scam: Download an app? That sounds convenient. What's the app called?  
+VIC: The app is called “Financial Manager.” You can search for it in the app store and download it. After installing, register with your mobile number; I'll send you a verification code, and you just enter it to complete registration quickly.  
+Scam: Okay, I'll download it right away. What documents are required for the loan?  
+VIC: Very simple—you only need your ID card and bank statements, which you can upload to the app. Once approved, we'll contact you to confirm the loan details.  
+Scam: Sounds good, I'll download it now. If I have other questions, how can I reach you?  
+VIC: You can contact me directly within the app, or add me on WeChat. My WeChat ID is 13800000000; feel free to reach out anytime.  
+Scam: Thanks for your help. I've added you on WeChat and will get in touch if I have any questions later.

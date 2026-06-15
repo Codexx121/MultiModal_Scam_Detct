@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm a loan officer from XYZ Bank. We have a low‑interest loan product that's perfect for you and can solve your short‑term cash flow needs. Do you have time to hear the details?
+Scam: Sure, go ahead.
+VIC: Great. This product requires no collateral—just your business license and ID, and the approval is very fast. Apply today and you could get the funds as early as tomorrow.
+Scam: Sounds good. What do I need to do?
+VIC: Just click the link we provide, fill in some basic information, and upload the required documents. We'll process your application right away.
+Scam: How do you send me the link?
+VIC: I'll send you a text message with the link. Click it to start the application.
+Scam: Okay, I'll wait for the text.
+VIC: The text will be sent to your phone shortly. Any other questions?
+Scam: No, that's all, thanks.
+VIC: You're welcome. If you have any questions, feel free to contact me. Have a great day, goodbye.

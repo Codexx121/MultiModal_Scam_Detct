@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, I’m Mr. Li. Who are you?  
+VIC: Mr. Li, hello, I’m Zhang Hua, a loan manager at Rural Commercial Bank. We’ve noticed that your tech company has been growing rapidly and thought you might consider applying for a corporate loan up to 300,000 yuan, unsecured, with fast disbursement.  
+Scam: Oh, really? My cash flow is fine right now, so I don’t need a loan at the moment.  
+VIC: Mr. Li, I understand your concerns, but the loan rates are very favorable right now, and we have a special green channel with extremely fast approval. You don’t even need to go to the bank in person—just download our bank app and fill in the information.  
+Scam: Download an app? That sounds convenient, but I’m still worried about security.  
+VIC: Mr. Li, you don’t have to worry at all. Our app is certified secure, and all information is encrypted, very safe. You can download it and try it out; if you have any issues, you can contact me anytime.  
+Scam: Alright, I’ll give it a try. Can you send me a link?  
+VIC: Sure, Mr. Li, just a moment. I’ve sent the link to your phone. After you download it, feel free to reach out if you have any problems.  
+Scam: Okay, thank you. I’ll take a look.

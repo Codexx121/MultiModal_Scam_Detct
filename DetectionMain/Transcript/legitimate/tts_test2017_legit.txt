@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hi, is your takeout order here?  
+VIC: Yes, I'm waiting for you under the office building.  
+Scam: Okay, I'll be there right away.  
+VIC: Call me when you arrive so I can come down and pick it up.  
+Scam: Sure, no problem.  
+VIC: Why is it so fast today? I waited a long time last time.  
+Scam: The roads are less congested today, so it was quicker.  
+VIC: That's great. Work has been pretty busy lately, and I often have to stay late.  
+Scam: Yeah, I understand. Thanks for all your hard work.

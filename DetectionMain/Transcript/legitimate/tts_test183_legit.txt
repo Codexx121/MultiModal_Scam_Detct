@@ -1,0 +1,11 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: This is Xiao Wang from the package tracking service. You have a package that needs to be confirmed as received.  
+Scam: Oh, I'm at home. I can have it delivered.  
+VIC: Okay, your package is expected to arrive at your home around 4 p.m. this afternoon.  
+Scam: Sure, I'll be home all afternoon, no problem.  
+VIC: Please remember to sign for it when it arrives, and feel free to contact me if you have any questions.  
+Scam: Okay, I understand. Thank you.  
+VIC: You're welcome. If you need any further assistance, just let us know.  
+Scam: Okay, thanks. Goodbye.  
+VIC: Goodbye.

@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hey.
+VIC: Hello, I'm a car salesperson from Sunshine Avenue. I saw you recently inquired about our models— which one would you like to know about?
+Scam: Hmm, I'm interested in your SUVs. Which model are you referring to?
+VIC: We have several SUVs. Model One is priced at 216,000, and Model Two is 238,000. Which one are you leaning toward?
+Scam: Let me see Model One, the one at 216,000.
+VIC: Sure, Model One is currently on promotion— a straight discount of 10,000 plus an extra accessories package.
+Scam: Oh, I see. What about the maintenance policy?
+VIC: The first year is free maintenance, and subsequent service costs are also very reasonable. We also offer door‑to‑door vehicle pickup and delivery.
+Scam: When would be convenient for me to come take a look?
+VIC: You can schedule a visit on the weekend; we’ll have a test‑drive vehicle ready for you.
+Scam: Okay, I’ll come by on Saturday.
+VIC: Around 10 a.m. on Saturday I’ll reserve a spot for you. See you then.
+Scam: All right, thanks.
+VIC: You’re welcome. Looking forward to your visit. Goodbye.
+Scam: Goodbye.

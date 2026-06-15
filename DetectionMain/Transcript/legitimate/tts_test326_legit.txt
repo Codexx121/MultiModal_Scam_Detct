@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Uh-huh, hello.
+VIC: I saw your listing for a bicycle on that second‑hand market.
+Scam: Oh, right, the bike is still available. Are you interested?
+VIC: Yes, I’m in need of one right now. Could you tell me more details about it?
+Scam: I bought it last year, used it a few times, kept it well maintained, no major damage—about ninety percent new.
+VIC: What about the price?
+Scam: The original price was 1,500 yuan. I can offer you a discount—how about 1,200 yuan?
+VIC: Hmm, that’s reasonable. Can I come by tomorrow to see it?
+Scam: Of course. Is around 10 a.m. tomorrow convenient for you?
+VIC: Yes, I should be able to make it at 10. Where is the address?
+Scam: It’s at Xìngfú Community, Building 2, Unit 3. I’ll be downstairs waiting for you.
+VIC: Okay, thanks. See you tomorrow.
+Scam: You’re welcome. See you tomorrow.

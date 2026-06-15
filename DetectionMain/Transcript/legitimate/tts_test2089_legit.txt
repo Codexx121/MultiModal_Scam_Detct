@@ -1,0 +1,16 @@
+VIC: Hello, hi.
+Scam: Hi, are you Xiao Zhang?
+VIC: Yes, it's me. Who are you?
+Scam: I'm your old classmate Xiao Li. How have you been lately?
+VIC: Oh, Xiao Li! Long time no see. How are you doing?
+Scam: I'm doing okay. I recently changed jobs and am now at a new company. It's pretty busy.
+VIC: Oh, that's good. Which company are you working for now?
+Scam: I'm at a tech company, handling project management.
+VIC: Wow, that sounds great. Is work going smoothly for you?
+Scam: It's going fairly well, just a bit more pressure. How about you? Are you still at your old company?
+VIC: Yes, still here. There are a lot of projects lately, and overtime is pretty frequent.
+Scam: That sounds tough. Take care of yourself. Let's get together sometime and catch up properly.
+VIC: Sure, are you free this weekend?
+Scam: I have a meeting on Saturday, but I should be free on Sunday. How about we go out for a meal on Sunday?
+VIC: Sounds good. Let's meet at the old spot at 3 p.m. on Sunday afternoon?
+Scam: Okay, 3 p.m. See you then.

@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Do you still have that yogurt at the convenience store?
+Scam: Oh, which brand of yogurt?
+VIC: The Bright Dairy one, the kind you drink a bottle a day.
+Scam: Let me check, hold on a moment.
+VIC: Sure, thank you.
+Scam: I checked, we still have a little bit in stock. How many bottles do you want?
+VIC: Give me five bottles.
+Scam: Sure, that'll be twenty-five yuan total. Will you come pick it up or should I deliver it?
+VIC: I'll come get it, I'll be there in about ten minutes.
+Scam: Alright, I'll set them aside for you. Come on over.

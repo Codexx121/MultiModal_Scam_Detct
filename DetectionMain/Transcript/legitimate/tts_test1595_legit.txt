@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service specialist. There's an issue with a product you previously purchased on our platform, and I'd like to confirm it with you.
+Scam: Hello, what's the issue?
+VIC: Well, we've discovered that the smartwatch you purchased may have been damaged during shipping. I wanted to ask if you've received it yet?
+Scam: I haven't opened the packaging yet, so how would I know if it's damaged?
+VIC: I see. Could you first check the outer packaging? If there's any damage, we can arrange a replacement right away.
+Scam: Sure, I'll go check right now.
+VIC: Great, thank you. If there is indeed any damage, please take a photo and send it to me so we can process it.
+Scam: No problem, I'll go check now and get back to you shortly.
+VIC: Alright, thank you for your cooperation. If you have any questions, feel free to contact me anytime.
+Scam: Okay, thank you.

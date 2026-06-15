@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaoming. How have you been lately?  
+Scam: Hey Xiaoming, I'm doing pretty well, just a bit busy with work lately. How about you?  
+VIC: I'm fine too. I've been preparing a project recently, and it's going smoothly. By the way, are you free this weekend?  
+Scam: This weekend? I should be free. Got any plans?  
+VIC: Want to go hiking together? The weather forecast says it'll be nice this weekend, perfect for outdoor activities.  
+Scam: Sure, I enjoy outdoor activities. What time are we leaving?  
+VIC: Let's meet at the foot of the mountain at 8 a.m. How does that sound?  
+Scam: Sounds good. I'll leave a bit early so I can get there on time.  
+VIC: Great, see you this weekend. Remember to bring plenty of water and snacks; you might not be able to buy them up on the mountain.  
+Scam: No problem, I'll be prepared. See you then!

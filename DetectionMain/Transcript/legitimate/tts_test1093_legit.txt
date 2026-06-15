@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from Happy Restaurant. You've ordered from us before, right?
+Scam: Mm, yes, hello, Xiao Li. What's up?
+VIC: Well, our restaurant has recently launched a few new dishes, and I was wondering if you'd be interested in trying them out?
+Scam: New dishes sound great. What do you have?
+VIC: We've introduced Sichuan pepper chicken, steamed sea bass with ginger, and garlic broccoli. They're all really tasty.
+Scam: The Sichuan pepper chicken sounds great. The chicken I ordered last time was delicious.
+VIC: That's wonderful. The Sichuan pepper chicken is one of our new signature dishes. You should definitely give it a try.
+Scam: Alright, I'll have the Sichuan pepper chicken then, and a garlic broccoli as well.
+VIC: Great, I'll process your order right away. It should arrive within thirty minutes. Is there anything else you need?
+Scam: No, that's all. Thank you.

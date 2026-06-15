@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from China Merchants Bank. Your recent credit card usage with us has been excellent, and we'd like to offer you a special promotion.  
+Scam: Oh, what kind of promotion?  
+VIC: We have a special loan service—zero interest, zero fees, up to 300,000 yuan. Are you interested in learning more?  
+Scam: Really? That sounds good, I do need it.  
+VIC: Great, you just need to download our app, fill in some basic information, and once approved, the funds can be disbursed immediately.  
+Scam: Download the app? Where do I get it?  
+VIC: You can download it through this link; I'll send the link to your phone. After downloading, just follow the prompts.  
+Scam: Okay, I'll check it out in a moment.  
+VIC: Alright, if you have any questions after downloading, feel free to contact me. My phone number is 13812345678.  
+Scam: Okay, thank you.

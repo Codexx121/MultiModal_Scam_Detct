@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Zhang. I saw your security guard job posting on 58.com and I'd like to learn more about it.
+Scam: Hello, Xiao Zhang. I'm a recruitment specialist. Are you interested in the security guard position at our company?
+VIC: Yes, I've worked as a security guard before at another place, so I'd like to see what opportunities you have here.
+Scam: Sure, we do have a security guard position available. It requires shift work with two rotating shifts, mainly responsible for security patrols in a residential community.
+VIC: I'm fine with shift work. What's the pay like?
+Scam: The salary is between 5,000 and 5,200 per month, with additional bonuses based on performance.
+VIC: That sounds good. Can I come in for an interview?
+Scam: Of course. When would be a good time for you to come by?
+VIC: I'm free tomorrow afternoon. Can I come then?
+Scam: Tomorrow afternoon works. Just come directly to our company reception and ask for me.
+VIC: Great, thank you. See you tomorrow then.
+Scam: You're welcome. See you tomorrow, and stay safe on your way.

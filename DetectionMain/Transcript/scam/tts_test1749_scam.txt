@@ -1,0 +1,10 @@
+VIC: Hello, this is Taobao official customer service. Your order has encountered an issue and we need your cooperation to resolve it.  
+Scam: My order has a problem?  
+VIC: Yes, there was an anomaly in the system when you made the payment. To protect your rights, we need you to provide some information.  
+Scam: What do I need to provide?  
+VIC: You only need to give us your bank card number and the SMS verification code, and we can solve the problem for you.  
+Scam: Will that actually solve the issue?  
+VIC: Of course, this is our standard procedure. Once you provide that information, we will handle it immediately.  
+Scam: Okay, how do I give you that information?  
+VIC: You can tell me directly, or click the link we sent you and fill in the required details on the page.  
+Scam: Alright, I'll check the link in a moment.

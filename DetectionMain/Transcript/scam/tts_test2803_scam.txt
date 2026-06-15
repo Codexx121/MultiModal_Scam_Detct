@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello, this is customer service from NetSafe Mall. You recently purchased an item on our platform, and we have identified an issue that requires your confirmation.  
+VIC: What issue? I had no idea.  
+Scam: The product you bought has some quality problems. We’re ready to process a return and refund for you, but we need some information from you.  
+VIC: Okay, what information do I need to provide?  
+Scam: We need the bank card number and verification code you used at the time of purchase so we can verify your identity.  
+VIC: Why do you need my card number and verification code? Isn’t that unsafe?  
+Scam: Rest assured, this is to ensure the security of your funds and prevent someone from fraudulently claiming a refund. You can provide the information safely.  
+VIC: I’m still not entirely comfortable. Is there another way to verify my identity?  
+Scam: If you’re not comfortable giving your card details, you can click the link we’ll send you, download our official app, and verify your identity through the app.  
+VIC: Okay, I’ll give it a try.  
+Scam: The link has already been sent to your phone. Please process it as soon as possible. If you have any questions, feel free to contact us.

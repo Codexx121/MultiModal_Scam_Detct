@@ -1,0 +1,11 @@
+VIC: Hello, how can I help you?  
+Scam: Hi, who is this?  
+VIC: This is Xiao Li from the City Water and Power Maintenance Center. You booked a home repair service for 3 p.m. today. Just checking—are you at home?  
+Scam: Oh, yes, I made the appointment. Someone is at home; you can come over.  
+VIC: Great. Our technician should arrive in about twenty minutes. Please have the appliances that need repair ready.  
+Scam: Okay, I’ll have them ready. If anything comes up, how do I contact you?  
+VIC: You can call our hotline at 400‑866‑6666, and we’ll be ready to assist you at any time.  
+Scam: Thanks. One more question—how long will the repair take?  
+VIC: Based on what you described, it should take about an hour. If we find additional issues during the work, it might take a bit longer.  
+Scam: Got it. Thanks for your hard work. See you then.  
+VIC: Sure thing. See you then, and have a great day.

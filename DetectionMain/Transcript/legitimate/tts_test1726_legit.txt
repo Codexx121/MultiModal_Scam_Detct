@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, what time does your barbershop open?
+Scam: Hello, our barbershop opens at 9 AM and closes at 8 PM.
+VIC: Great, I'll probably come by around 10 o'clock. Can I make an appointment?
+Scam: Of course, a 10 o'clock appointment, no problem. Do you need any special services?
+VIC: I just want a short haircut, something neat and clean, nothing too complicated.
+Scam: Understood, we'll design the hairstyle according to your preferences. Also, how early would you like to arrive?
+VIC: About ten minutes early, would that be okay?
+Scam: That's fine, if you arrive ten minutes early, we can get everything ready for you in advance.
+VIC: Great, thanks. See you at 10 o'clock then.
+Scam: Alright, see you at 10 o'clock. We look forward to serving you. Goodbye!

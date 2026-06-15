@@ -1,0 +1,9 @@
+VIC: Hello, this is your courier. You have a package that's arrived. Can you come down to pick it up?
+Scam: Sure, I'll be right down. How long will it take?
+VIC: About ten minutes or so. When you get downstairs, give me a call and I'll help you find the package.
+Scam: Alright, I'll be there in about ten minutes. By the way, the package is a bit large, I might not be able to carry it by myself.
+VIC: No problem, I'll help you carry it up. Which building and unit do you live in?
+Scam: I live in Building 3, Unit 2. Thanks.
+VIC: Got it, Building 3, Unit 2. I've got it. Give me a call when you arrive.
+Scam: Sure, see you in a bit.
+VIC: See you soon. Be careful on your way.

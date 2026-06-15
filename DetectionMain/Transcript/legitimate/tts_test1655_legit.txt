@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if you have any positions suitable for fresh graduates?
+Scam: Hello, yes, we do have a position that's perfect for fresh graduates. You can find out more details.
+VIC: That's great. My younger brother just graduated and he doesn't have much work experience. Would that be okay?
+Scam: That's fine. We value learning ability and teamwork spirit more, so work experience isn't a must.
+VIC: That's wonderful. What does he need to prepare?
+Scam: We'll start with an initial interview, mainly to understand his basic situation and educational background, and then arrange relevant assessments afterward.
+VIC: Okay, when would the interview be?
+Scam: We can schedule an interview for next Wednesday at 2 PM. Would that time work for you?
+VIC: Wednesday at 2 PM — that works great, no problem.
+Scam: Great, I'll reserve that time slot for your brother then. Remember to bring his resume and relevant certificates.
+VIC: Okay, thanks for your help. See you then.
+Scam: You're welcome. Wish your brother the best of luck with the interview. See you then.

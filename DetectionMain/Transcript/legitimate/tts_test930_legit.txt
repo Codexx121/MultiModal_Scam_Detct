@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: I was wondering, what time does your store close?  
+Scam: We close at 9 p.m. Is there anything else you need?  
+VIC: Oh, that’s reassuring. A friend recommended your cakes to me, and I’d like to buy one to take home.  
+Scam: Our cakes are indeed very popular. Which flavor would you like?  
+VIC: I’d like a chocolate flavor.  
+Scam: Sure, we have chocolate cake. When do you plan to come pick it up?  
+VIC: I’ll probably come around 7 p.m. Is that okay?  
+Scam: That works. We’ll have it ready for you.  
+VIC: Great, thank you. I’ll be there then.  
+Scam: You’re welcome. We look forward to your visit. Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hmm, hello.
+VIC: Hi, I'm Manager Li from Industrial and Commercial Bank of China. We've noticed you might have a cash‑flow need recently, and I can offer you a low‑interest loan. Are you interested in learning more?
+Scam: Oh, I actually do need something right now. Could you give me the details?
+VIC: Of course. This loan product requires no collateral, has a low rate, and is disbursed quickly. However, to verify that your information is genuine, you’ll need to pay a small deposit first, which will be deducted from the loan later.
+Scam: A deposit? That sounds off. I’ve heard scammers use this trick before.
+VIC: Rest assured, we’re a legitimate bank and all procedures follow the regulator’s requirements. If you’re uneasy, you can come to the branch in person. For your convenience, you can also add me on WeChat and I’ll send you some materials.
+Scam: WeChat? Why doesn’t the bank offer that service?
+VIC: It’s a special service we provide to make things easier for customers. Add me on WeChat, I’ll send you the information, you can review it, and if you’re not satisfied we can meet in person.
+Scam: Okay, I’ll add you on WeChat and look at the materials first.

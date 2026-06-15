@@ -1,0 +1,10 @@
+VIC: Hey, where are you?  
+Scam: I'm at the subway station, how about you?  
+VIC: I'm at the bus stop, almost there.  
+Scam: Okay, then come over to the subway station side, I'll be waiting for you.  
+VIC: Sure, did you see that big billboard?  
+Scam: I did, it's right on the right side of the subway exit.  
+VIC: Then I'll head over to find you, should be about five minutes.  
+Scam: Alright, I'll be here waiting for you, stay safe.  
+VIC: Got it, see you in a bit.  
+Scam: See you in a bit.

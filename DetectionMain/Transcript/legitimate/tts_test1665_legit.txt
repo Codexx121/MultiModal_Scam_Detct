@@ -1,0 +1,8 @@
+VIC: Hello, this is the person who called. Are you Master Li?
+Scam: Yes, that's me. Hi. Where are you right now?
+VIC: I'm at Tiananmen Square right now. I'm heading to the National Library. Can you come pick me up?
+Scam: Sure, I'll be right over. Which exit should I meet you at?
+VIC: I'm at the North Exit. Call me when you arrive.
+Scam: Alright, I'll be there in about ten minutes. Look out for a blue sedan with the license plate Jing A12345.
+VIC: Got it. Thank you, driver.
+Scam: You're welcome. Stay safe on the road. See you in a bit.

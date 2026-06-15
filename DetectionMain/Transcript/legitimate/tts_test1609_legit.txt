@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Zhang. I saw on your website that you offer housekeeping services, and I'd like to learn more about the details.
+Scam: Hello, Xiao Zhang. I'm customer service representative Xiao Li. It's my pleasure to assist you. What type of housekeeping service would you like to know about?
+VIC: I'd like to learn about cleaning services, specifically the details and pricing for deep cleaning.
+Scam: Sure. Our deep cleaning service includes thorough cleaning of the kitchen and bathroom, cleaning of furniture surfaces, floor waxing, and more. The price varies depending on the size of the home and the difficulty of the cleaning. For a typical three-bedroom, one-living-room apartment, the price is generally around 300 to 400 yuan.
+VIC: I see. My home is a two-bedroom, one-living-room apartment. How long would it typically take to complete?
+Scam: For a two-bedroom, one-living-room deep cleaning, it usually takes about three to four hours. If your home isn't particularly messy, it might take a bit less time.
+VIC: Do I need to make an appointment in advance?
+Scam: Yes, to ensure we can provide the service on time, we recommend booking at least two days in advance. Could you let me know a time that works for you?
+VIC: How about this weekend? Would Saturday at 9 a.m. work?
+Scam: Saturday at 9 a.m. works perfectly. I'll arrange it for you. If there are any changes, we'll contact you in advance. One more thing to keep in mind — we'll need you to be home when we provide the on-site service, so you can confirm the scope and details of the cleaning.
+VIC: Alright, I understand. Thank you for your service. See you this weekend.
+Scam: You're very welcome. See you this weekend. Wishing you a wonderful life. Goodbye.

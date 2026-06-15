@@ -1,0 +1,8 @@
+VIC: Hello, this is a client manager from Shenzhen Bank. We’ve recently launched an unsecured loan service with very favorable rates. Do you have any funding needs at the moment?  
+Scam: Hello, I don’t have any particular funding needs right now, thank you.  
+VIC: I see, I see. But this opportunity is really hard to come by. You might not need it now, but you could in the future. I can send you a link that details the loan terms and process. Could you provide a mobile number?  
+Scam: Okay, fine. Send me the link and I’ll take a look.  
+VIC: Sure, thank you very much. You’ll receive a link shortly—please be sure to check it. Also, if you have any questions about the loan, feel free to contact me. My phone number is 13512345678; I’m always available for inquiries.  
+Scam: Okay, thanks.  
+VIC: You’re welcome. Have a great day. If you have any questions, just reach out. Goodbye!  
+Scam: Goodbye.

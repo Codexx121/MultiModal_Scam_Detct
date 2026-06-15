@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the bus stop you just mentioned.
+Scam: Okay, walk forward another two hundred meters and wait for me at the intersection.
+VIC: Okay, I see the intersection now, come over quickly.
+Scam: I'm almost there, wait for me by the roadside.
+VIC: Okay, I see you.
+Scam: Get in the car, let's go to the mall.
+VIC: Thanks, drive carefully.
+Scam: Don't worry, I'll be careful on the road.
+VIC: Are we at the mall yet?
+Scam: Almost, just a few more minutes of driving.

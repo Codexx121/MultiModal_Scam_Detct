@@ -1,0 +1,10 @@
+VIC: Hello, this is Shenzhen Tiancheng Network Technology Co., Ltd. I’m customer service representative Li Hua. We’ve noticed some irregularities in your recent transactions on our platform and would like to confirm your account security.  
+Scam: Oh, really? I didn’t notice anything.  
+VIC: To ensure your account’s safety, we need you to cooperate with a quick verification.  
+Scam: Sure, what do I need to do?  
+VIC: Please provide your name, ID number, and the phone number linked to your account so we can verify the information.  
+Scam: My name is Zhang Wei. My ID number is 42010199901012010102, and my phone number is 13700000000.  
+VIC: Thank you, Mr. Zhang. We’ve recorded your details. To further confirm your identity, please click the link we sent in a text message and complete the verification.  
+Scam: Okay, I’ll check my messages shortly.  
+VIC: Thank you for your cooperation, Mr. Zhang. If you have any questions, feel free to contact us at any time.  
+Scam: Alright, thanks.

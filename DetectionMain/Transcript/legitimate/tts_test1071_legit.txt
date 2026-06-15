@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Ming. I'd like to inquire about your food delivery service.
+Scam: Hello, Xiao Ming. I'm Xiao Zhang, a customer service representative for food delivery. How can I help you?
+VIC: I'd like to know approximately how long your delivery time is.
+Scam: We generally deliver within thirty minutes of receiving an order. During peak hours, there may be a slight delay.
+VIC: What if I have special instructions, like no chili peppers — is that possible?
+Scam: Of course. You can specify any special requirements in the notes section when placing your order.
+VIC: Great. Once I place my order, how can I track the delivery progress?
+Scam: After placing your order, you can use our app to check the delivery driver's location and estimated arrival time.
+VIC: What if there's a problem with the order, like a wrong delivery or missing items?
+Scam: You can contact our customer service right away, and we'll handle it as quickly as possible to make sure your order issue is resolved.
+VIC: Alright. I'm about to place my order now. Is there anything I need to prepare in advance?
+Scam: Once you've placed your order, you just need to have your payment method ready and wait for the delivery driver to arrive. If you have a fixed pickup location, you can let us know in advance as well.

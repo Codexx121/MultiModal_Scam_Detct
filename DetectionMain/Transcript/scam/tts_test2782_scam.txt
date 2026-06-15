@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang, a client manager at China Sea Bank.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve just launched a special credit loan service with an annual interest rate of only 2.5%. Do you have any funding needs at the moment?  
+Scam: Oh, I don’t need that right now.  
+VIC: I see. If you ever do, feel free to add me on WeChat for any questions.  
+Scam: Sure, I can add you.  
+VIC: Great, my WeChat ID is zhonghai2023. Please note your name when you add me so I can recognize you.  
+Scam: Got it, thanks.  
+VIC: Also, if any of your friends need loan services, you can refer them to us—we have referral rewards as well.  
+Scam: Okay, I’ll consider it. Thanks for the information.

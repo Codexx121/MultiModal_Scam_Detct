@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Industrial Bank. We have a great loan program—would you be interested in learning more?  
+Scam: Hi, my cash flow is fine right now, so I don’t need a loan at the moment.  
+VIC: Oh, I see. That’s great. Besides the loan, we also offer other financial services such as credit card perks and investment product recommendations. Would you like to hear more?  
+Scam: Hmm, that sounds good. Could you tell me more details?  
+VIC: Of course. You can first download our bank’s official app, which contains detailed information and promotional events, and there’s a welcome gift for new registrants.  
+Scam: Download an app? How do I know it’s safe?  
+VIC: We’re a legitimate bank, so you can use it with confidence. The app is called “Industrial Finance.” After downloading, register with this phone number, and a dedicated representative will follow up with you.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you have any questions after downloading, feel free to contact me at 13800138000. Thank you for your cooperation, and have a pleasant day!  
+Scam: Thank you, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, this is Li Hua from Yinfen Investment Company's customer service team.  
+Scam: Hi, how can I help you?  
+VIC: We noticed that you’ve recently shown interest in our investment products, and we have a special opportunity that could double your funds.  
+Scam: Oh, really? That sounds good, but I’m not very familiar with investing.  
+VIC: No problem—we have a professional team ready to serve you. All we need is some basic information, like your name and contact details, and we can tailor an investment plan for you.  
+Scam: My name is Zhang Ming, and my phone number is 13500000000.  
+VIC: Thank you, Mr. Zhang. To ensure your information is secure, I’ll need you to provide a verification code. I’ll send it to you via text message now.  
+Scam: Okay, I received it. The code is 123456.  
+VIC: Thank you very much. We also have a special promotion: if you download our investment app through our exclusive link right now, you’ll receive an additional 5% return.  
+Scam: How do I download the app?  
+VIC: It’s simple. I’ll send you a link; just click it, follow the instructions, and you can download it. Add my WeChat, and I’ll send you the link directly.  
+Scam: Okay, I’ll add you on WeChat.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Zhongjiang Bank.  
+Scam: Hi, what can I do for you?  
+VIC: We have a special credit loan with an interest rate of just two cents. Do you have any funding needs lately?  
+Scam: I don't need a loan, thank you.  
+VIC: That's a shame; this loan product is really a great deal. But if you ever need it, you can add me on WeChat and contact me anytime.  
+Scam: Sure, I can add WeChat, but I really don't need a loan right now.  
+VIC: Add me on WeChat, and if you have any financial needs in the future—investment, insurance, etc.—you can reach out to me.  
+Scam: Okay, send me your WeChat.  
+VIC: Sure, just a moment, I'll send you my WeChat.  
+Scam: Got it, thanks.

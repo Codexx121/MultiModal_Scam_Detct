@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I just saw information about your store and wanted to ask a few questions.  
+Scam: Hello, Xiao Wang, I'm the store's customer service. How can I help you?  
+VIC: I'd like to know your store's opening hours and whether you have any promotions right now.  
+Scam: We're open daily from 9 a.m. to 9 p.m. We’re currently running a summer promotion with discounts on some items; feel free to take a look.  
+VIC: I'm thinking of buying a new phone soon. Do you sell phones?  
+Scam: Yes, we carry phones from various brands. You can come by to choose, and our staff will provide professional advice.  
+VIC: Great, I plan to come tomorrow afternoon. Will you be open then?  
+Scam: We'll be open as usual tomorrow. You can come anytime; we recommend arriving about half an hour early so you have plenty of time to shop.  
+VIC: Okay, thanks for your help. See you tomorrow.  
+Scam: You're welcome. See you tomorrow, and have a pleasant shopping experience.

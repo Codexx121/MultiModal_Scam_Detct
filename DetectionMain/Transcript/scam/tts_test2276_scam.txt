@@ -1,0 +1,11 @@
+VIC: Hello, may I speak to Mr. Zhang?  
+Scam: Hello, speaking.  
+VIC: I'm Xiao Li from the customer service department at a certain e‑commerce platform. We noticed you recently purchased a piece of clothing on our site, but unfortunately the item was lost in transit.  
+Scam: Really? What should we do?  
+VIC: To compensate you, we’d like to issue a refund, but we need you to follow a few steps.  
+Scam: Okay, go ahead.  
+VIC: First, you need to click this link and download our official app so we can process your refund more quickly.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely, it’s our official channel. After you install it, just follow the prompts and the refund will be completed quickly.  
+Scam: Alright, I’ll give it a try.  
+VIC: Thank you for your cooperation. If you encounter any issues during the process, feel free to contact me. My phone number is 400‑123‑456. Wish you all the best!

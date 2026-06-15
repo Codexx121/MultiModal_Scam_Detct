@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I saw your job ad for a chef and I'd like to learn more about the details.
+Scam: Hi, yes, we are indeed hiring a chef. Do you have time to talk in detail right now?
+VIC: Yeah, I'm free right now. Could you tell me about the specific working hours and salary?
+Scam: Of course. Our working hours are eight hours a day, with one day off per week. The salary is between five and six thousand per month, with meals and accommodation provided.
+VIC: That sounds good. What documents do I need to prepare?
+Scam: You'll need to prepare a resume and relevant chef qualification certificates. If you have work experience, it would be best to provide proof of that as well.
+VIC: Okay, I'm probably free tomorrow. Can I come in for a face-to-face interview?
+Scam: Sure, we'll have someone available to receive you from 10 a.m. to 4 p.m. tomorrow. Just pick a time that's convenient for you.
+VIC: Then I'll come by at 2 p.m. tomorrow, is that okay?
+Scam: That works. Tomorrow at 2 p.m., we'll be waiting for you at the company.
+VIC: Great, thanks. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from the customer service center of Huashang Bank.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that you recently applied for a loan with our bank, but it seems the final review hasn't been completed yet.  
+Scam: Oh, really? I did apply, but I haven't received any notice.  
+VIC: That's right. To speed up your loan approval process, we need you to provide some additional information.  
+Scam: What information do you need?  
+VIC: Mainly your personal identification details and bank statements. You can upload those documents through the link we provide.  
+Scam: Okay, I'll go upload them right now.  
+VIC: Thank you very much for your cooperation. Once uploaded, we will process it as quickly as possible. If you have any questions, you can contact me directly.  
+Scam: Alright, thank you, Manager Li.

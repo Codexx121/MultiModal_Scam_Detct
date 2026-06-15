@@ -1,0 +1,10 @@
+VIC: Hello, I'm near your store but can't find it. Could you give me directions?  
+Scam: Hi, where are you roughly right now?  
+VIC: I'm near the big market, but I can't locate the entrance to your shop.  
+Scam: Oh, have you found the little alley next to the market? Our store is at the end of that alley, with a blue sign.  
+VIC: Got it, got it, thanks! I'll be there right away.  
+Scam: Okay, come on over; we'll be waiting inside.  
+VIC: By the way, what time do you close?  
+Scam: We usually close at 9 p.m.; it's still early for you, so no rush.  
+VIC: Alright, I'm on my way now. Thanks for your help.  
+Scam: You're welcome. Take care on the road, and see you soon.

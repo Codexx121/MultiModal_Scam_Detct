@@ -1,0 +1,11 @@
+VIC: Hello, this is the property management of the community. I'd like to confirm the appointment time for your water and electricity maintenance.  
+Scam: Hello, I booked it for 3 p.m. today, right?  
+VIC: Yes, we'll arrive promptly at three. Is there anything we need to prepare in advance?  
+Scam: Just some tools at home, like a screwdriver, a wrench, that sort of thing. Nothing else should be needed.  
+VIC: Okay, we'll bring the necessary tools, and if we need anything else we'll let you know then.  
+Scam: All right, see you at three today.  
+VIC: Great. If anything changes, we'll contact you ahead of time. Will anyone be home?  
+Scam: Yes, I'll be there.  
+VIC: Good, we'll be there on time. If you have any questions, feel free to contact us.  
+Scam: Okay, thank you, goodbye.  
+VIC: You're welcome, goodbye.

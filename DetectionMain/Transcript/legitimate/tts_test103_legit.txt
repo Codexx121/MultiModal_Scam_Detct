@@ -1,0 +1,10 @@
+VIC: Hello, I'm from the property management of your residential complex. I'd like to ask if there's been any leaking from your faucet recently.
+Scam: No, everything's fine. Is there a problem?
+VIC: We've recently received reports from some homeowners about minor water pipe leaks in certain areas. We're currently investigating and wanted to confirm the situation at your place.
+Scam: Oh, I see. Then my place should be fine. If there really is an issue, I'll contact you.
+VIC: Alright, thank you for your cooperation. Also, our complex will be conducting a comprehensive water pipe inspection this week, which may cause some noise. We hope it won't disturb you.
+Scam: That's no problem. Inspections are a good thing — better to find and fix issues early.
+VIC: Exactly, that's what we think too. If there are any issues during the inspection, feel free to contact me anytime. My number is 555-0101.
+Scam: Alright, thanks for letting me know. I'll keep that in mind.
+VIC: You're welcome. We're always here to help. Is there anything else you need assistance with?
+Scam: Not for now, thank you.

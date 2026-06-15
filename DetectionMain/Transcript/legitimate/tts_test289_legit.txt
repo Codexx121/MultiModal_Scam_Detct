@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to inquire about the bicycles in your store.  
+Scam: Hello, Xiao Wang. I'm a customer service representative from the store. How can I help you?  
+VIC: Do you have any mountain bikes? I'm planning to go cycling in the suburbs this weekend.  
+Scam: We do have mountain bikes, and we have a wide variety. Which model would you like to learn about?  
+VIC: There's a model called "Yuan Xing Zhe" (The Traveler). I've heard it's good. Could you give me a detailed introduction?  
+Scam: "Yuan Xing Zhe" is one of our best‑sellers. It's suitable for long‑distance rides. The frame is made of aluminum alloy—lightweight and durable. It comes with front and rear shock absorbers to effectively reduce bumps.  
+VIC: Sounds good. How much does this bike cost?  
+Scam: The price is 2,500 yuan. If you buy now, you can enjoy a 10% discount.  
+VIC: Can I come to the store to test ride it this weekend?  
+Scam: Of course. When would be convenient for you this weekend, and I can reserve a bike for you.

@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiaoming. I'm waiting for you at the address you sent. Where are you now?  
+Scam: Hi, this is Xiaohua. I just arrived at the intersection, but there's a bit of traffic. I might be a little late.  
+VIC: Okay, stay safe. I'll be at the intersection waiting. Call me when you see me.  
+Scam: Got it. Don't worry, I'm almost there.  
+VIC: Yeah, drive carefully. I can't wait here for long, so try to hurry.  
+Scam: I'll get there as soon as I can. Don't worry, see you in a bit.  
+VIC: Alright, see you soon.  
+Scam: Take care on the road.

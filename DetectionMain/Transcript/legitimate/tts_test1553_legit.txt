@@ -1,0 +1,10 @@
+VIC: Hello, how's the weather today?
+Scam: Hello, the weather's really nice today, sunny, great for going out.
+VIC: That's great, I'm planning to go for a walk in the park, do you have any recommended routes?
+Scam: You can go to Central Park, the scenery there's nice, there's a lake too, a walk around it is really pleasant.
+VIC: Sounds good, what's the most convenient way to get there from my place?
+Scam: You can take Bus Route 2, get off at Central Station, then walk east for about five minutes and you'll be there.
+VIC: Okay, thanks for the suggestion, how long would it take to get there roughly?
+Scam: By bus, about thirty minutes, plus the walking time after getting off, so around forty-five minutes total.
+VIC: Alright, I'll get ready and head out then, thanks for your help.
+Scam: You're welcome, have a great time.

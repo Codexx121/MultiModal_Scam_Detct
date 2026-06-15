@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'm thinking about buying a new car and heard you have many models here, so I'd like to ask some questions.  
+Scam: Hello, Xiao Li, I'm Xiao Wang. I'm glad to help you. We do have a lot of models. Do you have any specific requirements, like a budget or a preferred brand?  
+VIC: I'm planning a budget of around 200,000 yuan, prefer domestic brands, mainly for family use, and occasional commuting.  
+Scam: Got it. We have several domestic models that are great for families, such as Hongqi and Geely, both offering good value.  
+VIC: Hongqi and Geely, I've seen some online before. Hongqi's design is indeed nice, but I'm also interested in Geely's reputation.  
+Scam: Hongqi's design is definitely distinctive, and Geely offers high cost performance and a solid reputation. Do you have a leaning toward one of them?  
+VIC: I think I'm leaning toward Geely. I've heard its fuel consumption is lower and it comes well equipped.  
+Scam: Yes, Geely's models have very good fuel efficiency and comprehensive features. If it's convenient, you can come to our showroom to see the actual car.  
+VIC: I should be free this weekend. Are you open on Sunday?  
+Scam: We're open on Sunday. You can come directly, and I'll have the model information and a test drive ready for you.

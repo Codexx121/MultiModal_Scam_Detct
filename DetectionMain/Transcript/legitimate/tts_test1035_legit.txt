@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I live in Building 11, Unit 11819. My food delivery hasn't arrived yet.
+Scam: Hello, I'm the delivery driver. I've already left your food at your door. Could you check if it's there?
+VIC: Let me check... Oh, it's really not here. I looked at the photo, and it shows this location.
+Scam: The photo shows this place? Let me confirm the order details.
+VIC: Yes, it shows exactly here. And did you mix up the orders?
+Scam: Oh, right! That's why I couldn't find it. The phone numbers are the same, so I took the wrong one. Both are for number 22.
+VIC: Then please bring mine over quickly. I'm waiting.
+Scam: Okay, I'll deliver it to you right away. Please wait a moment.
+VIC: Alright, I'll wait at the door.
+Scam: Okay, I'll be there shortly.

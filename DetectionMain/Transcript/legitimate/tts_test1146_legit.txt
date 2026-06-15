@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Wang. I saw your online haircut appointment posting and wanted to inquire about it.
+Scam: Hello, Xiao Wang. I'm a customer service specialist at the salon. How can I help you?
+VIC: I noticed your salon has a haircut and shampoo package. How much does it cost?
+Scam: Our haircut and shampoo package is fifty yuan. If you need additional care services, such as conditioner treatment and scalp massage, there may be an extra charge of twenty yuan.
+VIC: Okay, I roughly understand. Can I make an appointment for tomorrow at 3 PM?
+Scam: Tomorrow at 3 PM is available. However, this time slot is quite popular, so I'll reserve a spot for you first. Could you confirm your phone number so we can reach you?
+VIC: Sure, my phone number is 3333-4444. Thank you.
+Scam: Alright, I've noted it down. Tomorrow at 3 PM, we'll be ready in advance. See you then.
+VIC: Great, thank you. Goodbye.
+Scam: You're welcome. See you tomorrow.

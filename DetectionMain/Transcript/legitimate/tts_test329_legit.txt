@@ -1,0 +1,12 @@
+VIC: Hello, is your shop a coffee shop?  
+Scam: Hello, yes, we mainly sell various coffees, as well as tea and snacks.  
+VIC: How much is your latte?  
+Scam: Our latte is 30 yuan per cup, and we currently have a buy‑one‑get‑one‑free promotion.  
+VIC: Oh, when does the promotion end?  
+Scam: The promotion ends this weekend. If you're interested, you can come and take part.  
+VIC: Okay, I'll probably come around 3 p.m. in the afternoon, is that okay?  
+Scam: Of course, we're open until 10 p.m., and you're welcome anytime.  
+VIC: Do you have free Wi‑Fi? I might need to work there for a while.  
+Scam: Yes, we provide free Wi‑Fi; the password is posted next to the cash register, and you can use it anytime.  
+VIC: Great, see you this afternoon.  
+Scam: Sure, see you this afternoon. We look forward to your visit.

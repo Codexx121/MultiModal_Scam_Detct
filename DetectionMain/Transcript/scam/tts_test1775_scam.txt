@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank of China's Tianhe branch. Have you applied for a loan recently?  
+Scam: Hello, I haven't applied for any.  
+VIC: Oh, that's great. We happen to have a low‑interest loan product that's perfect for you. You just need to download our app, fill in some basic information, and you can get the loan quickly.  
+Scam: Really? That sounds good.  
+VIC: Yes, it's very convenient. Just click this link, download our app, and after you register, someone will contact you personally.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, after you download it, remember to provide your mobile number and we’ll review it as soon as possible.  
+Scam: Got it, thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Wish you a smooth loan process.  
+Scam: Okay, thanks. Goodbye.

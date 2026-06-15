@@ -1,0 +1,12 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Who are you?  
+VIC: Hi, I'm Xiao Zhang, a client manager from Shenzhen Bank. We have a new loan product that would be perfect for you.  
+Scam: A loan? I don't need a loan.  
+VIC: That's a shame. This loan has a very low interest rate, simple procedures, no collateral required, and fast approval.  
+Scam: Sounds good, but I'm still not interested.  
+VIC: Oh, don't dismiss it so quickly. There's a promotion right now—if you apply today, you can get an extra discount. All you need to do is download our app and fill in some basic information.  
+Scam: Download the app? How do I do that?  
+VIC: It's easy. I'll send you a link; just click it to download.  
+Scam: Okay, send me the link.  
+VIC: Sure, I'll send it right away. Once you get it, download it, fill out the details, and feel free to contact me if you have any questions.  
+Scam: Alright, thanks.

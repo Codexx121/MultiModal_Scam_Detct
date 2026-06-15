@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Tian'an Financial Center. We have an investment product that's perfect for you, with a monthly return of up to ten percent. Have you been thinking about investing lately?  
+Scam: Oh, investing, I'm not very familiar with it. Is this safe?  
+VIC: It's very safe. This product is nationally certified, and our company has ten years of history. Many clients have reported high returns. If you're interested, I can give you a detailed introduction.  
+Scam: Alright, please tell me about it.  
+VIC: Sure. The entry threshold is low—only a thousand yuan to start—and the process is very simple. You can download our app; I'll send you a link, and once you download it you can see the exact steps.  
+Scam: Download the app? How do I do that?  
+VIC: Just click the link and it will automatically take you to the download page—very convenient. I'll send it to you now.  
+Scam: Okay, send it over, I'll give it a try.  
+VIC: I've sent it to your phone. Try it out, and if you have any questions, feel free to contact me.  
+Scam: Got it, thank you.

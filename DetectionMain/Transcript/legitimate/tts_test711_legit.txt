@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Is it convenient for you right now?  
+Scam: Yes, go ahead.  
+VIC: I’d like to ask how to book your air‑conditioner repair service.  
+Scam: You can just call us; we have a dedicated customer‑service agent to schedule the appointment for you.  
+VIC: Okay, what’s your phone number?  
+Scam: Our customer‑service line is 4001688666; feel free to call anytime.  
+VIC: After booking, how long until someone comes to fix it?  
+Scam: Typically we’ll be on site within 24 hours of the appointment; the exact time will be confirmed by the agent.  
+VIC: Alright, I’ll call this afternoon to book. Thanks.  
+Scam: You’re welcome. If you have any questions, just let us know. Have a great day.

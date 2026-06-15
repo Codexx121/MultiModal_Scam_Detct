@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. How have you been lately?
+Scam: Hello, Xiao Ming. I've been pretty good. Work has been a bit busy recently. How about you?
+VIC: I'm doing well too. I've been preparing for a new project recently, which is quite interesting. By the way, are you free this weekend?
+Scam: I should be free on the weekend. Do you have any plans?
+VIC: I'd like to try that new restaurant that just opened. I heard it's really good. Would you be interested in going together?
+Scam: Sure, I've also heard that restaurant is quite popular. When would be a good time to go?
+VIC: How about Saturday at 6:30 PM?
+Scam: Saturday at 6:30 PM works. Does that restaurant require a reservation in advance?
+VIC: Yes, it does. I'll make the reservation for us. Just let me know how many people.
+Scam: Okay, two people. Thank you.

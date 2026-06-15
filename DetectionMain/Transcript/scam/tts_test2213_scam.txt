@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: I’m a client manager at Huaxia Bank. We’ve just launched a special credit loan with a low interest rate and fast approval. I was wondering if you’d be interested in learning more?  
+Scam: Oh, a loan. I do have a bit of cash flow needs right now—could you give me more details?  
+VIC: Of course. All you need to do is provide some basic personal information, and we can apply for the loan on your behalf. To speed up the approval process, you can first download our bank’s official app and fill out the relevant information there.  
+Scam: Okay, so downloading the app will make the approval faster? How do I download it?  
+VIC: Yes, you can search for “Huaxia Bank” in your phone’s app store and download our official app. After downloading, register with your phone number and fill out the loan application form, and we’ll review it as soon as possible.  
+Scam: Alright, I’ll download it right away. Do I need to prepare any other documents?  
+VIC: You only need to provide your ID card and proof of income. If the documents are complete, the approval will be even faster. Also, to ensure the security of your account, we’ll send a verification code to your phone—please keep an eye out for it.  
+Scam: Got it. Thanks for your help.

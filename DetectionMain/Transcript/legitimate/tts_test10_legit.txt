@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the exit of the North Train Station. Are you here yet?
+Scam: I just got out of the station. Where exactly are you?
+VIC: I'm at the taxi waiting area over here. Do you see the big clock?
+Scam: I see it. I'll be right there.
+VIC: Okay, there are a lot of people here, so keep an eye out for me.
+Scam: Yeah, I see you. I'll be right over.
+VIC: Alright, be careful.
+Scam: Got it. See you in a bit.
+VIC: By the way, did you bring an umbrella? It might rain today.
+Scam: I brought one. Don't worry. See you soon.

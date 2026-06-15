@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiaoxiang, a customer service specialist. We noticed that you have a lot of points in your account, and you haven't redeemed them yet.
+Scam: Oh, really? I really hadn't paid attention to that.
+VIC: Yes, your points are about to expire and will be reset to zero at midnight tonight.
+Scam: Oh no, what should I do?
+VIC: Don't worry, the points can be redeemed for many products, such as electronics, household items, and can even be used as cash deductions.
+Scam: Really? I didn't know that before.
+VIC: Yes, we've already sent you SMS reminders before.
+Scam: I probably didn't notice them.
+VIC: No problem, let me explain again. These points are accumulated from your regular purchases and are very valuable.
+Scam: So how can I use them now?
+VIC: You can log in to our points mall and choose the items you like to redeem.
+Scam: Okay, I'll give it a try.
+VIC: By the way, if you redeem now, we can also help you keep your remaining points and give you an additional after-sales gift package.
+Scam: That's great, thank you for the reminder.

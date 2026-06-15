@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hi, who are you?
+VIC: I'm Xiao Wang. Didn't you say last time you needed someone to fix your TV?
+Scam: Oh, right, that's me. Do you have time over there?
+VIC: I'm free tomorrow afternoon. Does that work for you?
+Scam: Tomorrow afternoon works. Around what time will you come?
+VIC: I'll be there at about three o'clock. Is that okay?
+Scam: Sure, I'll be home waiting for you.
+VIC: Got it. Your address is in the Garden Community, right?
+Scam: Yes, Garden Community, Building 3, Unit 2, Apartment 401.
+VIC: Okay, see you tomorrow.
+Scam: See you tomorrow, thanks.

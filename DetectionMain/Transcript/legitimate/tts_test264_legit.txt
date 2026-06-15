@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have time this weekend to fix the water pipe at my house.  
+Scam: Hello, we should be available this weekend. Could you tell me the details so I can arrange a technician to come over?  
+VIC: The kitchen pipe is leaking a bit, which is really inconvenient.  
+Scam: Got it, we've dealt with this kind of issue many times, so don't worry. How long do you think it will take to fix?  
+VIC: Let me see, I'm free in the afternoon, starting around 2 p.m.  
+Scam: That works. We'll schedule it for 2 p.m.; the technician will arrive on time, and if he comes early, you can receive him.  
+VIC: Okay, see you then, thank you.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a great day.  
+VIC: You too, goodbye.  
+Scam: Goodbye.

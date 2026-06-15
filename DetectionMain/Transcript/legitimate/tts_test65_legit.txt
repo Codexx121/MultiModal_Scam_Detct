@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if you are Xiao Ming?  
+Scam: Hello, I am Xiao Ming. Is there something you need?  
+VIC: Oh, I'm Xiao Zhang. You bought a phone at our store last week, and now there are some after‑sales issues to handle.  
+Scam: Oh, really? I do remember buying a phone, but it's working fine and I haven't noticed any problems.  
+VIC: The thing is, we have an after‑sales service promotion right now—free inspection and maintenance. Are you available?  
+Scam: That sounds good. I'm free tomorrow afternoon. Can I come by?  
+VIC: Sure, tomorrow afternoon the store will be quieter. What time will you come?  
+Scam: Around three o'clock, will that be convenient?  
+VIC: Three works. See you tomorrow; the address is the same as before. Remember to bring the phone and the purchase receipt.  
+Scam: Okay, thanks. See you tomorrow.

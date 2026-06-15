@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming. I'd like to have lunch at your restaurant today. Do you have any tables available now?
+Scam: Hello, Mr. Li, thank you for calling. We still have a few seats available. What time will you arrive?
+VIC: Around 12:30, for two people. Is that okay?
+Scam: Absolutely, we'll reserve a table for you. Do you have any particular dishes you'd like to try?
+VIC: I've heard your signature sweet‑and‑sour spare ribs are excellent, so I'd like to try those. Any other recommended dishes?
+Scam: The sweet‑and‑sour spare ribs are indeed our signature dish. Our steamed sea bass and garlic broccoli are also very popular; you might want to give them a try.
+VIC: Great, we'll go with those. By the way, do you have free parking?
+Scam: There's a public parking lot next to the restaurant where you can park for free, but spaces are limited, so we recommend arriving early.
+VIC: Okay, thanks for the advice. See you then.
+Scam: Okay, see you then. Have a pleasant meal.

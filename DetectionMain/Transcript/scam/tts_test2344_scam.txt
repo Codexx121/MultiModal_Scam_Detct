@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from Customer Service at Some Bank. Do you have any funding needs recently?  
+Scam: Hello, I don't have any funding needs at the moment.  
+VIC: Alright, but we do have a fast loan product—no collateral, no guarantee, up to 500,000 in credit. Once approved, the funds can be disbursed on the same day, very convenient.  
+Scam: Oh, that sounds good. How do I apply?  
+VIC: It's very simple. Just download our app, fill in some basic information, then upload a photo of your ID. Once we approve, we'll contact you.  
+Scam: Okay, I'll download it. What’s the name of the app?  
+VIC: The app is called “Some Loan.” You can search for it in the app store. After downloading, remember to register with this phone number. If you have any questions, just contact me.  
+Scam: Thank you.  
+VIC: You're welcome. If you have any questions, feel free to reach out anytime. Good luck with your application!  
+Scam: Okay, goodbye.

@@ -1,0 +1,13 @@
+VIC: Hello, I saw on a job posting website that you're hiring programmers. I'd like to learn more about it.
+Scam: Hello, yes, our company is currently hiring programmers. Do you have any specific questions?
+VIC: Well, I'd like to know what the specific requirements for this position are.
+Scam: This position requires more than three years of development experience, proficiency in Java or Python, and good teamwork skills.
+VIC: Oh, I'm a recent graduate, just out of university. I've participated in a few projects, but I don't have any formal work experience.
+Scam: Well, for recent graduates, we also have internship positions that can help you gain some practical work experience.
+VIC: What are the requirements for the internship position?
+Scam: The internship position mainly requires a computer-related major, a foundation in programming, and a willingness to learn and accept new knowledge.
+VIC: Okay, so how do I apply?
+Scam: You can send your resume to our recruitment email. Once we receive it, we'll arrange an interview as soon as possible.
+VIC: Alright, thank you for your help. I'll go prepare my resume right away.
+Scam: You're welcome. Good luck with your application. Goodbye.
+VIC: Goodbye.

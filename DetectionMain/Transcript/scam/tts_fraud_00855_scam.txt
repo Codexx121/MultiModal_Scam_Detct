@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiaozhang, a customer service representative from your bank. We have detected unusual activity on your account. For your safety, please verify the relevant information as soon as possible.  
+Scam: Xiaozhang, this is Lao Li. What exactly is the unusual activity you mentioned? I haven’t used online banking much lately, but I’m still a bit concerned.  
+VIC: Mr. Lao Li, hello. We found that someone tried to log into your online banking account and attempted several different passwords. To ensure the safety of your funds, we need you to provide some information to verify your identity.  
+Scam: Oh, I see. What information do you need from me? My son told me to be careful and not give out bank card details to anyone.  
+VIC: Mr. Lao Li, you’re right—security comes first. We only need the last four digits of your bank card and the last four digits of your ID card so we can quickly confirm it’s you. No full card information is required, so you can rest assured.  
+Scam: I understand. My bank card’s last four digits are 1234, and my ID card’s last four digits are 5678. But if this happens again, could you call me directly to confirm? That would be safer.  
+VIC: Mr. Lao Li, thank you very much for your cooperation. We have recorded this information and will process it immediately. If a similar situation arises again, we will definitely contact you directly to confirm. Have a pleasant day, goodbye.  
+Scam: Okay, goodbye.

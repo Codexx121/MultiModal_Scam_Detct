@@ -1,0 +1,12 @@
+VIC: Hello, this is the food court. I'd like to confirm whether you have a reservation for a four-person table at 6 p.m. tonight.  
+Scam: Yes, that's my reservation. Is there a problem?  
+VIC: No problem at all, we just wanted to confirm because today is the date of your reservation and we don’t want you to forget.  
+Scam: Okay, I understand. Thanks for the reminder; we’ll be there on time tonight.  
+VIC: Great. Do you need to let us know of any special dietary requirements in advance? For example, any food allergies?  
+Scam: One of our friends is allergic to seafood, but everything else is fine.  
+VIC: Got it. We'll pay special attention when taking orders to make sure no seafood dishes are served.  
+Scam: That’s wonderful, thank you so much. We appreciate it.  
+VIC: You’re welcome, it’s our duty. Is there anything else we can help you with?  
+Scam: Nothing for now, thank you. See you this evening.  
+VIC: See you tonight. Have a pleasant meal. Goodbye.  
+Scam: Goodbye.

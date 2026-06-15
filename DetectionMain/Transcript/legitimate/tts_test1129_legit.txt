@@ -1,0 +1,12 @@
+VIC: Hey, are you busy right now?
+Scam: Not too busy, just finished what I was working on. What's up?
+VIC: I was thinking of going out for a nice meal tonight. Any good places you'd recommend?
+Scam: What kind of food are you in the mood for, Chinese or Western?
+VIC: Whatever, you pick.
+Scam: Then I'd recommend checking out that new Italian restaurant that just opened. I heard the food is really good.
+VIC: An Italian restaurant? Sounds nice. Do you know what their specialties are?
+Scam: Their pasta and pizza are both pretty famous, especially the seafood pizza. It was really delicious when I went last time.
+VIC: That's great, I'm actually craving seafood. What time do they open?
+Scam: I think they open at 5 PM. When are you planning to go?
+VIC: Probably around 6. Want to come along?
+Scam: Sure, let's meet at 6 then.

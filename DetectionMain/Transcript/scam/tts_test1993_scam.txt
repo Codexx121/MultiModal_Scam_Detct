@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang, a client manager at Bank of China. We have a very favorable loan product with a monthly interest rate of only 0.2%. I wonder if you'd be interested in learning more about it?  
+Scam: Oh, I'm not really interested. I'm a bit short on cash right now, and I still have to repay existing loans, so it's a hassle.  
+VIC: I understand your concerns. However, this product is very flexible—you can borrow and repay at any time, and the approval process is extremely fast. If you ever need funds, you can contact us at any time.  
+Scam: Let me think it over first. Thanks for the suggestion.  
+VIC: Sure, here's my contact information. Feel free to reach out if you have any questions.  
+Scam: Okay, I'll note it down.  
+VIC: Also, to make it easier for you to get more details, you can scan our QR code to download the official app, which has many promotional offers.  
+Scam: Download the app? How do I do that?  
+VIC: It's very simple. Just open WeChat, scan the QR code I sent you, and you can download it directly.  
+Scam: Alright, I'll give it a try. Thank you.

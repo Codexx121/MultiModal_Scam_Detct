@@ -1,0 +1,10 @@
+VIC: Hello, I saw on Meituan that your new store has opened, and I’d like to learn about your specialty dishes.  
+Scam: Hello, thank you for calling. Our specialty dishes are Spicy Hot Pot and Pickled Fish, both very popular with our guests.  
+VIC: How much do those specialty dishes cost?  
+Scam: The Spicy Hot Pot is 60 yuan per serving, and the Pickled Fish is 80 yuan per serving.  
+VIC: Sounds good. Do you have lunch specials?  
+Scam: Yes, from 12:00 to 14:00 all dishes are 10% off.  
+VIC: I’m planning to come by this noon. Do you have any seats available?  
+Scam: We still have seats available. You can come over directly; we’ll have a spot ready for you.  
+VIC: Okay, thanks for your help. See you at noon.  
+Scam: You’re welcome. We look forward to your visit. See you at noon.

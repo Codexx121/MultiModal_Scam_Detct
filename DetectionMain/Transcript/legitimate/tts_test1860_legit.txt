@@ -1,0 +1,10 @@
+VIC: Hello, this is the delivery person. Are you at home?  
+Scam: Hi, I'm at home. Have you reached the front door?  
+VIC: Yes, but the access control seems to be broken. Pressing the call button has no effect.  
+Scam: I see. Take a look to the left—there's a staircase you can use to come up directly.  
+VIC: Got it. The stairs are here, I'm going up.  
+Scam: Okay, once you’re up, just walk straight down the hallway. My apartment is 202.  
+VIC: Got it. 202 is your place, right?  
+Scam: Yes, go ahead. I’ll be waiting.  
+VIC: Okay, I’ll be there shortly.  
+Scam: Thanks.

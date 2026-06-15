@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from XYZ Bank. We currently have a special loan program that requires no collateral and has a very low interest rate. Is this a good time to talk?  
+Scam: Hello, it's not a very convenient time right now, but you can go ahead and tell me about it, I'll listen.  
+VIC: Sure. This loan program is specifically aimed at small and medium-sized enterprises, with a maximum loan amount of one million. The process is very simple—if you have a business license, you can apply.  
+Scam: Oh, I see. I actually do have some funding needs at the moment.  
+VIC: Great, you can apply right away through the link we provide—it's very convenient.  
+Scam: A link? How do I know the link is safe?  
+VIC: We are a reputable bank; the link is absolutely safe, so don't worry. If you're still uneasy, you can download our official app and apply through it.  
+Scam: Download an app? What's the app called?  
+VIC: Our app is called “XYZ Bank Loan Express.” You can search for it in the app store and download it. After installing, register an account and follow the prompts to apply.  
+Scam: Okay, I'll give it a try. Thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Good luck with your application, goodbye.

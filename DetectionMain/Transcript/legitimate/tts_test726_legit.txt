@@ -1,0 +1,10 @@
+VIC: Hello, are you there? Have you arrived?  
+Scam: Hello, I just got here. I'm at the entrance of the parking lot.  
+VIC: Okay, walk in from the entrance. At the first intersection, turn right.  
+Scam: Got it. How long will it take to get there?  
+VIC: About five minutes. Keep going straight. When you see a blue sign ahead, that's our spot.  
+Scam: I see it. I'm heading over now.  
+VIC: I'll wait over here. Call me when you get here.  
+Scam: Will do. I'll let you know when I'm almost there.  
+VIC: Stay safe on the way.  
+Scam: Thanks, see you in a bit.

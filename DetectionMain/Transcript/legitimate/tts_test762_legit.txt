@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I just saw your home‑care services online and would like to know more about what you offer.  
+Scam: Hi, Xiao Li. I’m Xiao Zhang from customer service. We provide daily cleaning, moving, appliance repair, and more. Could you tell me which area you need help with?  
+VIC: I’d like to learn about your daily cleaning service—how much does it cost per visit?  
+Scam: The price for our daily cleaning varies with the size of the house and the difficulty of the job. Typically, a one‑bedroom cleaning costs 200 yuan per visit.  
+VIC: When can I book an appointment?  
+Scam: You can choose any weekday. Our service hours are from 9 a.m. to 6 p.m.  
+VIC: Can I book next Wednesday at 10 a.m.?  
+Scam: Sure. I’ll schedule a staff member to come next Wednesday at 10 a.m. Please confirm your address: Apartment 402, Unit 1, Building 3, Xìngfú Community, correct?  
+VIC: Yes, that’s the address.  
+Scam: Great, see you next Wednesday. If anything changes, we’ll contact you in advance.

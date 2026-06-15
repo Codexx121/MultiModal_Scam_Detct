@@ -1,0 +1,3 @@
+VIC: Dear sir or madam, I am Manager Li from the bank's security department. We have detected abnormal login activity on your account and need to verify your identity immediately to protect your funds. May I please have your ID number and bank card number?
+
+Scam: Manager Li, hello. I have indeed received some strange messages, but I think it's better to be cautious. Can you tell me exactly what the abnormal activity is? Also, how can I confirm that you are really a bank employee?

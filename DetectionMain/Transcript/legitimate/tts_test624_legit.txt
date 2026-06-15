@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Is your restaurant open today?  
+Scam: Yes, we’re open from 10 a.m. to 10 p.m.  
+VIC: Do you have any recommended dishes?  
+Scam: We have several signature dishes, such as spicy hot pot, steamed sea bass, and beef fried rice—all very popular.  
+VIC: Okay, I’ll come by later.  
+Scam: Do you need to reserve a table in advance?  
+VIC: Yes, about four people. Can we come at 5:30 p.m.?  
+Scam: Sure, I’ll reserve a four‑person table for you. See you then.

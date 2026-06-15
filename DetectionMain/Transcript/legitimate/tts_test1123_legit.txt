@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: Hi, I found a house near your neighborhood and wanted to ask if it's still available for rent.
+Scam: Yes, it's still available. Would you like to come see it now?
+VIC: Yeah, sure. When would be a good time for me to come by?
+Scam: Are you free tomorrow afternoon? I'll be available then and can take you to see the place.
+VIC: Tomorrow afternoon works. What time exactly?
+Scam: How about 3 PM?
+VIC: 3 PM is fine. I'll head over tomorrow then.
+Scam: Great, just come by tomorrow and I'll wait for you at the entrance.

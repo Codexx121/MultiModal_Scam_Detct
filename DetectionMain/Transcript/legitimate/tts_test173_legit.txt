@@ -1,0 +1,12 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Where are you?
+VIC: I'm at home. I'd like to inquire about your fitness classes.
+Scam: Sure, we have many different types of classes here, such as yoga, boxing, and aerobics. Which one are you interested in?
+VIC: I'm more interested in yoga. When do your yoga classes start?
+Scam: Our yoga classes are every Monday, Wednesday, and Friday, starting at 7 PM, and each class lasts one hour.
+VIC: Can I try a class first?
+Scam: Of course, we offer a free trial class. You can choose a time that's convenient for you.
+VIC: Can I come for a trial class tomorrow at 7 PM?
+Scam: Tomorrow at 7 PM works. Remember to arrive ten minutes early to check in at the front desk.
+VIC: Great, thanks. See you tomorrow then.
+Scam: You're welcome. See you tomorrow. Have a great day.

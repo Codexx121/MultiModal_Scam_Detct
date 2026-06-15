@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Has the delivery you ordered arrived yet?
+Scam: Hello, not yet. I'm waiting here.
+VIC: Okay, I've already dispatched it on my end; it should arrive in about ten minutes.
+Scam: Got it, thank you.
+VIC: You're welcome. You ordered two beef fried rice meals and a vegetable salad, right?
+Scam: Yes, that's correct.
+VIC: Great, please check that all the items are complete. If you have any issues, feel free to contact me.
+Scam: Will do.
+VIC: Also, since this is your first time using our service, we have a new‑user coupon you can use for a discount next time.
+Scam: That's great, thank you.

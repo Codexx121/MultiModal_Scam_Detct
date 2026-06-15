@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a Tmall customer service specialist.  
+Scam: Hi, Xiao Li.  
+VIC: We noticed that you recently purchased an item on our platform, but the logistics show that your package has been lost.  
+Scam: Really? What should I do?  
+VIC: Don’t worry, we can process a refund for you. To speed up the process, I need you to provide your bank card information.  
+Scam: Okay, how do I provide it?  
+VIC: You can click this link and fill in the relevant details.  
+Scam: Okay, I’ll open it right now.  
+VIC: Once you’ve filled it out, we’ll process it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Thank you, Xiao Li.

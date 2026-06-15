@@ -1,0 +1,15 @@
+VIC: Hello.
+Scam: Hello, I'd like to inquire about your haircut appointment service.
+VIC: Sure, what time slot would you like to book?
+Scam: I'd like to book tomorrow at 2 PM, is that okay?
+VIC: Tomorrow at 2 PM works. Is this your first time visiting our shop?
+Scam: Yes, it's my first time.
+VIC: Alright, for first-time customers we need to register some personal information. Could you please tell me your name and contact number?
+Scam: Sure, my name is Li Hua, and my phone number is 13800138000.
+VIC: Got it, Mr. Li Hua, I've noted it down. Just come by on time tomorrow at 2 PM.
+Scam: Great, thank you. Also, my hair is quite long and I'd like to cut it short. Do you have any hairstyle recommendations?
+VIC: Yes, we have several popular short hairstyles available. You can come in and try them out, and our stylist will recommend one based on your face shape and personal style.
+Scam: Great, thanks for the detailed information.
+VIC: You're welcome. Feel free to contact us anytime if you have any questions. See you tomorrow!
+Scam: Sure, see you tomorrow. Goodbye.
+VIC: Goodbye.

@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from Speed Delivery. There is a problem with a package you sent, and we need you to verify some details.  
+Scam: Hello, what’s the problem?  
+VIC: Your package was unfortunately lost during transit. We need you to provide some information so we can process the compensation.  
+Scam: Oh, what do I need to do?  
+VIC: You’ll need to click the link we provide and fill out some basic information, including your bank card number, so we can transfer the compensation to your account.  
+Scam: Okay, how do I get the link?  
+VIC: Hold on a moment—I’ll send it to you via text message. Once you receive it, please click and fill it out as soon as possible.  
+Scam: Alright, I’ll wait.  
+VIC: The text message has been sent. Please check it. By the way, to speed up the process, could you tell me the last four digits of your bank card?  
+Scam: Sure, the last four digits are 5‑6‑7‑8.  
+VIC: Thank you for your cooperation. We’ll handle this as quickly as possible. If you have any questions, feel free to contact me. Goodbye!

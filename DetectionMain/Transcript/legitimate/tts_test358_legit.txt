@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: This is Xiao Wang. We arranged to meet at the Book City at 10 a.m. today; do you remember?
+Scam: Oh, right, right, I’m the one who set it up. I have something to take care of right now, so I might be a bit late. Please go to the Book City and wait for me.
+VIC: No problem. How long do you think it will take you to get here?
+Scam: I’ll try to be quick—about fifteen minutes or so.
+VIC: Okay, I’ll wait for you at the entrance of the Book City.
+Scam: Got it, you go ahead; I’ll be there soon.
+VIC: All right, take care on the way.
+Scam: Will do, thanks. See you in a bit.

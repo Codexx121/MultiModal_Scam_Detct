@@ -1,0 +1,12 @@
+VIC: Hello, you provide car repair services, right?
+Scam: Hello, yes, we offer car repair services. How can we help you?
+VIC: My tire seems to have a problem. Could you check it for me?
+Scam: Of course, you can drive the car over here and our technicians will inspect it.
+VIC: How long will it take?
+Scam: Usually a tire inspection doesn't take long—about thirty minutes. If a replacement is needed, it may take a bit longer.
+VIC: Okay, I'll be there in about half an hour.
+Scam: Great, you're always welcome. Just drive in when you arrive.
+VIC: Do you have a parking space?
+Scam: Yes, we have several parking spots, enough for you.
+VIC: Thanks for your help.
+Scam: You're welcome. If you have any questions, feel free to contact us. Drive safely.

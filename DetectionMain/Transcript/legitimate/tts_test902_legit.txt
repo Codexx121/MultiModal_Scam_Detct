@@ -1,0 +1,10 @@
+VIC: Hello, this is Happy Restaurant. I'm waiter Xiao Zhang. You booked a private room with us earlier; I just want to confirm whether you'll be dining with us tonight.  
+Scam: Hello, yes, I will be coming.  
+VIC: Great. Is there any dish you'd like us to prepare in advance?  
+Scam: Hmm, I'd like to order a serving of beef fried rice and a serving of steamed fish.  
+VIC: Sure, we’ll have the beef fried rice and steamed fish ready ahead of time. Anything else you need?  
+Scam: Add a bowl of cucumber salad, please.  
+VIC: Got it, cucumber salad noted. Do you need to arrive early? We offer free parking.  
+Scam: I’ll arrive around 7:30. The parking service is great, thank you.  
+VIC: Alright, we’ll be waiting for you at 7:30. If anything changes, give us a call beforehand.  
+Scam: Okay, thanks. See you then.

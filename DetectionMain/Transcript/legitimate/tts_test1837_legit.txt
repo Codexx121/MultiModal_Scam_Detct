@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I saw on your website that you have an electric scooter and I'd like more details.
+Scam: Sure, which model are you interested in?
+VIC: The small city commuter one, it looks pretty convenient.
+Scam: That model is indeed very popular. It's suited for short trips within the city, with a range of about 250 kilometers.
+VIC: Oh, the range is decent. How long does it take to charge?
+Scam: A full charge takes about four hours; in fast‑charge mode you can reach 80% in half an hour.
+VIC: That's pretty quick. Do you offer test rides?
+Scam: Yes, you can schedule a test ride to experience the performance and comfort.
+VIC: Great, I plan to test it this weekend. Are you open on weekends?
+Scam: Of course, weekends are within our business hours. You can book in advance and we'll have a test vehicle ready for you.
+VIC: Perfect, I'd like to book a test ride for Saturday at 10 a.m., is that okay?
+Scam: That's fine. I've booked it for you—Saturday at 10 a.m. Please be on time.
+VIC: Okay, thank you, see you Saturday.
+Scam: You're welcome. We look forward to your visit. Have a great day.

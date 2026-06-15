@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Wang?  
+Scam: Yes, it is. Who are you?  
+VIC: Hello, I'm a customer service representative from JD Finance. We noticed that you recently browsed several wealth-management products on our platform and wanted to ask if you're considering investing.  
+Scam: Oh, let me think about it. Do you have any recommendations?  
+VIC: We have a brand‑new wealth‑management product with an annualized return of up to 10% and very low risk, perfect for conservative investors. Are you interested in learning more?  
+Scam: Sounds good, but I'm not available right now. I'll look at it tonight.  
+VIC: Sure, I'll send you a link. Check it out when you have time this evening, and feel free to contact me with any questions.  
+Scam: Okay, send it over.  
+VIC: I'll add you on WeChat and send it to you if that's convenient.  
+Scam: Fine, go ahead. My WeChat is the same as my phone number.  
+VIC: Got it, I'll add you right away. Please keep an eye out for my message. Thank you for your cooperation, and have a great day.

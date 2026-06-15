@@ -1,0 +1,10 @@
+VIC: Hey, can you hear me?  
+Scam: I can hear you. Who is this?  
+VIC: I'm a customer service representative from the food delivery platform. There was an issue with the meal you ordered on our platform, and I need to confirm some details with you.  
+Scam: Oh, okay. Go ahead, what's the problem?  
+VIC: You ordered a beef fried rice yesterday, but the merchant said the beef in the dish might not be fresh. I'd like to ask if you'd be willing to accept a replacement dish of equal value.  
+Scam: Sure, what dish would you replace it with?  
+VIC: You can choose any dish of equal value from our platform, or we can credit your account with an equivalent amount so you can use it on your next order.  
+Scam: Let's go with a credit to my account, then.  
+VIC: Alright, I'll process that for you right away. You'll receive a text message confirming the credit shortly.  
+Scam: Okay, thanks.

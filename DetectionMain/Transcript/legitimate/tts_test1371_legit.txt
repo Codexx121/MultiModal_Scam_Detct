@@ -1,0 +1,10 @@
+VIC: Hello, I'm calling to make an appointment for a haircut. My name is Li Ming.
+Scam: Hello, Li Ming. This is Xiao Wang from the hair salon. When would you like to schedule your appointment?
+VIC: I saw on your shop information that I can book a 4 PM appointment. Is that time available?
+Scam: Yes, we do have availability at 4 PM. Would you like to confirm that time slot?
+VIC: Sure, I'll book the 4 PM appointment. I'll need a men's short hair trim. How long will that take?
+Scam: A men's short hair trim usually takes about thirty minutes, not too long.
+VIC: That's great, I have plenty of time. I'll arrive right at 4 PM.
+Scam: Alright, Li Ming. See you then. If anything changes, feel free to call us in advance.
+VIC: Okay, thanks. See you then.
+Scam: You're welcome. See you then.

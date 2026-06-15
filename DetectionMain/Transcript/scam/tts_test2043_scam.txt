@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, your loan consultant. Have you been having cash flow problems lately?  
+Scam: Yeah, it's been a bit tight.  
+VIC: Great, we can help you. We have a special loan product—no collateral, no guarantee, and you get the money the same day you apply.  
+Scam: Really? Is the interest high?  
+VIC: The interest is very low; you only need to pay a small service fee to solve your urgent need.  
+Scam: Sounds good. How do I proceed?  
+VIC: Just download our app, register an account, and fill in some basic information. Once approved, the loan will be transferred directly to your account.  
+Scam: That sounds convenient. What's the app called?  
+VIC: The app is called “Quick Loan.” You can search for it in your phone’s app store, or I can send you a link to download it directly.  
+Scam: Okay, I'll give it a try.

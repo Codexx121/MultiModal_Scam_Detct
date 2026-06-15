@@ -1,0 +1,15 @@
+VIC: Hello, I am Li Hua, a customer service specialist from Alibaba AliExpress. We have noticed your recent shopping experience on our platform and need to verify some important information with you.  
+Scam: Okay, go ahead.  
+VIC: We found that one of your orders may be abnormal. To protect your rights, we need you to cooperate with a simple identity verification.  
+Scam: How do I verify?  
+VIC: It’s very simple. I will send a text message to your registered phone number containing a verification code. Please tell me that code.  
+Scam: Okay, waiting for the text.  
+VIC: The text has been sent. Please check it.  
+Scam: Got it. The verification code is 123456.  
+VIC: Thank you, the code is correct. To further confirm your identity, please tell me the name of the item you purchased most recently.  
+Scam: I recently bought a phone.  
+VIC: Okay, the information matches. As compensation for the inconvenience, we have decided to give you a 500 yuan shopping voucher, but you need to click the link to claim it.  
+Scam: Okay, I’m willing to click the link to claim it.  
+VIC: Thank you very much for your cooperation. The link has been sent to your phone. Please click to claim it. If you encounter any problems, feel free to contact me.  
+Scam: Okay, thanks.  
+VIC: You’re welcome. Have a pleasant shopping experience. Goodbye.

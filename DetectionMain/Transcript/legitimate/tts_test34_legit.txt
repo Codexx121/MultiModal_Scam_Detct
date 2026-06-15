@@ -1,0 +1,10 @@
+VIC: Hello, this is the server from the restaurant. Your reserved dinner time is approaching—can you confirm if you're still coming?  
+Scam: Yes, I'm on my way and should arrive on time.  
+VIC: Great, we'll hold a table for you. Do you know the exact location of the restaurant?  
+Scam: It's at the corner of the bustling street, right?  
+VIC: Correct, right at the intersection of Bustling Street and Gourmet Street—you won't miss it.  
+Scam: Okay, I should be there in about twenty minutes.  
+VIC: We'll have everything ready for you. Looking forward to your arrival.  
+Scam: Thank you, see you then.  
+VIC: Alright, travel safely. Goodbye.  
+Scam: Goodbye.

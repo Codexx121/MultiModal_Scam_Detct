@@ -1,0 +1,10 @@
+VIC: Hello, I just arrived at the entrance of the neighborhood. Could you come out and meet me?
+Scam: Sure, wait a moment, I'll be right down.
+VIC: Okay, I can see you now, I'm by the tree on the right side of the entrance.
+Scam: I see you too. Wait a second, I'll be over as soon as I park the car.
+VIC: Mm, okay, hurry up though, I'm a bit cold.
+Scam: Got it, hang in there a little longer, I'll be right there.
+VIC: Mm, then I'll wait here for you.
+Scam: Okay, I can see you now, just wait a moment, I'm almost there.
+VIC: Okay, thank you.
+Scam: You're welcome, see you in a bit.

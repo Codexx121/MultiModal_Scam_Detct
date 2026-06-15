@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from a certain e‑commerce platform. Your shopping points on our platform are about to expire soon—are you aware of that?  
+Scam: Oh, really? I didn't know. What happens if the points expire?  
+VIC: Yes, if you don’t use them by midnight tonight, they will be reset to zero and can no longer be used.  
+Scam: That’s a shame. How many points do I have?  
+VIC: Your account currently holds 268,000 points, which is equivalent to nearly 4,000 yuan in discounts.  
+Scam: Wow, that’s a lot. What can I buy with those points?  
+VIC: You can use them on any item in our store—tobacco and alcohol, electronics, home appliances, and more—all can be partially paid with points.  
+Scam: Okay, I’ll check it out now. By the way, how do I view my points?  
+VIC: You can see them in our app, or simply click the link I just sent you in the text message to go to the points mall page.  
+Scam: Thanks for the reminder. I’ll check it right away.

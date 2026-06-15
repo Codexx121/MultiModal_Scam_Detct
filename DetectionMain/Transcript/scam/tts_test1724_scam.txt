@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hello, I'm a customer service representative from Industrial and Commercial Bank of China, employee ID 12345. We noticed you have a recent need for cash flow, so we'd like to recommend a low‑interest credit loan product.  
+Scam: Oh, really? I have indeed needed some money lately.  
+VIC: Yes, this loan product is perfect for you—low monthly interest, fast approval, and quick disbursement. If you're interested, you can first download our official app on your phone, fill in some basic information, and a dedicated staff member will contact you.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. It's the official ICBC app; you can search for Industrial and Commercial Bank of China in the app store and download the official version. Moreover, to protect your rights, we provide an anti‑counterfeit code—you can call our official customer service line after downloading to verify it.  
+Scam: Okay, I'll give it a try.  
+VIC: Great. If you encounter any issues during the process, feel free to call our customer service line for assistance. Also, for your safety, please make sure the version you download is the official one.  
+Scam: Thank you, I'll be careful.

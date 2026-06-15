@@ -1,0 +1,19 @@
+VIC: Hello, this is Li Ming. It seems there’s a problem with your air conditioner. Could you send a technician to take a look?
+
+Scam: Hi Li Ming, what exactly is the issue? Could you describe it?
+
+VIC: When the AC starts, it makes an odd noise and the cooling isn’t very effective.
+
+Scam: Got it. We can send a technician to inspect it. When would be a convenient time for them to come?
+
+VIC: It would be best tomorrow morning, between 9 a.m. and 11 a.m.
+
+Scam: Okay, we’ve noted that. The technician will arrive on time between 9 a.m. and 11 a.m. tomorrow. Is there anything else we should be aware of?
+
+VIC: No, thanks. By the way, will there be a fee for the technician’s visit?
+
+Scam: If it’s just an inspection with no repairs or parts replacement, it’s free. If parts need to be replaced, the cost will be based on the specific parts.
+
+VIC: Alright, I’ll wait for the technician. Thanks for your help.
+
+Scam: You’re welcome. If you have any other questions, feel free to contact us. Have a great day.

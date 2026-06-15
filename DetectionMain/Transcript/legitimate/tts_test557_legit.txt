@@ -1,0 +1,14 @@
+VIC: Hello, I'd like to ask if you offer restaurant reservation services.  
+Scam: Yes, we do. I can help you make a reservation. Which restaurant would you like to book?  
+VIC: I’d like a place with a nice ambience, suitable for a family gathering.  
+Scam: Sure, we have a restaurant with an excellent environment called Huaxiang Pavilion. How does that sound?  
+VIC: Huaxiang Pavilion sounds good. Can it accommodate ten people?  
+Scam: Yes, Huaxiang Pavilion has several private rooms, each can hold around ten guests.  
+VIC: Great, I’ll book a private room then. What time would be suitable?  
+Scam: Which date would you like to reserve? What time in the evening?  
+VIC: This weekend, Saturday at 6:30 pm.  
+Scam: Got it, Saturday at 6:30 pm. I’ve made the reservation. May I have your name and contact information?  
+VIC: Yes, my name is Li Hua, and my phone number is 333‑333‑3333.  
+Scam: Thank you, Mr. Li. I’ve noted it down. Please arrive ten minutes early, and let us know promptly if anything changes.  
+VIC: Okay, thank you for your help.  
+Scam: You’re welcome. Enjoy your meal, goodbye.

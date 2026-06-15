@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'd like to reserve a table for tomorrow at noon.
+Scam: Hello, Xiao Ming, I'm Xiao Hong from the restaurant. Happy to assist you. How many people will be in your party?
+VIC: There are four of us, and we'd like a window seat.
+Scam: Got it, a window seat has been reserved for you. Do you have any special dietary requirements?
+VIC: One of our friends doesn't eat seafood; the rest are fine.
+Scam: Understood, we'll take special care of that. Would you like to pre-order dishes?
+VIC: Yes, I'd like to order a beef fried rice, a steamed sea bass, and a vegetable dish.
+Scam: Okay, those items have been noted. Also, would you like to reserve any drinks?
+VIC: Two glasses of orange juice and two glasses of iced black tea.
+Scam: All set, Xiao Ming. Your reservation is confirmed for tomorrow at noon. We'll be waiting for you. If anything changes, please feel free to contact us.

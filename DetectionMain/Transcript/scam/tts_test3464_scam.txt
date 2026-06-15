@@ -1,0 +1,10 @@
+VIC: Hello, this is the loan center of Huaxin Bank, I'm your account manager, Xiao Li.  
+Scam: Hello, what can I do for you?  
+VIC: We noticed you previously inquired about a loan. Right now we have a special loan offer with a limit up to 500,000 and a very low interest rate.  
+Scam: Oh, I actually do need some cash flow lately.  
+VIC: Great, this program is perfect for you. However, you'll need to download our dedicated app first and submit some documents through it so we can approve your loan faster.  
+Scam: Download the app? How does that work?  
+VIC: It's very simple. I'll send a link to your phone; just click it and you can download it directly.  
+Scam: Okay, I'll take a look in a moment.  
+VIC: Sure, I'll send the link right away. Also, to speed up the approval, you'll need to provide some personal information and bank statements, all done within the app.  
+Scam: Got it, I'll handle it as soon as possible. Thanks for your help.

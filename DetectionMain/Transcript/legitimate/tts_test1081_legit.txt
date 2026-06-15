@@ -1,0 +1,10 @@
+VIC: Hello, yes, this is—
+Scam: Hi, hello, how can I help you?
+VIC: I was wondering if your store has any new summer clothing in stock?
+Scam: Yes, we just received a new batch of styles with many different options to choose from. If you're interested, feel free to come take a look.
+VIC: That's great, I've actually been wanting to buy some new clothes recently. Where is your store located?
+Scam: We're on the third floor of City Plaza, near the food court, very easy to find.
+VIC: Great, I'm planning to come by this weekend. Also, what are your weekend hours?
+Scam: Our weekend hours are from 10 a.m. to 9 p.m., so feel free to come whenever it's convenient for you.
+VIC: That's wonderful, I'll pick a time to come by. Thanks for the information.
+Scam: You're welcome, we look forward to your visit. If you have any other questions, feel free to ask anytime.

@@ -1,0 +1,10 @@
+VIC: Hello, this is financial advisor Xiao Li. I've been helping some clients with cash flow issues lately. I was wondering if you have any similar needs at the moment?  
+Scam: Hi, I don't have any such needs right now, thank you.  
+VIC: Okay, I understand. But if you ever do, feel free to reach out. I can offer some professional advice.  
+Scam: Thanks for the suggestion.  
+VIC: By the way, do you use mobile banking? We have a new app that makes managing your finances even easier, and there's a special welcome bonus for new registrations.  
+Scam: Oh really? How do I sign up?  
+VIC: It's simple—just scan this QR code, download our app, and follow the prompts to complete registration.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you run into any problems during registration, just let me know. Enjoy using the app!  
+Scam: Thank you, I will.

@@ -1,0 +1,13 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is Xiao Zhang. I was wondering if you have time to go out for a meal tomorrow?  
+Scam: Tomorrow? I think I can. What time exactly?  
+VIC: How about around 5 p.m. in the afternoon?  
+Scam: 5 p.m. works. Where shall we eat?  
+VIC: At that Sichuan restaurant near your house. Have you been there?  
+Scam: Yes, I have. It’s pretty good. Let’s meet there.  
+VIC: Okay, what time will you be ready to leave?  
+Scam: Around 4:30, I’ll get there a bit early.  
+VIC: Sounds good. I’ll be there at 5 p.m. sharp. Don’t rush on the way.  
+Scam: Will do. Take care. Goodbye.  
+VIC: Alright, see you tomorrow.

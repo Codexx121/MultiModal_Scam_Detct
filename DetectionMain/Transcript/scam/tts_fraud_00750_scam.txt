@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. We have detected some abnormal activity on your account recently. To ensure the safety of your funds, we need to verify some information. Are you available now?
+
+Scam: Hello, Xiao Li. Thank you for the reminder, but I haven’t made any abnormal transactions recently. To ensure my account’s security, I need to confirm your identity. Could you provide your employee number and the customer service hotline?
+
+VIC: I understand your concern. This is my employee number, 00789. You can verify my identity by calling our official customer service hotline at 400‑123‑4567. However, to save you time, we can first do a quick information check to ensure your account’s safety. Does that work for you?
+
+Scam: Okay, thank you for understanding. I’ll call the hotline later to confirm. But right now I’d also like to know what specific abnormal activity you’re referring to. What should I pay special attention to?
+
+VIC: No problem. The abnormal activity refers to several transfers of unknown origin that have appeared on your account recently, possibly due to a leak of your account information. For safety, we need to verify your identity to confirm that these transactions were made by you. Could you first tell me your name and the last four digits of your ID card? That way we can verify quickly.
+
+Scam: Sorry, I won’t provide that personal information until I confirm your real identity. I suggest you publish an announcement through the bank’s official channels instead of contacting customers by personal phone. That sounds a bit suspicious.

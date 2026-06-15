@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the main gate.  
+Scam: I see you. Are you in the first lane?  
+VIC: Yes, I'm currently third in line and have my hazard lights on.  
+Scam: Got it, I'll wait for you at the intersection.  
+VIC: Okay, I've reached the first car. Can you see me?  
+Scam: I can see you. Is your car white?  
+VIC: Yes, the one with the hazard lights on.  
+Scam: All right, make a left turn; I'll wait for you at the parking lot entrance.  
+VIC: Got it, I see you. I'm on my way.  
+Scam: I'm waiting at the intersection. When you see me, honk the horn.

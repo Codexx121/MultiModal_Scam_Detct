@@ -1,0 +1,12 @@
+VIC: Hello, how's the weather over there?  
+Scam: Hi, the weather here is pretty good, just a bit hot. How about over there?  
+VIC: It's fine on my end, just a bit cloudy, but still quite cool.  
+Scam: That's good. Are there any fun events happening over there lately?  
+VIC: There's a music festival, a lot of people are going. Are you interested?  
+Scam: Sounds great, but I'm a bit busy right now, so I probably can't make it.  
+VIC: That's a shame. Maybe we can go together another time.  
+Scam: Sure, we'll definitely do it next time.  
+VIC: By the way, how's work going?  
+Scam: It's okay, I've got a lot of projects lately, so it's pretty busy. How about you?  
+VIC: I'm doing fine, just have been doing a lot of overtime lately.  
+Scam: Make sure to take care of yourself and don't overwork.

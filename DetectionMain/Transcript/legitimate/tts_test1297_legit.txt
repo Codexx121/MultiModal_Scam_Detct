@@ -1,0 +1,12 @@
+VIC: Hello, is that Xiao Ming's restaurant?
+Scam: Hello, yes, this is Xiao Ming's restaurant. How can I help you?
+VIC: I'd like to know what today's specials are.
+Scam: Today's specials are steamed sea bass and braised pork belly. Both are very popular. Would you like to try them?
+VIC: That sounds great. How much do these dishes cost?
+Scam: The steamed sea bass is sixty yuan per serving, and the braised pork belly is forty yuan per serving. Very affordable prices.
+VIC: Great. I'd also like to know your business hours.
+Scam: Our restaurant is open from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+VIC: I'm planning to come by at 6:30 p.m. Do I need to make a reservation?
+Scam: Of course. At 6:30, it can get quite busy, so making a reservation in advance will ensure you have a table. How many people would you like to reserve for?
+VIC: A table for four, please. Thank you.
+Scam: Alright, your reservation is confirmed — 6:30 p.m., table for four. Just come by when you arrive, and we'll have everything ready for you.

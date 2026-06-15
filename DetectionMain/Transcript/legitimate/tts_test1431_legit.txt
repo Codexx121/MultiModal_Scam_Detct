@@ -1,0 +1,8 @@
+VIC: Hello, I'm here to deliver your food. Which building do you live in?
+Scam: Hello, I live in Building 3, Unit 2, apartment number 102.
+VIC: Okay, I see there's a Building 3, but there are several buildings numbered 3. Can you be more specific?
+Scam: Oh, when you come in through the main gate of the community, go straight to the end, and the second building on the left is the one.
+VIC: Okay, I found it. Which floor are you on?
+Scam: The first floor, apartment number 102.
+VIC: Alright, I'm on my way. Please wait a moment.
+Scam: Sure, I'll wait for you.

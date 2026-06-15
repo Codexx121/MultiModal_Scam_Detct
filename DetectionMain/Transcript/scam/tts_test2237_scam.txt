@@ -1,0 +1,10 @@
+VIC: Hello, are you shopping on the platform recently?  
+Scam: Yes, what's up?  
+VIC: I'm a customer service representative from the platform. We found that the item you purchased has a quality issue, and the platform is ready to process a refund for you.  
+Scam: Really? That's great, how do I do it?  
+VIC: To make it quick and easy, we need you to use our special link to complete the refund process. Is that convenient for you?  
+Scam: Sure, go ahead. What's the link?  
+VIC: Okay, I’ll send you the link via text message shortly. Once you receive it, click to enter and follow the prompts.  
+Scam: Alright, I'll wait for the text.  
+VIC: Also, to ensure your personal information is safe, we need your bank card number and a verification code so we can directly refund the amount back to you.  
+Scam: Got it. I’ll let you know once I get the text.

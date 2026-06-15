@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Industrial and Commercial Bank. We recently launched a new wealth management product with very high returns. Would you be interested in learning more?
+
+Scam: Hi, I’ve already invested all my available funds, so I don’t have any extra money at the moment.
+
+VIC: That’s a pity, but no worries. If you ever need anything, feel free to contact me. I also have a link you can use to get more detailed information.
+
+Scam: A link? Okay, I’ll check it out later.
+
+VIC: Thank you very much. The link is https://fakeproduct.com. Please make sure to keep it safe. Also, you can add me on WeChat; feel free to reach out if you have any questions.
+
+Scam: Sure, can I add you on WeChat?
+
+VIC: Of course. My WeChat ID is fakewechat123. Add me, and you can consult me anytime if you have any questions.
+
+Scam: Okay, I’ll add you. Thanks for the recommendation.
+
+VIC: You’re welcome. I hope our product can help you. If you have friends who might need it, feel free to introduce them as well.
+
+Scam: Sure, I’ll consider it. Thank you, goodbye.

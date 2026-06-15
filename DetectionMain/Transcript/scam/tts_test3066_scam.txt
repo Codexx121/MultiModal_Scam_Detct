@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Oh, hi.  
+VIC: Hi, this is a customer service representative from Happy Shopping Mall. Sorry to bother you.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve run into a few issues with your order due to a system upgrade, and we need you to confirm some details again.  
+Scam: Oh, what should I do?  
+VIC: You can click the link we sent you, or simply download our latest app—both will resolve the issue quickly.  
+Scam: A link? I haven’t received one yet.  
+VIC: It might be a network delay. Just download the app first; you can check your order status directly inside it, which is very convenient.  
+Scam: Okay, I’ll try downloading the app.  
+VIC: Great. If you run into any problems after downloading, just contact our customer service and we’ll help you right away.  
+Scam: Thank you, I understand.  
+VIC: You’re welcome. Have a pleasant shopping experience. Goodbye.  
+Scam: Goodbye.

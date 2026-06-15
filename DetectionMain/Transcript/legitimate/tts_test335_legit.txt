@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to learn about the signature dishes at your restaurant.  
+Scam: We have our signature beef noodles and a spicy hot pot, both very popular.  
+VIC: How much does the beef noodle cost?  
+Scam: The beef noodles are 30 yuan per serving.  
+VIC: Then I'll order one serving of beef noodles and one serving of the spicy hot pot.  
+Scam: Sure, I've noted the order for one beef noodle and one spicy hot pot. Should I have your contact information?  
+VIC: Yes, my phone number is 13800138000.  
+Scam: Got it, your order has been recorded. Someone will contact you shortly to confirm.

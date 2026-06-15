@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from Rural Commercial Bank.  
+Scam: Hello, Xiao Li.  
+VIC: Based on the business license of your mold processing shop, our bank can offer you a corporate loan of 680,000 yuan with very favorable interest rates. Do you need cash flow right now?  
+Scam: Oh, I’ll have to think about that.  
+VIC: No problem, the loan application process is very simple. You just need to fill out some basic information online, and then a dedicated client manager will contact you.  
+Scam: Fill it out online? On your website?  
+VIC: Yes, you can click this link and fill out the application form directly.  
+Scam: Okay, I’ll do it in a moment.  
+VIC: Great, once you’ve completed it, I’ll get in touch with you right away. Also, we have a dedicated app you can download, which makes it easy to check your loan status anytime.  
+Scam: Sure, I’ll download it.

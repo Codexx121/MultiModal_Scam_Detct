@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hey, hi
+VIC: Hi, I just saw the new phone you’ve launched and want to learn more about it
+Scam: Sure, which phone are you asking about?
+VIC: The one you’re recommending on your homepage, the black one with the curved screen
+Scam: Oh, that’s our new flagship model, it has great performance. What specific details would you like to know?
+VIC: I mainly want to know the price and whether there are any promotions
+Scam: It’s priced at 5,800 yuan right now. If you purchase within this week, you’ll get a one‑year screen insurance and a chance to enter a lottery
+VIC: Sounds good. Is it in stock?
+Scam: Yes, it’s in stock. You can come to the store to see it in person, or you can order online directly
+VIC: Okay, I plan to come this afternoon. What time do you close?
+Scam: We close at 9 p.m., so coming in the afternoon is fine
+VIC: Great, I’ll be there around 3 p.m. Please hold one for me
+Scam: No problem, just come by and I’ll set one aside for you
+VIC: Thanks, see you this afternoon
+Scam: You’re welcome, see you then

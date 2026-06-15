@@ -1,0 +1,10 @@
+VIC: Hello, may I speak to Mr. Li?  
+Scam: Hello, speaking. Who is this?  
+VIC: Hello, I'm Manager Zhang from the Credit Department of Industrial and Commercial Bank of China. We’ve just launched a low‑interest loan product and wanted to see if you have any financing needs.  
+Scam: Oh, I actually could use some money right now. Could you tell me more?  
+VIC: Of course. This loan has a very low rate, fast approval, and no collateral required. If you’re interested, just click the link I’ll send you and fill out your personal information; our staff will get back to you promptly.  
+Scam: Okay, but how do I click the link?  
+VIC: Just add me on WeChat and I’ll send you the link—very convenient.  
+Scam: Alright, what’s your WeChat ID?  
+VIC: My WeChat ID is ABCD1234. Add me and let me know, and I’ll send the link right away.  
+Scam: Got it, I’ll add you right now.

@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Hi.  
+VIC: Are you still hiring?  
+Scam: Yes, we are, but we've had a lot of applicants recently.  
+VIC: That's great—I saw your job posting.  
+Scam: Sure, you can come in to fill out an application form so we can get to know you better.  
+VIC: What should I bring?  
+Scam: Bring your ID and resume, and if you have any previous employment references, bring those too.  
+VIC: When can I come by?  
+Scam: Any time between 2 p.m. and 5 p.m. today works. Which time is convenient for you?  
+VIC: Can I come around 3 p.m.?  
+Scam: That works. We'll set it for 3 p.m.; just come straight to my office when you arrive.  
+VIC: Okay, thanks. See you then.  
+Scam: Sounds good. See you then.

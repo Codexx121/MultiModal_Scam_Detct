@@ -1,0 +1,10 @@
+VIC: Hello, is your shop still open?  
+Scam: Hello, yes, we're still open. How can we help you?  
+VIC: A friend recommended your beef noodles; I heard they're delicious.  
+Scam: Thank you for the compliment. Our beef noodles are indeed very popular. Would you like to try them?  
+VIC: Yes, I plan to come over in a bit. What time do you close?  
+Scam: We usually close at 10 p.m. If you come, it's best to arrive early so you can enjoy it at leisure.  
+VIC: Okay, I should be there around 7 p.m. Do I need to reserve a table in advance?  
+Scam: At 7 p.m. it can get quite busy; it's best to reserve a table ahead of time.  
+VIC: Then I'll book a table for two, thank you.  
+Scam: All set—your table for two is reserved. Just come by when you arrive.

@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your taxi service.
+Scam: Hello, how can I help you?
+VIC: I'd like to take a taxi from downtown to the airport. How long would it take approximately?
+Scam: It takes about forty minutes from downtown to the airport, assuming there's no traffic congestion.
+VIC: What about the fare?
+Scam: The fare varies depending on the type of vehicle, roughly between 150 and 200 yuan.
+VIC: I need to book a car, departing around 2 PM.
+Scam: Sure, I can book a comfortable sedan for you, arriving right at 2 PM.
+VIC: Great, can you let me know the car model and license plate number in advance?
+Scam: Of course. Once the booking is confirmed, we'll send you the car model and license plate number via text message.
+VIC: Thank you, I'll wait for the text notification.
+Scam: Sure, feel free to contact us anytime if you have any questions. Have a pleasant trip!

@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, I saw your listing for a rental and would like to learn more.  
+Scam: Hi, which property are you asking about?  
+VIC: The one you posted—two bedrooms, one living room, located in City Garden.  
+Scam: Yes, that one is still available. How did you find it?  
+VIC: I saw it online. By the way, which floor is the unit on?  
+Scam: It’s on the third floor. There’s no elevator, but the floor isn’t high, so it’s not a big climb.  
+VIC: Oh, is the apartment fully furnished?  
+Scam: Yes, it comes with all the furniture—bed, sofa, TV, plus a fully equipped kitchen and bathroom. You can move in right away.  
+VIC: How is the rent calculated? Is it paid annually or can it be paid monthly?  
+Scam: The rent is paid quarterly—one month’s deposit and three months’ rent. If you’re willing to sign a one‑year lease, we can do one month’s deposit and six months’ rent.  
+VIC: I’ll see if I can convince my family; it might take some time to think it over.  
+Scam: No problem. Take your time, and let me know whenever you’re ready.

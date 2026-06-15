@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I just made a reservation at your restaurant and I'd like to confirm it.
+Scam: Hello, Mr. Wang. I'm a server at the restaurant. What time did you make the reservation for?
+VIC: I made the reservation at 3 PM, for a table at 7 PM.
+Scam: Alright, let me check. Yes, I found it. You have a reservation for 7 PM, a table for four, correct?
+VIC: Yes, a table for four.
+Scam: Great, I've confirmed it for you. Do you have any special requests, such as a quiet corner or a window seat?
+VIC: A quiet corner would be best if possible. We have a few friends getting together.
+Scam: Understood. I'll do my best to arrange a quiet corner by the window. Is there anything else I can help you with?
+VIC: No, that's all. Thank you for your help.
+Scam: You're very welcome. If there are any changes, feel free to contact us anytime. Enjoy your dinner. Goodbye.

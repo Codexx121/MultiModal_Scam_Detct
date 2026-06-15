@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is a server from Xingyao Restaurant. You booked a table for 6 p.m. tonight. Just confirming you’ll still be coming?  
+Scam: Oh, yes, I will. Do you have any recommended dishes?  
+VIC: Our signature dishes are steamed sea bass, garlic broccoli, and our special roast duck—all very popular.  
+Scam: Great, I’ll order those. Also, I might bring a few friends—can we add more seats?  
+VIC: Of course. How many people are you bringing? I’ll adjust the reservation.  
+Scam: About four or five.  
+VIC: Okay, I’ll reserve six seats for you. Do you have any special seating requests, like a window seat or a non‑smoking area?  
+Scam: Preferably a non‑smoking area, something quieter.  
+VIC: Got it. I’ll arrange a non‑smoking table for you. See you at 6 p.m. tonight.  
+Scam: Thanks. See you then.

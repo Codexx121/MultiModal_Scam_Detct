@@ -1,0 +1,10 @@
+VIC: Hello, is your store open right now?
+Scam: Hello, not yet. We open at ten in the morning.
+VIC: Oh, do you serve breakfast?
+Scam: We mainly serve lunch and dinner. For breakfast, I'd suggest you check out the dessert shop next door — they serve breakfast.
+VIC: Okay, would it be alright if I come by around nine-thirty?
+Scam: Sure, but you might have to wait a little. We start serving at ten o'clock sharp.
+VIC: Alright, I'll come by then. By the way, do you offer delivery?
+Scam: Yes, you can order through delivery platforms, or you can call us directly to place an order.
+VIC: Can I just call to place an order directly?
+Scam: Of course. You can call us directly at one-three-zero, one-three-zero, one-three-zero-one.

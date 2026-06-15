@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Li, a client manager from Dongguan Bank. We recently launched a special credit loan with very low interest. Would you like to learn more?  
+Scam: Oh, sure, tell me more.  
+VIC: This loan requires no collateral and has a fast approval process, making it ideal for individuals and small businesses. If you're interested, you can click this link to download our official app and submit your application.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is developed by the bank's official team, so there's no problem. Just scan this QR code with your phone to download it directly.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you have any questions after downloading, feel free to contact me at 13812345678.  
+Scam: Thanks.  
+VIC: You're welcome. Good luck with your application.

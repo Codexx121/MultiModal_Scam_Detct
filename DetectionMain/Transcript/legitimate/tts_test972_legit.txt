@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello!
+VIC: I just didn't see your sign at the entrance of your store. Could you give me directions?
+Scam: Sure, our shop is on the corner. Enter from the main road, turn right at the second traffic light, then go straight to the end—that's us.
+VIC: Got it, thanks. By the way, do you have any new items launching today?
+Scam: Yes, we’ve just introduced a few new desserts and summer drinks. You can try them when you arrive.
+VIC: Great, I love trying new things. Are there any promotions right now?
+Scam: Yes, today if you spend 100 yuan you get a free specialty drink—very good value.
+VIC: Wow, I’ll definitely come. I’ll be there in about twenty minutes; do you still have seats available?
+Scam: We do; we have a few empty tables. Just come in and you can sit right away.

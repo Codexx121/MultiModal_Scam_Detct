@@ -1,0 +1,10 @@
+VIC: Hello, hello, hello, this is a customer service representative from Zhongxing Bank. You previously inquired about our credit card services, and we now have a special promotion with a very low interest rate. Are you interested in learning more?  
+Scam: Hello, yes, I do need to know more.  
+VIC: Great, this promotion is very favorable. You just need to provide some personal information, and we can issue you a credit card. For convenience, you can click the link I’ll send you, which explains the process in detail.  
+Scam: Okay, send me the link.  
+VIC: Sure, just a moment, I’ll send it right away. By the way, have you had any recent issues with lost packages? We have a courier claim promotion that can help you with that too.  
+Scam: Really? I actually have a missing package right now. Can you help me with it?  
+VIC: Of course, please give me your tracking number and I’ll look it up. To make it easier, you can click the link and fill in the required information, and we’ll process it as soon as possible.  
+Scam: Okay, I’ll open the link now.  
+VIC: Excellent, thank you for your cooperation. If you have any questions, feel free to contact me; my phone number is 13800138000.  
+Scam: Alright, thank you.

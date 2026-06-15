@@ -1,0 +1,10 @@
+VIC: Hello, this is the client manager from Shanghai Bank. My surname is Zhang. Have you recently applied for a loan online?  
+Scam: Yes, I did apply.  
+VIC: Your loan application has passed the preliminary review. To ensure the safety of the funds, we need you to pay an insurance fee first. You can complete the payment through the following link.  
+Scam: How much is the insurance fee?  
+VIC: The insurance fee is 5% of the loan amount, which is the industry standard. Once the payment is successful, we will immediately disburse the loan to your account.  
+Scam: Okay, how do I make the payment?  
+VIC: You can click this link and follow the prompts. The link is http://example.com/loaninsurance. It is safe, so no need to worry.  
+Scam: I’ll do it right away, thank you.  
+VIC: No problem. After you complete the operation, please send me a screenshot of the successful payment. I will process it as soon as possible.  
+Scam: Okay, I understand.

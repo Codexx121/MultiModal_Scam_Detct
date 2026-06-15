@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, this is Huijin Investment Consulting Company, I'm Manager Li. We noticed you might have a need for investment and financial planning recently, and we wanted to see if you're interested.
+Scam: Investment planning? I've actually been thinking about it lately. Do you have any recommendations?
+VIC: Great, we have a special investment project with very high returns and low risk. You can take a look first; I'll send you a link, and you can click it to see the detailed introduction.
+Scam: Okay, I'll check it out in a moment.
+VIC: Sure, I'll send it to you right away. Make sure to open the link; it contains a lot of important information.
+Scam: Hmm, got it.
+VIC: Also, if you have any questions, you can add me on WeChat. My WeChat is Huijin Investment Manager Li. Once you add me, we can discuss the details.
+Scam: Okay, I'll add you. Thank you.

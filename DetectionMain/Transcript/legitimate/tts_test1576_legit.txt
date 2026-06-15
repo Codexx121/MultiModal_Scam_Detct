@@ -1,0 +1,10 @@
+VIC: Hello, are you from Xiao Li's family?
+Scam: Yes, who's this?
+VIC: I'm your cousin. I was thinking of coming over to hang out today. I'm already at the entrance of your residential complex.
+Scam: Oh, okay. I'll come downstairs to meet you right away.
+VIC: Great. I've got some things to bring you—just wait for me a moment.
+Scam: No problem. Do you have a lot of stuff? Do you need me to come up and help carry it?
+VIC: Not much, I can manage on my own. Just wait for me at the entrance.
+Scam: Alright, wait for me at the entrance. I'm almost there.
+VIC: Okay, be careful on your way. See you soon.
+Scam: Got it. See you in a bit.

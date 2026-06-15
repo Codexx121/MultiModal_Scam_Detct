@@ -1,0 +1,10 @@
+VIC: Hello, I'm your courier service representative. There's an important package for you that needs your confirmation.  
+Scam: Alright, go ahead, how do I confirm?  
+VIC: To ensure the safety of your package, we need you to click a link and enter your personal information for verification.  
+Scam: Then why don't you just tell me the details of the package?  
+VIC: That's company policy. To protect customer privacy and security, this step is required.  
+Scam: Okay, but how do I know the link is safe?  
+VIC: We're a legitimate courier company, and the link is official. You can trust it. If you're still uneasy, you can come to our office in person to confirm.  
+Scam: Fine, I'll give it a try.  
+VIC: Great, I've sent the link to your phone. Please act on it as soon as possible, and contact me if you have any issues.  
+Scam: Okay, thank you.

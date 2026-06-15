@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I just got to the third floor of the Music Building; the signal's not great here.
+VIC: Oh, the third floor in July, got it.
+Scam: Yeah, that's the place.
+VIC: Hang on a sec, I'll be right over.
+Scam: Okay, I'll wait here.
+VIC: What did you write between 6 and 7?
+Scam: That's the room numbers I booked—6 and 7.
+VIC: Got it, I'll just go to the front desk and confirm for you.
+Scam: Okay, thanks.

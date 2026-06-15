@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Who is this?  
+VIC: Good afternoon, Mr. Li. I’m a client manager from Huaxia Bank. We’ve just launched a special startup loan for small business owners, with a maximum amount of 500,000 yuan and very low interest rates.  
+Scam: Oh, you’re from Huaxia Bank?  
+VIC: That’s right, Mr. Li. This loan product is ideal for small business owners like you, and the application process is very simple—no need for complicated documents.  
+Scam: What are the requirements?  
+VIC: Just a business license that’s been in use for at least three months and a good credit record. Mr. Li, would you be interested in learning more?  
+Scam: Sounds good. I do need some working capital.  
+VIC: Great! I can send you a detailed loan brochure right away. Would it be convenient for you to add me on WeChat?  
+Scam: Sure, go ahead.  
+VIC: My surname is Zhang. I’ll add you on WeChat shortly and send the materials. Feel free to review them when you have time. If you have any questions, just let me know.  
+Scam: Okay, thank you.

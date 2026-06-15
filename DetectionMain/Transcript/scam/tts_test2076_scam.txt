@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'm a customer service representative from Zhonghai Bank. Do you need any financial services right now?  
+Scam: Hello, Zhonghai Bank, what can I do for you?  
+VIC: Yes, we recently launched a new credit loan product with low interest rates and simple procedures. Would you like to learn more?  
+Scam: Oh, I'd like to find out.  
+VIC: Great. To serve you better, I need some basic information from you, such as your name, ID number, and phone number.  
+Scam: I see. How can I be sure that you are really Zhonghai Bank?  
+VIC: We are a legitimate financial institution. You can verify us through our official phone number or website.  
+Scam: What is your official phone number?  
+VIC: Our official phone number is 4001010101. You can call it directly to confirm.  
+Scam: Okay, I'll check it out later.

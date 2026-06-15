@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, who's speaking?
+VIC: It's me, Xiao Li. I was wondering if you have any new arrivals in athletic shoes at your store?
+Scam: Yes, we just got a new batch in recently, quite a few styles to choose from.
+VIC: That's great. I saw a blue one online — I'm not sure if you carry it in-store?
+Scam: The blue one? Yes, we do have the blue version. Though the online photos might look a bit different from the actual product. Would you be able to come in and try them on?
+VIC: Sure, I'm free this afternoon. I can probably get there around three. What time do you close?
+Scam: We close at nine in the evening, so three o'clock is no problem at all.
+VIC: Perfect, I'll head over around three then. See you then.
+Scam: Sounds good, see you then. Welcome!

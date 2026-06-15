@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, hi, hey, hello.
+VIC: Are you the customer service representative for Xiaoma Electric Vehicles?
+Scam: Yes, I am the customer service specialist for Xiaoma Electric Vehicles. How can I help you?
+VIC: I'd like to ask, how far can your electric vehicles go on a single charge?
+Scam: The range of our electric vehicles varies depending on the model. Which specific model are you interested in?
+VIC: The latest one you have, the Xiaoma Supercar.
+Scam: The Xiaoma Supercar is our latest model. On a full charge, it can travel approximately 150 kilometers, making it very suitable for daily commuting.
+VIC: How long does it take to fully charge it?
+Scam: If you use the fast charging mode, it takes about three hours to fully charge. If you use a standard home charger, it might take six to eight hours.
+VIC: That's quite convenient. Are there any promotions if I want to purchase one?
+Scam: Yes, currently, purchasing the Xiaoma Supercar comes with a 1,000 yuan discount, and you also have a chance to win our exclusive riding gear.
+VIC: That sounds good. I'll think about it. Thanks for the information.
+Scam: You're welcome. If you have any questions, feel free to ask. Have a great day. Goodbye.

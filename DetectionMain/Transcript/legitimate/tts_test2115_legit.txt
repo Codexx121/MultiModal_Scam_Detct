@@ -1,0 +1,13 @@
+VIC: Hello.  
+Scam: Hello, may I speak with Xiao Wang?  
+VIC: Yes, this is me.  
+Scam: I'm from the community property management. I wanted to ask if you have paid your water and electricity bills this month.  
+VIC: Oh, I've been a bit busy lately and forgot to pay. Could you check how much I owe?  
+Scam: Sure, just a moment. Your electricity bill for this month is 360 yuan, and the water bill is 85 yuan.  
+VIC: Okay, I understand. I'll pay tonight.  
+Scam: You can go directly to the property office to pay, or you can use our WeChat official account to pay.  
+VIC: Paying via the WeChat official account is convenient, so I'll use that method.  
+Scam: Great, paying through the WeChat official account is very convenient. Just follow our account and find the payment entry to complete the transaction.  
+VIC: Okay, thanks for the reminder.  
+Scam: You're welcome. If you have any questions, feel free to contact me. Goodbye.  
+VIC: Goodbye.

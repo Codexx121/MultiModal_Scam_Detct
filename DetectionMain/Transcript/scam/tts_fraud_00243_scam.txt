@@ -1,0 +1,7 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Wang. We have detected abnormal activity on your account and need your cooperation for a security verification. To ensure the safety of your funds, please provide your ID card number and the name of your account opening bank.
+
+Scam: Hello, Xiao Wang. Thank you for the reminder, but I have never received a notification like this before. Could you tell me the specific abnormal situation? I’m a bit worried, after all, security matters cannot be taken lightly. Also, I need to confirm your identity—could you tell me your employee number?
+
+VIC: Of course, my employee number is 12345. Regarding the abnormal activity on your account, we have detected several suspicious transfer records. For your safety, we need to address this as soon as possible. Please provide your ID card number and the name of your account opening bank so we can investigate further. This is very important, and we hope you understand.
+
+Scam: Okay, I understand your concerns, but I also need to make sure I’m not being scammed. Could you tell me the specific transfer amounts and times? That way I can verify my own statements. Additionally, I will contact my bank branch to confirm.

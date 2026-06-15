@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. How have you been lately?
+Scam: Hi, Xiao Ming, I'm doing well, thanks. How about you?
+VIC: I'm doing okay too. I've been busy preparing a new project recently. Anything new on your end?
+Scam: Well, I went to a newly opened restaurant recently. The ambiance was nice and the food was really good. You should check it out when you have time.
+VIC: Sounds great. What's the name? Where is it?
+Scam: It's called "Taste World," located in that big mall in the city center.
+VIC: Okay, I know that place. What dishes do you recommend?
+Scam: Their signature dishes are braised pork belly and steamed fish. They're really delicious.
+VIC: Alright, I'll try them next time. By the way, are you free this weekend? How about we grab a meal together?
+Scam: Sure, let's meet up this weekend. I'll get back to you once we settle on a time.

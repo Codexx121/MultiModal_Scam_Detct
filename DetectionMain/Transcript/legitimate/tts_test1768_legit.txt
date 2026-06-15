@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from the food delivery platform. You've ordered from our platform recently, and we have a promotional offer right now. I'd like to hear your thoughts on it.
+Scam: Oh, sure. What kind of promotion do you have?
+VIC: We currently have a promotion for new users — fifty dollars off your first order. However, since you're already a loyal user on our platform, we've prepared an exclusive offer for you: thirty dollars off on orders over a hundred.
+Scam: That sounds pretty good. Can I use this offer for my current order?
+VIC: Of course. Just go ahead and place your order now, and select the coupon at checkout.
+Scam: Let me take a look at what I'd like to eat.
+VIC: Sure. We have many restaurants on our platform — from Sichuan cuisine to Cantonese cuisine, from fast food to desserts, we have everything. Is there anything that catches your interest?
+Scam: I've been preferring lighter food lately. Do you have any recommendations?
+VIC: We have a very popular vegetarian restaurant on the platform. Their signature dishes are quinoa salad and vegetable spring rolls, and they have excellent reviews. You might want to give them a try.
+Scam: Quinoa salad sounds great. I'll go ahead and place my order. Thanks for the recommendation.
+VIC: You're welcome. I hope you enjoy your meal. If you have any feedback about our service, please feel free to let me know anytime.

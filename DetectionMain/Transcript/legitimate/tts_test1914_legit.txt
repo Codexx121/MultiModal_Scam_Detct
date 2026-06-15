@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'm looking to buy a new computer recently. Do you have any recommendations?  
+Scam: Of course. Will you mainly use it for work or for entertainment?  
+VIC: Mainly for work, occasionally watching movies.  
+Scam: Got it. We have a business laptop with a solid configuration, stable performance, perfect for office tasks, and it also offers a good entertainment experience.  
+VIC: Sounds good. How much does this computer cost?  
+Scam: The current promotional price is 6,800 yuan, and it comes with a genuine mouse and a laptop bag as gifts.  
+VIC: Gifts too? That's a great deal. I'll head over there now to take a look.  
+Scam: Great, we'll be waiting for you in the store. The address is 3rd floor, Tech Plaza, downtown. You're welcome anytime.

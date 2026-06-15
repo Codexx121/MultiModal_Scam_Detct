@@ -1,0 +1,10 @@
+VIC: Hello, this is a loan officer from CITIC Bank. We have low‑interest loans, no collateral required, and fast disbursement. Do you have any funding needs?  
+Scam: Hello, I’ve been a bit short on cash lately. Could you tell me more?  
+VIC: Of course. Our loan rates are very favorable—daily interest as low as 0.05%, and approval is quick, with funds released the same day. You only need to provide your ID and bank card information, and we can start processing.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click this link and fill out the application form; a dedicated representative will contact you.  
+Scam: Okay, how do I know the link is safe?  
+VIC: We’re a legitimate bank; the link leads to our official application page and is completely secure. Rest assured, once you click the link we’ll begin processing immediately.  
+Scam: All right, I’ll give it a try.  
+VIC: Great. After you click the link and enter the required information, we’ll review it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

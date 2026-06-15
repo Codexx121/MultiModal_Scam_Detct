@@ -1,0 +1,12 @@
+VIC: Hello, I'm a customer service specialist from ZhiLian. I'd like to know how your company's recent recruitment is going.
+Scam: Hello, the recruitment is going okay. We're currently screening resumes.
+VIC: Alright, are there any suitable candidates among the resumes I recommended earlier?
+Scam: We're still in the screening process. There are a few candidates we're initially interested in.
+VIC: I see. Regarding the sales position recruitment, are you considering local candidates?
+Scam: Yes, we prefer to hire local sales personnel.
+VIC: Understood. I'll recommend some local candidates to you then.
+Scam: Sure, thank you for your help.
+VIC: You're welcome. Also, we have a chat card activity where we can give you a free card to help you screen candidates online.
+Scam: That sounds good. How do I claim it?
+VIC: You can claim it in my wallet. It's valid for one month, so remember to use it in time.
+Scam: Okay, I'll keep that in mind. Thank you.

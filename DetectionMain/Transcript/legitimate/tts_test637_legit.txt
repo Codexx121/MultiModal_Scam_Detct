@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. My friend told me your barbershop is good, and I'd like to make an appointment for a haircut tomorrow afternoon.  
+Scam: Hello, Xiao Li, happy to serve you. Tomorrow afternoon we have several time slots available; which one works best for you?  
+VIC: Hmm, I'm free anytime between 3 p.m. and 5 p.m.  
+Scam: Okay, let me check. We have a slot from 3:00 to 3:30 and another from 4:00 to 4:30. Which would you prefer?  
+VIC: The 4:00 to 4:30 slot sounds good, so I'll book the 4 p.m. one.  
+Scam: Great, I've booked you for a haircut at 4 p.m. tomorrow afternoon. Please arrive ten minutes early so we can start on time.  
+VIC: Sure, I'll be there early. By the way, it's my first time coming—how do I get to your shop?  
+Scam: Our shop is at the intersection of Guangming Street and Xingfu Road. Go east on Xingfu Road, after two traffic lights turn left onto Guangming Street. We're on the north side of the road; you'll see a big blue sign that says “Fashion Cut.”  
+VIC: Got it, thank you for the detailed directions.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a great day, and see you tomorrow!

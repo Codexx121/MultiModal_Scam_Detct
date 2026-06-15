@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Who are you?  
+VIC: Hi, I'm a customer service representative from JD Finance. We noticed you have an unfinished refund on JD. Do you need our help processing it?  
+Scam: Really? I did have an issue with a purchase a few days ago. Can you help me with it?  
+VIC: Of course. To make it easier, I need the phone number and order number you used when you made the purchase.  
+Scam: Okay, my phone number is 13700000000 and the order number is 20230405123456789.  
+VIC: Thank you for your cooperation. To speed up the refund process, I need you to click this link and fill in some necessary information.  
+Scam: A link? Is that safe?  
+VIC: Very safe. This is an internal link for our use only, so you can fill it out with confidence.  
+Scam: Alright, I'll give it a try.

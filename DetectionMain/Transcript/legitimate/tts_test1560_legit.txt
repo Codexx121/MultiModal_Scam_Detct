@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hi, where are you now?
+VIC: I'm at the intersection of Mingguang Road and Happiness Avenue. I can't find your store.
+Scam: Oh, you're on the Mingguang Road side, right? Head toward Happiness Avenue, and turn left at the second traffic light.
+VIC: Okay, what after the left turn?
+Scam: After turning left, go straight for about 500 meters. You'll see a blue sign—that's our store.
+VIC: 500 meters? How long will it take me to walk that?
+Scam: On foot, about 10 minutes. If you're riding a bike, you'll get there in about 5 minutes.
+VIC: Alright, I'll ride over. I'll call you when I arrive.
+Scam: Sounds good. I'll be waiting for you in the store. Be safe on the way.

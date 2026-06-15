@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello, how are things on your end?
+VIC: Not bad, and you?
+Scam: Just got off work, about to grab dinner. Do you got any plans tonight?
+VIC: Nothing really, probably just reading at home.
+Scam: How about we go out for dinner together, switch things up a bit?
+VIC: Sure, any restaurant recommendations?
+Scam: A new Sichuan place opened recently, heard it's pretty good. Wanna give it a try?
+VIC: Sounds good, I really like Sichuan food. What time should we head over?
+Scam: How about 6:30? Shouldn't be too crowded then.
+VIC: Alright, see you at 6:30.

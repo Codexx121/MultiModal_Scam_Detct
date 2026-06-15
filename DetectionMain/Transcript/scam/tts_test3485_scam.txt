@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from the Tianhe branch of the Agricultural Bank. We have a very good loan product—would you like to learn more about it?  
+Scam: Sure, I do need some working capital right now.  
+VIC: Great! This loan is unsecured, has a low interest rate, and the approval process is fast. Just provide a few basic details and you can get the loan quickly.  
+Scam: What do I need to do?  
+VIC: First, click the link I sent you and fill out some personal information. We’ll then review it.  
+Scam: Okay, I’ll check it out later.  
+VIC: Also, to speed up the approval, you’ll need to download our dedicated app, which contains the full application process.  
+Scam: Download the app?  
+VIC: Yes, once you download it you can submit your application directly in the app. It’s very simple, and we also have customer service online to guide you.  
+Scam: Alright, I’ll give it a try.

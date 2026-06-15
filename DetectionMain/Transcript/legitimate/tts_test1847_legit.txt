@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Zhang. I just got off the subway and saw your message. I'm at Exit A now.  
+Scam: Okay, I'm waiting for you here. When you come out of Exit A, go straight, turn right at the first intersection, and you'll see me.  
+VIC: Got it, I'll be there in a few minutes. Please wait a moment.  
+Scam: No problem, I have plenty of time. Take your time and stay safe on the way.  
+VIC: Thanks, I'll hurry.  
+Scam: You're welcome. Send me a message when you arrive.  
+VIC: Sure, I understand. I'll contact you as soon as I get there.  
+Scam: Alright, be careful on the way. See you soon.  
+VIC: Yeah, see you soon.

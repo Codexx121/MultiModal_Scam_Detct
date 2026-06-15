@@ -1,0 +1,12 @@
+VIC: Hello, I saw a Huawei phone on your website and would like to learn more about it.
+Scam: Hello, this Huawei phone is one of our recent bestsellers. How can I help you?
+VIC: How is the battery life of this phone?
+Scam: This phone is equipped with a large-capacity battery, which can ensure more than a full day of battery life under normal usage.
+VIC: What about the camera resolution?
+Scam: The main camera of this phone is 48 megapixels, and the front camera is 16 megapixels, delivering excellent photo quality.
+VIC: I'd also like to know if this phone supports fast charging?
+Scam: Yes, this phone supports super fast charging, allowing you to charge it quickly in a short amount of time, which is very convenient.
+VIC: Great, I'm planning to buy one soon. Do you have any promotional offers?
+Scam: We currently have a promotion where you can enjoy a 5% discount on this phone, and you'll also have a chance to get a free Bluetooth earphone.
+VIC: That sounds good. I'll think about it. Thank you for the detailed introduction.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. We hope our product will give you a satisfying experience.

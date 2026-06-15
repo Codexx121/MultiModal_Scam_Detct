@@ -1,0 +1,12 @@
+VIC: Hello, this is Manager Zhang from UnionPay Finance.  
+Scam: Hello, Manager Zhang.  
+VIC: We've noticed you may be experiencing some cash flow issues recently.  
+Scam: Yes, business has been a bit tough lately.  
+VIC: We offer a fast loan service specifically for small and micro enterprises—no collateral, quick disbursement.  
+Scam: Sounds good, but I'm not very familiar with this kind of service.  
+VIC: Completely understandable; it's indeed a new service of ours. To make it easier for you to learn more, you can click the link I sent and download our app.  
+Scam: Okay, I'll take a look.  
+VIC: Great, once you download it you can register and fill in the relevant information, and we'll evaluate you as soon as possible.  
+Scam: What if I have other questions?  
+VIC: You can contact me anytime; my WeChat is zhangjingli123, or you can message me directly in the app.  
+Scam: Okay, thank you, Manager Zhang.

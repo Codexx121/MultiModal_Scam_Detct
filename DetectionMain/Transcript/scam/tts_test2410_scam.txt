@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm a customer service representative from Huaxia Bank. We have a non‑collateral loan product that would be perfect for you. Would you have a moment to learn about it now?
+Scam: It's not a good time right now, but you can give me a brief overview.
+VIC: Sure. This loan is specifically designed for small‑business owners, with low interest, fast disbursement, and no collateral required. If you're interested, you can click the link I’ll send you to get more details.
+Scam: Send a link? How will I receive it?
+VIC: Yes, just provide your mobile number and I’ll immediately text you a link. Clicking it will show all the information.
+Scam: Alright, my number is 13800138000.
+VIC: Got it, 13800138000. I’ll send it right away. Once you receive it, please review it promptly, and if you have any questions you can call this number to reach me.
+Scam: Okay, thank you.

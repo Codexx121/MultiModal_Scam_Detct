@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'd like to check whether my appointment for tomorrow is still valid.
+Scam: Hello, Xiao Ming. Hold on a moment, let me check the system.
+VIC: Sure, go ahead and check. While you're at it, if the appointment is still valid, what time would be best for me to come?
+Scam: I found it. Your appointment is valid. I'd suggest you come around 10 a.m. tomorrow, so you'll have plenty of time.
+VIC: That's great, thank you. One more thing I'd like to confirm — do I need to bring any documents?
+Scam: Yes, just bring your ID card and the phone number you provided when you made the appointment.
+VIC: Got it, ID card and phone number — I'll have them ready. Also, this is my first time coming here. Could you tell me the address again?
+Scam: Of course. Our address is 123 Nanjing West Road, Jing'an District, Shanghai. It's right at the exit of Nanjing West Road Station on Metro Line 2 and Line 7.
+VIC: Okay, I've got it — Metro Line 2 and Line 7, Nanjing West Road Station. Thank you so much for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and stay safe on the way.

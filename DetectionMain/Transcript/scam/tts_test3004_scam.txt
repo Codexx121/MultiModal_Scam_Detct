@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang Hua?  
+Scam: Yes, who is this?  
+VIC: I'm a loan manager from Industrial and Commercial Bank. We’ve just launched a low‑interest loan product—only 0.12% per month, perfect for anyone who needs cash quickly.  
+Scam: Oh, I don’t have any funding needs right now.  
+VIC: Alright, but think it over—if you ever need it, you can contact us anytime. We also offer a free credit assessment service; you just need to provide some basic information.  
+Scam: How do I apply for that service?  
+VIC: It’s simple. Just click the link we sent you and fill in the required details.  
+Scam: Okay, I’ll take a look.  
+VIC: Thank you very much. After you click the link, our customer service will contact you immediately. If you have any other questions, feel free to call me at 13700000000.  
+Scam: Alright, thanks.

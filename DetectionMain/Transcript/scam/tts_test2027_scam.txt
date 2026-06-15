@@ -1,0 +1,10 @@
+VIC: Hello, is this Manager Zhang?
+Scam: Hello, this is Manager Zhang.
+VIC: Manager Zhang, I’m Xiao Li, a client manager at the Bank of China. We’ve just launched a special loan product with high limits, low rates, and fast approval—perfect for small and medium-sized enterprises.
+Scam: Oh, really? I do have a bit of a funding need right now.
+VIC: That’s great, Manager Zhang. All you need to do is provide some basic information, and we can approve you quickly. You can start by downloading our official app and filling out the application form—it’s more convenient and faster.
+Scam: Download an app? Is that safe?
+VIC: Absolutely, Manager Zhang. Our app is officially certified. You can find it in the app store by searching “Bank of China Loan.” After downloading, register with your mobile number and then submit your application details.
+Scam: Okay, I’ll give it a try.
+VIC: Thank you very much, Manager Zhang. If you have any questions, feel free to contact me anytime. My number is 1500136888. Wishing you prosperous business—goodbye!
+Scam: Thank you, goodbye.

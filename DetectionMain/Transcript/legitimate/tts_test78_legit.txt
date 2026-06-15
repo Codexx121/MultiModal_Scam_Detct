@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I’d like to ask about your restaurant’s specialty dishes.  
+Scam: Hi, Xiao Ming. How can I help you? Our specialties include braised pork, steamed fish, and spicy hot pot—each a favorite among our customers.  
+VIC: Oh, how much do those dishes cost?  
+Scam: Braised pork is 35 yuan per serving. Steamed fish ranges from 50 to 80 yuan depending on size. The spicy hot pot is 40 yuan per serving.  
+VIC: Okay, I’d like to book a table for four around 7 p.m.  
+Scam: Your four‑person table is reserved for 7 p.m. Is there anything else you need?  
+VIC: If there are any promotions, could you let me know?  
+Scam: Of course. We’re currently running a promotion: any reservation for four or more people receives a 10% discount.  
+VIC: Great, we’ll just enjoy the discount then.  
+Scam: Yes, just tell the waiter your reservation name and time, and we’ll have everything ready for you.

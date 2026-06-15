@@ -1,0 +1,2 @@
+VIC: Hello, this is the XX Express customer service center. We found that your package has encountered an issue during customs inspection and we need you to provide your ID information to verify your identity and resolve the matter. Are you available to take a call now?  
+Scam: Hello, I'm a doctor and I'm quite busy at the hospital, but I can spare a few minutes. Please tell me exactly what the problem is.

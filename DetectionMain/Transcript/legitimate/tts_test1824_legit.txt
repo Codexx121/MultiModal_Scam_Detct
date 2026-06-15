@@ -1,0 +1,13 @@
+VIC: Hello, hello.  
+Scam: Hello, hello. How can I help you?  
+VIC: Um, I'd like to inquire about your delivery service. Can you deliver to our company?  
+Scam: Of course. We cover most areas. Where is your company located?  
+VIC: Our company is at Xinqiao Building, enter through door 3, take the elevator to the 6th floor.  
+Scam: Got it. Xinqiao Building, 6th floor. Generally, we’ll deliver within 30 minutes.  
+VIC: Great! I’d like to order a beef fried rice and a tomato egg soup. Is that okay?  
+Scam: Sure. Beef fried rice and tomato egg soup. I’ll note that down. Any other dishes you’d like to add?  
+VIC: Not right now, but please add extra rice.  
+Scam: Okay, extra rice. I’ve recorded your order. It’ll arrive at Xinqiao Building, 6th floor, in about 30 minutes. Anything else you’d like to specify?  
+VIC: No, thank you.  
+Scam: You’re welcome. If you need anything else, feel free to contact me. Enjoy your meal. Goodbye.  
+VIC: Okay, goodbye.

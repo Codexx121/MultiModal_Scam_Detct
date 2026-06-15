@@ -1,0 +1,15 @@
+VIC: Hello, this is Xiao Li, a client manager at Rural Commercial Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, our bank currently has a very favorable loan program, with a maximum limit of up to 300,000, which is perfect for your business needs.  
+Scam: Oh, I have plenty of cash right now, so I don’t need a loan at the moment.  
+VIC: I see, but this program is quite rare and the interest rate is especially attractive. You might consider it, or get in touch with me later if you ever need it.  
+Scam: Okay, thanks for the suggestion.  
+VIC: By the way, we also have a new wealth‑management product with very impressive returns. Are you interested in learning more?  
+Scam: Are the wealth‑management products risky?  
+VIC: The risk is very low, and there’s a dedicated team managing it. You can take a look first; I have a link here—just click it to see the details.  
+Scam: A link? How do I click it?  
+VIC: Scan this QR code with your phone, and it will take you directly to the product’s introduction page.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, if you have any questions, feel free to contact me. The QR code looks like this… (describes the shape and position of the QR code)  
+Scam: Alright, thanks for the recommendation. I’ll take a close look.  
+VIC: You’re welcome. Contact me anytime if you have questions, and I wish you successful investing!

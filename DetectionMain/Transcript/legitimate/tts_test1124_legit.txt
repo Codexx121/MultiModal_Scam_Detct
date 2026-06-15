@@ -1,0 +1,10 @@
+VIC: Hello, I'm customer service from an e-commerce platform. You have some points in your account that are about to expire. Did you know that?
+Scam: Really? How come I didn't know about it?
+VIC: It's true. You've accumulated a lot of points from previous purchases, and those points can be used to offset quite a bit of cash.
+Scam: Then how come I've never seen these points?
+VIC: You might not have noticed them. I can see here that you already have three hundred thousand points, which can be redeemed for a lot of products.
+Scam: Three hundred thousand points? What can I get with those?
+VIC: You can redeem electronics, home appliances, and even travel packages.
+Scam: Oh, I see. Then I'd better check it out right away.
+VIC: Yes, I just sent you a text message with a link. If you click on it, you'll be able to see the specific products.
+Scam: Okay, I'll go take a look right now. Thanks.

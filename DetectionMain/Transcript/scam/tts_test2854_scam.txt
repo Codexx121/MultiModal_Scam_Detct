@@ -1,0 +1,10 @@
+VIC: Hello, this is the Minsheng Bank Loan Service Center. I'm Manager Li. We noticed that your company may need some working capital recently. I can offer an unsecured loan up to 500,000 yuan. Would you be interested in learning more?  
+Scam: Hmm, I do have some cash needs right now. Can you give me more details?  
+VIC: Of course. First, you need to download our latest loan app, then fill out the application through the app. Once approved, the funds can be disbursed quickly—very convenient.  
+Scam: Download the app? How do I do that?  
+VIC: Just click this link and follow the prompts to download. It's very simple and fast.  
+Scam: Okay, I'll try it. But I'm worried about security. Is there any risk in doing this?  
+VIC: Don't worry. We are a legitimate bank, and the link is safe. Just proceed with confidence. If you encounter any problems after downloading, you can contact me anytime; I'll guide you through the whole process.  
+Scam: Alright, I'll download it now. After I finish, how do I get in touch with you?  
+VIC: You can add me on WeChat directly. My WeChat ID is my phone number: 186654321. That way we can communicate anytime.  
+Scam: Okay, I'll add you on WeChat and contact you after the download.

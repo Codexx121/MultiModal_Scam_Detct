@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I noticed your restaurant has a specialty cuisine and I'd like to learn more about it
+Scam: Sure, our restaurant's specialty cuisine is mainly Sichuan food, which tends to be on the heavier side in flavor, including dishes like spicy hot pot and boiled pork slices in chili water
+Scam: That sounds great. What are your business hours?
+Scam: Our restaurant is open from 10 AM to 10 PM, and we don't close on holidays
+VIC: Great, I'm planning to come by on Saturday evening at 7 PM. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance, especially on weekends when we have more guests. A reservation will ensure you have a table
+VIC: Then could I reserve a table for four?
+Scam: Of course. Would you like to leave your contact information so we can confirm the reservation?
+VIC: Sure, my phone number is 138-0013-8000
+Scam: Great, your reservation is confirmed — Saturday evening at 7 PM, a table for four. See you then!
+VIC: Thank you, see you then!

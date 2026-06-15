@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Food Paradise. Your points on our platform are about to expire soon. Did you know that?
+Scam: Oh, is that so? I really hadn't noticed.
+VIC: Yes, these points can be redeemed for many coupons, such as discount vouchers and free delivery vouchers. It's a great deal.
+Scam: So what should I do to redeem them?
+VIC: You just need to log in to our app, go to your profile, click on points redemption, select the coupon you want, and then click redeem.
+Scam: Okay, I understand. Thanks for the reminder.
+VIC: You're welcome. If you have any questions, feel free to contact our customer service anytime.
+Scam: When exactly will these points expire?
+VIC: These points will expire at midnight on the 30th of this month. I suggest you redeem them as soon as possible so you don't miss out on the offers.
+Scam: Alright, I'll take care of it soon. Thanks for your help.

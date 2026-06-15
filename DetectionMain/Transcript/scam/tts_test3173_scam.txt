@@ -1,0 +1,10 @@
+VIC: Hello, this is the National Consumer Protection Center. The product you recently purchased online has a quality issue, and we need to process a refund for you.  
+Scam: Really? I did buy a piece of clothing recently, and I'm not very satisfied with it, but I didn't plan to return it.  
+VIC: Yes, we have verified that the item you bought does have a quality problem. To protect your rights, we need to arrange a return and refund for you.  
+Scam: That's great, how do I do it?  
+VIC: Just click the link I sent you and follow the prompts to complete the refund process.  
+Scam: Okay, I'll do it right away.  
+VIC: Hold on. To ensure your information is secure, I need you to provide your bank card number and a verification code so we can confirm your identity.  
+Scam: I see. My bank card number is…  
+VIC: Thank you for your cooperation. We will process your refund within 24 hours.  
+Scam: Okay, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Meituan Waimai customer service. Your order is ready and the driver is on the way. They should arrive in about ten minutes. Where are you waiting?
+Scam: Oh, hello. I'm waiting at the entrance of the residential complex. I'll wait a little longer then.
+VIC: Alright. The driver will call you to confirm when they arrive. If you have any questions, feel free to contact me anytime.
+Scam: Okay, I got it. Thank you.
+VIC: You're welcome. Also, we have a new user promotion today. If you haven't used it yet, you can use this promo code: MEIWOULAI to enjoy your first discount.
+Scam: Oh, that sounds great. I'll try it next time.
+VIC: Great, glad you like it. If you have any other questions or need assistance, feel free to contact us anytime.
+Scam: Okay, thank you for your service.
+VIC: You're welcome. Enjoy your meal. Goodbye!
+Scam: Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, are you still hiring restaurant servers here?
+Scam: Well, we do have a need for servers. Are you interested in coming in for an interview?
+VIC: Yes, I've worked at a small restaurant before, so I have quite a bit of experience.
+Scam: That's great. You can bring your resume and come directly for an interview.
+VIC: Do I need to make an appointment in advance?
+Scam: No, just come on over. Our interview hours are from 10 AM to 5 PM.
+VIC: Can I come by tomorrow at 3 PM?
+Scam: Sure, that works. When you come tomorrow, you can look for me directly. I'm the hiring specialist here.
+VIC: Great, thank you. See you tomorrow then.
+Scam: You're welcome. See you tomorrow, and I wish you all the best.

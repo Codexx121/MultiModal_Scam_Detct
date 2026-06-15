@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, this is me.  
+VIC: Hi, Mr. Li, good afternoon. I'm a client manager from Fengze Bank. We noticed that you opened Mingda Technology in the South District, and it’s been doing well lately.  
+Scam: Oh, really? Do you have any good suggestions?  
+VIC: We have a low‑interest loan program that’s especially suitable for startups. The monthly interest is only 0.02%, and the approval process is very fast. Would you be interested in learning more?  
+Scam: Sounds good, but my cash flow is fine right now, so I don’t really need a loan.  
+VIC: I understand, but this loan not only has a low rate, it also allows early repayment with no penalty. Consider it, and if you’re interested, I can send you a link so you can apply online.  
+Scam: Okay, you can send me the link and I’ll take a look.  
+VIC: Sure, I’ll send it over right away. Please check your inbox; the link is only valid for 24 hours. Also, to ensure the security of your information, make sure you use the official link when filling out the details.  
+Scam: Got it, thanks for the reminder.

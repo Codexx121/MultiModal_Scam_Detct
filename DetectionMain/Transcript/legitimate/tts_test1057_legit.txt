@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the food court. You made a reservation here earlier for 7 PM tonight. Are you still coming?
+Scam: Oh, right, I remember. But I might be a little late now, probably around 8 PM.
+VIC: Sure, no problem. We can hold your reservation until 8 PM. Please be safe on your way.
+Scam: That's great, thank you. By the way, do you have any recommended dishes for tonight?
+VIC: Today's specials are spicy crab and steamed sea bass. Both are very popular. You should give them a try.
+Scam: Sounds good, I'll try them. Also, a friend of mine might come along. Do you have any private rooms available?
+VIC: We currently have two private rooms available for booking. Would you like me to reserve one for you?
+Scam: Yes, please reserve one. There will be about four people.
+VIC: Alright, I've booked a private room for four people for you. See you tonight.
+Scam: Thanks, see you tonight.

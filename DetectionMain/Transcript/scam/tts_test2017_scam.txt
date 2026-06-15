@@ -1,0 +1,10 @@
+VIC: Hello, this is Taobao customer service. The product you purchased has a quality issue, and we’re preparing to process a refund for you.  
+Scam: Oh, really? I have bought a lot of stuff recently. Which item has the problem?  
+VIC: The iPhone data cable you bought—its production batch has an issue that may cause unstable charging.  
+Scam: I see. What should I do?  
+VIC: To protect your rights, we need you to click the link and fill in the required information, and we’ll process the refund as soon as possible.  
+Scam: Okay, how do I click the link?  
+VIC: You can open the link in the text message, or I can send it to you via WeChat, which is faster.  
+Scam: WeChat, huh? Alright, add me on WeChat.  
+VIC: Sure, my WeChat ID is a123456789. Add me and I’ll send you the link.  
+Scam: Got it, I’ll add you right away.

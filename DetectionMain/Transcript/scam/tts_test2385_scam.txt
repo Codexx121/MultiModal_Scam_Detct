@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'm a manager at Rural Commercial Bank. I see that your restaurant may need some cash flow recently, and we can offer you an unsecured loan. Are you interested in learning more?
+Scam: Oh, a loan from your bank?
+VIC: Yes, we currently have a promotional policy with very low interest rates and simple procedures. If you need it, you can take a look.
+Scam: How do I apply?
+VIC: It's easy. Just click the link we send you, fill in some basic information, and you can apply.
+Scam: A link?
+VIC: Yes, the link. I'll send it to you right away; just click it and follow the prompts.
+Scam: Okay, I'll check it in a moment.
+VIC: Great, once you receive it, act on it as soon as possible. If you have any questions, feel free to contact me.
+Scam: Okay, thank you.
+VIC: You're welcome. Wish you all the best, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from CITIC Bank. Do you have a need for working capital recently?  
+Scam: Oh, really?  
+VIC: Yes, we have a low‑interest loan product that can be disbursed quickly and doesn't require collateral.  
+Scam: Really? That's great—I do need funds right now.  
+VIC: Great. I’ll need some personal information from you, such as your ID number and bank card number, so we can conduct the review.  
+Scam: Okay, how do I provide that information?  
+VIC: You can click the link I send you and fill out the required details; our system will automatically review them.  
+Scam: Alright, I’ll fill it out right away.  
+VIC: Once you’ve completed the form, we’ll review it as soon as possible. If there are any issues, I’ll contact you again.  
+Scam: Okay, thank you.

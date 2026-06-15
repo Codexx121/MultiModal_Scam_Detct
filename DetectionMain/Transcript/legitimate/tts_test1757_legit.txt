@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your smart home products, especially the smart speaker.
+Scam: Sure, our smart speaker supports voice control, can play music, set alarms, check the weather, and more.
+VIC: What's the price?
+Scam: The smart speaker is priced at two hundred and eighty yuan. We currently have a promotion where you can enjoy a 10% discount.
+VIC: With the 10% discount, what would the final price be?
+Scam: After the 10% discount, the smart speaker would cost two hundred and fifty-two yuan.
+VIC: Can you go any lower, say two hundred and forty yuan?
+Scam: We really can't lower the price any further, but if you place an order now, we can throw in a protective case for the speaker.
+VIC: Alright, I'll place an order. How do I buy it?
+Scam: Great, you can order directly through our official website or mobile app, or you can give me your address and I'll place the order for you.

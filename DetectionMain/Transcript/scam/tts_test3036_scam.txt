@@ -1,0 +1,12 @@
+VIC: Hello, this is Manager Li from the Happy Shopping platform's customer service center. The product you purchased on our platform has encountered an issue, and we need to handle it for you.  
+Scam: Oh, really? What happened?  
+VIC: It’s this: the item you bought was damaged during shipping, so we’d like to process a return and refund, and we need your cooperation.  
+Scam: Okay, what do I need to do?  
+VIC: Just click the link we send you, fill in the required information, and the refund will be returned to your account within twenty‑four hours.  
+Scam: Alright, I’ll check my email in a moment.  
+VIC: To make it easier for you, I’ll send you a link directly over the phone; just click it and you’ll see the interface.  
+Scam: Okay, I’ll look at it in a bit.  
+VIC: Sure, hold on a moment—I’ll send it right away.  
+Scam: Thank you.  
+VIC: You’re welcome. To ensure your information’s security, please verify that the website address is correct when you proceed. If you encounter any problems, feel free to contact our customer service.  
+Scam: Got it, I’ll be careful. Thanks.

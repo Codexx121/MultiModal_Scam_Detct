@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, this is Zhang Wei, a customer service representative from Huitong Finance. You recently applied for a loan on our platform; is now a good time to talk?
+Scam: It's a good time now, go ahead.
+VIC: Great. We've reviewed your information and your loan application has been approved. We can offer you a credit loan with a monthly interest rate of 0.4%.
+Scam: Oh, what do I need to do?
+VIC: You just need to download our Huitong Finance app, follow the instructions to complete registration, and the loan will be disbursed automatically.
+Scam: Download the app? Is it safe?
+VIC: Absolutely. We're a legitimate financial institution, and the app includes detailed security information. After you download it, register first, and a dedicated customer service representative will guide you through the next steps.
+Scam: Okay, I'll give it a try.
+VIC: Excellent. If you encounter any issues during download or registration, you can contact me. My phone number is 138-0013-8000. Thank you again for your trust, and have a pleasant day.

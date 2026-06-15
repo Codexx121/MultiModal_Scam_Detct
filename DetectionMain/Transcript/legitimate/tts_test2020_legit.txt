@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Ming. I booked a haircut at your shop for tomorrow at 3 p.m., but something came up and I'd like to move it to 10 a.m. tomorrow. Is that possible?  
+Scam: Hello, Xiao Ming, no problem—we can adjust your appointment. Would you like to cancel the original slot or just change the time?  
+VIC: Just change the time, please. Thanks.  
+Scam: Got it. Your appointment is now set for tomorrow at 10 a.m. If you need anything else, feel free to contact us.  
+VIC: Okay, thanks. By the way, how early should I arrive?  
+Scam: We recommend arriving about ten minutes early so we can have everything ready for you.  
+VIC: Got it, I'll be early. Also, I want a short haircut—not too long, but not too short either. Can you give me some suggestions?  
+Scam: Certainly. Based on your description, we can create a clean, stylish short cut that's suitable for everyday wear and shows off your personality. Do you have any specific preferences for the style?  
+VIC: I prefer something simple, not too complicated, and easy to maintain.  
+Scam: Understood. We'll design it according to your needs. See you tomorrow, and have a great day.  
+VIC: Thanks, see you tomorrow.

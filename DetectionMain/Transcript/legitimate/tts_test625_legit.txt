@@ -1,0 +1,19 @@
+VIC: Hey, can you hear me? Hi, I'm a customer service representative from the community management. Your water and electricity bill hasn't been paid this month. Would you be able to come over and pay it?
+
+Scam: Oh, really? I'm pretty busy right now, so it's not convenient for me to go over.
+
+VIC: I understand. If it's inconvenient for you right now, we can offer online payment. You just need to log into our community app and you can complete the payment easily.
+
+Scam: Okay, that sounds good. I haven't used this app before. Can you show me how?
+
+VIC: Of course. First, open your phone's app store, search for our community name, download the official app, and then register an account.
+
+Scam: Alright, I'll give it a try. What do I do after registering?
+
+VIC: After you finish registering, go to the home page, find the water and electricity payment option, click on it, enter your account number and the amount you need to pay, confirm everything is correct, and then you can complete the payment.
+
+Scam: Sounds pretty convenient. I'll try it now. Thanks for your help.
+
+VIC: You're welcome. If you run into any problems while using it, feel free to contact our customer service. We hope this feature will be helpful to you.
+
+Scam: Okay, thanks.

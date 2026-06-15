@@ -1,0 +1,10 @@
+VIC: Hello, I bought a piece of clothing at your store yesterday and would like to ask if I can return it.  
+Scam: Hello, yes, we support a seven‑day no‑reason return policy. Do you need me to provide a return address?  
+VIC: Yes, thank you. One more question: I participated in your membership promotion when I bought the item—will that affect the return?  
+Scam: No, the membership promotion does not affect returns. Rest assured, as long as the item remains in its original condition with all tags intact, it can be returned.  
+VIC: That puts my mind at ease. I will send it back tomorrow. Do I have to cover the shipping cost?  
+Scam: Yes, according to our return policy the customer is responsible for shipping costs, unless the item is defective, in which case we will cover the cost.  
+VIC: Okay, I’ll send it back first. If there are any issues, I’ll contact you again. Thank you for your help.  
+Scam: You’re welcome. If you have any questions, feel free to reach out—we’ll process it as quickly as possible. Have a great day.  
+VIC: Thank you, same to you. Goodbye.  
+Scam: Goodbye.

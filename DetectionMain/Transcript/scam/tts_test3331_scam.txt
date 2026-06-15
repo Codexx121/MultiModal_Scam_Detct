@@ -1,0 +1,10 @@
+VIC: Hello, this is the Urban Express Customer Service Center. I'm customer service representative Xiao Li. One of your packages was returned because the address was incomplete. Do you need me to help you handle it?  
+Scam: Oh, really? What should I do?  
+VIC: No need to worry, we encounter this situation often. To make it easier for you, we have a dedicated processing channel. Just click the link we send you and fill in the required information, and the issue can be resolved quickly.  
+Scam: How can I know the link is safe?  
+VIC: Rest assured, the link is provided by us officially and is completely safe. If you’re still uneasy, you can also download our official app and handle the matter through the app, which is more convenient and faster.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, I’ll send the link to your phone right away; please look out for it. Also, if you download our app, you can enjoy additional discounts.  
+Scam: Alright, thank you for your help.  
+VIC: You’re welcome, that’s my job. If you have any other questions, feel free to contact me. Have a nice day, goodbye.  
+Scam: Goodbye.

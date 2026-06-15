@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I’m looking to get a new phone and heard you have a lot of new models in store.  
+Scam: Hi, Xiao Ming. Welcome! We do have many new phones. Do you have any specific requirements—brand, price range, or particular features?  
+VIC: I’d like to know about the most popular models right now, preferably with good camera performance, and my budget is around 3,000 yuan.  
+Scam: Sure. Within that budget, we have a few phones with excellent photography, such as the Xiao Lan Xing 10 and the Green Light V6. Do you have time to come by the store?  
+VIC: I’m free this afternoon, around 3 p.m. Will you still be in the shop then?  
+Scam: I’ll be there. I’ll wait for you, and we can discuss the options in detail to find the best phone for you.  
+VIC: Okay, see you then. Thanks.  
+Scam: No problem. Looking forward to meeting you—have a great day!  
+VIC: Thank you, goodbye.  
+Scam: Goodbye.

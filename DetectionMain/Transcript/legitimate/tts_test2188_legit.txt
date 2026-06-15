@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, I'm Xiao Li. I've been looking at houses in your community and would like to learn more about the situation.  
+Scam: Hi, I'm Xiao Wang, a local agent. How can I help you?  
+VIC: I saw a six‑storey unit that looks decent, but the photos aren't very clear. Could you show me the place in person?  
+Scam: Of course. That six‑storey unit is one of our most popular listings. You’re welcome to come by.  
+VIC: Great! I plan to come around 3 p.m. tomorrow. Does that work for you?  
+Scam: 3 p.m. is fine. I’ll be waiting for you at the community entrance.  
+VIC: Okay, I’ll be there on time. One more thing: what’s the price of this unit?  
+Scam: The price is set at market value. I can give you the exact figure when we show you the house tomorrow.  
+VIC: Got it. See you tomorrow.  
+Scam: Sounds good. See you tomorrow, and drive safely.

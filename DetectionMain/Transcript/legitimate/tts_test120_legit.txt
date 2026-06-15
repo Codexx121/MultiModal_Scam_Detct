@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'd like to inquire about your restaurant's business hours.
+Scam: Hello, our restaurant is open every day from 10 a.m. to 10 p.m.
+VIC: I'd like to come to your restaurant at 7 p.m. tonight. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance, especially on weekends and holidays, as we tend to be quite busy.
+VIC: Alright, can I reserve a table for four, please?
+Scam: Of course, I'll reserve a table for four for you. May I have your name and phone number?
+VIC: My name is Zhang Wei, and my phone number is 138-0013-8000.
+Scam: Alright, Mr. Zhang Wei, your reservation has been recorded. We'll have a table for four ready for you at 7 p.m.
+VIC: Thank you, see you then.
+Scam: You're welcome, we look forward to your visit. Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the car sales department. You recently came to our dealership and showed interest in an SUV. I was wondering how your thoughts are going lately?  
+Scam: Hi, Xiao Li. I'm still considering it. Mainly, the economy has been a bit tight recently, so I'm not entirely sure.  
+VIC: I understand. The economic situation is indeed unstable at the moment. However, our SUVs come with various payment options, including low-interest loans, which might help ease your financial burden.  
+Scam: In that case, I might consider it. But I need to learn more about the loan details first.  
+VIC: Of course. I can give you a detailed explanation. When would it be convenient for you to come by so we can discuss it further and you can also take a test drive?  
+Scam: I should be free this weekend. Would Saturday morning work?  
+VIC: How about Saturday at 10 a.m.? We can go over everything in detail at the showroom, and I'll have all the paperwork ready.  
+Scam: 10 a.m. works. I'll be there Saturday morning at 10. Thank you, Xiao Li.  
+VIC: You're welcome. See you on Saturday. If you have any questions, feel free to call me anytime.  
+Scam: Okay, see you Saturday.

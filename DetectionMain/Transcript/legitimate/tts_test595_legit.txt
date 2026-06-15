@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your restaurant's signature dishes and opening hours.
+Scam: Our signature dishes are braised pork, steamed fish, and Kung Pao chicken, all very popular. We are open from 11 a.m. to 9 p.m.
+VIC: How much do those dishes cost?
+Scam: The braised pork is 68 yuan, the steamed fish ranges from 100 to 150 yuan depending on size, and the Kung Pao chicken is 48 yuan.
+VIC: Okay, I'd like to dine at your restaurant at 7 p.m. tonight. Could you reserve a window seat for me?
+Scam: Of course, I've already reserved a window seat for 7 p.m. Just check in at the front desk with your name when you arrive.
+VIC: Thank you for your help. See you then.
+Scam: You're welcome. We look forward to your visit. Goodbye.

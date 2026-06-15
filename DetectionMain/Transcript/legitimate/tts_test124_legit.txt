@@ -1,0 +1,9 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, where are you right now?
+Scam: I just arrived at the train station and I'm trying to find my way to the hotel
+VIC: Okay, hold on, I'll send you a location pin, just follow the navigation
+Scam: Okay, thank you. The signal here isn't great, so it might take a moment before I can see it
+VIC: No problem, take your time. When you get to the hotel, give me a call and I'll come down to meet you
+Scam: Okay, I will. Be careful on the road, goodbye
+VIC: Stay safe on the way, see you in a bit

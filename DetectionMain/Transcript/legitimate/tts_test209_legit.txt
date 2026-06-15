@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, have you arrived?
+VIC: Yes, I'm waiting for you at the main gate.
+Scam: Okay, I'll be down in a moment. Just wait a bit.
+VIC: Sure, I'll be at the gate. Hurry up.
+Scam: Alright, I'll come down right away.
+VIC: Can you see me? I'm wearing a blue jacket.
+Scam: I see you. Walk a bit to the right; I'll be waiting over here.
+VIC: Got it. I see you. I'll be right over.
+Scam: Come over here, and we'll head straight to the parking lot.

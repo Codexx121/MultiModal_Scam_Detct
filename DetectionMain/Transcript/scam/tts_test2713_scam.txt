@@ -1,0 +1,10 @@
+VIC: Hello, I'm Manager Zhang from Sunshine Investment & Wealth Management, handling new client inquiries.  
+Scam: Hello, what's up?  
+VIC: Our company has just launched a very promising investment project with stable returns and extremely low risk. I wonder if you'd be interested in learning more about it?  
+Scam: I could take a look, but I'm quite busy right now.  
+VIC: I understand. How about this: I'll send you a link. When you have time, click it and you'll find a lot of detailed information.  
+Scam: Send a link?  
+VIC: Yes, just add me on WeChat and I'll send it directly; it's more convenient that way.  
+Scam: WeChat? Sure, give me your ID.  
+VIC: Great, my WeChat ID is 123SunshineInvest. After you add me, just say you're looking for Manager Zhang and I'll give you a detailed introduction.  
+Scam: Okay, I'm adding you.

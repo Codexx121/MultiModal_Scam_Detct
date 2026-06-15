@@ -1,0 +1,3 @@
+VIC: Hello, I'm a customer service representative from XX Bank. I see that there was an unusual transaction on your account just now. To prevent any loss of your funds, we need to take action immediately. Please tell me, do you recognize a company called "XYZ Company"?
+
+Scam: Oh, really? How did I miss that? I'm not very familiar with this "XYZ Company." Could you give me more details about the transaction?

@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: Good morning, Mr. Li. I’m Xiao Zhang from Dongguan Bank. I saw that you recently applied for a business license at our bank, and I can offer you an unsecured loan ranging from 200,000 to 500,000 yuan to help with your short‑term cash flow. Are you interested?  
+Scam: That sounds good, but I’m currently in a decent financial position.  
+VIC: That’s great to hear. The loan comes with a very favorable interest rate and a quick approval process. If you ever need it, feel free to contact us.  
+Scam: Okay, if I ever need it, I’ll consider it.  
+VIC: Alright, Mr. Li, here’s my contact number: 13700000000. If you have any questions, you can reach me directly. We also have a dedicated app for online loan applications—very convenient. Would you like me to send you a link?  
+Scam: Sure, send me the link.  
+VIC: Okay, I’ll send it right away. Mr. Li, the link might be blocked by your phone; if you don’t receive it, check your spam folder.  
+Scam: Got it, thank you.

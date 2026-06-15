@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Wei?
+Scam: Yes, who are you?
+VIC: I’m a customer service representative from SF Express. You have a package that may have been misdelivered, and we need your cooperation to resolve it.
+Scam: Oh, what should I do?
+VIC: We need you to click a link to confirm your identity, and then we can handle the issue.
+Scam: Okay, how do I click it?
+VIC: I’ll send a link to your phone. Just open it and follow the prompts.
+Scam: Alright, I’ll check my phone in a moment.
+VIC: Please take care of it as soon as possible; we’ll resolve it for you quickly.
+Scam: Thank you.

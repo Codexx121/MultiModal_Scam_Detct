@@ -1,0 +1,10 @@
+VIC: Hello, this is Tian'an Logistics. There's an issue with your shipment during transport, and we need your assistance to resolve it.  
+Scam: Hello, what’s the problem?  
+VIC: Your package was accidentally damaged in transit, and we need some information from you to process the compensation.  
+Scam: Oh, what information do you need?  
+VIC: First, we need your name and contact number. We also need a bank card number so we can transfer the compensation directly to your account.  
+Scam: Sure, I’m Li Ming, phone number 13812345678, bank card number 62220812345678901234.  
+VIC: Got it, Mr. Li. We’ve recorded it. For security, we also need a verification code, which will be sent to your phone. Please check.  
+Scam: Okay, I’ve received it. The code is 123456.  
+VIC: Thank you for your cooperation. We’ll process your compensation as soon as possible. Additionally, to express our apologies, we’ve prepared a small gift for you; you can claim it by clicking the link we’ve sent.  
+Scam: Alright, thank you, I’ll go claim it.

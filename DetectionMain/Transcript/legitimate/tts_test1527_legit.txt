@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: I recently rented an electric scooter from you, but the battery doesn't seem to last very long. Can I swap it for another one?
+Scam: Of course. What specific issue are you experiencing?
+VIC: I charged it for four hours, and I used to be able to ride twenty kilometers, but now I can't even make it to thirteen kilometers.
+Scam: I see. It could be due to battery degradation, or it might be because of the colder weather.
+VIC: So if I go to the return point this afternoon, can you swap me for a newer scooter?
+Scam: Sure, I'll prepare a model with a longer range for you. What time will you be coming this afternoon?
+VIC: Around four o'clock in the afternoon.
+Scam: Alright, I'll have it ready in advance. Just come by and we'll swap it out for you.

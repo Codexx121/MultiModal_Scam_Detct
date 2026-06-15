@@ -1,0 +1,8 @@
+VIC: Hello, I'm at the Forty Intersection. Could you point me to Building 41?  
+Scam: Hello, Building 41 is just north of the Forty Intersection. Go straight along this road, turn left at the first crossroads, and keep going until you reach the end.  
+VIC: Got it, so I should be on the south side?  
+Scam: Yes, you're currently on the south side, and Building 41 is to the north.  
+VIC: Okay, I'll give it a try. If I can't find it, I'll contact you.  
+Scam: Sure, no problem. If you really can't find it, call me again and I'll give you more detailed directions.  
+VIC: Thanks so much, I'm heading out now. See you in a bit.  
+Scam: You're welcome. Stay safe on the road. See you soon.

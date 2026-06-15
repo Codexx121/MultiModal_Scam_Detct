@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Your package has encountered an issue, and I’m a customer service representative for the delivery company.  
+Scam: Hello, what’s the problem with my package?  
+VIC: Your package was unfortunately lost during transit. To compensate you, we need you to provide some personal information to process a refund.  
+Scam: What information do I need to provide?  
+VIC: Just your name, phone number, and bank card number. We’ll refund directly to your bank card.  
+Scam: Okay, my name is Wang Xiaodong, my phone number is 13800138000, and my bank card number is 62220812345678901234.  
+VIC: Thank you, Wang Xiaodong. I’ve recorded that. We’ll process the refund shortly. To speed up the process, please click this link to confirm your information.  
+Scam: Okay, I’ll click it right now.  
+VIC: Thank you for your cooperation. We’ll handle it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

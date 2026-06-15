@@ -1,0 +1,3 @@
+VIC: Hello, this is the bank customer service center. We have detected abnormal transactions in your account and need to verify your identity immediately to protect your funds. May I confirm your identity now?
+
+Scam: Hi, I did receive a text message saying there was an issue with my account. How can I confirm that you are the real bank customer service?

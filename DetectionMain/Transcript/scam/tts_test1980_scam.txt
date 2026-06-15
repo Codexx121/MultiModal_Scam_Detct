@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from Huaxing Bank. Do you have any short-term financing needs recently?  
+Scam: No, not at the moment, thank you.  
+VIC: I see. If you do need it, we have a dedicated app that offers low‑interest loans—very convenient.  
+Scam: Really? What's the name of your app?  
+VIC: Our app is called “Huaxing Quick Loan.” You can search for it in the app store and download it—it's very fast.  
+Scam: Okay, I'll look into it. Anything else I should know?  
+VIC: Once you download it, you can register directly and fill in some basic information. We’ll have a specialist review your application. If you have any questions, you can add me on WeChat; my WeChat ID is my phone number.  
+Scam: Alright, I’ll consider it. Thanks for the recommendation.  
+VIC: You're welcome. I hope our service can help you. Have a great day, goodbye.  
+Scam: Goodbye.

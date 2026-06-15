@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Wang, a JD.com customer service representative. The product you recently purchased on our platform has a quality issue, and we need to process a refund for you.  
+Scam: Is that true?  
+VIC: It’s true. To make the process easier, you need to download our dedicated refund processing app, which will allow a quick handling.  
+Scam: Download an app? Can't I just get a refund on the website?  
+VIC: The website is currently experiencing some technical problems. We recommend you download the app, which will let you process the refund more quickly and even enjoy some extra benefits.  
+Scam: Then how do I download this app?  
+VIC: You can download it through this link: [link]. After downloading, follow the prompts, and if you have any issues, feel free to contact me.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you very much for your cooperation. If you encounter any problems during download or use, you can contact me at any time. Have a great day!

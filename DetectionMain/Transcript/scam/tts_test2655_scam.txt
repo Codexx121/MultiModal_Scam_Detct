@@ -1,0 +1,9 @@
+VIC: Hello, this is Manager Li from a certain bank. We have a very favorable loan program—would you like to hear more about it?  
+Scam: Hello, I'm Mr. Zhang. A loan program? Could you give me some details?  
+VIC: Of course, Mr. Zhang. This loan program is extremely flexible—no collateral required, interest rates are very low, and approval is fast; we can disburse funds as early as the same day.  
+Scam: Sounds good, but I've encountered fake bank representatives before. How can I be sure you're legitimate?  
+VIC: I understand your concern, Mr. Zhang. To verify our identity, I suggest you click this link and register on our official website, where you’ll find detailed information and contact details. You can also apply for the loan directly there.  
+Scam: Alright, I’ll give it a try. Is the link safe?  
+VIC: Absolutely safe, Mr. Zhang. We are a reputable bank, so there’s no problem. After clicking the link, you can register and fill in the required information. If you have any questions, feel free to contact me—my phone number is 12345678901.  
+Scam: Okay, I’ll try it right away. Thanks for the recommendation.  
+VIC: You’re welcome, Mr. Zhang. If you have any questions, just let me know. Wish you all the best.

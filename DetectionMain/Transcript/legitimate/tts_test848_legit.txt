@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hi, who are you looking for?
+VIC: I'm the delivery guy. Your order has arrived. Where are you waiting for me?
+Scam: I'm at the entrance of the apartment complex. Come over, I can see you.
+VIC: Okay, I'll be there right away. You ordered the spicy hot pot, right?
+Scam: Yes, that's the one.
+VIC: Here’s your delivery. Remember to leave a good review.
+Scam: Okay, thank you. Good work.
+VIC: You're welcome. Let me know if you need anything else.
+Scam: Okay, goodbye.

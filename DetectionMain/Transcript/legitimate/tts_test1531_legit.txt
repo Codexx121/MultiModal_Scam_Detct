@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hi, hello.
+VIC: Is your food delivery service still operating?
+Scam: Yes, we've been providing service all along. Would you like to place an order?
+VIC: Yes, I'd like to see what dishes you'd recommend.
+Scam: Our specials this week are braised pork belly and steamed fish. Both are very popular. Would you like to give them a try?
+VIC: Sounds good. I'll have one braised pork belly and one steamed fish, plus a bottle of cola.
+Scam: Alright, braised pork belly, steamed fish, and a bottle of cola. Do you have any other requests? Like spice level or less oil, for example.
+VIC: No, just the standard preparation is fine. By the way, how long will delivery take?
+Scam: Generally, we deliver within thirty minutes of placing the order. What's your address?
+VIC: The address is Unit 602, Building 3, Unit 2, Sunshine Garden Residential Community.
+Scam: Alright, your order has been recorded. It should arrive in about thirty minutes. If there are any issues, we'll contact you in advance.

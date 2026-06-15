@@ -1,0 +1,10 @@
+VIC: Hello, this is JD.com customer service, I'm customer service specialist Xiao Li. I have an important message to inform you.  
+Scam: Hello, I'm Zhang Hua. What's the matter?  
+VIC: Zhang Hua, the product you recently purchased on our platform has a quality issue, and we are preparing to process a refund for you.  
+Scam: Really? That's great. How do I apply for the refund?  
+VIC: To ensure the safety of your funds, we need you to first download a dedicated refund app and handle the refund through it.  
+Scam: Okay, what's the name of this app? How do I download it?  
+VIC: The app is called “Anxin Refund.” You can search for it in your phone’s app store, download it, register with your mobile number, and then follow the prompts.  
+Scam: Got it, I’ll download it right away.  
+VIC: After downloading, if you have any questions, feel free to contact me. My phone number is 13812345678.  
+Scam: Okay, thank you for your help.

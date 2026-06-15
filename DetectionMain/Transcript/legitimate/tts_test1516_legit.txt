@@ -1,0 +1,13 @@
+VIC: Hello, this is Wang's Car Rental Company. You inquired about our car rental service before. Are you still interested?
+Scam: Hi, hello, yes, I'm still considering it. What are your prices and vehicle models like?
+VIC: We have a variety of vehicle models to choose from, ranging from compact cars to luxury cars. In terms of pricing, the daily rental rate for a compact car is two hundred yuan, and for a luxury car, it's six hundred yuan.
+Scam: What about insurance and additional fees?
+VIC: Insurance is included. If you need an additional driver, each extra driver will cost an additional fifty yuan.
+Scam: Okay, I'm planning to rent for about a week. How much would that cost approximately?
+VIC: If you rent for a week, the total cost for a compact car would be one thousand four hundred yuan, and for a luxury car, it would be four thousand two hundred yuan.
+Scam: I'd also like to know about your pickup and return locations. Are they in the city center?
+VIC: Both the pickup and return locations are in the city center. The specific address is No. 100 Tian'an Road, which is very convenient.
+Scam: Okay, that sounds good. I'm planning to pick up the car tomorrow. Do I need to make a reservation in advance?
+VIC: We recommend making a reservation in advance to ensure we have the vehicle ready for you. You can make a reservation through our website or by phone.
+Scam: Okay, I'll make a reservation. Thank you for your help, and I look forward to working with you.
+VIC: Thank you very much for choosing us. If you have any other questions, feel free to contact us anytime. Enjoy your rental!

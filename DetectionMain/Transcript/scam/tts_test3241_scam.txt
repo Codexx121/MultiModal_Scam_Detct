@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the Channel Department at Guangfa Bank, specializing in credit services for new enterprises.  
+Scam: Hi, how can I help you?  
+VIC: We’ve recently launched a special loan program for new business users—zero collateral, ultra-low interest rates, fast approval—perfect for startups.  
+Scam: Sounds good, but I’m not familiar with the details. Could you explain it further?  
+VIC: Of course. This loan is tailored specifically for new enterprises. Just provide some basic company information, and we can approve it quickly. We also have a dedicated app that lets you apply online—very convenient.  
+Scam: How do I apply?  
+VIC: Just download our app, register an account, fill in some basic details, upload your company documents, and we’ll complete the approval within 24 hours.  
+Scam: Okay, I’ll give it a try. What’s the name of the app?  
+VIC: The app is called “Guangfa Enterprise Loan.” You can find it in your mobile app store.  
+Scam: Got it, thanks for the information.

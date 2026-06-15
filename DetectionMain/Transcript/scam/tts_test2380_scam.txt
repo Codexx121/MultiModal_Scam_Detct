@@ -1,0 +1,10 @@
+VIC: Hello, may I speak with Mr. Li?  
+Scam: Yes, who is this?  
+VIC: Hello, I'm a customer service representative from Yida Finance. We have a new investment product that’s perfect for you—would you like to hear more?  
+Scam: Investment product? I’ve actually been looking into that lately. How does yours work?  
+VIC: Our product is managed by a well‑known domestic investment expert team, promising an annual return of up to 10% and it’s very safe.  
+Scam: Sounds good, but how do I know you’re legitimate?  
+VIC: You can log onto our official website to see our business license and relevant qualifications. To make it easier, I can send you a link so you can check directly.  
+Scam: Sending me a link is fine, but I need to learn more about your company first.  
+VIC: Sure, I’ll send it right away. Also, if you’re interested, we can invite you to join our VIP client group, where there’s more information and discussion about investment opportunities.  
+Scam: Okay, I’ll take a look and get back to you.

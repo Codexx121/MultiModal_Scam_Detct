@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. I'd like to inquire about your restaurant's specialty dishes.  
+Scam: Hi, Xiao Li. I'm waiter Xiao Wang. Our specialty dishes include Spicy Crab, Garlic Steamed Scallops, and Grilled Lamb Chops, all very popular.  
+VIC: Oh, that sounds great. How much do these dishes cost?  
+Scam: Spicy Crab is 80 yuan per portion, Garlic Steamed Scallops is 50 yuan per plate, and Grilled Lamb Chops are 100 yuan per pound.  
+VIC: Okay, what are your operating hours?  
+Scam: We are open every day from 10 a.m. to 10 p.m. Feel free to visit anytime.  
+VIC: If I want to reserve a table, how far in advance should I do it?  
+Scam: We recommend booking two to three days ahead, especially during holidays, to ensure you get a seat.  
+VIC: Alright, I plan to bring my family on Saturday evening at 6 p.m. Can I reserve a table?  
+Scam: Yes, we can reserve a four‑person table for you at 6 p.m. on Saturday. Just remember to mention your name when you arrive.  
+VIC: Thank you for your help. See you on Saturday.  
+Scam: You're welcome. We look forward to your visit. See you Saturday.

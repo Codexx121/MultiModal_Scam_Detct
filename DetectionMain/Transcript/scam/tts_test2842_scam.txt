@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Who is this?  
+VIC: Good morning, Mr. Li. I'm Xiao Zhang, a client manager from Industrial and Commercial Bank of China. The loan you applied for with us has been approved.  
+Scam: Oh, really? That's great; I do need some cash flow right now.  
+VIC: Yes, Mr. Li, we can offer you an unsecured, low‑interest loan. Just click the link to download our official app, fill in the required information, and the funds will be disbursed quickly.  
+Scam: That sounds perfect; I'll download it right away.  
+VIC: Excellent, Mr. Li. After downloading, please enter the invitation code 123456 in the app to enjoy an even better rate.  
+Scam: Got it, thank you.  
+VIC: Mr. Li, to ensure the security of your account, we also need a verification code. It will be sent to the phone number you have on file; please check it and let me know.  
+Scam: Okay, I’ve received it. The code is 8899.

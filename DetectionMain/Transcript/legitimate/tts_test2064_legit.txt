@@ -1,0 +1,12 @@
+VIC: Hello, I saw online that your pet store sells Golden Retriever puppies and I'd like some information.  
+Scam: Hello, yes, we have Golden Retriever puppies. What would you like to know?  
+VIC: I'd like to know the price and the health condition of the puppies.  
+Scam: The puppies are priced between 3,000 and 4,000 yuan each. Each dog has undergone a health check and comes with a health certificate.  
+VIC: If I want to buy one, do I need to make an appointment in advance?  
+Scam: Yes, we recommend booking ahead so we can have everything ready for you.  
+VIC: Okay, when roughly can I come to pick it up?  
+Scam: If it's convenient for you, you can schedule for this weekend; we'll have all the paperwork prepared.  
+VIC: Do I need to bring anything?  
+Scam: We'll provide a pet carrier, food bowl, toys, and other basic supplies. You just need to bring your ID to complete the paperwork.  
+VIC: Great, I'll book for this weekend then, thank you.  
+Scam: Alright, see you then. Have a pleasant day.

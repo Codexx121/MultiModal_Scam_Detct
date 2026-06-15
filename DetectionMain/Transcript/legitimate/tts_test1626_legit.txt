@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Yeah, where are you now?
+VIC: I haven't found that bookstore yet. Where exactly are you waiting for me?
+Scam: Oh, do you see that big sign? There's a small alley right next to the big sign. Just come in and you'll see it.
+VIC: Okay, I see it. I'm heading that way now.
+Scam: Yeah, after you come in, turn left, then go straight all the way to the end. I'll be waiting for you there.
+VIC: Okay, I'll be there in a moment.
+Scam: Alright, I'll be waiting for you there.
+VIC: Can you see me? I'm wearing a blue jacket.
+Scam: I see you. Come this way — this is the bookstore right here.

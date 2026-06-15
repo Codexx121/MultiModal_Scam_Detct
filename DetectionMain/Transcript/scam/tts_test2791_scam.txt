@@ -1,0 +1,11 @@
+VIC: Hello, this is the loan service center of Shenzhen Bank, I'm Manager Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we noticed you previously expressed interest in a loan. We now have an unsecured, low‑interest loan product that would be perfect for you.  
+Scam: That sounds good, but I'm not very familiar with this kind of loan.  
+VIC: No problem, I can give you a detailed introduction. First, you need to download our bank’s official app. I’ll send you a link; just click to install it.  
+Scam: Okay, can I apply directly through the app?  
+VIC: Yes, after downloading, you only need to fill in some basic information and submit the loan application. Once approved, the funds will be transferred directly to your account.  
+Scam: What documents do I need to provide?  
+VIC: ID card, bank statements, income proof, etc. But go ahead and download the app first; you can submit even if your documents aren’t complete, and add the rest later.  
+Scam: Alright, let me add you on WeChat for easier follow‑up.  
+VIC: Sure, my WeChat ID is sz_bank_loan. Add me as a friend and I’ll send you the link and guide you through the process.

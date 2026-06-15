@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I'm Xiao Wang. I'd like to inquire about the new phones at your store.
+Scam: Hi Xiao Wang, I'm customer service rep Xiao Li, you can call me Xiao Li. We have several models of new phones here. What are you looking for exactly?
+VIC: I mainly want one with good camera performance, and my budget is around 3,000.
+Scam: Sure, with a budget around 3,000, we can recommend a few phones with great cameras, like the P30 from XYZ brand, which has excellent photo quality, and the Q10 from ABC brand, which offers great value for money.
+VIC: What's the difference between these two phones?
+Scam: The P30 mainly excels in night photography, while the Q10 takes clearer everyday photos and has longer battery life.
+VIC: Oh, I'm leaning toward the Q10. Can you tell me how to purchase it?
+Scam: Of course. You can order directly on our website, or come to the store to try it out before buying. We currently have it in stock.
+VIC: Great, I'll stop by your store when I'm free this weekend.
+Scam: You're very welcome. We're open from 9 AM to 9 PM on weekends, so feel free to come by anytime.
+VIC: Great, thanks for your help. See you this weekend.
+Scam: You're welcome. See you this weekend, and have a great one.

@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Yeah?
+VIC: I've already delivered your food to the entrance of your residential complex.
+Scam: The entrance? Aren't you supposed to deliver it to my door?
+VIC: Yes, but today the property management won't let me in. They said the elevator is under maintenance.
+Scam: Then how am I supposed to get it? I'm still at work and can't leave.
+VIC: I see. How about I wait for you for a bit, and you can come pick it up after you get off work?
+Scam: That's really kind of you. I'll probably need about an hour. Is that okay?
+VIC: No problem, I'll wait. Hang in there with the overtime.
+Scam: Thanks, I really appreciate it.

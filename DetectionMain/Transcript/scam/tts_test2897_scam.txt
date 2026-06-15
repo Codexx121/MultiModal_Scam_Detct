@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li, a client manager at Yunhai Bank.  
+Scam: Hello, what can I do for you?  
+VIC: Well, I saw the contact info you left with our bank and wanted to ask if you have any short‑term financing needs right now.  
+Scam: Not at the moment, thank you.  
+VIC: I see. Our bank has just launched a very favorable loan program—low interest rates, fast approval, flexible amounts ranging from 10,000 to 500,000.  
+Scam: Sounds good. How does it work?  
+VIC: Just download our official app, fill in the required information, upload your documents, and you can apply quickly.  
+Scam: How is the security ensured?  
+VIC: We're a legitimate bank; all operations are done within the app, which is very secure. Plus, we can provide one‑on‑one online guidance for your convenience.  
+Scam: Alright, I'll give it a try.  
+VIC: Great! After you download the app, contact me directly and I'll give you detailed instructions. Here’s my personal QR code; you can scan it to download the app.  
+Scam: Okay, thank you.

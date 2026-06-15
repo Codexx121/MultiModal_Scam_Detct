@@ -1,0 +1,15 @@
+VIC: Hello, I'm Xiao Yun, a customer service representative from the Smart Life Service Platform.  
+Scam: Hello, how can you help me?  
+VIC: The thing is, we noticed that you previously purchased a smart home product on our platform, and there's now a brand‑new upgraded version.  
+Scam: Oh, really? What's different about it?  
+VIC: The new version not only adds many practical features, but there's also a limited‑time discount—it's considerably cheaper than the original price.  
+Scam: Sounds good, but I'm not very familiar with these. Could you explain in detail?  
+VIC: Of course. To give you a better introduction, I can arrange for a professional consultant to contact you by phone or video and walk you through everything.  
+Scam: I see, I'll give it a try.  
+VIC: Great, I'll set up the appointment right away. Also, to ensure your information is secure, you'll need to download our official app first, so the consultant can communicate with you more easily.  
+Scam: Okay, how do I download it?  
+VIC: You can search for our app name in your phone's app store, or I can send you a download link—whichever is more convenient for you.  
+Scam: Send the link, that's faster.  
+VIC: Sure, I'm sending it now. Please check your messages and download the app as soon as possible, so our consultant can get in touch with you promptly.  
+Scam: Okay, thank you for your help.  
+VIC: You're welcome. We look forward to having you on board. Have a great day, goodbye.

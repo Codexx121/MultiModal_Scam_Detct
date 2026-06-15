@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiao Wang, the stylist from the barbershop you booked an appointment with. Is your 2 PM appointment still on for this afternoon?
+Scam: Oh, hello, I'm Xiao Li. The appointment is still on, but I might be a bit late—there's some traffic on the road.
+VIC: No problem. Try to come as early as you can, and we'll hold your spot for you.
+Scam: Okay, I'll try to be there by 2:15. Sorry for the trouble.
+VIC: No trouble at all. Be safe on the road, and give us a call when you arrive—we'll wait for you at the entrance.
+Scam: Alright, thanks. I'll call you as soon as I get there.
+VIC: Great, see you in a bit.
+Scam: Okay, see you soon.

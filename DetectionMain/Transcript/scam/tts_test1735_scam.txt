@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Li from Tianan Express Customer Service. We have a package that appears to be lost, and we’re ready to process a refund for you. Is now a convenient time?
+
+Scam: Okay, tell me. How do you compensate for a lost package?
+
+VIC: To verify your identity, could you please provide the last four digits of your phone number and your bank card number? We need to refund directly to your bank account.
+
+Scam: Why do you need my bank card number? Can't you just refund to Alipay?
+
+VIC: Our system only supports bank card refunds, which is to ensure the safety of your funds. Rest assured, we will not disclose your personal information.
+
+Scam: Alright, I’ll send you a text later. Once you receive it, just refund me.
+
+VIC: Sure. To speed up the refund, we’ve prepared a link for you. Click the link and fill in the required information; this will expedite the refund process.
+
+Scam: Okay, I’ll open it later.
+
+VIC: Once you click the link, if you have any questions, feel free to contact me. I’m online and ready to assist you.
+
+Scam: Thank you.

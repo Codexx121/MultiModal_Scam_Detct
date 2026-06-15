@@ -1,0 +1,11 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I just left your package in the community’s parcel locker at the entrance. Remember to pick it up.  
+Scam: Okay, thanks. What’s the pickup code for the locker?  
+VIC: The code is six digits. I’ve texted it to you—check your phone.  
+Scam: Got it, thanks.  
+VIC: No problem. Let me know if you have any questions.  
+Scam: Thanks for your help.  
+VIC: Anytime, that’s what I’m here for.  
+Scam: Alright, I’ll head out to collect the package now. Bye.  
+VIC: Okay, goodbye.

@@ -1,0 +1,4 @@
+VIC: Hello, this is the courier company's customer service. We noticed there is an unpaid tax fee for your package. Are you able to handle it now?  
+Scam: Oh, I see... What should I do?  
+VIC: Sorry for the inconvenience. If you need to resolve the package issue, you can contact our customer service hotline at any time. Have a nice day! Goodbye.  
+Scam: Okay, thank you, I will get in touch. Goodbye.

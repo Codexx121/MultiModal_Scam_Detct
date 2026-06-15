@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hi, I have a book from Zijin.  
+VIC: Oh, I'm Manager Li from Dongguan Bank. We have a special credit loan with very low interest. Do you have any recent funding needs?  
+Scam: Oh, really? I do need some cash flow recently.  
+VIC: Great! This loan only requires some basic information for quick approval. Would you like to learn more?  
+Scam: Sure, I'm interested. What information do I need to provide?  
+VIC: Just give us your ID number and phone number, then download our app, fill in a few basic details, and you can complete the application.  
+Scam: Download the app? Where do I get it?  
+VIC: You can click this link or scan the QR code I sent you to download our official app.  
+Scam: Okay, I'll try it. What if I run into problems?  
+VIC: You can contact me anytime; I'll guide you through the entire process. Also, to keep your information safe, we recommend you download and register as soon as possible.  
+Scam: Thanks. I'll download it right away.

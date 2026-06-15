@@ -1,0 +1,3 @@
+VIC: Hello, this is the customer service center of XX Bank. We have detected abnormal transactions on your account and need to conduct an immediate security verification. May I ask if you can cooperate?
+
+Scam: Hello, I have indeed seen news about account anomalies, but I have received similar calls before that turned out to be scams. Could you provide the specific details of the abnormal transactions? Also, how can I verify that you are a representative of XX Bank?

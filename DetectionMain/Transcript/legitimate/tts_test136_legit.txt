@@ -1,0 +1,12 @@
+VIC: Hello, are you still hiring?
+Scam: Yes, we are. Are you looking for a position right now?
+VIC: Yes, I saw your job posting and would like to learn more details.
+Scam: Sure, tell me about your work experience first.
+VIC: I previously worked as a clerk at a small company for about two years.
+Scam: I see. What are your expectations for this job?
+VIC: I hope to work in a stable environment, preferably with opportunities for advancement.
+Scam: Understood. We happen to have a clerk position available. You can come in for an interview.
+VIC: When would be a convenient time for the interview?
+Scam: How about tomorrow at 3 PM?
+VIC: That works. I'll come by tomorrow at 3 PM.
+Scam: Great. The address is 100 Xingfu Road. Don't forget to bring your ID and resume.

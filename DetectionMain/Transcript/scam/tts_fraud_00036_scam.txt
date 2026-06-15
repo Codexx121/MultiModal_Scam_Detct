@@ -1,0 +1,2 @@
+VIC: Hello, I am Xiao Li, a customer service representative from your bank. We have detected unusual activity on your account, and to protect your funds, we need you to cooperate with us for an identity verification. Are you available now?  
+Scam: Hello, Xiao Li. I did receive a text message saying my account had unusual activity. I'm quite worried—can you help me resolve this?

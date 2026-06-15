@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I booked a computer the day before yesterday. Can I come pick it up now?  
+Scam: Hi, Xiao Zhang. Your computer is ready. You can come anytime.  
+VIC: Great! I’ll be there around 3 p.m. Is that okay?  
+Scam: Sure. We’ll have someone there at 3 p.m., so just come by.  
+VIC: Okay. Will I need to bring anything?  
+Scam: Just bring your ID and order number.  
+VIC: Got it. I’ll remember the ID and order number. What time does your store close?  
+Scam: We close at 7 p.m. You’ll have plenty of time if you come at 3.  
+VIC: Alright, see you then. By the way, how do I get to your store?  
+Scam: Our store is on the third floor of the Tech Tower opposite the train station. Take the subway to the station, then walk straight out for 500 meters to the Tech Tower—very convenient.

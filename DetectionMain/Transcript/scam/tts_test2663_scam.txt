@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from China E‑Commerce Customer Service. It looks like there’s an issue with your order. Would you like me to help you resolve it?  
+Scam: Yeah, my order definitely has a problem. Can you help me fix it?  
+VIC: Of course. To assist you better, I’ll need your order number and the bank card number you have linked to your account so we can verify the details.  
+Scam: Okay, the order number is 1234567890, and the bank card number is 1234567890123456789012.  
+VIC: Got it. Let me check… Ah, there it is. The system indicates that you need to download our latest app to complete the refund process.  
+Scam: How do I download the app?  
+VIC: You can click this link, or I can send you a QR code that you can scan to download it.  
+Scam: Okay, I’ll wait for the QR code.  
+VIC: Sure, just a moment—I’ll send it right away. Also, for security, you may need to provide a text‑message verification code. I’ll send you a text; once you receive it, just let me know.  
+Scam: Okay, I understand.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: I'd like to inquire about making a reservation at your restaurant
+Scam: Of course, what time were you thinking, and how many seats would you like to reserve?
+VIC: Tomorrow evening at six o'clock, for two people
+Scam: Alright, tomorrow evening at six o'clock, a table for two. We can arrange a window seat for you — the view is quite nice. How does that sound?
+VIC: A window seat sounds great. Can we sit by the window?
+Scam: Of course, I'll arrange that for you. Would you also like me to recommend some of our signature dishes?
+VIC: Sure, what do you recommend?
+Scam: Our signature dishes include steamed fish and braised pork belly, plus some new seasonal vegetables that are very popular.
+VIC: They all sound great. We'll decide when we get there. Thanks for the recommendations.
+Scam: You're welcome. We look forward to your visit. If you have any other requests, feel free to contact me anytime.

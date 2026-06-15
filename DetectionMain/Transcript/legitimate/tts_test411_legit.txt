@@ -1,0 +1,10 @@
+VIC: Hello, is this the customer service of Huayang Appliances?  
+Scam: Hello, yes, this is the Huayang Appliances Customer Service Center. How may I assist you?  
+VIC: I'd like to learn about your latest air purifier model. How does it perform?  
+Scam: Our newest air purifier uses an advanced HEPA filter that can effectively remove PM2.5, pollen, dust, and more—perfect for home use.  
+VIC: And the price?  
+Scam: This air purifier is priced at 2,500 yuan. We currently have a promotion, offering a 10% discount on purchases.  
+VIC: Oh, I'll think it over. If I decide to buy, how do I place an order?  
+Scam: You can order directly through our official website or the customer service hotline, or you can visit a nearby physical store.  
+VIC: Okay, I actually need one at home. I'll check my schedule and stop by the store soon.  
+Scam: Great, we look forward to your visit and are ready to serve you at any time.

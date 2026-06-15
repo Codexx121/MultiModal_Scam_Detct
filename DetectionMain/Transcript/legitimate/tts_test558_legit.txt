@@ -1,0 +1,11 @@
+VIC: Hello, this is the property management customer service. I'd like to confirm whether you've encountered any issues at home recently that we can help with.  
+Scam: I'm fine, but the trash bin downstairs has been getting full lately, and sometimes there's an odor.  
+VIC: We'll address that promptly, ensuring cleaning staff empty the bins daily to keep the environment clean.  
+Scam: That's good. Also, the elevator sometimes gets stuck; I'd appreciate it if you could check that too.  
+VIC: Certainly, elevator safety is a top priority. We'll arrange for professionals to inspect and maintain it. Do you have any other concerns?  
+Scam: Nothing for now. If anything comes up, I'll contact you again.  
+VIC: Great, feel free to reach out to the property management anytime; we'll do our best to help.  
+Scam: Thank you, the property services have been getting better and better.  
+VIC: That's what we're here for. We hope every resident can enjoy a comfortable living environment.  
+Scam: Okay, thanks, goodbye.  
+VIC: Goodbye, and have a pleasant day.

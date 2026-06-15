@@ -1,0 +1,10 @@
+VIC: Hello, this is the Rural Commercial Bank. I'm Manager Li.  
+Scam: Hi, what's going on?  
+VIC: We noticed that you’ve been looking for loan information recently. Our bank can offer you an unsecured, low‑interest loan. Would you like to learn more?  
+Scam: A loan? I’m a bit tight on cash right now, but I’ve had several loan applications rejected before. Can you really get it approved?  
+VIC: Rest assured, as long as you provide basic documents—such as ID proof and income verification—our approval rate is very high.  
+Scam: So what do I need to do?  
+VIC: Just click the link I’ll send you and follow the prompts to fill out the information. It’s very convenient and fast.  
+Scam: Okay, I’ll give it a try. Is this link safe?  
+VIC: Absolutely, it’s the official link from our bank—totally secure. If you have any questions, feel free to contact me.  
+Scam: Thanks.

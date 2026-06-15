@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, where are you?
+VIC: I just got to the door. You're not here yet?
+Scam: I'm almost there. Don't move, I can see you.
+VIC: Okay, I'll wait for you here.
+Scam: Do you see the red car? That's me.
+VIC: I see it. Wait for me, I'm coming over right now.
+Scam: Okay, come quickly, I'll be waiting for you here.
+VIC: Don't hang up, I'm almost there.
+Scam: Okay, I'll wait for you. Be careful.

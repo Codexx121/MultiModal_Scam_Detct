@@ -1,0 +1,10 @@
+VIC: Hello, are you Driver Zhang?
+Scam: Yes, hello, I'm Driver Zhang.
+VIC: Driver Zhang, I want to go to the Cherry Blossom Park in the east of the city tomorrow. Can you come pick me up?
+Scam: Sure, sure. What time are you planning to leave tomorrow?
+VIC: I'm planning to leave at nine in the morning.
+Scam: Alright, I'll be waiting for you downstairs at your place at nine o'clock sharp.
+VIC: Thank you, Driver Zhang. Do I need to pay for the highway toll?
+Scam: You just need to pay twenty yuan for the highway toll.
+VIC: Okay, no problem. See you tomorrow.
+Scam: Alright, remember to bring everything you need tomorrow, and don't rush.

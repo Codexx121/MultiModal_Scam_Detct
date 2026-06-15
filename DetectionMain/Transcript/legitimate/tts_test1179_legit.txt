@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of your neighborhood. How do I get in to find you?
+Scam: Hello, once you come in, go straight ahead, turn right at the second intersection, then keep going until you reach the end.
+VIC: Okay, turn right at the second intersection, right?
+Scam: That's right. When you get there, you'll see a building. I'll be waiting for you on the first floor.
+VIC: Is that building blue?
+Scam: No, it's white, with a big red sign on the roof.
+VIC: Got it, I'll be right there.
+Scam: Okay, I'll be waiting for you here.
+VIC: Also, how do I contact you once I arrive?
+Scam: Just give me a call when you get here, or ring the doorbell directly. I'll be right here.

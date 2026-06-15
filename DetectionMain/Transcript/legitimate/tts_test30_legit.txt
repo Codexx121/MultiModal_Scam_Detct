@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hey.
+VIC: Hello, this is Happiness Plaza Appliance City. I see you’re inquiring about air conditioners, right?
+Scam: Yes, I’m looking to see if there’s a unit suitable for a small room.
+VIC: We have one. We have a 1‑HP wall‑mounted unit that’s perfect for a small room, and it’s very reasonably priced.
+Scam: How much does this air conditioner cost?
+VIC: The original price is ¥3,600, but we have a promotion right now—10% off—so it’s only ¥3,240.
+Scam: Oh, what about the installation fee?
+VIC: Installation is free. We provide on‑site installation, including drilling and wiring; you just need to have a power outlet ready.
+Scam: Okay, when can I come to the store to see it?
+VIC: You can come anytime. Our business hours are 9 am to 8 pm.
+Scam: Is tomorrow at 3 pm okay?
+VIC: That works. I’ll be in the store at 3 pm tomorrow waiting for you.
+Scam: Great, thank you.
+VIC: You’re welcome. We look forward to your visit. Goodbye.
+Scam: Goodbye.

@@ -1,0 +1,14 @@
+VIC: Hello, this is a customer service representative from Zhongcheng Investment, my surname is Zhang. I'd like to confirm your investment plan.  
+Scam: Hello, who am I?  
+VIC: Are you Li Ming? Our records show you recently inquired about our investment products.  
+Scam: Oh, I remember now—you’re in the investment business.  
+VIC: That's right. We have a particularly good investment project with an annualized return of up to fifteen percent and very low risk.  
+Scam: Is it really that good?  
+VIC: Yes, our company has a professional investment team to ensure the safety of your funds. You can start by investing a small amount as a trial.  
+Scam: How do I proceed?  
+VIC: Just download our app, register an account, and follow the instructions to invest.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is available on all major app stores, and we have a professional customer service team to support you.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, if you have any questions after downloading, feel free to contact our customer service. We'll resolve them promptly. Wish you a successful investment!  
+Scam: Thank you, I’ll try it. Goodbye.

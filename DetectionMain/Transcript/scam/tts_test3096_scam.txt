@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Agricultural Bank. Have you received any of our text messages recently?  
+Scam: Text messages? No, I haven't. What's going on?  
+VIC: Oh, maybe your phone is blocking them. We have a special promotion for premium customers—you can apply for an unsecured loan with a very favorable interest rate.  
+Scam: An unsecured loan? That sounds good. How do I apply?  
+VIC: It's very simple. Just click the link in our text message and follow the instructions.  
+Scam: A text link? I didn't get any.  
+VIC: Then your phone is probably blocking it. You can add me on WeChat and I'll send you the link directly; that's more convenient.  
+Scam: Add you on WeChat? Is it safe?  
+VIC: Absolutely safe. All our bank staff are real‑name verified. Add me on WeChat—my ID is agbank123—and we can discuss the loan right away.  
+Scam: Alright, I'll give it a try.

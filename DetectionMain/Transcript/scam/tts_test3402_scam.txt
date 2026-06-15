@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm a client manager from Rural Commercial Bank. I saw your information and wanted to ask if you have any need for cash flow.
+Scam: Oh, my funds are still fairly ample right now, but go ahead and tell me.
+VIC: Sure, we have a low‑interest corporate loan program that's perfect for small business owners like you. You just need to provide your business license and some basic documents.
+Scam: Sounds good, how does it work?
+VIC: It's very simple. Just download our bank’s official app, follow the prompts to submit your documents, and once approved the loan will be disbursed quickly.
+Scam: Official app? What’s the name of your bank’s app?
+VIC: Our app is called “Nongshang Dai Bao.” You can search for it in the app store.
+Scam: Okay, I’ll give it a try. Anything else I need to prepare?
+VIC: Just have your business license, ID card, and the past three months of bank statements ready. If you have any other questions, you can contact me directly; my phone number is 138‑1234‑5678.

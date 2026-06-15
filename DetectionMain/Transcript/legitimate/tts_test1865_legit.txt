@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hello, are you inquiring about our restaurant?
+VIC: Yes, I'd like to know what today's special dishes are.
+Scam: Today's specials are braised pork and steamed fish, both very popular.
+VIC: Sounds good, how much do they cost?
+Scam: Braised pork is 35 yuan per serving, and steamed fish ranges from 50 to 80 yuan depending on size.
+VIC: Okay, could you tell me your opening hours?
+Scam: We're open daily from 10 a.m. to 10 p.m., with service at lunch and dinner.
+VIC: Can I come around 6:30 p.m. then?
+Scam: Of course, but it gets busy at that time, so we recommend reserving a table in advance.
+VIC: All right, I'd like to book a table for four.
+Scam: Done, I've reserved a four‑person table for 6:30 p.m. May I have your name to confirm the reservation?
+VIC: My name is Li Ming.
+Scam: Thank you, Mr. Li Ming. See you then.
+VIC: Thanks, see you tonight.

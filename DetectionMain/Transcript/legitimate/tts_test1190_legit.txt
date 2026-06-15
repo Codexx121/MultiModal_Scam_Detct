@@ -1,0 +1,9 @@
+VIC: Hello, this is the coffee shop on Xinjiekou. You called earlier to reserve a window seat, right?
+Scam: Yes, I'd like to reserve a window seat for tomorrow at 2 PM.
+VIC: Sure, we've reserved a window seat for you at 2 PM tomorrow. However, 2 PM to 4 PM is our peak hours, so we'll need you to confirm your reservation half an hour in advance.
+Scam: Can I confirm around 1:45 PM?
+VIC: That works. Just give us a call to confirm your seat then. By the way, our window seats have a street view, which many customers like. Is this your first time visiting?
+Scam: Yes, it's my first time. A friend told me the ambiance here is great, so I wanted to check it out.
+VIC: That's right, our ambiance is really nice, and we serve freshly ground coffee. I'm sure you'll love it when you come.
+Scam: That sounds great. Thanks for the recommendation. See you then.
+VIC: Alright, see you then. Have a great day.

@@ -1,0 +1,12 @@
+VIC: Hello, I just booked a haircut appointment on your website for tomorrow. I'd like to confirm the time.
+Scam: Hello, let me check that for you. What time is your appointment?
+VIC: I booked it for 3 PM tomorrow.
+Scam: Alright, I found it. Your appointment is for 3 PM tomorrow at our central branch.
+VIC: Yes, that's right. How early should I arrive?
+Scam: We recommend arriving ten minutes early so we have enough time to prepare for you.
+VIC: Got it. Do I need to bring anything?
+Scam: No need to bring anything. We'll have all the supplies ready for you.
+VIC: Okay, thanks. One more question—I booked a haircut plus a wash, correct?
+Scam: Yes, that's correct. If you have any other requests, you can discuss them directly with your stylist when you arrive.
+VIC: Great, thanks for your patience. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a wonderful day.

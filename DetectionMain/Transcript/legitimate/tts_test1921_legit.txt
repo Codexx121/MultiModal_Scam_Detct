@@ -1,0 +1,10 @@
+VIC: Hello, I've been waiting at your shop for a long time. Why haven't I seen your car yet?  
+Scam: Hey, just hold on a moment. I just received an order, so it might take a few more minutes to arrive.  
+VIC: Oh, okay. I'll wait a bit longer, but please hurry—I have something urgent to take care of.  
+Scam: Sure thing, I'll be there right away. Just give me a little more time.  
+VIC: Alright, when you get here, give me a call. I'll be waiting.  
+Scam: Got it, no problem. I'll call you when I arrive.  
+VIC: Thanks, driver.  
+Scam: You're welcome. Just a moment—I'm on my way.  
+VIC: Okay, goodbye.  
+Scam: Goodbye.

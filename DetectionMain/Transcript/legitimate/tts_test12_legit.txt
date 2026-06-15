@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the property management office.
+Scam: Hello, Xiao Zhang. What can I do for you?
+VIC: Well, we've noticed that your water meter reading seems abnormal, which might indicate a leak.
+Scam: Oh, really? I haven't been paying attention lately.
+VIC: Yes, for your safety, we'd suggest you check it as soon as possible.
+Scam: Alright, I'll take a look when I get home from work.
+VIC: Okay, feel free to contact us if you need any help.
+Scam: Sure, thanks for the heads-up.
+VIC: You're welcome, it's our job.
+Scam: Alright, I'll check it tonight.

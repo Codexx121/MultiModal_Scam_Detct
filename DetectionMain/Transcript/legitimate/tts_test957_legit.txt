@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any lightweight shoes suitable for summer.
+Scam: We have many styles of lightweight shoes. What color and style are you looking for?
+VIC: I want a pair of white or light-colored sneakers, preferably with a breathable mesh upper.
+Scam: We actually have a white breathable mesh sneaker that's perfect for summer. Would you like to see a photo of the actual product?
+VIC: Could you send me one? Also, how much does this pair cost?
+Scam: Of course. I'll send it right away. This shoe is priced at 280 yuan, and there's a promotion: spend 200 yuan and get 30 yuan off.
+VIC: Sounds good, I'll think about it. By the way, can I try them on there?
+Scam: Yes, if it's convenient for you, you can come to the store to try them on. We have professional staff to assist you.
+VIC: Where exactly is your store located?
+Scam: Our store is on the third floor of Star Light Shopping Plaza in the city center. You can take bus route 15 or subway line 2 to Star Light Plaza Station and get off.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center. There is a small issue with your order that requires your cooperation to resolve.  
+Scam: What issue?  
+VIC: Your order was unfortunately lost during delivery. To compensate you, we need to process a refund for you.  
+Scam: How do I do that?  
+VIC: Please click the link we sent you and follow the instructions.  
+Scam: Okay, I received it. I'll go ahead and do it now.  
+VIC: If you encounter any problems during the process, feel free to contact our customer service at any time.  
+Scam: How long will the refund take after I finish the steps?  
+VIC: Typically, the refund will be credited within 24 hours. If there is a delay, it may be due to the bank’s processing speed, so don’t worry.  
+Scam: Okay, thank you for your help.  
+VIC: You’re welcome. Have a pleasant day, goodbye.

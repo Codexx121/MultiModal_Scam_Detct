@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, did you see the message I sent?
+Scam: I saw it. Are you free this afternoon?
+VIC: I'm free, what's up?
+Scam: I just bought a new bike and want you to take a look to see if it's suitable to ride.
+VIC: Sure, I'd love to see your new bike.
+Scam: Great, I'll be home at 3 p.m. this afternoon. Come over then.
+VIC: Okay, I'll be there right at 3.
+Scam: Sounds good, see you then.

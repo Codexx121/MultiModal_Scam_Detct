@@ -1,0 +1,11 @@
+VIC: Hello, may I ask if you are Zhang Wei?  
+Scam: It's me. Who are you?  
+VIC: I’m Li Hua, a client manager at the Bank of China. Our bank has recently launched a village credit loan with very favorable rates. Would you like to learn more?  
+Scam: Oh, a loan. I’m a bit tight on cash right now. Could you give me the details?  
+VIC: Of course. This credit loan requires no collateral, has a quick approval process, and the interest rate is as low as 4.8%. All you need to do is provide some basic information, and the application can be completed.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: Just provide your ID card, income proof, credit report, and fill out an application form. If you’re interested, you can add my WeChat first, and I’ll send you the checklist so you can prepare.  
+Scam: Add WeChat? Can’t I just go to the bank directly?  
+VIC: You can go to the bank directly, but it’s more troublesome—you’ll have to queue and make an appointment. Adding my WeChat allows me to pre‑screen your documents, saving you time and effort.  
+Scam: Okay, what’s your WeChat ID?  
+VIC: My WeChat is LH88888. Add me, and I’ll send you the checklist afterward.

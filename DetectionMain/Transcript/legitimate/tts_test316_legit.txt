@@ -1,0 +1,9 @@
+VIC: Hello?  
+Scam: Hello, where are you?  
+VIC: I just got to the station. Where are you?  
+Scam: I'm still on the way, probably another ten minutes.  
+VIC: Okay, stay safe. I'll be here waiting for you.  
+Scam: Got it, thanks. By the way, did you bring an umbrella? It might rain today.  
+VIC: I did, and you should bring one too.  
+Scam: Okay, see you in a bit.  
+VIC: See you soon.

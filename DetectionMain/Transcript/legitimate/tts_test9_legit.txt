@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: I bought that piece of clothing from your store yesterday, but the color is a bit off. Can I exchange it for a different color?  
+Scam: Sure, would you like to come to the store to exchange it, or would you prefer we arrange a courier for the exchange?  
+VIC: I’m not in a position to go out lately, so let’s do the courier.  
+Scam: Okay, just give me the address and we’ll arrange a courier as soon as possible.  
+VIC: The address is 100 Bayi Street, Xincheng District, apartment 301.  
+Scam: Got it, I’ve noted the address. Which color would you like to exchange to? We have blue, green, and gray available.  
+VIC: I’d like to switch to blue. Will you be able to handle the original item?  
+Scam: Of course, we’ll take care of it. We’ll ship the blue garment to you as soon as possible, and it should arrive within three days.  
+VIC: Okay, thank you.

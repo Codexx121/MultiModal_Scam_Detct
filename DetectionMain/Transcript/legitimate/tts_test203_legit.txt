@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiaolin. I booked your barber service earlier and would like to confirm the time.  
+Scam: Hi Xiaolin, this is Xiao Wang from the barber shop. Your appointment is scheduled for tomorrow at 3:30 p.m., correct?  
+VIC: Yes, yes, it’s at 3:30 p.m. tomorrow. Will it stay the same?  
+Scam: It won’t change. We’ve already reserved a spot for you. Just show up on time.  
+VIC: Okay, I’ll be at your shop around 3:20 p.m., a bit early, so I won’t be late.  
+Scam: That’s fine. Arriving early is fine; just walk straight in when you get there.  
+VIC: Great, thanks for confirming. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and drive safely.

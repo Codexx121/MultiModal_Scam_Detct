@@ -1,0 +1,12 @@
+VIC: Hello, hi.  
+Scam: Hello, hi.  
+VIC: I just saw your job posting and wanted to ask if you’re still hiring.  
+Scam: Yes, we’re still recruiting. Are you interested in applying?  
+VIC: Yes, I’d like to learn more about the specific job duties and requirements.  
+Scam: Sure. We mainly do market promotion, so we need good communication skills and a team‑work mindset.  
+VIC: I previously worked at a sales company and also did some customer service.  
+Scam: That’s great; we value that kind of experience. You can send me your résumé and we’ll arrange an interview.  
+VIC: Okay, my email is example@domain.com. I’ll send the résumé as soon as possible.  
+Scam: Got it, thank you. We’ll contact you if there’s any further news.  
+VIC: Thanks. I’ll hang up now. Goodbye.  
+Scam: Goodbye, and best of luck.

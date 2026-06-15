@@ -1,0 +1,10 @@
+VIC: Hello, this is the Agricultural Bank Tianhe Branch, I'm Manager Li.  
+Scam: Hello, what can I do for you?  
+VIC: We've recently launched a new wealth management product with very high returns and low risk. Would you like to learn more?  
+Scam: I actually have some extra cash right now; can you give me more details?  
+VIC: Certainly. This product is designed specifically for our bank's premium customers. To ensure the safety of your funds, we need you to download our dedicated app first, which will allow you to manage your investment more effectively.  
+Scam: Okay, how do I download the app?  
+VIC: It's very simple. Just click the link and follow the prompts to install it. After you click the link, a small window will pop up; follow the instructions and the download will complete smoothly.  
+Scam: Got it, I'll try it right away.  
+VIC: Great. If you have any questions, feel free to contact me. My phone number is 020-12345678. Wish you a successful investment!  
+Scam: Thank you, I'll keep that in mind.

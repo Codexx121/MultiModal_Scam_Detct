@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if your restaurant offers any vegetarian meal sets?
+Scam: Yes, we have a variety of vegetarian meal sets. You can choose according to your taste.
+VIC: Great, so how much does the vegetarian meal set cost?
+Scam: The vegetarian meal set is forty yuan per serving, including four vegetarian dishes and one staple food.
+VIC: That sounds good. What are your restaurant's opening hours?
+Scam: Our restaurant opens every day from 10 a.m. to 10 p.m.
+VIC: Alright, I'm planning to dine at your restaurant this weekend. Do I need to make a reservation in advance?
+Scam: We recommend making a reservation in advance, especially on weekends, as it tends to be quite busy. You can let me know the specific time, and I'll book it for you.
+VIC: Then could I reserve a table for this Saturday at 2 p.m.?
+Scam: Sure, I've made the reservation for you. See you then!

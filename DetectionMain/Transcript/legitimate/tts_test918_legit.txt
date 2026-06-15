@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask about your restaurant's specialty dishes and opening hours.
+Scam: Sure. Our specialties are Kung Pao chicken, spicy boiled fish, and dry pot bullfrog, all very popular with customers. We’re open from 10 a.m. to 10 p.m. every day.
+VIC: I’ll probably come around 5:30 p.m. Can I reserve a table for four?
+Scam: Yes, I’ve already set aside a spot for 5:30. Just come in when you’re ready.
+VIC: Thanks. I’d also like to know if you have any recommended drinks.
+Scam: We offer homemade lemonade and chilled plum soup—both are very refreshing, especially in summer.
+VIC: I’ll try your plum soup then.
+Scam: Great, the plum soup is very thirst‑quencher. Hope you’ll like it. See you at 5:30!

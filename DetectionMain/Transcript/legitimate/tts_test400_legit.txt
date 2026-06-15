@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I’d like to ask if you have any two‑person packages.  
+Scam: Hello, we do have a few two‑person packages, such as a couples package that includes two main dishes, a salad, and two drinks, priced at 250 yuan.  
+VIC: Sounds good. Can I choose the main dishes in that package?  
+Scam: Yes, you can choose from steak, salmon, roasted chicken, and other options. Pick whatever suits your taste.  
+VIC: Okay, can I book in advance?  
+Scam: Of course. Could you please give me your name and contact details so we can make a reservation?  
+VIC: My name is Li Hua, phone number 1381236789.  
+Scam: Got it, Mr. Li. Your reservation is set for tomorrow at 7 p.m. Please arrive on time.  
+VIC: Thank you. See you then.

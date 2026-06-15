@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to inquire about your taxi service.  
+Scam: Hello, pleased to assist you. What would you like to know?  
+VIC: I’d like to know how long it would take if I book a car now.  
+Scam: Where are you located exactly? That way I can give you a more accurate estimate.  
+VIC: I’m near Tiananmen Square.  
+Scam: Okay, based on that location, a driver should pick up the order and head out in about fifteen minutes.  
+VIC: If I want to book a luxury sedan, will the price be different?  
+Scam: Yes, luxury cars cost more. Specifically, the regular model is two yuan per kilometer, while the luxury model is four yuan per kilometer, and the base fare is higher as well.  
+VIC: Got it. How far in advance should I book a luxury car?  
+Scam: We recommend booking half an hour ahead to ensure the vehicle arrives on time. If you have special requests, you can also contact our customer service earlier.  
+VIC: Okay, thanks for your help.  
+Scam: You’re welcome. If you have any other questions, feel free to ask anytime. Have a pleasant trip!

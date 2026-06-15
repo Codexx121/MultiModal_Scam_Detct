@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: Hi, I have an appointment for a haircut tomorrow at 10 a.m.
+Scam: Sure, you're booked for 10 o'clock, right?
+VIC: Yeah, I might be a few minutes late, is that okay?
+Scam: No problem, as long as you're here by 10:20.
+VIC: Great, thanks. By the way, I'm getting a full haircut, how long will it take?
+Scam: A full haircut usually takes about forty minutes.
+VIC: Alright, I'll probably get there around 10:10.
+Scam: Sure, try to come a bit earlier if you can, 10:10 works.
+VIC: Okay, thanks. Goodbye.
+Scam: Goodbye.

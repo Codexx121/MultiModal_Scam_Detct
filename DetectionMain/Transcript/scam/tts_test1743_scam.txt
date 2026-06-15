@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. The item you purchased from our store was unfortunately lost in transit, and we need to process a refund for you.  
+Scam: Oh, really? What should we do?  
+VIC: Don't worry, we've located your order information. To expedite the process, we need you to provide your bank card number so we can transfer the refund directly to your card.  
+Scam: Okay, my bank card number is...  
+VIC: Got it. For security, we also need a verification code, which will be sent to your phone within a few minutes. Please check.  
+Scam: Okay, I received it; the code is...  
+VIC: Thank you. We've processed it, and the refund will arrive within 24 hours. If you have any questions, feel free to contact us.  
+Scam: Alright, thank you.  
+VIC: You're welcome. If you need any further assistance, you can add me on WeChat; my WeChat ID is...  
+Scam: Okay, I'll add you on WeChat.

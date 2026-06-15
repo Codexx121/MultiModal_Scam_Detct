@@ -1,0 +1,10 @@
+VIC: Hello, I’m Manager Zhang from Tianceng Bank. We have a very attractive loan service here—would you like to learn more?  
+Scam: Loan? I don’t need a loan right now.  
+VIC: That’s a pity. This loan is specifically designed for high‑quality clients, with large limits and low rates—perfect for your needs.  
+Scam: Sounds good, but I really don’t need it at the moment.  
+VIC: If you change your mind, feel free to contact us. By the way, we’re running a promotion: just download our app and you’ll get a free credit assessment.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely. Our app is officially certified and very secure. After downloading, you’ll also have access to more financial services and offers.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! Just click this link to download the app directly. The link is: [link not provided].  
+Scam: Okay, thanks.

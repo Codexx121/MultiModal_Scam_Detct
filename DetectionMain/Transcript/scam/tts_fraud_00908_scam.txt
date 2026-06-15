@@ -1,0 +1,9 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. During our routine check, we found that your account may have a security risk. To protect your funds, could you please provide your ID card number so we can verify the information?
+
+Scam: Oh, Xiao Li, hello. You say my account has a security risk? What should I do? I’m not very familiar with these matters. You want to verify my ID information— is that really okay? I’ve heard people say that such information shouldn’t be given to just anyone.
+
+VIC: Yes, sir, you’re right. Protecting personal information is important. But rest assured, we are a legitimate bank’s customer service. The system now shows multiple abnormal transactions on your account that must be dealt with immediately, or else you could suffer a loss. All you need to do is tell me the first six digits of your ID and your name, and I can temporarily freeze the account for you.
+
+Scam: I see what you mean. But I’m still a bit uneasy, since it involves my personal data. How about I first call my daughter and ask for her opinion? She’s more knowledgeable about these things. I’ll get back to you later. Is that okay?
+
+VIC: Sir, I understand your concerns, but the situation is urgent. Your account may already be under the surveillance of bad actors. If we don’t act immediately, your funds won’t be protected. Your daughter may not understand the specifics and could delay the process. Just trust me once, okay? I promise I’ll help you resolve this.

@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello, hi there.
+VIC: Is this Xiao Li?
+Scam: Yes, this is Xiao Li. Who's calling?
+VIC: It's Xiao Zhang. We attended that photography training together.
+Scam: Oh, right, I remember now. Xiao Zhang, hello. What can I do for you?
+VIC: Well, I just saw the camera you listed on the secondhand marketplace and wanted to ask about it.
+Scam: Oh, that camera. When did you see it?
+VIC: Just this afternoon. The price seemed pretty reasonable, so I wanted to ask about the condition.
+Scam: I've had it for a little over a year. It's still in pretty good shape — just a few minor scratches, but everything works fine. If you're interested, you can come take a look.
+VIC: Could I come by tomorrow afternoon to see it?
+Scam: Sure, sure. How about 3 PM tomorrow?
+VIC: 3 PM works. See you tomorrow then.
+Scam: Great, see you tomorrow.

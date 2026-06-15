@@ -1,0 +1,10 @@
+VIC: Hello, I saw a phone on your website and would like to learn more about it.  
+Scam: Hello, I'm glad to help you. Which phone would you like to know about?  
+VIC: The newest one, the model is Xingyao 30.  
+Scam: Xingyao 30, got it. This is our latest flagship phone, featuring a 6.5‑inch AMOLED display, a 48‑megapixel main camera, a 5000 mAh battery, and support for fast charging and wireless charging.  
+VIC: Sounds good. How much does it cost?  
+Scam: The official price of the Xingyao 30 is 3,999 CNY, but we’re currently running a promotion that gives you a 300 CNY discount.  
+VIC: There’s a discount too? When will I receive it?  
+Scam: If you place an order now, we’ll ship within 24 hours. Depending on your address, delivery usually takes two to three days.  
+VIC: Okay, I’ll place the order. Anything else I should be aware of?  
+Scam: Nothing special. Just make sure to fill in a clear shipping address and phone number when you order. If you have any questions, feel free to contact our customer service. Happy shopping!

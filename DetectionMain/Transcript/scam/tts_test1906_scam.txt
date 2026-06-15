@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hi, who are you?  
+VIC: I'm your old friend, Xiao Zhang. I've been working on a financial investment project lately, and the returns are very substantial. Would you be interested in learning more?  
+Scam: Oh, a financial project? What exactly is it?  
+VIC: Our project mainly involves investing in emerging tech companies. The returns are very high and the risk is low. All you need to do is download our app, register an account, and you can start investing.  
+Scam: Download the app? How do I do that?  
+VIC: Just click this link and you can download our official app directly. I'll send the link to your phone shortly.  
+Scam: Okay, send it over.  
+VIC: Sure, just a moment—I'll send it to you right away. After you download it, remember to register with your phone number. If you have any questions, just contact me.  
+Scam: Thanks, I'll download it in a bit.

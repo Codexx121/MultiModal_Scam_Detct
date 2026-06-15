@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from a courier company. You have a package that needs to be confirmed for delivery.
+Scam: Hello, what's going on with my package?
+VIC: Your package has arrived at a nearby station, and we'd like to confirm whether your address is accurate.
+Scam: The address should be correct; I've received packages there before.
+VIC: Alright, let me double-check on my end. Is your phone number 135-123-1456?
+Scam: Yes, that number is correct.
+VIC: Great, so your address and phone number are both confirmed. The package will be delivered this afternoon. Will you be home?
+Scam: I'll be home this afternoon, so you can deliver it then.
+VIC: Perfect, we'll arrange the delivery for this afternoon. If you have any questions, feel free to contact us anytime.
+Scam: Alright, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service of Xinwei Restaurant. You ordered a takeout from us a few days ago, and I'd like to ask if you're satisfied with our service and dishes.  
+Scam: Oh, hello, I remember that meal—it was pretty good, especially your mapo tofu, the flavor was great.  
+VIC: That's wonderful to hear, I'm glad you liked our food. How was the delivery speed and the service attitude?  
+Scam: The delivery was quite fast, and the service attitude was good too. I'm pretty satisfied.  
+VIC: Thank you very much for your feedback; we'll keep working to provide better service. By the way, do you have any suggestions for our menu?  
+Scam: I think you could add more vegetarian options; sometimes I don't eat meat and would like something lighter.  
+VIC: Hmm, that's a great suggestion. We'll consider adding more vegetarian dishes. Do you have any other questions or feedback?  
+Scam: No, I'm satisfied with your service and will order again next time.  
+VIC: Thank you for your support. We hope to serve you again soon. If you need anything, feel free to contact us anytime.  
+Scam: Okay, thanks, goodbye.

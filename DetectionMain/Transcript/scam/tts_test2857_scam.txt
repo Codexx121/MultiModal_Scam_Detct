@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, speaking.
+VIC: Hello, I'm a client manager from the Credit Department of Construction Bank. We noticed your credit standing is excellent and would like to invite you to our loan promotion.
+Scam: A loan? I don't need one.
+VIC: I understand. However, this promotion offers very favorable terms—low interest, simple procedures, and fast approval. You might want to consider it.
+Scam: Is it really that good?
+VIC: Absolutely. As long as you meet our criteria, you can easily obtain a loan. Just download our app, fill in some basic information, and we can start the review.
+Scam: Download the app? Where do I get it?
+VIC: You can search our bank's name in the app store and download the official app. To make it easier, I can send you a link that lets you download it directly with one click.
+Scam: Okay, send it to me.
+VIC: Sure, just a moment. I'll text you the download link. After you install it, feel free to contact me with any questions; I'll guide you through the whole process.

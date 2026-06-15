@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the subway station and I'm not sure which way to go.  
+Scam: Hello, which exit are you at?  
+VIC: I'm at Exit 2, but it looks different from the map.  
+Scam: Okay, after you come out of Exit 2, go straight for about a hundred meters; you'll see a big billboard, then turn right.  
+VIC: Got it. After I turn right, what next?  
+Scam: After turning right, walk about two hundred meters and you'll see a red building—that's our destination.  
+VIC: A red building, okay, I think I understand. Thanks for the directions.  
+Scam: You're welcome. If anything is still unclear, feel free to contact me.  
+VIC: Will do. Thanks again, goodbye.  
+Scam: Goodbye, take care on the way.

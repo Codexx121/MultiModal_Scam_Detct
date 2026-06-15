@@ -1,0 +1,9 @@
+VIC: Hello, this is the property management customer service. I'd like to confirm the water and electricity inspection for tomorrow. Will you be home?
+Scam: Yes, I'm at home. What time will you come?
+VIC: It's scheduled between 9 am and 11 am. If you have other arrangements, we can adjust.
+Scam: Any time between 9 and 11 works. Do I need to prepare anything?
+VIC: No special preparation is needed. We'll just check the water and electricity safety to ensure there are no hazards.
+Scam: Okay, I'll be home at 9 am tomorrow and wait for you.
+VIC: Great, thank you for your cooperation. If you have any issues, you can contact the property office at any time.
+Scam: Alright, thanks. Goodbye.
+VIC: Goodbye, and have a pleasant day.

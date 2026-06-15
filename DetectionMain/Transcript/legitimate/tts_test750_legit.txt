@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'm looking to buy a new phone soon. Could you help me check some options?  
+Scam: Hello, Xiao Li, of course. What kind of phone are you looking for? Any specific requirements?  
+VIC: I want one with strong battery life, smooth gaming performance, preferably a brand‑new model.  
+Scam: Sure, based on your needs I have a few phones to recommend. For example, the latest Xiao Ming Phone Pro—it not only has great battery life but also excellent gaming performance.  
+VIC: Xiao Ming Phone Pro sounds good. How's the camera on that phone?  
+Scam: Its camera is fantastic too, with a quad‑rear setup and a main sensor up to 100 megapixels, perfect for photography enthusiasts.  
+VIC: What's the price for this phone?  
+Scam: It's priced at 3,800 yuan, and there's a promotion right now that includes a free pair of earphones and a phone case.  
+VIC: That sounds great. Let me think it over and call you tomorrow to confirm, okay?  
+Scam: Absolutely. Feel free to contact me whenever you're ready, and I'll reserve the phone for you.

@@ -1,0 +1,14 @@
+VIC: Hello, is this Ms. Li?  
+Scam: Hello, this is me.  
+VIC: I’m Manager Zhao from Industrial and Commercial Bank. Congratulations—you’ve been selected as one of our premium clients and can enjoy our special financial services.  
+Scam: Oh, really?  
+VIC: Yes, I can help you apply for an unsecured loan with a very favorable interest rate. All we need is some personal information.  
+Scam: That sounds good; I do need some cash flow right now.  
+VIC: Great. To complete the application, I’ll need your ID number and bank account details.  
+Scam: Okay, I can provide that.  
+VIC: There’s one more step: you’ll need to download our latest app to finish the identity verification. Is that okay?  
+Scam: Sure, what’s the app called?  
+VIC: The app is called “Jinrong Kuailai.” You can search for it in the app store.  
+Scam: Okay, I’ll download it right away.  
+VIC: Thank you for your cooperation. If you have any questions after downloading, feel free to contact me directly.  
+Scam: Okay, thanks, Manager Zhao.

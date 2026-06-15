@@ -1,0 +1,2 @@
+VIC: Hello, I'm a customer service representative from XX Bank. Your account has recent abnormal transaction records, and for the safety of your funds, we need to conduct an identity verification. Are you available now?  
+Scam: Hello, I haven't really used my bank card lately, and I haven't received any text message notifying me of any abnormalities. Could this be a mistake?

@@ -1,0 +1,11 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, I’m a customer service representative from Oasis Bank. Do you have any funding needs recently?  
+Scam: Not at the moment. Are you a legitimate bank?  
+VIC: Of course, we’re a legitimate bank. We currently have a special loan program that’s easy to qualify for if you have a stable source of income.  
+Scam: Sounds good. How does it work?  
+VIC: It’s very simple. Just download our official app, fill in some basic information, and you can apply quickly.  
+Scam: Download an app? Is it safe?  
+VIC: Absolutely safe. Our app has passed national information security certification. You can find it in the app store under “Oasis Bank,” or click the link I’ll send you to download directly.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you have any questions, feel free to contact me. Good luck with your application.

@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Li from the delivery center. The fresh produce you ordered has arrived. Would you be able to pick it up?
+Scam: Hi, Xiao Li. I'm not at home right now. Could you leave it at the door for me?
+VIC: Of course, but to keep the produce fresh, it’s best if you come by as soon as possible.
+Scam: Okay, I should be home in about half an hour. Is that fine?
+VIC: That works. I’ll be waiting for you. If anything changes, just give me a call. My number is 554433221.
+Scam: Got it. I’ll head back as soon as I can. Thanks for understanding.
+VIC: No problem—this is what we’re here for. If you need anything else, just let me know.
+Scam: Thanks again. See you later.
+VIC: Take care on the way.

@@ -1,0 +1,11 @@
+VIC: Hello, I didn't see you at the subway station. Did you arrive?  
+Scam: I just got out of the subway station. Which exit are you at?  
+VIC: I'm at Exit A, but I didn't see any obvious subway signs. Did I go to the wrong place?  
+Scam: Stand by the traffic lights and wait for me. I'll be there shortly.  
+VIC: Okay, I see the traffic lights. I'll wait for you on the bridge.  
+Scam: Alright, I'm almost there. Don't walk away.  
+VIC: Okay, I'll wait for you here.  
+Scam: Did you call a taxi?  
+VIC: I called a shared ride. It's already arrived, but the driver can't find me.  
+Scam: Are you far from the traffic lights? I'm almost there.  
+VIC: I'm just past the traffic lights a little. If you see the bridge, you're in the right place.

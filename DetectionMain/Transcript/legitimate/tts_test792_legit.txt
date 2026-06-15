@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Are you Xiao Zhang?  
+Scam: Yes, hello, Xiao Li.  
+VIC: How have you been? I heard you recently changed jobs?  
+Scam: Yeah, I just switched. I'm now at a new company and still getting used to it.  
+VIC: That's good. How's the compensation at the new place?  
+Scam: It's decent. The salary is a bit higher than before, but the work pressure is a little greater.  
+VIC: Even with the pressure, take care of yourself. Is your work schedule fixed over there?  
+Scam: Most of the time it is fixed, though sometimes I have to work overtime.  
+VIC: Make sure you rest and don't overwork yourself.  
+Scam: Thanks for your concern; I'll keep that in mind.

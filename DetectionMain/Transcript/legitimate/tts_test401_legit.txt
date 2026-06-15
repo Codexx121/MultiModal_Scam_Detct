@@ -1,0 +1,10 @@
+VIC: Hello, is there anyone here who sells fruit?
+Scam: Hi, we have fresh fruit here. What would you like to buy?
+VIC: I'd like to buy some apples. Do you have Red Fuji apples?
+Scam: Yes, our Red Fuji apples are very popular—fresh and sweet.
+VIC: What’s the price?
+Scam: Red Fuji apples are 10 yuan per pound right now, pretty reasonable.
+VIC: I’d like to buy five pounds. Can you deliver to my home?
+Scam: Of course. We offer delivery service. What’s your address?
+VIC: The address is Sunshine Garden Community, Building 2, Unit 3, Room 602.
+Scam: Got it. I’ll note that down. It should arrive in about half an hour.

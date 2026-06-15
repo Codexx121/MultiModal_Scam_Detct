@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management of the community. I'd like to confirm whether your home's water pipe has been repaired.  
+Scam: Hello, not yet. I haven't been home these past few days, so I haven't had a chance to take care of it.  
+VIC: Could you handle it as soon as it's convenient for you? We're worried it might leak and affect the unit below.  
+Scam: Okay, I understand. I'll find time to go home and take care of it as soon as possible.  
+VIC: If you need any assistance from our property management, you can contact us at any time.  
+Scam: Thanks, I'll consider that. By the way, why haven't I paid this month's property fee yet?  
+VIC: Your property fee for this period is indeed unpaid. You can pay through our WeChat public account or come directly to the property office.  
+Scam: Okay, got it. I'll pay as soon as possible.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact us anytime.  
+Scam: Alright, thanks for the reminder. Goodbye.

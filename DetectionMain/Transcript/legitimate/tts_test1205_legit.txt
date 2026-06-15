@@ -1,0 +1,10 @@
+VIC: Hello, has my package arrived?
+Scam: Hello, your package has arrived. You can pick it up at the property management center.
+VIC: Okay, is it convenient to go get it now?
+Scam: Yes, the property management center is open right now.
+VIC: I'll be there in about ten minutes, is that okay?
+Scam: Of course, we'll be waiting for you at the property management center.
+VIC: Okay, where is the property management center?
+Scam: It's right at the entrance of the community, the first building on the right.
+VIC: Okay, I know where it is, thank you.
+Scam: You're welcome, feel free to contact us if you have any questions.

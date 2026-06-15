@@ -1,0 +1,13 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, do you have any haircut appointments available on Saturday?
+Scam: Yes, we do. What time slot would you like to book?
+VIC: Would around 3 PM work?
+Scam: 3 PM is fine, but we recommend arriving a little earlier to avoid traffic.
+VIC: Got it, so I'll arrive around 2:40 PM.
+Scam: Alright, 2:40 PM. We'll hold the spot for you here.
+VIC: Thanks. So I can just show up then?
+Scam: Yes, just let the front desk know the name on your appointment when you arrive, and we'll take care of everything.
+VIC: Alright, thanks. See you Saturday then.
+Scam: Sure, see you Saturday. Hope you have a great experience. Bye.
+VIC: Bye.

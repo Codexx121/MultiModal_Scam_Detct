@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, what can I do for you?  
+VIC: Mr. Zhang, I'm a client manager at Huaxia Trust. We’ve just launched a special investment product with a very high return, better than anything on the market. Would you be interested in learning more?  
+Scam: An investment product? I’ve actually been looking to invest lately. Tell me about it.  
+VIC: Sure, Mr. Zhang, this product is operated through a dedicated app—very convenient and fast. You can download our official app first; I’ll send you a download link, and you can click it whenever it’s convenient for you.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe, Mr. Zhang. We’re a legitimate institution, and this app was developed specifically for this product. After you download it, I’ll guide you through the process.  
+Scam: Alright, send me the link.  
+VIC: Okay, Mr. Zhang, just a moment—I’ll send it right away. However, to ensure your account’s security, you’ll need to provide a verification code that will be sent to your phone. Just tell me the code, and I can complete the verification.  
+Scam: Fine, I’ll wait for the code.

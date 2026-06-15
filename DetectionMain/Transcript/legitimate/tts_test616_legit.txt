@@ -1,0 +1,12 @@
+VIC: Hey, hello, this is Xiao Wang. Are you there?  
+Scam: Hi, Xiao Wang. I'm here. What's up?  
+VIC: Well, I just wanted to ask if you’re free this weekend?  
+Scam: This weekend, I’m free on Saturday, but on Sunday I have to meet a friend.  
+VIC: That’s great. How about we go hiking together on Saturday?  
+Scam: Hiking sounds good, but I’m not very good at it. Will it be too tiring?  
+VIC: It won’t be. It’s a relaxed activity, the mountain isn’t very high, and we’ll take it slow.  
+Scam: Okay, since you say it won’t be tiring, I’ll give it a try. What time should we leave?  
+VIC: Let’s meet at the foot of the mountain at 9 a.m. How does that sound?  
+Scam: 9 a.m. works. I’ll be there on time. Anything else I need to bring?  
+VIC: Just bring some water and snacks, and wear comfortable shoes. See you on Saturday!  
+Scam: Okay, see you Saturday. Thanks for inviting me.

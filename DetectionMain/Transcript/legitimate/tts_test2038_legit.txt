@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to ask if your house is still available for rent?  
+Scam: Hi, there is still one room available. Are you looking to live alone or share with someone?  
+VIC: My partner, our two children, and I would like to live together.  
+Scam: Oh, I see. That particular unit might not be suitable for a family; it’s better suited for a single person or a couple.  
+VIC: That’s a pity. Do you have any other units that would be suitable for a family?  
+Scam: Yes, we do. Those units face south, have a simpler décor, and the prices may differ.  
+VIC: South-facing units sound good. Roughly how much would they cost per month?  
+Scam: South-facing units are about 700 to 800 a month. I’ll need to confirm the exact price.  
+VIC: How big is the place? Is it comfortable?  
+Scam: That unit is quite spacious, with a large living room, so it should be suitable for your family of four.  
+VIC: Okay, please confirm the price for me and let me know.  
+Scam: Sure, just hold on a moment. I’ll check right now and call you back as soon as I have the details.

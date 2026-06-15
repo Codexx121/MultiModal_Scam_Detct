@@ -1,0 +1,10 @@
+VIC: Hello, are you Mr. Li?  
+Scam: Yes, I am. Who am I speaking with?  
+VIC: I'm Xiao Zhang, a client manager at Zhongxing Bank. We noticed you have a registered company under your name. Do you currently have any cash‑flow needs?  
+Scam: Not at the moment.  
+VIC: Alright, we have a special startup loan that's perfect for small‑ and medium‑sized business owners—high limits, low rates, fast approval. If you ever need it, you might consider it.  
+Scam: Sounds good, but I'm not familiar with this. What do I need to do?  
+VIC: It's very simple. Just download our bank's official app, register an account, and fill out a loan application. A dedicated client manager will follow up with you.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe—it's our official channel, no issues at all. And if you download and register now, we can also give you a small interest‑free loan as a new‑user benefit.  
+Scam: Okay, I'll give it a try.

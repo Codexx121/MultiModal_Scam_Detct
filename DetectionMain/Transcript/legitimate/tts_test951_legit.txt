@@ -1,0 +1,11 @@
+VIC: Hello, this is Meituan customer service. You previously booked a restaurant on our platform, and I’d like to confirm your reservation details.  
+Scam: Hi, you sent a text saying my reservation has changed—what’s going on?  
+VIC: Yes, due to interior renovations at the restaurant, the original seating needs to be adjusted. We’ve arranged another private room for you, which has a better environment. Does that work for you?  
+Scam: The private room is fine, but what about the price?  
+VIC: The cost of the private room is the same as your original booking; there will be no additional charge.  
+Scam: Okay, that’s fine.  
+VIC: Great. Also, because of the seating change, we can offer you a complimentary appetizer. We hope you’ll enjoy it.  
+Scam: That’s wonderful, thank you.  
+VIC: You’re welcome. If you need any further assistance, feel free to contact us. Enjoy your meal!  
+Scam: Thank you, goodbye.  
+VIC: Goodbye.

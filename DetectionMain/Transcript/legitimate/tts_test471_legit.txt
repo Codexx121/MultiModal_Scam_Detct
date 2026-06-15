@@ -1,0 +1,10 @@
+VIC: Hello, are you there?  
+Scam: I'm here, I'm at the subway station exit, but I don't see you.  
+VIC: I just arrived too. Look, I'm on the east side of the station.  
+Scam: Oh, the east side of the station. I see a sign that says East Exit.  
+VIC: Yes, that's it. Head that way.  
+Scam: Got it, I'm heading over now, wait a moment.  
+VIC: Sure, I'll wait here.  
+Scam: I see you, just ahead.  
+VIC: Right, I'm here. Let's go, let's get something to eat.  
+Scam: Okay, what do you feel like eating today?

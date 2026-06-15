@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Hello.
+VIC: Hello, I'm a server at a local restaurant. I was wondering if you're free this weekend? Our restaurant just opened and we're having a tasting event.
+Scam: Oh, really? When does the tasting event start?
+VIC: The event starts at 10 a.m. on Saturday and runs until 9 p.m. You can come by whenever it's convenient for you.
+Scam: Sure, would it be okay if I come by around 2 p.m.?
+VIC: Of course, we'll still be in the event period at 2 p.m. Just come over and I can take you directly.
+Scam: That's great, thanks for the invitation.
+VIC: You're welcome. See you then.
+Scam: Sure, see you then.

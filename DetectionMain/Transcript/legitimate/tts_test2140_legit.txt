@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hi, hello.
+VIC: May I ask if you are Xiao Li's tutor?
+Scam: Yes, I am. Are you Xiao Li's parent?
+VIC: Yes, I am. I'd like to know how Xiao Li has been doing this week.
+Scam: Sure, Xiao Li has performed quite well this week; he completes his homework on time, though he still has some difficult math problems that need extra practice.
+VIC: That's great, thank you for the feedback. How is his tutoring schedule each day?
+Scam: We usually meet from 4 p.m. to 6 p.m.; he has more energy during that time.
+VIC: Got it, thanks. If he encounters a tough problem, how do you help him?
+Scam: I first let him try to solve it on his own, then give appropriate hints to ensure he understands and masters the solution method.
+VIC: That approach is really good. Is there anything else I should do?
+Scam: You can encourage him to do more practice problems, especially in math, which will help improve his grades.
+VIC: Okay, I'll keep that in mind. Thanks again for your help.
+Scam: You're welcome, let's work together.

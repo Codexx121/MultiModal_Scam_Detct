@@ -1,0 +1,14 @@
+VIC: Hello, how are you?  
+Scam: Hello, who is this?  
+VIC: I'm Xiao Wang. I'd like to inquire about your birthday cakes; I'm planning to celebrate a friend's birthday.  
+Scam: Hello, Mr. Wang. We have a wide variety of birthday cakes—fruit cakes, chocolate cakes, and cream cakes. Which flavor does your friend prefer?  
+VIC: He probably likes fruit cake. How much does your fruit cake cost?  
+Scam: Our eight‑inch fruit cake is 260 yuan, and the ten‑inch one is 320 yuan.  
+VIC: Can you make it cheaper? After all, I'm a long‑time customer.  
+Scam: Mr. Wang, as a loyal customer, we can discount the eight‑inch to 250 yuan and the ten‑inch to 295 yuan. That's the lowest we can go.  
+VIC: Then I'll take an eight‑inch one. Can you deliver it?  
+Scam: Sure. When would you like it delivered?  
+VIC: The day after tomorrow at 5 p.m., to Lanhu Community.  
+Scam: Got it—delivery at 5 p.m. the day after tomorrow to Lanhu Community. Anything else you'd like to add?  
+VIC: Nothing for now, thanks.  
+Scam: You're welcome. If you have any questions, feel free to contact us. Happy birthday to your friend! Goodbye.

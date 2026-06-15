@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service manager from XYZ Bank. We have a special loan offer—do you have any cash flow needs at the moment?  
+Scam: Loans? I'm fine for now, but if there are good terms, let me know.  
+VIC: This loan offers an annual interest rate as low as 0.3%, requires no collateral, and the approval process is very fast—funds can be credited the same day.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: Just a photo of the front and back of your ID card, plus a photo of your bank card. We’ll submit the application in our system for you.  
+Scam: I see. How do I submit these documents?  
+VIC: First add me on WeChat. Once you’ve added me, I’ll send you a link. Click the link and follow the prompts to upload your documents.  
+Scam: I can add you on WeChat. Send me your QR code first.  
+VIC: Sure, just a moment—I’ll send it to you now.  
+Scam: Got it, I’ll add you right away.

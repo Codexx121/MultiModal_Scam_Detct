@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. Are you there?
+Scam: Hello, Xiao Wang, I'm here. What's up?
+VIC: I wanted to ask if you're free tomorrow. Our company has a team‑building event and needs some volunteers.
+Scam: I should be free tomorrow. What exactly is the event?
+VIC: We're planning to go to a farm outside the city, organize some outdoor games and teamwork activities, mainly to boost team cohesion.
+Scam: Sounds fun. What can I help with?
+VIC: Mainly on‑site coordination and organizing the activities, like handing out supplies and keeping order.
+Scam: No problem, I can be there at 2 p.m. tomorrow afternoon. Do I need to bring anything?
+VIC: Just bring water and some sunscreen; we'll take care of everything else.
+Scam: Got it. See you at 2 p.m. tomorrow afternoon.

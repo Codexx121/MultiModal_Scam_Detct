@@ -1,0 +1,10 @@
+VIC: Hello, are you there? Have you arrived?  
+Scam: Hello, I just got off the train. How about you?  
+VIC: I'm waiting for you outside the station. Have you come out?  
+Scam: I'm out. Where are you waiting?  
+VIC: I'm on the right side of the exit, next to a big billboard. You'll see me as soon as you step out.  
+Scam: Okay, I see it. I'll head over right away.  
+VIC: When you come out, walk to the right. I'll be waiting on this side.  
+Scam: Got it. I'm on my way.  
+VIC: Alright, I'll be here waiting. Be careful on the way.  
+Scam: Thanks, you stay safe too.

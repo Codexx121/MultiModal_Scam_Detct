@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hi, I'm doing well, how about you?
+VIC: I'm good too, work has been pretty busy lately.
+Scam: Yeah, there's been a lot of overtime recently. Have you eaten dinner yet?
+VIC: Not yet, I'm just looking for a place to eat. Do you know any good restaurants nearby?
+Scam: There are a few pretty good ones. Do you want Chinese or Western food?
+VIC: I'd like some Chinese food, something light.
+Scam: Then you could try "Qing Ya Xuan" — their dishes have a light flavor and the atmosphere is nice too.
+VIC: Great, thanks for the recommendation. I'll go try it later.
+Scam: You're welcome. I hope you'll like it. Let me know how it was after you've eaten.

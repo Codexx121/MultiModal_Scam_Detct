@@ -1,0 +1,15 @@
+VIC: Hello, this is Xiao Zhang from the bank's customer service. Are you available to talk right now?  
+Scam: Hmm, I'm free. What's this about?  
+VIC: We just launched a very attractive loan program—low interest, fast approval—perfect for valued customers like you.  
+Scam: Oh, really? I’m currently fine with my finances, so I don’t need a loan.  
+VIC: That’s great to hear. Still, this opportunity is rare; if you ever need it in the future, you might want to consider it.  
+Scam: Okay, if I do need it later, how do I get in touch with you?  
+VIC: You can call our customer hotline directly, or add me on WeChat—I’ll be ready to help you anytime.  
+Scam: Adding on WeChat—would that be inconvenient?  
+VIC: Not at all. It’s actually more convenient and faster, and I can send you detailed information right away, including the loan process and required documents.  
+Scam: Alright, how do I add you on WeChat?  
+VIC: Just search for my phone number on WeChat; that’s my WeChat ID. When you add me, please note your name so I can recognize you.  
+Scam: Okay, I’ll give it a try. Thanks.  
+VIC: You’re welcome. If you have any questions, feel free to contact me anytime. Have a great day!  
+Scam: Thank you, goodbye.  
+VIC: Goodbye.

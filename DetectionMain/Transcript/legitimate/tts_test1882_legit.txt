@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I saw the refrigerator in your store yesterday and would like to ask about the exact price and after‑sales service.  
+Scam: Hi, Xiao Ming. I’m customer service Xiao Zhang. The refrigerator you looked at yesterday costs 2,388 yuan. We offer a five‑year warranty, and we can also provide on‑site installation if you need it.  
+VIC: Oh, I see. Does the on‑site installation cost extra?  
+Scam: If you’re within the city limits, the installation is free. Outside the city, we may charge a transportation fee.  
+VIC: If I place an order now, how long will it take to be delivered?  
+Scam: If you order now, we’ll arrange delivery within two business days. You can contact the delivery person in advance to confirm the exact time.  
+VIC: Okay, I’ll place the order now. Do you accept WeChat Pay?  
+Scam: Yes, we accept WeChat Pay, Alipay, and bank card payments. You can choose whichever is most convenient for you.  
+VIC: I’ll use WeChat Pay. Will you send me a confirmation after the payment is successful?  
+Scam: Yes, after the payment is confirmed we’ll send an order confirmation to your phone. Keep an eye out for the text message.

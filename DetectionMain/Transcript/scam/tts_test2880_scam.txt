@@ -1,0 +1,10 @@
+VIC: Hello, this is the credit card center of ×× Bank, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we noticed you haven't been using your credit card much lately. To thank you for your continued support, we have a special promotion that can increase your credit limit for free, up to a maximum of 100,000. Are you interested in learning more?  
+Scam: Increasing the credit limit sounds good. How does it work?  
+VIC: It's very simple. Just click the link we send you, fill in some personal information, and once we approve it, your limit will be automatically increased.  
+Scam: Is that link safe?  
+VIC: Absolutely safe—it's our official link, you can trust it. To make it easier for you, I'll add you on WeChat and send it there; that's quicker.  
+Scam: Alright, add me on WeChat. My phone number is 13812345678.  
+VIC: Okay, I'll add you right away. Please accept the request shortly. Also, if you have any questions, feel free to contact me directly and I'll give you a detailed answer.  
+Scam: Okay, thank you.

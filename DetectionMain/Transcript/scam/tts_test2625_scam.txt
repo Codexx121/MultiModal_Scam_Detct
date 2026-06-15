@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Shenzhen Rural Commercial Bank. I'd like to confirm whether you received the text message we sent recently.  
+Scam: Hello, I don't think I got your message. What's going on?  
+VIC: Oh, that might be due to a system issue, so the message wasn't sent successfully. We have a special loan promotion right now with a very low interest rate and fast approval. Would you be interested in learning more?  
+Scam: A loan? I do have some funding needs lately. Could you give me the details?  
+VIC: Certainly. This loan product is perfect for high‑quality customers like you—low interest, no collateral, and funds can be disbursed as early as the same day. To make the application easy, you can click our official link and fill in some basic information.  
+Scam: Official link? Could you tell me the URL?  
+VIC: Sure, I'll send you a text message right away with the link included. Just click it and follow the prompts.  
+Scam: Okay, I'll wait for the text.  
+VIC: The message has been sent successfully. Please check it and proceed as soon as possible. If you have any questions, feel free to call our customer service hotline.  
+Scam: Thanks for your help. I'll take care of it right away.

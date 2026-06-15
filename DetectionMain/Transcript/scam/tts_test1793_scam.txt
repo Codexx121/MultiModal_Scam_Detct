@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve discovered that one of your packages may have been damaged during transit. To protect your rights, we can apply for a full refund on your behalf.  
+Scam: Really? That’s great—I’ve actually been waiting for a package that never arrived.  
+VIC: Okay, to process the refund I’ll need your name, phone number, and bank card number so we can transfer the money to your account.  
+Scam: Sure, my name is Li Min, my phone number is 13812345678, and my bank card number is 6222 0801 2345 6789.  
+VIC: Thank you, Mr. Li. I’ve recorded your information. For security, please enter a one‑time mobile verification code. I’ll send a text to the number you provided.  
+Scam: Okay, I’ll wait.  
+VIC: The verification code has been sent—please check your messages. Once you enter the code, we’ll process your refund immediately.  
+Scam: Got it, the code is 123456.

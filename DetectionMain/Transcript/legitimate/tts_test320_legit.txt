@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiao Zhang. I'd like to ask about your menu—could you give me an introduction?  
+Scam: Hello, Xiao Zhang, pleased to serve you. Our specialties include braised pork, steamed fish, and Kung Pao chicken; all are very popular.  
+VIC: Sounds great. I plan to come here with friends this weekend. Do I need to make a reservation in advance?  
+Scam: Absolutely. Weekends are busy, so to ensure you have a good dining experience, we recommend booking ahead.  
+VIC: Okay, I'd like to reserve a table for Saturday night at 6 p.m., is that possible?  
+Scam: Yes, Xiao Zhang. Your table for Saturday at 6 p.m. has already been reserved. Just come over when you’re ready.  
+VIC: Great, thanks for your help. See you on Saturday!  
+Scam: You're welcome. See you Saturday, and enjoy your meal!

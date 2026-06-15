@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, is this Li Ming?
+Scam: Yes, who is this?
+VIC: This is Zhang Wei. We talked on the phone before—remember? I'm the customer service representative handling small loans.
+Scam: Oh, I recall a bit. Do you have any new services over there?
+VIC: Actually, we’ve just launched a special loan promotion with a very low interest rate, fast approval, no collateral—perfect for short‑term cash flow.
+Scam: Sounds good. How does it work?
+VIC: Just download our official app, register, and fill in some basic information. A dedicated reviewer will assess your application, and once approved, the funds can be transferred as early as the same day.
+Scam: Download the app? Where do I get it?
+VIC: You can click the link I sent you to download the official app. It’s very straightforward.
+Scam: Okay, I’ll give it a try.
+VIC: Great. If you have any questions, feel free to contact me. Good luck with the process!

@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, are you inquiring about tomorrow's weather?
+VIC: Yes, I'd like to know if it's going to rain tomorrow. I'm planning to go out and have some fun.
+Scam: Tomorrow's weather forecast shows it will be sunny with no rain, perfect for going out.
+VIC: That's great, thank you. I have another question — how do I get to the nearest bus stop?
+Scam: From where you are now, go straight along this road for about five hundred meters, then turn right at the intersection, and after another two hundred meters you'll be there.
+VIC: Okay, I've got it. Thank you.
+Scam: You're welcome. If there's anything else I can help you with, feel free to ask.
+VIC: Alright, thank you. Goodbye.
+Scam: Goodbye, have a great time.

@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your housekeeping services.  
+Scam: Hello, I'm a customer service representative for housekeeping. How can I help you?  
+VIC: I'd like to know about your hourly worker service—how is it priced?  
+Scam: Our hourly service is charged at 30 yuan per hour, with a minimum booking of two hours.  
+VIC: If I need the kitchen and bathroom cleaned, how long should I book?  
+Scam: Cleaning the kitchen and bathroom usually takes three to four hours, depending on the specifics.  
+VIC: I see. Can you take bookings every day?  
+Scam: Yes, we accept bookings daily, but we need to be notified one day in advance.  
+VIC: Okay, I'd like to book for this Friday from 2 p.m. to 5 p.m.  
+Scam: Done. We've scheduled an hourly worker for you this Friday from 2 p.m. to 5 p.m.; a staff member will contact you beforehand to confirm the details.  
+VIC: Thank you, see you then.  
+Scam: You're welcome. We look forward to serving you. Goodbye.

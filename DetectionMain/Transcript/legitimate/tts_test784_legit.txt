@@ -1,0 +1,10 @@
+VIC: Hello, is your restaurant still open?  
+Scam: Hello, we are still open. Would you like to come in for something to eat?  
+VIC: I'd like to reserve a table for about two people around 7 p.m.  
+Scam: Sure, a table for two at 7 p.m. can be reserved for you. Any special requests?  
+VIC: Well, my friend is a vegetarian. Do you have a vegetarian menu?  
+Scam: Yes, we have a dedicated vegetarian menu. You can review it in advance and pick the dishes you like.  
+VIC: That's great. Could you send your vegetarian menu to my email?  
+Scam: Of course, what's your email address?  
+VIC: My email is example@example.com.  
+Scam: Got it, I'll send the vegetarian menu to your inbox right away. See you at seven.

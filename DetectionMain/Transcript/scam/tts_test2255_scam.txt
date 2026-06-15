@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from the bank loan center. Do you have any cash flow needs recently?  
+Scam: Hi, I don't have that need at the moment.  
+VIC: Okay, we have a special loan program here—no collateral, low interest, fast approval. If you're interested, you can learn more.  
+Scam: That sounds good. How do I apply?  
+VIC: Great! Just download our bank's official app, register, and fill out your personal information. You'll see the loan options there.  
+Scam: The official app? How can I be sure it's really yours?  
+VIC: You can download it from our official website or scan the QR code I send you—this is safer.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. If you have any questions, feel free to contact me. My phone number is 131-123-31123.  
+Scam: Thank you for your help.

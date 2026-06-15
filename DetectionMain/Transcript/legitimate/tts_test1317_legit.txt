@@ -1,0 +1,12 @@
+VIC: Hello, hi, boss.
+Scam: Hey, hello.
+VIC: I saw your job posting on 58.com. What exactly does the job involve?
+Scam: It's mainly day-to-day care at a pet shop, including feeding the pets, cleaning, and some basic grooming tasks.
+VIC: Oh, that sounds like a nice job. How is the pay?
+Scam: The salary is 3,500 a month, with meals and accommodation included, and four days off each month.
+VIC: What are the working hours like?
+Scam: Generally from 8 a.m. to 6 p.m., with a two-hour lunch break in between.
+VIC: Got it. Do I need to provide any documents?
+Scam: You'll need to provide your ID card and a health certificate. We need to ensure the safety and well-being of the pets here.
+VIC: Understood. Can I come in for an interview tomorrow?
+Scam: Of course, come by at 10 a.m. tomorrow. I'll be waiting for you here.

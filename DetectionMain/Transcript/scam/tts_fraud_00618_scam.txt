@@ -1,0 +1,4 @@
+VIC: Hello, this is the customer service center of XX Bank, and I am Xiao Zhang. We have detected abnormal activity on your account, and to ensure the safety of your funds, we need your cooperation for verification. Can you provide some information now?  
+Scam: Oh, I see. I haven't really used that account lately... But what information do you need from me? Will it interfere with my class?  
+VIC: It won't take long—just a few minutes. We only need to confirm your name, ID number, and the date of your most recent transaction, so we can ensure your account is secure. Can you provide that information?  
+Scam: Name and ID number... (hesitates a bit) I think my most recent transaction was last month. But first I need to ask, are you really from XX Bank? How can I confirm that you are a genuine customer service representative?

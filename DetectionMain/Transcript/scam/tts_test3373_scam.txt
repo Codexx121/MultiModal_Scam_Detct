@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hello, I'm Manager Wang from Rural Commercial Bank. Our bank has just launched a low‑interest loan product—do you have any financing needs?
+Scam: Oh, a loan. Actually, I do have a place where I need some money right now.
+VIC: Great. This loan has a very low rate and a fast approval process. You just need to fill in some basic information and you’ll get an approval decision immediately.
+Scam: That sounds convenient. What do I need to do?
+VIC: Just click the link we send you and fill out the application online.
+Scam: Okay, how do I get the link?
+VIC: Hold on a moment; I’ll text you the link. Once you receive it, click it and follow the prompts.
+Scam: All right, I’ll wait for the text.
+VIC: Once you get the SMS, if you have any questions, feel free to contact me. My phone number is 0760‑1320‑588. Good luck with your application, goodbye.
+Scam: Okay, thank you, goodbye.

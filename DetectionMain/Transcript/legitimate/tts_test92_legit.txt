@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I just walked around the entrance of your shop but couldn't find it. Could you give me directions?  
+Scam: Hello, Mr. Wang, I'm Xiao Li. Where are you right now? I'll guide you.  
+VIC: I'm across from Dahua Supermarket, the one with the red sign.  
+Scam: Okay, walk along the left side of Dahua Supermarket, turn right at the first intersection, go straight for about fifty meters, and you'll see a small alley with a green sign. My shop is on the right side at the entrance of that alley.  
+VIC: Got it. How long will it take to get there?  
+Scam: If you follow my route, it should take about three minutes.  
+VIC: I'm heading out now. Does your system show I have two minutes left?  
+Scam: Yes, if you walk a bit faster, you should be there in two minutes.  
+VIC: Great, I'm on my way. Thanks for your help.  
+Scam: You're welcome. Take care on the way; I'll be waiting for you here.

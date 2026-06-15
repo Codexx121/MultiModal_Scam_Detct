@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire whether your store has Huawei phones. I'm thinking of getting a new one recently.
+Scam: Yes, we have several models of Huawei phones here. Which one would you like to know about?
+VIC: I want one that's good value for money, not too expensive.
+Scam: We have a Huawei Nova series phone that offers great value. The price is around two to three thousand. Would you be interested in learning more about it?
+VIC: Sure, okay. How's the battery on this phone?
+Scam: This phone has a 4,000mAh battery, which is enough for a full day of normal use, and it also supports fast charging.
+VIC: What about the camera?
+Scam: The camera is a 48-megapixel main sensor. It takes great photos, and the night mode is also very good.
+VIC: That sounds pretty good. What's the price?
+Scam: This phone is currently priced at 2,500 yuan. There's also a promotion — buy the phone and get a phone case and tempered glass screen protector for free.
+VIC: That's great. I'll think about it. Thanks for the introduction.
+Scam: You're welcome. If you have any questions, feel free to ask anytime.

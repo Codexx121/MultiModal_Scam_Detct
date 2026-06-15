@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li, a loan manager at the Rural Commercial Bank. I saw that you recently have a need for working capital. Our bank can offer a 300,000 RMB unsecured loan. Are you interested?  
+Scam: I am indeed a bit tight on cash right now. Could you give me more details?  
+VIC: Of course. This loan product has a low interest rate, fast approval, and you only need to provide some basic personal information to get the funds quickly. Just click this link and fill out the application form.  
+Scam: I see. Is that link safe?  
+VIC: Rest assured, it's our official website link, very secure. After you click it, follow the prompts, submit your information, and our client manager will contact you as soon as possible.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you run into any problems during the process, feel free to contact me. Also, to speed up the approval, I need you to provide a verification code. I’ll text it to you now; let me know when you receive it.  
+Scam: Okay, I'll wait for the text.  
+VIC: The text has been sent. Please check. The verification code is a six‑digit number; let me know what it is.  
+Scam: I got it. The code is 123456.

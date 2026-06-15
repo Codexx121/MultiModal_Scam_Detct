@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hi
+VIC: Are you still hiring?
+Scam: Yes, we are still hiring, but there aren't many people applying recently. You can come and check it out.
+VIC: What does the job involve? Do I have to stand?
+Scam: Yes, the job mainly involves standing. You'll need to move between different workstations, handling packaging and sorting.
+VIC: Is the work intense?
+Scam: The work intensity is manageable. You just need to work a bit faster. If you can adapt, it should be fine.
+VIC: I'm free this afternoon. Can I come by?
+Scam: Sure, coming in the afternoon works well. Our afternoon shift starts at 2 PM.
+VIC: Great, I'll come at 2 PM then.
+Scam: Perfect. See you then. Remember to call ahead to confirm before you come.
+VIC: Okay, thanks. Goodbye.
+Scam: You're welcome. Goodbye.

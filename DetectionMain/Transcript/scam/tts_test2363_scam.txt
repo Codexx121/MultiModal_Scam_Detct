@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm Manager Zhang from Agricultural Bank. Our bank has recently launched a high‑yield investment product. I wonder if you'd be interested in learning more about it?
+Scam: Hmm, an investment product?
+VIC: Yes, this product can achieve a monthly return of 3%, which is great for short‑term investing. You just need to provide some basic information, and we can open an account for you.
+Scam: I see, how do I proceed?
+VIC: It's very simple. Just click this link, fill in the required details, and our customer service will contact you to complete the next steps.
+Scam: Okay, I'll give it a try.
+VIC: Great, here's the link: [fake link]. Please act quickly; spots are limited.
+Scam: Thanks, I'll keep that in mind.

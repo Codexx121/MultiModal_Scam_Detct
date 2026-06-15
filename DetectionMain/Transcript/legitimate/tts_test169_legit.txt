@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me? I'm calling from the property management office. I'd like to inform you that the community swimming pool is officially open today.
+Scam: Oh, really? Do I need to make a reservation?
+VIC: Yes, to ensure everyone's experience, advance reservations are required. You can let me know the time you'd like to book, and I'll register it for you.
+Scam: Sure, I'd like to book this weekend. Is Saturday at 10 a.m. available?
+VIC: That works. Saturday at 10 a.m. — I've booked it for you. Will you need to bring a swimsuit?
+Scam: Yes, I'll bring my own swimsuit.
+VIC: Great. The pool entrance is at the southeast corner of the community. You can go straight in when you arrive. Just a reminder — please don't run around the pool area and stay safe.
+Scam: Got it, thanks for the reminder. Also, I noticed a new convenience store opened at the community entrance. How are the things there?
+VIC: Oh, that's a newly opened store. It has a good selection of items and the prices are reasonable. Feel free to check it out if you need anything.
+Scam: Alright, I'll stop by when I have time. Thanks for the info. See you this weekend.
+VIC: Sure, have a great time this weekend!

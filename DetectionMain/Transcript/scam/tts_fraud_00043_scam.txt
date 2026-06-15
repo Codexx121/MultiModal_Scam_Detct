@@ -1,0 +1,6 @@
+VIC: Hello, this is the Lucky Lottery Center. Congratulations, you've won our top prize! May I ask if it's convenient for you to take this call?  
+Scam: Hello, I can talk. Really? A top prize? That's so unexpected! Can you tell me what this is about?  
+VIC: Of course! We just completed our latest draw, and your ticket number was selected as the lucky winner! The prize is as high as 1 million yuan! We’d like to confirm the prize claim with you as soon as possible. Could you provide your name and contact information?  
+Scam: Wow, that's amazing! I never expected to win such a big prize. My name is Li Ming, phone number 13812345678. Do you need my ID number?  
+VIC: Great, let's first confirm your name and contact details so we can process your claim quickly. Please provide them, okay?  
+Scam: Sure, I've given you my name and phone number. If you need any further information, you can contact me. Thank you!

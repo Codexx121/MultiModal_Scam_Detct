@@ -1,0 +1,12 @@
+VIC: Hello, is this Boss Zhang?  
+Scam: Hello, I am Boss Zhang. What can I do for you?  
+VIC: I'm a client manager at Nancheng Bank. We’ve just launched a special loan product—would you like to hear about it?  
+Scam: A loan? I don’t think I need one.  
+VIC: This one requires no collateral, has a low interest rate, and fast approval—perfect for short‑term cash flow. It might be useful for you.  
+Scam: Really? What’s the interest rate?  
+VIC: The annual rate is only 4%, very favorable. If you’re interested, you can apply now and the funds will be disbursed once approved.  
+Scam: How do I apply?  
+VIC: Just click this link and fill in your personal information; we’ll have a dedicated staff member contact you for the next steps.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, after you click the link, remember to tell me the verification code so we can speed up the approval.  
+Scam: Sure, I’ll do it right away.

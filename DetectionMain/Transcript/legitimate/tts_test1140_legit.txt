@@ -1,0 +1,12 @@
+VIC: Hello there.
+Scam: Hello, how can I help you?
+VIC: I saw that you offer housekeeping services, and I'd like to learn more.
+Scam: Of course. We provide a variety of housekeeping services, including daily cleaning, nanny services, elderly care, and more. Which specific service are you interested in?
+VIC: I'm looking for daily cleaning, twice a week. Is that possible?
+Scam: Yes, that's possible. We have several packages to choose from. For twice-a-week cleaning, three hours each time, would that work for you?
+VIC: Three hours is a bit short. Could it be extended to four hours?
+Scam: Certainly, we also offer four-hour sessions. The price would be slightly higher. I can go over the details with you.
+VIC: Okay, so how much would it cost exactly?
+Scam: For four-hour cleaning sessions, twice a week, the monthly fee would be 600 yuan.
+VIC: 600 yuan per month. Is there a discount if I pay for three months upfront?
+Scam: Yes, there is a discount. If you pay for three months in advance, you can enjoy a 5% discount.

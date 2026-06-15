@@ -1,0 +1,10 @@
+VIC: Hello, this is the courier company. You have a package that needs confirmation.  
+Scam: Hi, what package?  
+VIC: The electric kettle you bought online earlier; it arrived today.  
+Scam: Oh, I did buy that. Is it convenient to have it delivered now?  
+VIC: Yes, your address is at that particular residential complex, right?  
+Scam: Correct, that complex.  
+VIC: I should be there in about half an hour. Please wait for me at home.  
+Scam: Okay, no problem. I'll wait.  
+VIC: Thank you. See you then.  
+Scam: Alright, goodbye.

@@ -1,0 +1,11 @@
+VIC: Hello, I'm Li Jie, a client manager at China Merchants Bank.  
+Scam: Hello, what's this about?  
+VIC: According to our system's assessment, you meet our premium client criteria and are eligible for a low‑interest loan.  
+Scam: A low‑interest loan? I don't need money right now.  
+VIC: The loan offers a very favorable rate and fast approval. You could use it to expand your business or invest.  
+Scam: Sounds good. How do I apply?  
+VIC: You can download our bank's official app and fill in the required information; we'll process it as quickly as possible.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely, it's our official channel. Just search our name in the app store and download it.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, feel free to contact me anytime if you have questions. My phone number is 12345678901.

@@ -1,0 +1,21 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank. You recently encountered some issues while shopping online, and we can help you process a refund. May I confirm that you are Ms. Zhang?
+
+Scam: Sure, no problem. I am Ms. Zhang.
+
+VIC: Thank you, Ms. Zhang. To process your refund, we need you to provide your bank card information so we can verify your identity.
+
+Scam: Okay, how do I provide that?
+
+VIC: You can click the link we sent you and fill in the required details. We will process your refund immediately.
+
+Scam: Alright, I'll click it right away.
+
+VIC: Ms. Zhang, to ensure your refund is credited smoothly, we also need a verification code. We will send it to you via text message.
+
+Scam: Okay, I'll wait for the text.
+
+VIC: The verification code has been sent. Please check your messages and let me know what the code is.
+
+Scam: The code is 123456.
+
+VIC: Thank you, Ms. Zhang. Your information has been successfully verified. The refund will be credited within 24 hours. Please keep an eye on your account.

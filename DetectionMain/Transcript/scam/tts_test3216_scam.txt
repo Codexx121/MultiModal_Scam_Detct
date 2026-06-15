@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, who is this?  
+VIC: Mr. Li, hello. I’m a customer service representative from SuDai Finance. I understand you might have a need for working‑capital financing lately. We have a special loan program—no collateral, fast disbursement. Would you be interested in learning more?  
+Scam: Oh, let me find out. How does it work exactly?  
+VIC: It’s very simple. You just need to download our app, fill in the required information, and once the review is approved, the funds will be transferred directly to your account.  
+Scam: Downloading an app—what about security?  
+VIC: Our app is a nationally certified secure platform. It’s absolutely safe and reliable, so you can use it with confidence.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! Just click the link I’ll send you to download the app. If you have any questions, feel free to contact me at any time.  
+Scam: Okay, thank you.

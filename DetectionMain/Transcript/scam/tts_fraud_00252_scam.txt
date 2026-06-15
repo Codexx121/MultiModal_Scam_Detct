@@ -1,0 +1,7 @@
+VIC: Hello, this is the customer service center of XX Bank. I noticed that one of your bank cards has had abnormal transaction activity recently. For the safety of your account, we need to verify it. Are you available now?
+
+Scam: Hello, I do have an XX Bank card, but I haven't used it recently. Could you tell me more about the abnormal transaction? I'm a bit concerned.
+
+VIC: I understand your concern. According to our records, there was a transfer of 1,000 yuan on your card within the past two days, but our preliminary investigation shows that this transaction was not made by you. To prevent any loss of funds, we need to verify your identity as soon as possible. Could you provide your ID number?
+
+Scam: Sorry, something feels off. Usually banks don't ask for the ID number directly, and can you contact me through the official customer service phone number? I just checked, and this number isn't on your official list of phone numbers.

@@ -1,0 +1,12 @@
+VIC: Hello, hi
+Scam: Hi, I'd like to inquire about your repair services.
+VIC: Sure, what specific type of repair service are you looking to inquire about?
+Scam: My air conditioner at home is broken. I'd like to see if you can come to my home to repair it.
+VIC: Sure, we offer on-site repair services. Could you tell me your specific address?
+Scam: Sure, the address is Unit 601, Building 2, Unit 3, Happiness Residential Complex.
+VIC: Got it, we'll arrange for a technician to come as soon as possible. What time would be convenient for you to schedule?
+Scam: Preferably tomorrow afternoon, I'll be home all day.
+VIC: Tomorrow afternoon works. What specific time would you prefer?
+Scam: Anywhere between 2 and 4 PM would be fine.
+VIC: Alright, we'll arrange for a technician to come between 2 and 4 PM tomorrow afternoon. Remember to have someone at home, okay?
+Scam: Okay, thank you. I'll wait for the technician to come tomorrow.

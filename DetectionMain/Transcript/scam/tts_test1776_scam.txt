@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: I'm Xiao Li from Starshine Investment Consulting. We have a great financial product right now—its interest rate is much higher than a bank’s. Do you have any investment needs at the moment?
+Scam: Oh, an investment?
+VIC: Yes, this project has very low risk but high returns, and the entry threshold is low—only a thousand yuan to start. It’s perfect for short‑term investing.
+Scam: Sounds good. How do I get involved?
+VIC: Great, just download our company’s app and register an account, and you can start investing. I have a special link you can click to download—it’s very convenient.
+Scam: Okay, I’ll give it a try.
+VIC: Once you’ve downloaded it, if you have any questions, feel free to contact me. My WeChat is 1337886521.
+Scam: Alright, thank you.

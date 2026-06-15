@@ -1,0 +1,10 @@
+VIC: Hello, this is a loan manager from CITIC Bank. We have a low‑interest loan product tailored for local residents. I’d like to know if you might be interested.  
+Scam: Oh, no thanks. I don’t have any loan needs at the moment.  
+VIC: I understand. However, this product is very flexible—it can be disbursed immediately and requires no collateral. You only need to provide some basic information.  
+Scam: Really, no collateral? Thank you for the recommendation. My finances are fine right now.  
+VIC: That’s great to hear. If you ever need it in the future, feel free to contact us. By the way, have you registered for our mobile banking?  
+Scam: No, I haven’t used it yet.  
+VIC: That’s a shame. Our mobile banking offers many convenient services, such as checking loan progress and managing finances anytime, anywhere. I can send you a link so you can download our app and enjoy those services.  
+Scam: I see. I’ll give it a try. How do I download it?  
+VIC: Excellent! Just click the link I’ve sent to your phone, and you can download it directly. After downloading, activate the service. If you have any questions, just let me know.  
+Scam: Okay, thank you. I’ll take a look.

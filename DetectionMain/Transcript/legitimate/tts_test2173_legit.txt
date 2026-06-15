@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to ask if your store has any new sports shoes.
+Scam: Yes, yes, yes. We’ve just launched several new models. What color and size are you looking for?
+VIC: I want a pair of white shoes, size 42.
+Scam: Sure, we have white size‑42 sports shoes in stock.
+VIC: How much does this pair cost?
+Scam: The price for the white sports shoes is 599 yuan.
+VIC: Hmm, can you make it cheaper?
+Scam: This is a new product, so the price is firm. But if you buy now, we’ll give you a free pair of sports socks. How does that sound?
+VIC: Okay, I’ll think about it. Are there any other promotions?
+Scam: Yes, if you place an order today, you can get a 50‑yuan discount on orders over 500 yuan.

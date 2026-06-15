@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service manager from Jinghua Bank. We have a financial product that is especially suitable for you, with very high returns. Would you be interested in learning more?  
+Scam: Hmm, sure. What exactly is it?  
+VIC: This product is specifically designed for high-net-worth clients. The annualized return can exceed 20%, and it’s extremely safe with no risk at all.  
+Scam: Sounds good. How do I buy it?  
+VIC: All you need to do is download our official app and register an account, then you can purchase it.  
+Scam: Download the app? Where do I get it?  
+VIC: You can click the link I send you to download the app directly.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. If you have any questions after downloading, feel free to contact me and I’ll help you out.  
+Scam: Thank you, I’ll get in touch.

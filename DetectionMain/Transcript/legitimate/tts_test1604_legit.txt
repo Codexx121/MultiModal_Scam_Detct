@@ -1,0 +1,10 @@
+VIC: Hello, are you free to talk right now?
+Scam: Oh, hello, yes I am. What's up?
+VIC: I've been thinking about getting a new phone recently. Which brands do you think are good?
+Scam: The mainstream brands on the market right now are Huawei, Xiaomi, and Apple. Which one are you leaning toward?
+VIC: I prefer Huawei. Which series of Huawei do you think is the best?
+Scam: Huawei's Mate series and P series are both quite popular, with high-end specs. You could check out the latest Mate or P series.
+VIC: Alright, I'll look into the latest Mate series. By the way, how have you been lately? Is work going well?
+Scam: Not bad, just a bit busy lately with quite a few projects going on. How about you? Any new plans recently?
+VIC: I'm planning to travel at the end of the year and I'm working on the itinerary. Do you have any good destination recommendations?
+Scam: If you like natural scenery, you could go to Yunnan or Sichuan — the landscapes there are beautiful. If you're more into city culture, Shanghai or Beijing would be great choices.

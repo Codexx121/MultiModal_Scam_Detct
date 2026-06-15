@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from the Taobao platform. We have noticed that the items you recently purchased on our platform may have quality issues. To protect your rights, we need to process a refund for you. Have you received any refund text messages from us recently?  
+Scam: No, I did buy some things recently, but I haven't received any refund texts.  
+VIC: Okay, I can look into that for you. To make the process easier, I need you to provide the order number and the bank card number you used for payment.  
+Scam: I remember the order number, but the bank card number… that’s a bit inconvenient, isn’t it?  
+VIC: Rest assured, this is just to verify the information and ensure the refund is sent accurately back to your account. Our platform keeps user information strictly confidential and will never disclose it to third parties.  
+Scam: Alright, I trust you. The order number is 123456789, and the bank card number is 62220812345678901234.  
+VIC: Thank you very much for your cooperation. I have recorded that information. To speed up the refund process, I need you to download our latest app. The app will allow us to handle the refund more quickly.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great! After downloading, please open the app, click the customer service icon in the upper right corner, enter the order number and bank card number, and then wait for our customer service representative to give you further instructions.  
+Scam: Okay, I’ll do that now. Thank you.

@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello, how may I help you?
+VIC: Hi, I'd like to ask if you have any restaurant recommendations suitable for two people?
+Scam: Of course we do. What type of restaurant are you looking for? For example, Chinese, Western, or perhaps a seafood restaurant?
+VIC: Hmm, we like to try different things. Do you have any special recommendations?
+Scam: We have a newly opened fusion restaurant here that combines both Chinese and Western elements, and the ambiance is quite lovely. Would that suit you?
+VIC: That sounds great. What's the address of this restaurant?
+Scam: The restaurant is located on the third floor of City Plaza. It's called "Taste Explorer." You can search for it directly on your navigation app.
+VIC: Alright, what are the restaurant's business hours?
+Scam: The restaurant is open from 10 AM to 10 PM. On weekends, it stays open a bit later, until 11 PM.
+VIC: Got it. Thanks for the recommendation. We'll go try it out this weekend.
+Scam: You're welcome. Enjoy your meal, and feel free to contact us anytime if you have any questions. Bye.
+VIC: Alright, goodbye.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the Ping An Bank Loan Center, I'm customer service representative Xiao Li. We currently have a low-interest loan promotion for premium customers—would you be interested in learning more?  
+Scam: Oh, a loan, actually I do have some funding needs right now. Can you tell me more details?  
+VIC: Certainly. This loan program is designed specifically for premium customers, with a monthly interest rate as low as 0.5%, no collateral required, and funds can be disbursed as early as the same day. If you're interested, you can first provide some basic information, such as your name and ID number, and I can run an initial assessment for you.  
+Scam: I see. Do I need to provide my bank card information?  
+VIC: No, we only need your basic details for a preliminary evaluation. If you decide to proceed with the loan, there will be a detailed process afterward.  
+Scam: Okay, how can I be sure you're actually a bank employee?  
+VIC: You can verify us by calling back our official bank number, or you can add me on WeChat. I have the full documentation and process details there, and you can contact me anytime.  
+Scam: Add me on WeChat? That doesn't feel very secure.  
+VIC: I understand your concern, but it makes communication much easier. I can send you my work ID and contact information so you can confirm my identity.  
+Scam: Fine, I'll add you on WeChat. Can you give me your WeChat ID?  
+VIC: My WeChat ID is pinganloan123. Add me and I'll send you the detailed materials and process. If you have any questions, feel free to reach out. Thank you for your trust, and have a great day!

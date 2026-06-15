@@ -1,0 +1,12 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Hello, what can I help you with?  
+VIC: I'm a customer who bought an electric kettle from your store before, and it's having some issues now. I wanted to ask if it can be repaired.  
+Scam: Hello, when did you purchase the electric kettle? Is it still under warranty?  
+VIC: I bought it last December, so the warranty should still be valid.  
+Scam: Okay, could you tell me exactly what the problem is? I can see how we might resolve it.  
+VIC: It’s started leaking recently, so I’m not comfortable using it.  
+Scam: I see. Since the kettle is still under warranty, you can bring it to the store and we’ll inspect it. If needed, we can repair it for free.  
+VIC: That’s great. I’m free tomorrow afternoon; can I come by?  
+Scam: Sure, what time in the afternoon works for you? We have staff available from 2 p.m. to 6 p.m.  
+VIC: I’ll come at 3 p.m. tomorrow. Thank you.  
+Scam: No problem, see you tomorrow.

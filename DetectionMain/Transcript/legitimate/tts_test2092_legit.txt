@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to learn about your takeout service.
+Scam: Hello, we offer a variety of takeout options. What information would you like to know?
+VIC: I'd like to know your business hours and delivery area.
+Scam: Our hours are from 10 a.m. to 10 p.m. daily, and we deliver throughout the downtown area and the main residential neighborhoods nearby.
+VIC: If I place an order, how long does delivery usually take?
+Scam: Typically it takes about 30 to 45 minutes from the time you order to delivery, though the exact time can vary depending on order volume and traffic conditions.
+VIC: Okay, do you have any dish recommendations?
+Scam: We have several very popular dishes, such as spicy hot pot, our signature fried rice, and beef noodles, all highly rated by customers.
+VIC: That sounds great, I'll try the spicy hot pot.
+Scam: Sure, we'll process your order as quickly as possible. If you have any questions, feel free to contact us at any time.

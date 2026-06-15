@@ -1,0 +1,25 @@
+2026-06-14 22:11:57,236 | INFO | Loading tokenizer: sentence-transformers/all-MiniLM-L6-v2
+2026-06-14 22:11:57,795 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-14 22:11:57,800 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-14 22:11:58,052 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-14 22:11:58,067 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-06-14 22:11:58,302 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-06-14 22:11:58,536 | INFO | HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-06-14 22:11:58,627 | INFO | Analyzing token lengths across the dataset...
+2026-06-14 22:12:00,372 | INFO | Mean token count:      236.0
+2026-06-14 22:12:00,372 | INFO | Median token count:    234.0
+2026-06-14 22:12:00,372 | INFO | 95th percentile:       336.0
+2026-06-14 22:12:00,372 | INFO | Maximum token count:   1184
+2026-06-14 22:12:00,372 | INFO | Chosen max_length:     512
+2026-06-14 22:12:00,438 | INFO | Loading datasets (max_length=512)...
+2026-06-14 22:12:00,438 | INFO |   Train: 3509 samples
+2026-06-14 22:12:00,438 | INFO |   Val:   439 samples
+2026-06-14 22:12:00,438 | INFO |   Test:  439 samples
+2026-06-14 22:12:00,444 | INFO | Gradient accumulation steps: 2 (batch_size=16, effective_batch_size=32)
+2026-06-14 22:12:00,473 | INFO | Loading MiniLM encoder: sentence-transformers/all-MiniLM-L6-v2
+2026-06-14 22:12:00,691 | INFO | HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-06-14 22:12:00,714 | INFO | HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-06-14 22:12:00,851 | INFO | Model initialized: MiniLM(384) → Dropout(0.2) → Linear(384 → 2)
+2026-06-14 22:12:01,062 | INFO | ==================================================
+2026-06-14 22:12:01,062 | INFO | STARTING TRAINING
+2026-06-14 22:12:01,062 | INFO | ==================================================

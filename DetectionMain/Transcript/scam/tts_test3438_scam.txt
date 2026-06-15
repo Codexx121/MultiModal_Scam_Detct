@@ -1,0 +1,11 @@
+VIC: Hello, may I speak with Mr. Li?  
+Scam: Yes, who is this?  
+VIC: Hi, I'm Manager Zhang from a micro‑loan company. We're launching a no‑collateral, low‑interest loan service and wanted to know if you have any funding needs right now.  
+Scam: Actually I do, but I've been rejected for loans before.  
+VIC: Don't worry, we have a special green channel that can get you approved quickly. You just need to provide some basic information.  
+Scam: I see, so how do I apply?  
+VIC: Great, just download our official app and fill in the required details. We'll assign someone to review your documents.  
+Scam: Okay, I'll download it right now.  
+VIC: Hold on— to ensure the security of your information, you need to pay a deposit first. Once the loan is approved, we'll refund it in full.  
+Scam: How much is the deposit?  
+VIC: Only 1,000 yuan, to prevent malicious applications.

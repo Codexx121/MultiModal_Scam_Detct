@@ -1,0 +1,12 @@
+VIC: Hey, hello  
+Scam: Yeah, you're looking for electricians.  
+VIC: Are you licensed electricians?  
+Scam: Yes, we require a license and some repair experience.  
+VIC: What are your work hours?  
+Scam: 9 AM to 6 PM daily, with one rest day weekly.  
+VIC: What benefits do you offer?  
+Scam: Salary plus commission based on repair volume and quality.  
+VIC: When can I come for the interview?  
+Scam: Tomorrow at 10 AM, bring your ID and license.  
+VIC: Okay, I understand. Thank you.  
+Scam: See you then.

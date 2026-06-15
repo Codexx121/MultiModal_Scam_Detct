@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hello, are you calling about our new phone models?
+VIC: Yes, I saw you have new phones for sale online and I'd like to learn more.
+Scam: Sure, which model are you interested in? We have several series available.
+VIC: I'm looking at the blue one, model X30.
+Scam: The blue X30 — that color is quite popular. Are you more concerned about battery life or camera specs?
+VIC: I mainly care about battery life since I travel a lot for work.
+Scam: This phone has a 4,500 mAh battery. The manufacturer says with normal use, you can go two days on a single charge.
+VIC: That sounds pretty good. Are there other colors available?
+Scam: Yes, besides blue, we also have black and white. Would you like to see the other colors?
+VIC: Black works too. What's the price?
+Scam: The black one is the same price as the blue — 3,500 yuan.
+VIC: Alright, I'll think about it.
+Scam: No problem. Feel free to contact us once you've made a decision, and you can reach out anytime if you have questions.
+VIC: Thanks, goodbye.
+Scam: You're welcome, goodbye.

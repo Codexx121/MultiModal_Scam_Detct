@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, are you Manager Zhang?
+VIC: Yes, I am. Hello, I’m Zhang, a relationship manager at Industrial and Commercial Bank.
+Scam: Manager Zhang, hello. What’s going on?
+VIC: We’ve noticed some irregularities on your credit‑card statement, which may indicate that your card has been fraudulently used.
+Scam: Really? What should I do?
+VIC: Don’t worry. We have a secure solution. To protect your funds, we need you to download a security‑verification app.
+Scam: Download an app? What’s that about?
+VIC: Yes, this app will help us verify your identity and keep your card safe. You can download it from this link: (the caller does not actually provide a link, but pretends to mention one).
+Scam: Okay, I’ll give it a try.
+VIC: Great. After you download it, follow the prompts. If you run into any problems, feel free to contact me.
+Scam: Thank you, Manager Zhang. I’ll take care of it as soon as possible.

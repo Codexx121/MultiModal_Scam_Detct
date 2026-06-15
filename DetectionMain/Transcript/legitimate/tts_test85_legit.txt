@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I’d like to ask how you schedule haircut appointments here.  
+Scam: Hello, you can book a haircut appointment by phone or through our WeChat official account. Which time slot would you like to book?  
+VIC: Let me check if there’s availability this weekend. I’m free Saturday afternoon—does that work for you?  
+Scam: We still have some openings Saturday afternoon. You can choose either 2 p.m. or 4 p.m.; which time suits you better?  
+VIC: 4 p.m. works. I’ll book that.  
+Scam: All right, your appointment for a haircut at 4 p.m. Saturday has been confirmed. Please arrive ten minutes early, and let us know if anything changes.  
+VIC: Thanks. Should I just come straight there on the day?  
+Scam: Yes, just come in when you’re ready; we’ll be waiting for you in the shop.

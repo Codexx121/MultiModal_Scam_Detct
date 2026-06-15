@@ -1,0 +1,8 @@
+VIC: Hello, this is AliExpress customer service. Your order has an issue that needs your cooperation to resolve.  
+Scam: What issue?  
+VIC: Your order was mistakenly flagged as abnormal. We need you to click the link we sent to confirm.  
+Scam: How do I confirm?  
+VIC: Just click the link and follow the instructions on the page.  
+Scam: Okay, I'll take care of it right away.  
+VIC: Great, let me know once you’ve finished.  
+Scam: Okay, thank you.

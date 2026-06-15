@@ -1,0 +1,11 @@
+VIC: Hello, how can I help you?  
+Scam: Hi, I'd like to ask if you offer hair cutting services.  
+VIC: Yes, we do. Which time slot would you like to book?  
+Scam: I'd like to see if there's any opening between 3 pm and 5 pm tomorrow.  
+VIC: Let me check, one moment. Yes, we have openings between 3 and 5 pm. Which time would you prefer?  
+Scam: Then I'll book 4 pm, is that okay?  
+VIC: That's fine, the 4 pm appointment is confirmed. May I have your name and contact information?  
+Scam: Sure, I'm Li Ming, phone number 12345678910.  
+VIC: Got it, Mr. Li, your appointment has been recorded. Please come at 4 pm sharp tomorrow.  
+Scam: Okay, thank you, see you tomorrow.  
+VIC: You're welcome, see you tomorrow.

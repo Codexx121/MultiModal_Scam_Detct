@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, have you eaten yet?
+VIC: Not yet, what about you?
+Scam: I just finished. The weather's nice today. Are you free this evening?
+VIC: I'm free. What do you want to do?
+Scam: Let's go for a walk in the park. I heard the night view there is great.
+VIC: Sure, what time should we go?
+Scam: How about 7:30? It's still light out then.
+VIC: Okay, I'll wait for you at the park entrance.
+Scam: Great, see you then.

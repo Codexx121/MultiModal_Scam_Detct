@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: Oh, hi.  
+VIC: Hi, I'm Manager Zhang from the Agricultural Bank's Wealth Management Center. We have a special investment project that can yield up to 10% per month. Are you interested?  
+Scam: Oh, let me check my situation. I might need more details.  
+VIC: Sure, thank you for your interest. To make it easier, I can send you a link. After you click it, you can see the full project description and even invest directly through the link.  
+Scam: I see. How can I be sure that link is safe?  
+VIC: Rest assured, the link is provided by the bank’s official channels and is completely secure. I can also send it to you via WeChat for easier access.  
+Scam: Okay, add me on WeChat then, and I'll decide later.  
+VIC: Sure, my WeChat ID is ab123456. Once you add me, I'll send the link right away.  
+Scam: Alright, I'll add you in a moment.

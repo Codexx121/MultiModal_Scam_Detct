@@ -1,0 +1,12 @@
+VIC: Hello, is this Zhang Hua?
+Scam: Yes, who are you?
+VIC: I’m a customer service representative from Tmall. There’s an issue with a recent purchase you made on our platform that needs to be addressed.
+Scam: What’s the problem?
+VIC: Your order shows that the shipment was lost during transit. To protect your rights, we need to process a refund for you.
+Scam: How do I get a refund?
+VIC: Just click this link and fill in your personal information, and we’ll handle the refund for you.
+Scam: How do you send me the link?
+VIC: I’ll send the link to your phone via text message. Once you receive it, click the link and follow the prompts.
+Scam: Okay, I’ll wait for the text.
+VIC: The text will arrive shortly. Once you get it, please act on it as soon as possible. If you have any questions, feel free to contact me.
+Scam: Okay, thank you.

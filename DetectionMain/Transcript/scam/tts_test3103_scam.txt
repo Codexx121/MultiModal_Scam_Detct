@@ -1,0 +1,18 @@
+VIC: Hello, this is Xiao Wang, a loan officer from Huaxia Bank.  
+Scam: Hello, what's this about?  
+VIC: We noticed you recently expressed a loan need on our platform. We can offer you an unsecured loan of 200,000 yuan with a very low interest rate, just requiring some basic information from you.  
+Scam: Really? I happen to need money.  
+VIC: Yes, to make the process easier for you, you can first download our app, which has a one‑click application feature—very fast.  
+Scam: Download the app? Okay, how do I download it?  
+VIC: Just click this link and you can download it directly.  
+Scam: Alright, I'll try.  
+VIC: Once downloaded, register an account and follow the prompts. If you have any questions, you can contact me anytime.  
+Scam: I've registered, what's next?  
+VIC: Good. Now we need you to provide photos of the front and back of your ID card and your bank card information for verification.  
+Scam: How long does the verification take?  
+VIC: Usually it’s completed within one to two business days. To speed up the process, we need you to pay a 1,000‑yuan verification fee first.  
+Scam: I have to pay money too?  
+VIC: Yes, this ensures your information is genuine. The fee will be fully refunded once the verification is approved.  
+Scam: Fine, how do I pay?  
+VIC: You can make the payment through this link; once the payment is successful, we’ll start the verification immediately.  
+Scam: Okay, I’ll try.

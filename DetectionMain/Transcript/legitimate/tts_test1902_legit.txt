@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I saw a phone on your website that I'm interested in. I'd like to know the exact specifications and price.  
+Scam: Sure, which model are you looking at? I can give you a detailed rundown.  
+VIC: It's the black one, model XYZ123.  
+Scam: That phone is one of our best‑sellers. It features the latest processor, a quad‑camera setup, a large battery, and strong battery life. Currently it’s priced at 3,500 yuan, and we’re offering free headphones and a protective case with the purchase.  
+VIC: Sounds good. Do you have it in stock?  
+Scam: Yes, we have it in stock right now. If it’s convenient, you can come by and pick it up.  
+VIC: I’m free this afternoon and plan to come by.  
+Scam: Before you come, would you like to book a time so I can reserve the phone for you?  
+VIC: Please book it for 3 p.m. for me.  
+Scam: Okay, I’ve scheduled you for 3 p.m. Just come straight to the store at that time. If you have any other questions, feel free to contact me.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Tian'an Bank. I'm customer service manager Xiao Zhang. We're launching a new wealth management service specifically for premium clients. I wonder if you'd be interested in learning more about it?  
+Scam: Oh, a wealth management service?  
+VIC: Yes, this service can bring you higher returns with very low risk. Many of our clients have already achieved good returns through it.  
+Scam: Sounds good. What do I need to do?  
+VIC: It's very simple. Just click the link I send you, download our official app, register, and complete real‑name verification, and you can start using the service.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I'll send you the link right away. Please keep an eye out for it. If you have any questions, feel free to contact me.  
+Scam: Alright, thank you.  
+VIC: You're welcome. Wish you successful investing.  
+Scam: Thanks, goodbye.

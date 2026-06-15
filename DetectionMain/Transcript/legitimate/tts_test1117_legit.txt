@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from Huatong Real Estate. You viewed one of our properties before, and I'd like to follow up with you today. When would be a convenient time for you to come take a look?
+Scam: Hello, Xiao Zhang. I'm at work today, so it might not be very convenient.
+VIC: Oh, I see. What time do you usually get off work? We can adjust to your schedule.
+Scam: I usually get off at 6 PM, but today I might have to work overtime until 7 PM.
+VIC: Alright, would you be able to come after you finish work? We could arrange it for around 7:30 PM.
+Scam: 7:30 works, but I live a bit far away, so it might take me some extra time to get there.
+VIC: No problem. Please be safe on the road. Give me a call when you arrive, and I'll wait for you at the entrance.
+Scam: Okay, thanks for arranging this. See you tonight then.
+VIC: Great, see you tonight. Be careful on the way.
+Scam: Alright, goodbye.

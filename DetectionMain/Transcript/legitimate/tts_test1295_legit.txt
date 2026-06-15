@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiaoming from the Happy Neighborhood Property Management. I'd like to inquire about parking issues within the community.
+Scam: Hello, Xiaoming. I'm Engineer Zhang from the property management. How can I help you?
+VIC: Well, I recently bought a car and would like to know how parking spaces are allocated in the community, and what the fees are.
+Scam: Sure. The community has both reserved parking spaces and temporary parking spaces. The reserved spaces cost three hundred yuan per month, while the temporary spaces are ten yuan per day.
+VIC: If I'd like to apply for a reserved parking space, what's the process?
+Scam: You'll need to go to the property management office to fill out a parking space application form. Then we'll arrange a space based on availability. Generally, it can be arranged within a month.
+VIC: Okay, where can I get the application form?
+Scam: You can pick up the form at the property management office, or download it from our official website. Just fill it out and submit it to us.
+VIC: I see. If friends or family come to visit and need temporary parking, how should that be handled?
+Scam: For temporary parking, you can park in the community's temporary parking spaces. When leaving, you can pay the fee at the property management office or at the self-service payment machine.
+VIC: Great, thank you for your patience. I'll go handle it as soon as possible.
+Scam: You're welcome. Feel free to contact us anytime if you have other questions. Have a wonderful day.

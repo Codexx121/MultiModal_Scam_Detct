@@ -1,0 +1,9 @@
+VIC: Hello, I just arrived here and can't find the ride-hailing pick-up spot. Can you help me?
+Scam: Hello, where are you right now? I can give you directions.
+VIC: I'm at a subway exit and see a sign that says "ride-hailing," but I don't know exactly where the pick-up spot is.
+Scam: Walk straight in this direction for about two hundred meters and you'll see a parking lot entrance; the pick-up spot is right there.
+VIC: Okay, I see the parking lot entrance, so the pick-up spot should be nearby. Thanks for your help.
+Scam: You're welcome. When you get to the pick-up spot, be sure to verify the license plate and contact the driver in advance.
+VIC: Got it, I'll do that. Thanks again.
+Scam: Alright, stay safe on the way. Goodbye.
+VIC: Goodbye.

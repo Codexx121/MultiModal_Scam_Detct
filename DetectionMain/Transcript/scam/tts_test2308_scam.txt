@@ -1,0 +1,11 @@
+VIC: Hello?  
+Scam: Hmm.  
+VIC: Hi, this is the customer service center of Huaxia Bank. We’ve noticed that you’ve encountered some issues with your credit card recently, and we can help you resolve them. Are you available?  
+Scam: No problem, go ahead.  
+VIC: Great. First, we need to confirm your identity. Please provide the last six digits of your ID card and the amount of your most recent purchase.  
+Scam: Okay, the last six digits are 336699, and my most recent purchase was 188 yuan.  
+VIC: Thank you. The information is correct. We’ve identified an unusual transaction that requires a refund. To protect your funds, we need you to follow these steps.  
+Scam: Sure, go ahead.  
+VIC: First, open the mobile banking app, tap the customer service button in the upper right corner, then select online chat. Enter the keyword “refund.” We’ll send you a link. Click the link, complete the identity verification, and the refund will be processed automatically.  
+Scam: Okay, I’ll try it.  
+VIC: If you encounter any problems during the process, you can call our customer service hotline at 0000000. Good luck, and goodbye.

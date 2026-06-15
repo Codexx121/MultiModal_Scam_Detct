@@ -1,0 +1,7 @@
+VIC: Hello, this is your bank customer service center. We have detected unusual activity on your account, and for your safety we need to take immediate action. Are you available right now?  
+Scam: Hi, I'm fine right now. What unusual activity? Can you be more specific?  
+VIC: According to the system, there was a suspicious overseas transaction on your account this morning, amounting to 5,000 yuan. To prevent greater loss, we need to verify your identity immediately. Please tell me your name and ID card number so we can confirm.  
+Scam: Really? That's odd. I've been at the office all day and didn't make any overseas purchases. Do I really need to give my ID number? Is that risky?  
+VIC: I understand your concerns, but to ensure your account’s safety we must perform identity verification. Rest assured, we are your bank, and your information is absolutely secure here. We will also resolve this issue quickly to protect your assets. Please provide your name and ID number, okay?  
+Scam: Okay, I understand. I'll start with my name: Zhang Ming. My ID number is… (hesitates a bit)… 410104199705123456. What do I do next?  
+VIC: Got it. For your safety, we will record your situation and investigate as soon as possible. If you have any questions, feel free to contact us. Thank you for your cooperation. Goodbye.

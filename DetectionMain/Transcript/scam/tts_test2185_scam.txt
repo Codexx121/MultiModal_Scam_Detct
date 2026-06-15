@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I’m from the Credit Center at China Construction Bank. According to our system assessment, you’re eligible for a personal consumption loan of 300,000 yuan. Do you need it?  
+Scam: Is that really true? It’s so easy to get a loan?  
+VIC: Of course it’s real. We’re a legitimate bank, and if you meet our criteria, the approval can be processed quickly. To make it easier for you, you can first download our official bank app; after registering, you can apply for the loan.  
+Scam: Download an app? Is this not a scam?  
+VIC: How could it be? We’re China Construction Bank, a reputable institution. After you download the app, if you have any questions, you can contact our online customer service directly—they’ll help you resolve everything.  
+Scam: Alright, I’ll give it a try. What’s the name of the app?  
+VIC: The app is called “China Construction Bank Loan Assistant.” You can search for it in the app store and download it. After registering and filling in the required information, we’ll review your application immediately.  
+Scam: Okay, I’ll download it right away. Thank you.

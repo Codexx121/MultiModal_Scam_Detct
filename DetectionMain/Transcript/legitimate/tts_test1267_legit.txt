@@ -1,0 +1,10 @@
+VIC: Hello, I'm at pickup point number two, but I don't see your car anywhere.
+Scam: Hold on, I'm almost there. Traffic's a bit heavy. Are you waiting under the awning?
+VIC: Yes, I'm under the awning. There are quite a few people here.
+Scam: Alright, do you see that blue car up ahead? That's mine.
+VIC: Blue car? There are too many cars here, I can't tell.
+Scam: Okay, how about this — walk a bit to the right, and I'll pull up to point number three. There are fewer cars over there.
+VIC: Sure, I'll head to the right. Which direction is point three?
+Scam: Walk to your right, and you'll see the airport sign. That's the way.
+VIC: Got it, I can see it. I'll be right there.
+Scam: Alright, I'll wait for you here. Be careful on your way over.

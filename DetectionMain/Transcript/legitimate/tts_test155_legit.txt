@@ -1,0 +1,10 @@
+VIC: Hello, I ordered flowers from your shop. Have they been delivered yet?
+Scam: Hello, your order has been processed and is expected to be delivered this afternoon.
+VIC: Great. Could you please sign for the delivery on my behalf? I won't be home today.
+Scam: Of course, no problem. We'll have the delivery person sign for you.
+VIC: That's wonderful. Thank you so much for your help.
+Scam: You're welcome. It's our pleasure to serve you. Is there anything else I can help you with?
+VIC: Not at the moment. Thank you for your service.
+Scam: Alright, have a wonderful day. Feel free to contact us anytime if you need anything else.
+VIC: Okay, thank you. Goodbye.
+Scam: Goodbye, goodbye.

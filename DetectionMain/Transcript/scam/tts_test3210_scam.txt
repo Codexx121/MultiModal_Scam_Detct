@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Happy Shopping Platform. There's an issue with your order, and we need your cooperation to resolve it.  
+Scam: Hello, what's wrong with my order?  
+VIC: There was an anomaly during payment. To ensure the safety of your funds, we need you to click a link to reconfirm your payment information.  
+Scam: Okay, how do I confirm it?  
+VIC: Just click this link and follow the prompts on the page.  
+Scam: I'm worried that clicking the link might be risky—could it be a scam?  
+VIC: Rest assured, our platform is legitimate and the link is safe. If you're still uneasy, you can add our customer service on WeChat; we have a specialist who can guide you through the process.  
+Scam: Alright, I'll add you on WeChat. What's the ID?  
+VIC: Our customer service WeChat is HappyShoppingSupport. Add it and let me know, and I'll have the specialist contact you.  
+Scam: Okay, thank you.

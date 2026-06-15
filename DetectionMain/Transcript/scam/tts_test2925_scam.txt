@@ -1,0 +1,11 @@
+VIC: Hello, this is Zhang Ming, a client manager from Huaxia Bank. We have a very attractive investment project with an annualized return of up to 20%. Are you interested in learning more?  
+Scam: Oh, really? I’ve been looking to invest some money lately. Can you give me more details?  
+VIC: Of course. This project is very stable and offers substantial returns, but the spots are limited, so you need to decide quickly. You can start by downloading our bank’s official app; once you register, you’ll see the project details.  
+Scam: I’ll download the app. How can I be sure it’s legitimate?  
+VIC: We’re a reputable bank, and the app is officially certified. Feel free to download it. You can add my WeChat first, and I’ll send you the download link. If you run into any issues during the process, just let me know.  
+Scam: Okay, I’ll add you on WeChat.  
+VIC: Great! Once you add me, let me know, and I’ll send the link right away.  
+Scam: Got it, adding now.  
+VIC: Okay, I’ll wait for your message.  
+Scam: I’ve added you. Send the link.  
+VIC: Here’s the link. After you download, remember to register with my referral code to enjoy additional benefits.

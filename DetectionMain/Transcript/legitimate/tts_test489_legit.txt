@@ -1,0 +1,12 @@
+VIC: Hello, is it convenient for you to talk right now?  
+Scam: Hello, yes, I'm free now. What's up?  
+VIC: I'm looking to buy a phone recently and wanted to ask if you have any recommendations.  
+Scam: What price range are you thinking? And what do you mainly use your phone for?  
+VIC: I mainly use it for browsing the internet and taking photos, with a budget of about 2,000 yuan.  
+Scam: There are quite a few options in that price range, like the Little Cow 6 and the Breeze 8; both have good camera performance.  
+VIC: Little Cow 6 and Breeze 8 both sound good. Which do you think is better?  
+Scam: The Little Cow 6 has better battery life, while the Breeze 8 has higher camera pixel count. Which aspect matters more to you?  
+VIC: I probably need a good camera, after all I like taking photos.  
+Scam: Then the Breeze 8 would suit you better. Its camera features are powerful, and the photos come out with natural colors.  
+VIC: Okay, thanks for the advice. I'll consider the Breeze 8.  
+Scam: You're welcome. If you have any more questions, feel free to ask. I hope you find a phone you’re happy with.

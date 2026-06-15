@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: I’m Manager Zhang, a client manager at Huaxia Bank. We’ve reviewed your company’s information and noticed that you’re looking to expand your operations. I’m calling to recommend a loan service tailored specifically for businesses like yours.  
+Scam: Oh, really? What’s the deal?  
+VIC: Basically, if your company meets certain criteria—such as operating normally for at least two years and having a stable income stream—we can offer you an unsecured loan with a preferential interest rate and fast disbursement.  
+Scam: Sounds good, but how do I know you’re not a scam?  
+VIC: I understand your concern. To prove our sincerity, you can first click the link we’ll send you to view our bank’s official website and the details of the loan product.  
+Scam: Alright, I’ll take a look. What’s the link?  
+VIC: Sure, I’ll send the link to your phone right away. Please check your messages and open it in your browser.  
+Scam: Okay, I’ll wait.

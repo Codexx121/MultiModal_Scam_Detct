@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service representative from Beijing Bank of China, my name is Li Hua.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we noticed you have a good credit record, and we have a special loan program—zero interest, no collateral, and it can quickly meet your funding needs.  
+Scam: Really? That sounds good.  
+VIC: Of course, this program is very popular. You just need to download our app, fill in some basic information, and you can apply.  
+Scam: Download the app? How do I do that?  
+VIC: It's simple, I'll send you a link; just click it to download directly.  
+Scam: Okay, I'll wait for your link.  
+VIC: All right, I'll send it right away. Please make sure to complete the download and registration within ten minutes so we can reserve this offer for you.  
+Scam: Okay, thank you.

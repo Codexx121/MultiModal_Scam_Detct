@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Agricultural Bank. I have a very good loan program I'd like to introduce to you.  
+Scam: A loan? I don't need one right now.  
+VIC: This loan program is specifically designed for small and micro business owners, with preferential rates and fast approval—perfect for you.  
+Scam: Really? How do I apply?  
+VIC: Just download our bank’s official app, register, and fill in the required information. We’ll assign someone to handle the review.  
+Scam: Download the app? How do I know it’s genuine?  
+VIC: Rest assured, the Agricultural Bank app is available in all major app stores, and you’ll see our official certification once you download it.  
+Scam: I'm still not comfortable. Will you charge me any fees?  
+VIC: No, this is a special promotional offer with no fees at all. You can download the app and try it out; if you have any questions, feel free to contact me.  
+Scam: Alright, I’ll give it a try.

@@ -1,0 +1,10 @@
+VIC: Hey, did you see the photo I sent? The one with the chairs, one big and one small. What's going on on your end?
+Scam: I saw it. It might be a lighting issue, so they look different.
+VIC: That won't do. I need them urgently. Since they're different sizes, I'll just have to buy a new one.
+Scam: I see. Let me send you the correct one right away.
+VIC: You need to hurry. I need them by this afternoon.
+Scam: Sure, I'll arrange the shipment now. It should arrive by afternoon.
+VIC: Good. Can I return the small one from last time?
+Scam: Of course. Send me the order number and I'll process the return on my end.
+VIC: Great, thanks for your trouble.
+Scam: No problem. Feel free to contact me anytime if you have any issues.

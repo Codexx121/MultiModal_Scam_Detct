@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang. Can you pick me up at 6 AM tomorrow?
+Scam: Hello, Xiao Zhang, sure, I'll be there at 6 AM sharp tomorrow.
+VIC: Okay, so how much is the fare approximately?
+Scam: You can see the specific cost when you place the order, probably around 50 yuan.
+VIC: Oh, I see. Let me confirm — you'll pick me up at 6 AM tomorrow, right?
+Scam: That's right, I'll be there at 6 AM sharp tomorrow.
+VIC: Great, I'll let you know in advance if anything changes.
+Scam: Sure, no problem, feel free to contact me anytime.
+VIC: Hmm, is this a private ride or a shared ride?
+Scam: It should be a private ride. You can check your order to confirm.
+VIC: Okay, I'll go check now. Thank you.
+Scam: You're welcome. Contact me anytime if you have other questions.

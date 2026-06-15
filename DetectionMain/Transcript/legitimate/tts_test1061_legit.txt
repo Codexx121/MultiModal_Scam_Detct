@@ -1,0 +1,8 @@
+VIC: Hello, I'll be with you in just a moment.
+Scam: Okay, hold on a second, I'll be done here shortly.
+VIC: Sure, no problem, I'll wait for your call.
+Scam: Alright, I'll call you back in about ten minutes.
+VIC: Okay, sounds good, talk to you then, thanks.
+Scam: You're welcome, I'll hang up now, talk to you in a bit.
+VIC: Alright, goodbye.
+Scam: Goodbye.

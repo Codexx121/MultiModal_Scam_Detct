@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have the new Undertow album?
+Scam: Hold on a moment, let me check. Yes, we currently have Undertow's latest album in store. Would you like to listen to it?
+VIC: Sure, I'd like to give it a listen.
+Scam: Alright, just a moment while I get it for you. Do you have any particular preferences in music?
+VIC: I like music with beautiful melodies and a strong sense of rhythm.
+Scam: Then Undertow's new album is perfect for you. Their new release blends a lot of pop elements, and both the melody and rhythm are excellent.
+VIC: That's great, I'll buy the album.
+Scam: Okay, I'll take care of that. Also, we have some merchandise here, like T‑shirts and hats—would you like to see them?
+VIC: Hmm, I can look at the T‑shirts, but I don't need a hat.
+Scam: Sure, I'll bring out a few popular T‑shirts for you to choose from.

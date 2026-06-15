@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'd like to ask how to book an air‑conditioner repair service at your company.  
+Scam: Hi, I'm customer service Xiao Zhang. Could you tell me the specific issue with your air conditioner? We'll arrange a technician to come based on the situation.  
+VIC: The air conditioner isn't cooling. When can you send someone to fix it?  
+Scam: We usually schedule a technician within twenty‑four hours of receiving your request. Does that time work for you?  
+VIC: Okay, I'll be home tomorrow morning. Can you arrange for the technician to come in the morning?  
+Scam: Sure, we'll try to have the technician arrive before 10 a.m. Please keep an eye on your phone.  
+VIC: Alright, how will the fee be calculated?  
+Scam: Our repair fee is based on the actual repair items. The technician will give you a quote when they arrive; once you confirm, we’ll proceed with the repair.  
+VIC: Got it. I'll wait for the technician tomorrow. Thank you!  
+Scam: You're welcome. If you have any questions, feel free to contact us anytime. Have a pleasant day, goodbye!

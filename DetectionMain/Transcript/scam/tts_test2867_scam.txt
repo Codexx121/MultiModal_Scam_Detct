@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I'm a customer service representative from the Agricultural Bank. We recently launched a special loan offer specifically for customers working in Dongguan. Do you have any funding needs at the moment?  
+Scam: Oh, not right now.  
+VIC: Okay, but this opportunity is pretty rare—very low interest rates and a fast approval process. If you're interested, you can click the link I’ll send you and apply online directly.  
+Scam: The link?  
+VIC: Yes, I’ll send it right away. Once you receive it, just click and you’ll see all the details.  
+Scam: Okay, I’ll wait.  
+VIC: Sure, just a moment—I’ve already sent it. Did you receive it?  
+Scam: I received it, thank you.  
+VIC: No problem. After you click the link, just follow the prompts and you’re all set. If you have any questions, feel free to contact me anytime.  
+Scam: Got it, thanks.

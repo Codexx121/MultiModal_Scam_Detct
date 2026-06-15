@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to book a restaurant for around 7 p.m., for two people.
+Scam: Sure, which restaurant would you like to book?
+VIC: Just book the Old Beijing Roast Duck place; I heard their duck is delicious.
+Scam: Okay, Old Beijing Roast Duck is indeed famous. Let me check if there's a table available at 7 p.m.
+VIC: Great, thanks.
+Scam: I found that there are still seats at 7 p.m.; I can make the reservation for you. May I have the name to reserve under?
+VIC: Use Mr. Zhang.
+Scam: All right, Mr. Zhang, I've reserved a table for you at 7 p.m. Just give your name when you arrive. Anything else I can help with?
+VIC: That's all, thank you.
+Scam: You're welcome. Enjoy your meal!

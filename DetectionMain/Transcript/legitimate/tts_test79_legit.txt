@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, this is Xiaomei's hair salon. You booked a haircut for tomorrow afternoon at 2 p.m. Just confirming the time is correct?  
+Scam: Yes, it’s 2 p.m. tomorrow. No problem.  
+VIC: Great. You booked the haircut plus a wash, which takes a little over an hour. Just confirming that’s still the service you want?  
+Scam: Yes, the original service. No problem.  
+VIC: Okay, when you come in tomorrow, just tell me your name and I’ll have everything ready for you.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If there’s anything you’d like prepared in advance—like music or a drink—just let me know.  
+Scam: Just prepare a cup of green tea for me, thanks.  
+VIC: Got it, green tea. See you tomorrow.  
+Scam: See you tomorrow.

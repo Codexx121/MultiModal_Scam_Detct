@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from China Bank Finance. I'm calling because we recently launched a special loan product with a very low interest rate. Do you have any financial needs at the moment?  
+Scam: Oh, a loan. I do need some money right now. Can you give me more details?  
+VIC: Sure. It's an unsecured loan with an interest rate as low as 2%. The application process is very simple. As long as you have a stable job and income, you can apply.  
+Scam: Sounds good. How do I apply?  
+VIC: Just click this link and fill out some basic information. We will have a dedicated reviewer. Once approved, the funds will be transferred to you quickly.  
+Scam: Okay, I'll give it a try. Is this link safe?  
+VIC: Of course it's safe. This is our company's official link, there is no risk. Rest assured, after approval we will also confirm by phone.  
+Scam: Alright, I'll try it. Anything else I should be aware of?  
+VIC: Nothing else. Just provide accurate information, and if you have any questions you can contact me anytime. My phone number is 12345678901.  
+Scam: Okay, thank you. I'll handle it as soon as possible.

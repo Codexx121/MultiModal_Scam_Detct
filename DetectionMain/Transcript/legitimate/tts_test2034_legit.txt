@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Oh, who is this?  
+VIC: I'm Xiao Wang, the one who inquired online a few days ago about your fitness center. I'd like to learn about the membership cards.  
+Scam: Oh, Mr. Wang, hello. We have several types of membership cards. Which one would you like to learn about?  
+VIC: I saw you have a three‑month package. What exactly is the cost and what services are included?  
+Scam: The three‑month membership costs 900 yuan. It includes access to all fitness equipment and three group classes per week, such as yoga and aerobics.  
+VIC: Sounds good. If I sign up now, is there any promotion?  
+Scam: Yes, if you sign up now you’ll get a 20% discount and an extra month added to your membership.  
+VIC: Great, I plan to come by this weekend to check it out.  
+Scam: Sure, we’ll be waiting for you this weekend. Feel free to come over, and if you have any questions, just let me know.

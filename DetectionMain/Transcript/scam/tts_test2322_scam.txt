@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm a client manager from Dongguan Bank. We currently have a special loan promotion with a monthly interest rate of 0.2%. Are you interested in learning more?
+Scam: Ah, I have enough cash right now, so I don't need a loan at the moment.
+VIC: I understand. But this opportunity is really good, and we also offer a free financial consulting service that can help you manage your finances better.
+Scam: Free financial consulting? That sounds nice. How do I join?
+VIC: It's simple. Just download our official app, register, and you'll have access to the service. I can send you a download link—are you okay with receiving it?
+Scam: Sure, I can give it a try.
+VIC: Great, I'll send the link right away. To ensure safety, click the link directly after you receive it and don't download from other sources.
+Scam: Okay, thanks.

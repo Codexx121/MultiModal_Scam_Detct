@@ -1,0 +1,10 @@
+VIC: Hey, are you home?
+Scam: Yeah, I'm home. What's up?
+VIC: I just got back from the supermarket, bought some fruit, and brought some for you.
+Scam: Really? That's awesome, thanks!
+VIC: How have you been lately? Is work going well?
+Scam: Not bad, just a bit busy. How about you? Anything new going on?
+VIC: I recently signed up for an online course, planning to learn some new skills.
+Scam: That's great, what course is it?
+VIC: It's about programming, planning to learn some Python.
+Scam: Nice, Python is really popular these days, it'll definitely be useful. Keep it up!

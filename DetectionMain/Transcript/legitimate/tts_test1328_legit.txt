@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from Gourmet Online. You've been browsing many restaurants on our website recently, but haven't placed an order yet. Is there anything I can help you with?
+Scam: Hello, I've been looking at the recommendations on your website, but I have some questions about the prices and dishes.
+VIC: Oh, I see. Which restaurant's dishes are you interested in? I can give you a detailed introduction.
+Scam: I'd like to know more about the Fragrant Blossom Garden Restaurant. What are their signature dishes? And what are the approximate prices?
+VIC: The Fragrant Blossom Garden Restaurant is very popular. Their signature dishes are Spicy Crab and Steamed Sea Bass. In terms of pricing, the Spicy Crab is two hundred and eighty yuan per serving, and the Sea Bass ranges from one hundred to one hundred and fifty yuan depending on the size.
+Scam: That sounds good. What's the ambiance like there? Is it suitable for family dining?
+VIC: The ambiance is very elegant, and the interior decor is quite distinctive. It's perfect for family gatherings or get-togethers with friends.
+Scam: Great, I'd like to make a reservation for a table for six, around six o'clock in the evening on the weekend.
+VIC: Sure, let me check for you. Hmm, there are still available slots at six o'clock on Saturday evening. Would you like me to book it for you?
+Scam: Yes, please. Thank you.
+VIC: Alright, I've made the reservation for you. Remember to bring your reservation details when you come, and enjoy a wonderful dining experience!

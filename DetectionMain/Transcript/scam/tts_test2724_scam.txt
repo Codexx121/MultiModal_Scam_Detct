@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Tianan Bank, dedicated to our premium clients.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed from your recent spending records that you might be interested in investment and wealth management. We have a brand‑new financial product with very attractive returns, far higher than ordinary products on the market. Would you like to learn more?  
+Scam: Oh, sure, I'd like to hear about it.  
+VIC: Great. To make it easy for you to see the details, you can click the link I’ll send you; it contains a full description of the product and a return simulation.  
+Scam: Okay, I’ll wait for the link.  
+VIC: All right, just a moment—I’ll send it right away. By the way, to ensure security we’ll need a verification code; I’ll text it to you shortly.  
+Scam: Got it.  
+VIC: The verification code has been sent to your phone; please check it. After you enter the code, you’ll be able to view the detailed information.  
+Scam: Okay, I’ll check it now.

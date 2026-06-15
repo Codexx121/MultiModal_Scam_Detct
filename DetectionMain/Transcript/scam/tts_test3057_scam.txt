@@ -1,0 +1,10 @@
+VIC: Hello, I'm a client manager at Dahua Bank. We recently launched a very good wealth management product with an annualized return of up to 12%. Are you interested in learning more?  
+Scam: Hmm, I've actually been looking to invest some money lately. Could you give me the details?  
+VIC: Of course. This product is very safe, yields stable returns, and has a low entry threshold—only 10,000 yuan. To make it easier for you to get the full information, I'll add you on WeChat so I can send you the materials in detail.  
+Scam: Sure, go ahead and add me on WeChat. My WeChat ID is xiaoming_touzi.  
+VIC: Okay, I'll add you right away. Also, to ensure the safety of the funds, we’ll need you to provide your ID card and bank card information; we guarantee the security of your data.  
+Scam: I see. Let’s discuss the details after I add you on WeChat.  
+VIC: Great, we’ll continue the conversation on WeChat. By the way, to speed up the review process, you can click this link first and fill in some basic information; it will help us process everything faster.  
+Scam: Alright, I’ll fill it out in a moment.  
+VIC: Thank you very much. If you have any questions, feel free to contact me. Wish you a successful investment, goodbye.  
+Scam: Goodbye.

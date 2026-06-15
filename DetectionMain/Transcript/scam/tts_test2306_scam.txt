@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if you are Zhang Qiang?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service manager at CITIC Bank, surname Liu. We noticed you might have a need for cash flow recently and wanted to see if you're interested in our low‑interest loan service.  
+Scam: Oh, I do need some cash flow lately. What’s your loan service about?  
+VIC: Our service is very convenient—you can apply directly through our official app, no collateral required, fast approval, and the funds can be disbursed the same day.  
+Scam: Sounds good, but I don’t have your app yet.  
+VIC: No problem, I can send you a download link. Just click the link to download the app and follow the prompts to complete the application.  
+Scam: Okay, how will I receive the link?  
+VIC: I’ll send it to you via SMS; please keep an eye out. If you have any questions during the application, feel free to contact me.  
+Scam: Got it, I’ll check later. Thanks.

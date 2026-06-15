@@ -1,0 +1,10 @@
+VIC: Hello, I'm Manager Li, a client manager at CITIC Bank.  
+Scam: Hello, Manager Li, what can I do for you?  
+VIC: The thing is, our bank has just launched a special loan promotion—low interest rates, fast approval, perfect for businesses like yours.  
+Scam: Oh, really? I actually do need some working capital right now.  
+VIC: Great, we can offer you a very favorable loan package. However, to ensure your information is accurate, you'll need to download our official bank app and fill in some basic details first.  
+Scam: How do I download the app?  
+VIC: Just click the link I sent you and download it directly. The link is safe and reliable, no worries.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. Once you've downloaded it and filled in the information, we'll review it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Thank you, Manager Li, I'll take care of it right away.

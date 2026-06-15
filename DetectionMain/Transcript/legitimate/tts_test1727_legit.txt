@@ -1,0 +1,10 @@
+VIC: Hello, this is Meihao Restaurant. Is that Mr. Li? You reserved a table for four at 6 PM today, correct?
+Scam: Yes, that's me. Alright, I'll be there around 6.
+VIC: Great. We'll have everything ready for you. If you have any special requirements, such as dietary restrictions or seating preferences, please let me know in advance.
+Scam: I'd like to reserve a window seat, so I can enjoy the view outside.
+VIC: Sure, we've already reserved a window seat for you. Is there anything else you'd like us to prepare?
+Scam: No, that's all, thank you. By the way, do you have any recommended dishes?
+VIC: Our signature dishes are steamed sea bass and braised pork belly, both very popular. Would you like to try them?
+Scam: Sounds good. I'll have the steamed sea bass, and I'll order the rest when I arrive.
+VIC: Alright, one steamed sea bass. We'll have it ready in advance. See you tonight!
+Scam: Great, see you tonight. Thanks.

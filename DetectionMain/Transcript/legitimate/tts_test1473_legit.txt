@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hi there, how can I help you?
+VIC: I saw a computer on your website that I'm interested in. I'd like to know more details about it.
+Scam: Sure, that computer is one of our best-selling products. Do you have any specific questions?
+VIC: What are the specs of this computer? And how much does it cost?
+Scam: This computer has great specs. It's equipped with the latest processor, 16GB of RAM, and a 500GB solid-state drive. The price is 6,900 yuan.
+VIC: Sounds good, but I'm a bit short on cash right now. Do you offer installment payment options?
+Scam: Yes, we support various installment payment plans. You can choose to pay in 3, 6, or 12 installments, depending on your needs.
+VIC: If I go with installments, how is the interest calculated?
+Scam: Our third-party payment platform offers interest-free installment plans. If you choose either the 3-month or 6-month option, there's absolutely no interest.

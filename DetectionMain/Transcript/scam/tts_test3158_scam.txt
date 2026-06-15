@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from UnionPay Financial Customer Service.  
+Scam: Hi, what's going on?  
+VIC: We’ve noticed some suspicious activity on your credit card. For your safety, we need you to help us verify your account.  
+Scam: Really? What do I need to do?  
+VIC: Don’t worry—we’ve already frozen your card. We just need a few details to confirm your identity.  
+Scam: What information do you need?  
+VIC: Please provide your ID number, the last four digits of your bank card, and the verification code sent to your phone.  
+Scam: Okay, my ID number is …, and the last four digits of my card are …  
+VIC: Got it. To confirm further, please click this link and enter your verification code.  
+Scam: Sure, I’ll do that right away.

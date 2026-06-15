@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask about your menu. Do you have any recommended dishes?
+Scam: Hello. Our signature dishes are Kung Pao Chicken, Boiled Fish, and Pickled Fish. They're all very popular.
+VIC: Okay, how much is the Boiled Fish?
+Scam: The Boiled Fish is sixty-eight yuan per serving.
+VIC: Got it. Do you have any tables available? I'd like to make a reservation for two.
+Scam: We have availability. What time would you like to reserve?
+VIC: Would around seven in the evening work?
+Scam: That works. I've made the reservation for you. Please remember to arrive ten minutes early.
+VIC: Okay, thank you. One more question — do you have parking here?
+Scam: Yes, there's a parking lot right next to the restaurant, and it's free.
+VIC: That's great. I'll just drive over then. Thanks for your help. Goodbye.
+Scam: You're very welcome. We look forward to seeing you. Goodbye.

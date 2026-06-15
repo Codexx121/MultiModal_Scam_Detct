@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Agricultural Bank. We currently have a special loan promotion that offers unsecured, uncollateralized loans. Do you have any funding needs at the moment?  
+Scam: Hello, hold on a moment while I check my recent situation.  
+VIC: Sure, if it's convenient, you can first download our bank's app, register, and fill in some basic information. A dedicated account manager will then contact you.  
+Scam: Download the app? Is it safe?  
+VIC: Very safe. We're a legitimate bank, and the app is official. If you encounter any issues after downloading, you can contact me at any time.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, after you download it, open it and enter the invitation code ABCD1234 to enjoy additional benefits.  
+Scam: Got the invitation code, thank you.  
+VIC: You're welcome. If you run into any problems during the process, feel free to call me at 12345678901, and I'll help you right away.  
+Scam: Okay, I'll keep that in mind. Thanks for your help.

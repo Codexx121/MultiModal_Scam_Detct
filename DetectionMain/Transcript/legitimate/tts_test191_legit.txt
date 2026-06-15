@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I’d like to order takeout. Do you have any recommendations?
+Scam: We have many popular dishes, like Kung Pao chicken, fish‑fragrant shredded pork, and spicy hot pot. Do you like spicy food?
+VIC: I like spicy, so I’ll have the spicy hot pot.
+Scam: Sure, spicy hot pot. Would you like to add anything, such as tofu, enoki mushrooms, or lotus root?
+VIC: Add some enoki mushrooms and tofu, and a bottle of Coke.
+Scam: Got it—a spicy hot pot with enoki mushrooms and tofu, plus a bottle of Coke. Where should we deliver?
+VIC: Deliver to Lanwan Community, Guangming Road, Building 3, Unit 1, Apartment 402.
+Scam: Your order is recorded. It should arrive in about thirty minutes. Does that work for you?
+VIC: That’s fine, thank you.
+Scam: You’re welcome. If you have any questions, feel free to contact us. Enjoy your meal, goodbye.

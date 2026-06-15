@@ -1,0 +1,29 @@
+VIC: Hello, I’m Manager Zhang from XYZ Investment Company. We have a very high-quality investment project and would like to invite you to participate. This opportunity is rare—would you be interested in learning more?
+
+Scam: Ah, Manager Zhang, hello! I’m Dr. Li. I’ve been considering some investments lately, especially since I’ve saved a decent amount. What exactly is this project you mentioned?
+
+VIC: Dr. Li, hello! I’m delighted you’re interested. It’s a low‑risk, high‑return fund that mainly invests in growth‑stage tech companies, with an expected annual return of over 15%. If you’re interested, I can give you a detailed overview.
+
+Scam: Sounds good! But I’m not very familiar with these investments. Could you explain the fund’s operating model and risks? It’s my first time dealing with something like this.
+
+VIC: Of course, Dr. Li. The fund works like this: we pool your capital and our professional team manages it, focusing on promising tech firms. These companies have strong growth potential, so the expected returns are high. Regarding risk, we have strict controls, diversify across projects to reduce single‑project uncertainty, and a dedicated risk‑management team that regularly evaluates project risks to keep your money safe. Does that sound acceptable?
+
+Scam: That does sound professional. How much would I need to invest? I have 200,000 in savings—would that be enough? I’m busy with work and might not have much time to monitor this.
+
+VIC: Dr. Li, 200,000 is more than sufficient! Our minimum investment is 100,000, so you’re right in the recommended range. Don’t worry—we’ll provide you with one‑on‑one service and regular progress reports. Since you’re busy, you can hand the professional details over to us, allowing you to focus on your career while earning substantial returns. How does that sound? Shall I help you complete the paperwork?
+
+Scam: Hmm, it does sound attractive. But I’m still a bit worried—after all, this is my hard‑earned money. Could you send me a detailed investment contract and risk disclosure so I can review the specifics before deciding? That would give me peace of mind.
+
+VIC: Dr. Li, I understand your caution. However, the contract and risk disclosure must be signed within our company system, which can be done online. How about we schedule a time first? I’ll set up your investment account, and then you can view all documents online. Since many people are joining, spots are limited, so it’s best to act quickly. Would next Tuesday afternoon work for you?
+
+Scam: Next Tuesday afternoon works for me, but I’d still like to see the electronic version of the contract and risk disclosure beforehand so I can get a preview. Could you email them to me? My email is lidoctor@example.com. That way I can prepare in advance.
+
+VIC: Dr. Li, I understand your request, but to protect your funds, our policy requires all documents to be accessed only after the account is opened. Rest assured, our process is very rigorous and trustworthy. Plus, the project slots are tight—earlier is better. How about I schedule a virtual meeting for tomorrow at 9 a.m., where you can speak directly with our legal department to confirm all details? Does that work for you? It’ll give you extra confidence.
+
+Scam: Okay, I’m free at 9 a.m. tomorrow and can join the online meeting. Still, I’d like a basic overview of the project before the meeting. Could you send me some introductory material so I can prepare questions? Is that possible?
+
+VIC: Dr. Li, I’ll send you the project overview to your email lidoctor@example.com later tonight, so you can review it before tomorrow’s meeting. I’ll also confirm the 9 a.m. online session. Does that arrangement suit you?
+
+Scam: Thank you, Manager Zhang! I’ll watch my inbox tonight and read the material carefully. See you at 9 a.m. tomorrow; we can discuss everything in detail then. Thanks for arranging this.
+
+VIC: You’re welcome, Dr. Li! Remember to join the online meeting promptly at 9 a.m. tomorrow. If you have any questions, feel free to contact me anytime. Have a great day! Goodbye.

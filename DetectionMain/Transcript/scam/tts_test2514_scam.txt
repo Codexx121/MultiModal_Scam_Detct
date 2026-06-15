@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Alibaba Financial Center. My name is Li Weisong. May I ask if you are Zhang Hua?  
+Scam: Yeah, it's me. What can I do for you?  
+VIC: Hi, Zhang Hua. We’ve noticed that you might have a need for cash flow recently. We have a very attractive loan product with low interest rates and fast disbursement. Would you be interested in learning more?  
+Scam: I do need money urgently. What exactly is your loan product?  
+VIC: This product is perfect for you. All you need to provide is some basic personal information. Once approved, the funds can be transferred to you quickly. You can download our app and submit your application through it—very convenient.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. Our app is officially certified, so you can use it with confidence. If you encounter any problems after downloading, just contact me directly.  
+Scam: How do I download this app?  
+VIC: It’s very simple. Just click the link and follow the prompts. I’ll send the link to your phone, so keep an eye out for it.  
+Scam: Okay, I’ll check it out later.

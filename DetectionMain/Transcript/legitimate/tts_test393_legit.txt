@@ -1,0 +1,12 @@
+VIC: Hello, how are you?  
+Scam: Hello, how can I help you?  
+VIC: I'd like to learn about your takeout service. Do you have any time restrictions for delivery?  
+Scam: We primarily offer delivery from 11 a.m. to 9 p.m. You can place an order within that window.  
+VIC: What if I place an order at 9:05 p.m.?  
+Scam: At 9:05 p.m. we may not be able to accept the order because we need time to prepare and deliver. We recommend ordering in advance to ensure timely delivery.  
+VIC: Okay, do you have any recommended dishes?  
+Scam: We have a few signature dishes, such as Spicy Hot Pot, Kung Pao Chicken, and Garlic Broccoli—each is very popular.  
+VIC: Can I place an order now and pick it up after work tonight?  
+Scam: Yes, you can choose self‑pickup, which also avoids delivery fees. Just remember to select a pickup time when you order.  
+VIC: Okay, thanks for your help. I'll place an order.  
+Scam: You're welcome. If you have any questions, feel free to contact me. Have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'm at the entrance of your neighborhood. Could you please open the gate for me?
+Scam: Hello, Xiao Zhang. Let me see if I can open it.
+VIC: Okay, thank you.
+Scam: The gate is open. Come on in.
+VIC: Thanks, I'm coming in now.
+Scam: Once you're inside, go straight to the left, and when you reach the end, turn right. You'll see my place.
+VIC: Okay, I got it.
+Scam: The house is a bit messy, don't mind it.
+VIC: No worries at all, I'll be there soon.
+Scam: Alright, be careful on your way.

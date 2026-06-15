@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from Zhongtian Bank. We recently launched a special credit loan with zero collateral, low interest, and fast approval. Would you like to learn more?  
+Scam: Hello, I currently have no need for a loan.  
+VIC: I understand. This loan is actually very suitable for short‑term cash flow, and we also have a dedicated app for easy application. Are you interested in learning more?  
+Scam: How do I download that app?  
+VIC: Just click the link I send you, and you can download our official app directly. It’s very secure.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! After downloading, you can fill out the application in the app. If you have any questions, feel free to contact me at 130‑123‑456.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you need anything, just let me know. Have a pleasant experience, goodbye.  
+Scam: Goodbye.

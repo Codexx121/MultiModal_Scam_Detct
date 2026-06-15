@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, who is this?
+VIC: I'm Xiao Zhang. I previously inquired about beauty services at your shop.
+Scam: Oh, Xiao Zhang, hello. How can I help you?
+VIC: I'd like to learn more about your facial treatment options. What are the prices?
+Scam: We have several packages. The basic facial is 150 yuan per session, and the deep cleansing plus hydration treatment is 250 yuan per session.
+VIC: Then I'll book a basic facial. When are you available?
+Scam: Sure, we have openings tomorrow afternoon from 2 p.m. to 5 p.m. Which time works for you?
+VIC: I'll book it for 3 p.m. tomorrow.
+Scam: All right, it's booked for you at 3 p.m. tomorrow. Please arrive ten minutes early.

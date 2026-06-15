@@ -1,0 +1,10 @@
+VIC: Hello there.
+Scam: Hello, how can I help you?
+VIC: I'm looking for a fruit shop. Do you know if there's one nearby?
+Scam: Yes, there is. Turn right at the second intersection ahead. There's a market there with many fruit stalls.
+VIC: That's great. Does that shop sell mangoes?
+Scam: They should. It's mango season right now. Go and check it out.
+VIC: Okay, thanks for your help.
+Scam: You're welcome. If you have any other questions, feel free to ask.
+VIC: Sure, I will. I'll head over there now. Goodbye.
+Scam: Alright. Happy shopping. Goodbye.

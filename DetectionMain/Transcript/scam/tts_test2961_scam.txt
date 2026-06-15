@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang, a client manager from ZTE Bank.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve noticed some unusual activity on your account recently, possibly related to a refund.  
+Scam: A refund? I haven’t bought anything lately.  
+VIC: We suspect there may be an issue with your order and need your cooperation to ensure the safety of the funds.  
+Scam: What do I need to do?  
+VIC: We have a specific process in place. You’ll need to click a link to confirm your identity.  
+Scam: A link? How do I know it’s safe?  
+VIC: The link is secure; you can trust us. Our bank will protect your information.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you for your cooperation. Just click the link and follow the prompts. If you need help, feel free to contact me.

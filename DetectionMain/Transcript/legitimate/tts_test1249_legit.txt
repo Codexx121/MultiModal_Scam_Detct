@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know your restaurant's business hours.
+Scam: Our restaurant opens at 10 in the morning and closes at 10 in the evening.
+VIC: Do you have any signature dishes you'd recommend?
+Scam: Our signature dishes include braised pork belly, steamed fish, and spicy stir-fry hot pot — they're all very popular.
+VIC: That sounds great. I'd like to make a reservation for four people. Would tomorrow evening at 7 o'clock work?
+Scam: Sure, we've reserved a table for four at 7 PM tomorrow evening for you.
+VIC: Great, thank you. Also, one of my friends has a seafood allergy. Which dishes on the menu don't contain seafood?
+Scam: You can go with our braised pork belly, sweet and sour spare ribs, and stir-fried green beans — none of those contain seafood.
+VIC: Perfect, that'll do. Thanks for your help.
+Scam: You're welcome. See you tomorrow.

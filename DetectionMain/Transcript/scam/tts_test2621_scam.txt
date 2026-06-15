@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from the Taojin Customer Service Center. May I speak with Mr. Zhang?
+Scam: Yes, what's this about?
+VIC: Mr. Zhang, we’ve noticed that a product you recently purchased on our platform may have an issue. To protect your rights, we need your cooperation.
+Scam: What kind of issue?
+VIC: Your order number is 12345. Our manufacturer has reported a possible quality problem, and we recommend that you apply for a refund.
+Scam: How do I apply for a refund?
+VIC: To make it easier for you, you can click this link and we’ll guide you through the refund process.
+Scam: Okay, I’ll give it a try.
+VIC: Please hold on; I’ll send you the link right away. To speed up the handling, you can also add our customer service WeChat to contact our representative directly.
+Scam: Sure, I’ll add WeChat.
+VIC: Great, this is our customer service WeChat: taojin12345. Let me know once you’ve added it, and we’ll process it as soon as possible.

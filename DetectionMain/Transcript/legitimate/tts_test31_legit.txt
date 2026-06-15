@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I’d like to ask if this place has any vegetarian dishes.
+Scam: Yes, we have a good variety of vegetarian dishes, such as stir‑fried broccoli, hot and sour shredded potatoes, garlic spinach, and so on.
+VIC: Great, are you open right now?
+Scam: We’re open from 10 a.m. to 10 p.m., and we’re currently open.
+VIC: I’ll be there in about half an hour, is that okay?
+Scam: Of course, we’ll hold a spot for you.
+VIC: Perfect, I’ll just come over then.
+Scam: Exactly, just come by. If you’d like to pre‑order any dishes, you can call us in advance.
+VIC: Okay, thanks for your help. See you then.
+Scam: You’re welcome. See you then, and have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello, how can I help you?  
+VIC: I’d like to learn about your return and exchange policy.  
+Scam: Of course. If a product has a quality issue within seven days of receipt, you can return or exchange it for free. If you need to return it for personal reasons, you may have to cover some return shipping costs.  
+VIC: What if the product itself is defective?  
+Scam: If the product is defective, damaged, or not as described, we offer a no‑questions‑asked free return or exchange. You just need to provide photos as proof.  
+VIC: Okay, I understand. One more question: how long does delivery usually take?  
+Scam: We typically ship within 24 hours of placing an order. The exact arrival time depends on your location. In most urban areas it takes three to five days; remote areas may take a bit longer.  
+VIC: Can I choose the courier when I place the order?  
+Scam: We work with several courier partners, and you can select your preferred one at checkout. We’ll do our best to accommodate your choice.

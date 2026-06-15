@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hey.
+VIC: Are you at the subway station exit?
+Scam: Yes, I'm at the subway station exit, but it seems a bit crowded here.
+VIC: Then you can walk a bit further ahead and see if there's a less crowded spot.
+Scam: Okay, I'll give it a try.
+VIC: Where are you heading to?
+Scam: I'm going to the library, but I'm not sure of the route.
+VIC: For the library, you can just walk straight along the main road, then turn right at the second intersection.
+Scam: Okay, thank you.

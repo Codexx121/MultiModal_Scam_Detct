@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hey, Mr. Liu, good afternoon. I'm Manager Li from Rural Commercial Bank. We have a particularly good loan program and wanted to see if you have any financing needs right now.
+Scam: Oh, actually I do need some cash flow right now. Could you tell me more?
+VIC: Of course. This time we're offering a low‑interest, unsecured loan product, up to 500,000 yuan, with very fast approval—funds can be in your account within a day. Are you interested?
+Scam: Sounds good, but I've encountered many fake loan platforms before. How do I know you're legitimate?
+VIC: Rest assured, we're a reputable bank. We can send you an official loan application link; you just click it and fill in your information, and a dedicated officer will review it. If you have any questions, you can contact me at any time.
+Scam: Alright, I'll give it a try. Send me the link.
+VIC: Sure, I'll send the link right away. Please check your inbox and fill out the form as soon as possible. If anything comes up, feel free to reach me; my phone number is 13800138000.
+Scam: Okay, thanks. I'll take a look in a moment.

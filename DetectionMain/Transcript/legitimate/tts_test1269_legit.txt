@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, how can I help you?
+VIC: I'm calling from Yueda Car Rental Company. You previously booked our car rental service, and I'd like to confirm the details today.
+Scam: Oh, yes, I did make a reservation. My itinerary hasn't changed; I'll still be following the original plan.
+VIC: Great. Our vehicle will arrive at your scheduled time. The location is Starlight Tower, correct?
+Scam: Yes, Starlight Tower. However, I might arrive a little late, probably about ten minutes behind schedule.
+VIC: No problem, we'll wait for you. Also, the vehicle you reserved is an SUV, which is perfect for long-distance travel.
+Scam: That's great. That car is exactly what we need for this trip. Thanks for the reminder.
+VIC: You're welcome. Feel free to contact me if you have any questions. Have a wonderful trip!
+Scam: Thanks, goodbye!

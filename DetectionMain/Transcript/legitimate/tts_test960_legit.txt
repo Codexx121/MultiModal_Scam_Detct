@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, this is Xiao Wang. I’d like to ask about your vegetarian set menus.  
+Scam: Hi, I’m Xiao Li, a server at the restaurant. We have several vegetarian set menus. Which one would you like to learn about?  
+VIC: I’d like to know what your most popular vegetarian set menu is and how much it costs.  
+Scam: Our most popular vegetarian set is stir‑fried broad beans with mushrooms over rice. It costs 38 yuan, and we also offer a vegetable salad and fruit tea. Would you like to try them?  
+VIC: That sounds good. What are your opening hours?  
+Scam: We’re open from 11:00 a.m. to 9:00 p.m., and on weekends we stay open until 10:00 p.m.  
+VIC: Okay, I’ll come over on the weekend. Do I need to book in advance?  
+Scam: Weekends are busy, so we recommend booking ahead to guarantee a table. You can call to reserve one or two days in advance.  
+VIC: Thanks for the help. I’ll book ahead.  
+Scam: You’re welcome. We look forward to seeing you. Goodbye!

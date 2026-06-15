@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming, a client manager from China Bank. There has been a large transaction at your food trading account that needs verification.  
+Scam: Oh, really? I have had some expenses recently, but I don't recall any large ones.  
+VIC: We suspect this might be a scam. To ensure your account’s safety, we need your cooperation.  
+Scam: Okay, what do I need to do?  
+VIC: First, download our bank’s official app, then verify your identity information within the app.  
+Scam: Alright, I’ll download it right away.  
+VIC: After downloading, you’ll find a feature called “Security Verification.” Click it and follow the prompts.  
+Scam: Got it, I’ll do it immediately.  
+VIC: There’s another important step: you’ll need to provide a verification code that will be sent to the phone number registered with your account. Once you receive it, please tell me.  
+Scam: Okay, I’ll wait for the code and let you know.

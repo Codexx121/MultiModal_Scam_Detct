@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang Wei?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from Speedy Express, account number 1234. We have a package for you, but due to some issues we need your cooperation.  
+Scam: What issue?  
+VIC: Your package was damaged during transit. We need you to provide a bank account so we can transfer the compensation to you.  
+Scam: Okay, what do I need to do?  
+VIC: To speed up the process, please click the link we sent you and fill in the required information. We'll handle your compensation as soon as possible.  
+Scam: Alright, I'll take care of it shortly.  
+VIC: Thank you for your cooperation. If you have any questions, you can call our customer service at 400-102-0304. Thanks again, and have a pleasant day.  
+Scam: Thank you, goodbye.

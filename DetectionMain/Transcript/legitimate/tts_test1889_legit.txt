@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Li?  
+Scam: Yes, who is this?  
+VIC: It's Xiao Zhang, we had dinner together last time.  
+Scam: Oh, Xiao Zhang, hi hi, how have you been lately?  
+VIC: I'm fine, work's been pretty busy recently. How about you?  
+Scam: Same here, a lot of projects lately.  
+VIC: By the way, I wanted to ask you something.  
+Scam: Go ahead, what's up?  
+VIC: There's a friend's wedding next Saturday, I wanted to see if you're free to go together.  
+Scam: Sure, I'm free that day. What time does it start?  
+VIC: The invitation says it starts at 4 p.m.; let's get there half an hour early.  
+Scam: Okay, sounds good. See you then.

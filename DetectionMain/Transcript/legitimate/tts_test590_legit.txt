@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hi, how are you?  
+VIC: Hi, I booked a table at your restaurant.  
+Scam: Sure, what time is your reservation?  
+VIC: It's for 7 p.m.  
+Scam: Alright, we’ve reserved a spot for you. Just come to the front desk and give us your name when you arrive.  
+VIC: Thanks. Do I need to call ahead to confirm?  
+Scam: No need. Just come over. If anything changes, let us know in advance.  
+VIC: Got it. Do you have a parking lot?  
+Scam: Yes, there’s a parking lot behind the restaurant, free for customers.  
+VIC: Great, I’ll head over tonight.  
+Scam: Sounds good. See you tonight, and enjoy your meal!

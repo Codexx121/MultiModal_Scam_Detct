@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming, a client manager from Agricultural Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We have a special promotion that offers low‑interest loans—only 0.2% per month, no collateral required, and fast approval.  
+Scam: Oh, really? I’ve actually been needing some funds lately.  
+VIC: Yes, it’s a great opportunity. Just provide some basic information and we can approve it quickly.  
+Scam: What do I need to do?  
+VIC: Just click this link and fill in the details; we’ll process it immediately.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, once you click the link we’ll review it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Thanks, I’ll keep an eye on it.

@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if it's possible to make an appointment for a haircut here.
+Scam: Hello, yes, that's possible. What time slot would you like to book?
+VIC: Would tomorrow at 3 PM work?
+Scam: Tomorrow at 3 PM is available. Would you like to book a barber for men or a stylist for women?
+VIC: Either is fine, whatever is more convenient for you.
+Scam: Alright, I'll arrange a skilled stylist for you. Would you like me to take down your contact information?
+VIC: Sure, my number is 138-0000-0000.
+Scam: Got it, I've noted it down. Tomorrow at 3 PM, please remember to arrive ten minutes early.
+VIC: Alright, thank you. Also, do you offer hair washing services?
+Scam: Yes, the haircut service includes a hair wash. When you come tomorrow, you can enjoy the full service directly.
+VIC: That's great, thank you for your help.
+Scam: You're welcome, see you tomorrow.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I saw that your barber shop has great reviews, and I’d like to book an appointment to get my hair cut.  
+Scam: Hi, Xiao Zhang. Thank you for your trust. When would you like to come?  
+VIC: I’m hoping for this Saturday afternoon, around 3 p.m. Is that okay?  
+Scam: 3 p.m. on Saturday works, but we recommend arriving a bit earlier so you have more time to choose a style you like.  
+VIC: Okay, I’ll arrive fifteen minutes early.  
+Scam: Great, so we’ll set the appointment for 2:45 p.m. Saturday. Would you like me to confirm the barber for you?  
+VIC: If possible, I’d like to book with Master Li. I’ve heard he’s very skilled.  
+Scam: Master Li is indeed very skilled, and I’ll book him for you. Remember to bring your ID at 2:45 p.m. on Saturday, as first‑time clients need to register.  
+VIC: Thanks for the reminder. See you then.  
+Scam: You’re welcome. See you Saturday. Have a great day.

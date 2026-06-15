@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, who are you?
+VIC: I'm Zhang Hua, a client manager at the Bank of China. We have a loan product that's especially suitable for small and medium-sized enterprises, with a very low interest rate and simple procedures.
+Scam: Oh, really? I'm a bit tight on cash right now, could you give me more details?
+VIC: Of course. To better understand your needs, I need you to fill out an online application form first, so we can process your request more quickly.
+Scam: Okay, how do I fill it out?
+VIC: Just click on this link and follow the prompts on the page to enter the required information.
+Scam: A link? Alright, I'll give it a try.
+VIC: Thank you very much for your cooperation. After you finish, a specialist will contact you.
+Scam: Okay, thanks.

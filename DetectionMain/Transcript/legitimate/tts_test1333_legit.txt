@@ -1,0 +1,14 @@
+VIC: Hello, hi there.
+Scam: Hello, who's calling?
+VIC: I'm Xiao Zhang. I'd like to inquire about your pet boarding services.
+Scam: Hello, Xiao Zhang. We do offer pet boarding services here. What information would you like to know?
+VIC: I'd like to know about your pricing and what the boarding environment is like.
+Scam: Our rate is fifty yuan per day, which includes basic feeding and cleaning services. As for the boarding environment, we have dedicated pet rooms to ensure your pet's comfort and safety.
+VIC: What if my pet has special needs, like needing medication at scheduled times? Can you provide that kind of service?
+Scam: Yes, we can. We offer special care services, such as administering medication and grooming, though these services may incur additional charges.
+VIC: Okay, so roughly when can I bring my pet in for boarding?
+Scam: You can choose any time that's convenient for you. It's best to make a reservation at least one day in advance so we can prepare everything for you.
+VIC: Alright, I'm planning to bring my pet over next Wednesday. Would that work?
+Scam: No problem, next Wednesday works. You can come between nine and ten in the morning.
+VIC: Great, thank you for your help. See you then.
+Scam: You're welcome. See you then, and have a wonderful day!

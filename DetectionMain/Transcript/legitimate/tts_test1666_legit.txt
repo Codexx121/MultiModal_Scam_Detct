@@ -1,0 +1,7 @@
+VIC: Hello, this is Xiao Zhang. I'm near your place right now. I was wondering if I could come by to pick up the package?
+Scam: Hello, Xiao Zhang. I'm not home right now. I probably won't be back for about an hour.
+VIC: No problem, I'll wait an hour. I'm actually handling some things nearby anyway.
+Scam: That's great, thank you so much. That way I don't have to rush back home.
+VIC: No worries, it's no big deal. Don't worry about it. I'll come by in an hour then.
+Scam: Alright, see you then. Be careful on the road.
+VIC: Okay, you stay safe too. See you in an hour.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm looking for your store's address. Could you please tell me how to get there?
+Scam: Hello, where are you right now? I can give you directions.
+VIC: I'm on the street near Spring Park.
+Scam: Oh, then go straight down this street, turn left at the third intersection, and keep going until the end. You'll see a red sign — that's our store.
+VIC: Got it, turn left at the third intersection, go straight to the end, red sign. Are there any other landmarks?
+Scam: Oh right, there's a very large plane tree right next to our store. It's very noticeable — you'll know it when you see it.
+VIC: Understood, thanks for your help. About how long does it take to walk there?
+Scam: If you walk, it takes about fifteen minutes. If you ride a bike, you'll be there in about five minutes.
+VIC: Alright, I'll ride my bike over then. I'll be there soon. Goodbye!
+Scam: Sounds good. Be safe on the road. We'll be waiting for you at the store. Goodbye!

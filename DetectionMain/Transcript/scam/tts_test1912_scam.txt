@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hello, I'm Xiao Li from Huaxing Investment Company. We noticed you've been looking for investment opportunities, so we reached out to you.
+Scam: Oh, really?
+VIC: Yes, our company has a very good investment and wealth-management project with a high return rate and low risk. Are you interested in learning more?
+Scam: Sure, I'd like to learn more.
+VIC: Great. To give you a detailed introduction, you can first download our company's app. Through the app you can view the detailed investment plan.
+Scam: Okay, how do I download it?
+VIC: Just open your phone's app store, search for Huaxing Investment, download our official app, and after registering you'll be able to see the details.
+Scam: Okay, I'll give it a try.

@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Ming. I saw your restaurant's advertisement and would like to learn about your signature dishes.
+Scam: Hello, Xiao Ming, welcome to inquire. Our restaurant's signature dishes are Spicy Hot Pot, Pickled Fish, and Beef Fried Rice, all of which are very popular.
+VIC: What are the prices for these dishes?
+Scam: The Spicy Hot Pot is thirty-five yuan, the Pickled Fish is forty-five yuan, and the Beef Fried Rice is thirty yuan.
+VIC: What are your restaurant's business hours?
+Scam: Our restaurant is open every day from 11 AM to 9 PM, and on weekends we extend our hours until 10 PM.
+VIC: I'm planning to dine at your restaurant this weekend. Do I need to make a reservation in advance?
+Scam: We tend to have more customers on weekends, so we recommend making a reservation in advance to ensure you have a seat.
+VIC: Alright, I'd like to reserve a table for two at 6:30 PM on Saturday evening.
+Scam: Sure, we've reserved a table for you at 6:30 PM on Saturday evening. Please remember to bring your reservation details when you come.
+VIC: Thank you, see you on Saturday.
+Scam: You're welcome. We look forward to your visit and wish you a wonderful weekend.

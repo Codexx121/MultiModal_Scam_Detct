@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hello
+VIC: This is Meijia Real Estate. I called you this morning.
+Scam: Oh, hello.
+VIC: I showed your apartment to a client today, and they're quite interested.
+Scam: That's good. Is there anything I need to do?
+VIC: The client mentioned the furniture inside. How do you plan to handle it?
+Scam: I don't intend to keep any of the old furniture.
+VIC: I suggest you find someone to take care of it, so the place looks tidier and more appealing to buyers.
+Scam: Okay, I'll arrange for someone to handle it.
+VIC: Also, the client might ask about the house's history, like the situation with the previous elderly occupants. Have you prepared an explanation?
+Scam: Yes, I'll be mindful of that. Thanks for the heads‑up.
+VIC: You're welcome. Taking care of these details can really help close the deal. If you have any other questions, just contact me.
+Scam: Alright, thanks, goodbye.
+VIC: Goodbye.

@@ -1,0 +1,11 @@
+VIC: Hello, this is a waiter from Food Paradise Restaurant. You made a reservation for a two-person set meal for tonight. Just confirming, are you still coming at six o'clock?
+Scam: Hello, yes, I'll be there on time today.
+VIC: Great. Do you have any special dietary requirements? For example, any seafood allergies or anything like that?
+Scam: No special requirements. I was just wondering if I could get a window seat, is that possible?
+VIC: Of course, we'll reserve a window seat for you. Also, do you have a membership card? You can get a 10% discount.
+Scam: Yes, I do. My membership card number is zero three zero three zero three.
+VIC: Alright, I've noted that down. By the way, the restaurant is located at number thirty-two on Bawei Street in the city center. Is it convenient for you to get here?
+Scam: Hmm, I checked and the transportation is pretty convenient. I'll take the bus.
+VIC: That's great. If you can't find the place, feel free to call me anytime. My number is zero seven zero seven zero seven.
+Scam: Alright, thanks for the heads up. See you then.
+VIC: See you then. Enjoy your dinner. Goodbye.

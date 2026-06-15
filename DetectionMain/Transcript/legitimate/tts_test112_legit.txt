@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: I can hear you. Where are you?
+VIC: I'm at the north gate of the neighborhood. Are you at the south gate?
+Scam: Yes, I'm at the south gate. Walk a little south, and I'll walk a little north. Let's meet at the ZTO Express spot.
+VIC: Okay, I see ZTO Express. Hurry up and come over.
+Scam: Okay, I'll be right there.
+VIC: Do you see my car? It's white, parked next to the delivery point.
+Scam: I see it. I'm walking toward you right now.
+VIC: Great. The stuff is in the car waiting for you.
+Scam: I'll be there in a second. Don't worry.

@@ -1,0 +1,10 @@
+VIC: Hello, this is a loan officer from Anxin Bank. Do you have any funding needs recently?  
+Scam: Hi, I don't have any needs at the moment, thank you.  
+VIC: That's fine, but our loan rates are very favorable and the procedures are simple. If you're interested, you can learn more first.  
+Scam: How do I learn about it?  
+VIC: You can click the link we sent you; it contains a detailed explanation of the loan process and rates.  
+Scam: Is the link safe?  
+VIC: Of course it's safe. We're a legitimate bank and there will be no issues.  
+Scam: Alright, I'll give it a try.  
+VIC: Great. After you click the link, we will arrange a dedicated customer service representative to contact you and guide you through the application.  
+Scam: Okay, thank you.

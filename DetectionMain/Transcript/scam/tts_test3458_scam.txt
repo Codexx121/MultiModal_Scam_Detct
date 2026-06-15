@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, what's up?
+VIC: Hi, I'm Xiao Li, a loan officer from XX Bank. We recently launched a new loan product with low interest and fast approval. I was wondering if you'd be interested in learning more?
+Scam: Oh, I don't need that right now.
+VIC: Alright, but are you a bit short on cash lately and need some financing? This loan product would be perfect for you.
+Scam: I really don't need it, thank you.
+VIC: If you change your mind, you can add me on WeChat. My WeChat ID is XX Xiao Li.
+Scam: No need to add me, thanks.
+VIC: Okay, I also have a link you can click to see our product details: http://xxloan.com. Is that convenient for you?
+Scam: Sure, I'll take a look.

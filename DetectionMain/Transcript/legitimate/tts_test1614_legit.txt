@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, do you sell those portable blenders here?
+Scam: Hello, we do have portable blenders. What kind of information would you like to know?
+VIC: I'd like to know about the price and colors, and can this blender be used when you're out and about?
+Scam: Our portable blender comes in two colors, white and blue, and the price is two hundred and ninety-nine yuan. It's battery-powered, making it perfect for taking on the go.
+VIC: How long does the battery last, roughly?
+Scam: This blender's battery lasts about five hours on a single charge, and it takes approximately three hours to fully charge.
+VIC: That sounds good. I've actually been needing a blender like this recently. Can I come by your store to check it out now?
+Scam: Of course! Our store is located on the first floor of City Plaza. You're welcome to come by anytime to try it out.
+VIC: Great, I'll head over now. Thanks for the introduction.
+Scam: You're welcome. We look forward to seeing you. If you have any questions, feel free to ask me directly in the store.

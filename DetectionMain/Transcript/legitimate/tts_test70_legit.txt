@@ -1,0 +1,14 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, I'm Xiao Xiang from the Points Mall customer service. I noticed you have a lot of membership points that haven't been redeemed yet, did you know?  
+Scam: Oh, really?  
+VIC: Yes, these points can be used to offset cash. You must use them before midnight tonight, otherwise they'll be cleared.  
+Scam: Is that true? I hadn't noticed. Can you tell me exactly how to do it?  
+VIC: Of course. You have over 260,000 points in your account, which can be exchanged for a liquor gift box, a well‑known brand four‑piece set, even a high‑definition TV or a smart watch.  
+Scam: All of those can be redeemed with points?  
+VIC: Yes, and I can also apply a privilege for you: after redemption, any remaining points will be retained, and you'll receive an extra after‑sales gift pack with free return and exchange service.  
+Scam: That sounds great, I'll look for something suitable right away.  
+VIC: Sure, go ahead and choose quickly—time's ticking. Let me know once you've decided, and I'll handle it for you.  
+Scam: Okay, thanks for the heads‑up, I'll take care of it as soon as possible.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Happy redeeming!  
+Scam: Alright, thank you, goodbye.

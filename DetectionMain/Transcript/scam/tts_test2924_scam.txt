@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, this is Dongcheng Bank. You previously inquired about one of our loan products, and now you can apply. Do you have any funding needs at the moment?
+Scam: Oh, I don't need a loan right now.
+VIC: Alright, it's good to be informed in case you need it in the future. We also have a special promotion: if you apply through our app, you can enjoy an extra interest rate discount.
+Scam: Is your app secure?
+VIC: Absolutely. Our Dongcheng Bank app has undergone multiple security checks. After you download it, you can register an account and learn about our products.
+Scam: What’s the name of the app?
+VIC: The app is called “Dongcheng Finance.” You can search for it in the app store and download it. After installing, register with this phone number to receive the new‑user discount.
+Scam: Okay, I’ll give it a try.
+VIC: Great! If you have any questions, feel free to contact me. My phone number is 138‑1234‑5678. I hope our service can help you.

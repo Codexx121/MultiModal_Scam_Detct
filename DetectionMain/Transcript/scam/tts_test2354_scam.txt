@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Huaxia Bank. I see you have recently expressed interest in a loan. We have some low‑interest loan options available—would you like to learn more?  
+Scam: Oh, I don’t need a loan right now, thank you.  
+VIC: That’s fine; there’s no harm in learning about it. Our current promotion offers a very attractive rate of just 1.5%, and the process is very simple—you just need to download our app and fill in a few basic details to complete the application.  
+Scam: Download the app? That sounds convenient.  
+VIC: Yes, it’s very convenient. If you agree, I can send you a download link. You just need to click the link and follow the prompts to download.  
+Scam: Okay, could you send me a link?  
+VIC: Sure, I’ll send it right away. To ensure your information is secure, could you please provide your phone number so I can send the link?  
+Scam: My phone number is 15812345678.  
+VIC: Got it—15812345678. I’ll send the link now. When you receive the text, please download the app promptly and complete the application process.  
+Scam: Okay, thank you.

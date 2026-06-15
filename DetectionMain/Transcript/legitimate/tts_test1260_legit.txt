@@ -1,0 +1,10 @@
+VIC: Hello, this is the Food Court. Is your reservation for tonight at 7 PM still valid?
+Scam: Yes, yes, I'll be coming tonight.
+VIC: Great. Would you like any special arrangements? For example, a baby seat or a non-smoking area?
+Scam: No need, just the two of us, and we don't smoke.
+VIC: Alright. Would you like to pre-order any dishes?
+Scam: You can go ahead and order the signature beef and the seafood platter for me. I'll decide on the rest when I arrive.
+VIC: Got it, I've noted that down for you. Would you like to arrive half an hour early?
+Scam: Sure, that way we can take our time.
+VIC: Perfect. See you tomorrow. Please let us know in advance if there are any changes.
+Scam: Alright, thank you, goodbye.

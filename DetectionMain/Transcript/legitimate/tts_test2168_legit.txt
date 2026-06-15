@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm Xiao Li, looking for Xiao Wang. Is he here?
+Scam: Oh, Xiao Li, Xiao Wang is here. He just stepped out and will be back soon.
+VIC: Then I'll wait for him. How long will he be gone?
+Scam: He should be back quickly; he went to a nearby convenience store to buy something and will be back in about ten minutes.
+VIC: Okay, I'll wait here.
+Scam: Alright, have a seat. I'll have him call you when he returns.
+VIC: Thanks, I appreciate it.
+Scam: You're welcome. Just sit and wait; Xiao Wang should be here shortly.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the subway station exit now. Are you here yet?
+Scam: I'm here, I'm waiting for you in front of the big supermarket.
+VIC: Which big supermarket? I see a Yonghui Supermarket. Is that the one?
+Scam: Yes, yes, that's the one. When you come out, turn left, and turn right at the first traffic light.
+VIC: Okay, I'm heading over now. The road over there is a bit rough, so wait for me a moment.
+Scam: No problem, I'll wait for you here. Be careful on your way.
+VIC: Thanks. I'll probably need about ten more minutes. You can find a spot to rest for a bit.
+Scam: Sure, take your time. I'll wait for you at the supermarket entrance.
+VIC: Okay, see you in a bit.
+Scam: See you in a bit.

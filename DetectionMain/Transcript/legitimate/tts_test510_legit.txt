@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'd like to inquire about the new tablets in your store.  
+Scam: Hello, Xiao Ming. This is Xiao Zhang from the electronics mall customer service. How can I help you?  
+VIC: I'd like to know the specific configuration of this tablet and whether there are any current promotions.  
+Scam: This tablet has a high-end configuration: a 12‑inch screen, an octa‑core processor, and 64 GB of memory. We’re currently running a promotion—buy it at a 10% discount.  
+VIC: Sounds good. How long will delivery take?  
+Scam: Our delivery is very fast. If you’re in the city center, it usually arrives the next day. For out‑of‑city areas, it may take two to three days.  
+VIC: If I place an order today, when can I expect to receive it?  
+Scam: If you order today, we’ll ship it tomorrow. You should receive it the day after tomorrow or the day after that.  
+VIC: Okay, I’ll place the order. Are there any other important details I should be aware of?  
+Scam: When placing the order, please confirm your shipping address and phone number. If you have any questions, feel free to contact customer service—we’ll resolve them as quickly as possible.

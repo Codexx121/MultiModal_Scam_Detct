@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: I'm Xiao Li. Is it convenient for you to talk over there?  
+Scam: Sure, go ahead, Xiao Li.  
+VIC: I want to visit West Lake this weekend. Do you know the transportation situation there?  
+Scam: I know a bit. Do you plan to drive or take the bus?  
+VIC: I’d like to take the bus; I heard parking is not very convenient.  
+Scam: That's true—parking around West Lake is tough. You can take Line 1 to Longyang Road, transfer to Line 3 to Xihu Station, and you’ll be at West Lake right away.  
+VIC: That sounds pretty convenient. How long would it take?  
+Scam: About an hour, but it depends on when you leave. Rush hour will be slower.  
+VIC: Okay, thanks for the advice. I’ll check the exact times in advance.  
+Scam: No problem. Have a great time, and let me know if you need anything else.  
+VIC: Okay, thanks. Goodbye.  
+Scam: Goodbye.

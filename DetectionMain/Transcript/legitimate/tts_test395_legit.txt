@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming, your old friend. How have you been lately?  
+Scam: Oh, Xiao Ming, long time no see. I've been good, how about you?  
+VIC: I'm fine too, just a bit busy with work lately. By the way, I heard you moved to a new house?  
+Scam: Yeah, just moved in, still doing some renovations. Come over when you have time.  
+VIC: Sure, I'm free this weekend. Can I come by to help?  
+Scam: Great, I'll also treat you to a meal to celebrate.  
+VIC: That sounds wonderful. I'll probably arrive around 2 p.m. on Saturday. Is that okay?  
+Scam: Perfect, 2 p.m. works. I'll get everything ready.  
+VIC: Okay, see you this weekend. Your address is still the same, right?  
+Scam: Yes, it's the same, no mistake. See you weekend!

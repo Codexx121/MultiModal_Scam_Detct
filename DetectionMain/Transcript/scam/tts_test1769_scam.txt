@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. Have you recently received a loan invitation text from our bank?  
+Scam: Oh, I did receive one, but I'm not sure if it's legitimate.  
+VIC: Rest assured, we are a legitimate ICBC. This loan promotion is real. We can offer unsecured, low‑interest loans as long as you have a stable income.  
+Scam: So what do I need to do?  
+VIC: It’s very simple. Just click the link in the text, fill in the required information, and once you pass the review, the loan can be disbursed quickly.  
+Scam: I'm worried the link might not be safe—could be risky?  
+VIC: Absolutely safe. All ICBC links are certified. If you’re still uneasy, I can handle it for you; just give me your phone number.  
+Scam: Okay, my phone number is 13812345678.  
+VIC: Got it. I’ll process it right away. Please hold on; you’ll soon receive a verification code text. Send me the code, and we can proceed to the next step.  
+Scam: Alright, I'll wait.

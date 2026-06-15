@@ -1,0 +1,11 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I'm a customer service representative from the points mall. I noticed that you have a lot of points in your account that you haven't redeemed yet.  
+Scam: Oh, really? I hadn't noticed.  
+VIC: Those points were earned while you were shopping, and you can use them to exchange for various items in the mall.  
+Scam: Can I actually redeem something?  
+VIC: Yes, for example, you can get a bottle of fine liquor, a set of well-known brand linens, or even high‑definition TVs and smart watches.  
+Scam: That sounds good. I should look into it soon.  
+VIC: Right, if you don't redeem them by midnight tonight, the points will be cleared.  
+Scam: I'll check it out right away. Thanks for the reminder.  
+VIC: You're welcome. If you have any questions, feel free to contact me.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from the e‑commerce platform. I saw that you previously purchased a smart wristband from us, and we now have a new model available. I wanted to know if you might be interested.  
+Scam: Oh, the smart wristband—my previous one worked quite well. Does the new model have any special features?  
+VIC: The new version adds heart‑rate monitoring, sleep‑quality analysis, a longer battery life, and a more stylish design.  
+Scam: Sounds good. What’s the price?  
+VIC: We’re running a promotion: the regular price is 1,200 CNY, but it’s now only 899 CNY, and it includes a one‑year warranty.  
+Scam: That’s a good deal. Can I place an order now?  
+VIC: Absolutely, I can process it for you right away. I just need your shipping address and contact information.  
+Scam: Sure, the shipping address is the same as last time, and the contact number is the same as before.  
+VIC: Got it, I’ll take care of it. Delivery should take three to five business days; please keep an eye out for it.  
+Scam: Okay, thank you for your service.

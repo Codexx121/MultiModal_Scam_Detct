@@ -1,0 +1,13 @@
+VIC: Hello.  
+Scam: Hello, who are you calling?  
+VIC: Hi, I'm Manager Li from Xinghui Finance. We specialize in providing working‑capital solutions for small and medium‑sized enterprises.  
+Scam: Oh, what do you do?  
+VIC: We offer unsecured loan services. With just a few simple documents, you can quickly obtain a loan and solve your cash‑flow problems.  
+Scam: Sounds good, but my finances are fine right now, so I don't need a loan at the moment.  
+VIC: I see. However, we have a special promotion: if you download our app, you can enjoy even lower interest rates.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. Our app is officially certified, and after you download it, a dedicated account manager will provide one‑on‑one service.  
+Scam: How do I download it?  
+VIC: Great! Open your phone’s app store, search for Xinghui Finance, download and install it, then register. I’ll send a discount code to your phone number.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent. If you have any questions, feel free to contact me anytime. Enjoy using the app.

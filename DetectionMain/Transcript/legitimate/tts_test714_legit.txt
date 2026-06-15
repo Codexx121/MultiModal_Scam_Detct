@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: Yes, I can hear you. Hello, how can I help you?  
+VIC: I'm a customer service representative from the food court, and I'd like to confirm your reservation.  
+Scam: Oh, okay. Is it for tonight's reservation?  
+VIC: Yes, you booked a table for 7 p.m., right?  
+Scam: That's right, we are a party of four.  
+VIC: Got it, I've reserved a table for four. Do you need any special arrangements?  
+Scam: We'd like a window seat, and one of us doesn't eat spicy food.  
+VIC: Understood. We'll set you up with a window seat and take care with the menu choices.  
+Scam: Great, thank you for your help. See you then.  
+VIC: See you then, and enjoy your meal.

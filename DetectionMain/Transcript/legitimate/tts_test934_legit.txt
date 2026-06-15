@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello, who’s this?
+VIC: This is Xiao Zhang. I saw that tablet at your store yesterday and I’d like to learn more about it.
+Scam: Oh, Xiao Zhang, hello. I’m a customer service representative from the store. I can answer any questions you have about the tablet.
+VIC: I noticed you have several tablet models. What are the performance differences between them?
+Scam: We have three models here. The main differences are processor speed and memory size, so you can choose based on your needs.
+VIC: How about the most expensive model—what’s its battery life like?
+Scam: The top‑end model’s battery lasts about ten hours, which is good for extended use.
+VIC: Sounds good, but my budget is tight right now. Do you offer installment plans?
+Scam: Yes, we do. We offer installments in three, six, or twelve months, so you can pick what fits your finances.
+VIC: Okay, I’ll think it over. If I decide to buy, can I pay directly at the store?
+Scam: Of course. You can come in, and we’ll handle the installment paperwork for you.
+VIC: Great, thanks for your patient answers. I’ll get back to you once I’ve decided.
+Scam: Sure, Xiao Zhang, you’re always welcome to come in for advice or to purchase. Have a wonderful day.
+VIC: Thank you, goodbye.
+Scam: Goodbye.

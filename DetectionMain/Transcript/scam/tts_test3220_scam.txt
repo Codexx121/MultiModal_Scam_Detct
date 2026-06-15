@@ -1,0 +1,15 @@
+VIC: Hello, this is a customer service representative from SpeedBuy.com. My name is Li Ming. There's a small issue with your order, and I need your cooperation to resolve it.  
+Scam: Hello, what's the problem with my order?  
+VIC: It appears there was a payment anomaly during processing. To protect your interests, we need you to re-verify your payment information.  
+Scam: How do I verify it?  
+VIC: You can click the link we sent you via SMS, go to the verification page, and follow the prompts.  
+Scam: Okay, I'll check the text message.  
+VIC: The SMS contains detailed steps. If you have any questions, feel free to contact me.  
+Scam: I can't find the message; I might have deleted it by mistake.  
+VIC: I see. Let me resend it for you; please wait a moment.  
+Scam: Alright, thank you.  
+VIC: It's been resent. Please check your messages. If you still can't locate it, you can add me on WeChat and I'll handle it from the backend.  
+Scam: Add you on WeChat? Is that safe?  
+VIC: Don't worry, it's a standard procedure. Once we're connected on WeChat, I can process it directly in the system, which is more convenient and faster.  
+Scam: Okay, I'll add you on WeChat.  
+VIC: Great, my WeChat ID is xiaoming123. Let me know once you've added me. Thanks again for your cooperation, and have a wonderful day!

@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, this is me. Who are you?
+VIC: I'm Manager Zhang from the Rural Commercial Bank. We noticed that your company has recently been looking to expand its business, and we can offer you an unsecured loan at a very low interest rate. Are you interested?
+Scam: Oh, that sounds good, but I've had scam calls before. How can I confirm that you're real?
+VIC: I understand your concerns. Our bank's customer service number is 400‑123‑4567. You can call that first to verify my identity.
+Scam: Okay, I'll check right away.
+VIC: Great. Once you confirm, give me a call back. My number is 138‑0000‑0000.
+Scam: I've confirmed, you are indeed Manager Zhang.
+VIC: Excellent. Let's proceed. To make it easier for you to apply online, here's a link. Click it and you can quickly fill out the information: http://loan.example.com.
+Scam: Okay, I'll click it now.

@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, you’re Xiao Wang, right?
+VIC: Yes, that's me. What can I help you with?
+Scam: I’d like to ask about your haircut services and make an appointment.
+VIC: Sure, we offer a variety of haircut services. Which one are you interested in?
+Scam: I want a short, simple, fresh cut.
+VIC: Got it, we’re good at that style. When are you planning to come?
+Scam: Ideally tomorrow afternoon. Do you have any openings?
+VIC: We have slots between 4 p.m. and 6 p.m. tomorrow. Which time works for you?
+Scam: Is 4:30 okay?
+VIC: That works. Remember, 4:30, see you then.
+Scam: Okay, thanks. See you.

@@ -1,0 +1,9 @@
+VIC: Hello, this is Manager Li from the Credit Department of Industrial and Commercial Bank of China. We have a newly launched credit product—do you have any financing needs lately?  
+Scam: Hello, I'm Zhang San. I’ve been a bit short on cash recently; could you tell me more?  
+VIC: Sure. Our credit product is very flexible, requires no collateral, and offers favorable rates. You can click this link to see the details.  
+Scam: A link? Is it safe?  
+VIC: Absolutely safe—it's our official link. After clicking, you’ll see the full product description and application process.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great. After you click the link, just follow the prompts to fill in your personal information, and I’ll review it as soon as possible. If you have any questions, feel free to contact me directly.  
+Scam: Okay, thanks. I’ll try it now.  
+VIC: You’re welcome. Contact me anytime if you need anything, and I wish you a smooth application.

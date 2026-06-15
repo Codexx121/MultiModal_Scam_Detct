@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: Hi, I'm Xiao Li. I've been looking for a nice place to eat lately, and I heard your restaurant is pretty good. Could you tell me a bit about it?
+Scam: Of course. Our restaurant specializes in local signature dishes, such as braised pork belly, steamed fish, handmade noodles, and a variety of vegetarian options. The prices are quite reasonable too.
+Scam: Sounds great. What are your business hours?
+Scam: We usually open at 11 a.m. and close at 9 p.m. We're open on holidays as well.
+VIC: Great. I'd like to reserve a window seat for two people, tomorrow evening at 6:30. Is that okay?
+Scam: Sure, a window seat has been reserved for you. Tomorrow evening at 6:30. Please remember to arrive about ten minutes early.
+VIC: Got it, thanks. By the way, do you offer free parking?
+Scam: Yes, we do. There's a parking lot behind the restaurant, and parking is completely free. You can park your car right there.
+VIC: That's wonderful. Thank you so much. See you tomorrow!
+Scam: You're welcome. See you tomorrow, and enjoy your meal!

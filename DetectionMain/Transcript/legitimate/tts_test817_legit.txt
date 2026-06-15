@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'm at the mall entrance, but I can't find the entrance.  
+Scam: Hello, Mr. Wang. Don't worry. First, check if you're at the south gate. The south gate is not open.  
+VIC: Oh, then I'm at the north gate. How do I get to the entrance from there?  
+Scam: From the north gate, walk straight along this road. When you see the first traffic light, turn right, then keep going straight until you reach the end—that's the entrance.  
+VIC: Okay, I understand. Thank you.  
+Scam: You're welcome. If you have any other questions, feel free to contact me.  
+VIC: Alright, I'll call you when I get there to confirm.  
+Scam: Sure. If you’re close, just let me know. I’ll be waiting at the entrance.  
+VIC: Got it, thanks.  
+Scam: No problem. See you soon.

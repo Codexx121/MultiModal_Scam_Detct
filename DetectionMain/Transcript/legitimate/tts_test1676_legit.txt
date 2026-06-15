@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, who are you looking for?
+VIC: I'm your friend — the one who had dinner with you last time.
+Scam: Oh, I remember who you are now. How have you been lately?
+VIC: Not bad, just been pretty busy with work recently. How about you?
+Scam: Same here, but life goes on, right?
+VIC: Yeah, are you free this weekend? How about going hiking together?
+Scam: Sure, I haven't been out in a long time. Where should we meet?
+VIC: Let's go to that forest park near our office. Nice environment and close by.
+VIC: Alright, what time should we head out?
+VIC: Around eight in the morning. We'll grab breakfast before we go.
+Scam: Sounds good, no problem. See you then.

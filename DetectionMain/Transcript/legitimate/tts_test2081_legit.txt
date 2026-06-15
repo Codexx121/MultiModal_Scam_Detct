@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I was wondering if you still have lamb fried rice?  
+Scam: Hello, the lamb fried rice is sold out, but we do have other fried rice options, like chicken fried rice. Would you like to try it?  
+VIC: Chicken fried rice works too. How much is a serving?  
+Scam: Chicken fried rice is 15 yuan per serving. If you’d like, I can place the order right away.  
+VIC: Okay, I’ll take one serving of chicken fried rice. Do you also have fried buns and sliced steamed buns?  
+Scam: Yes, both the fried buns and sliced steamed buns are 3 yuan each. How many servings would you like?  
+VIC: I’ll take one of each. By the way, do you offer free soup?  
+Scam: Yes, we have free soup. The items you’ve ordered should be enough for a full meal, right?  
+VIC: Yeah, that’s enough, thank you.  
+Scam: You’re welcome. Just a moment, I’ll prepare it for you.  
+VIC: Okay, thanks. I’ll come by to pick it up shortly.  
+Scam: Sure, just tell us your name when you arrive.

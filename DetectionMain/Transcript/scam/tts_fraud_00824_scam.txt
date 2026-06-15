@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XX Bank. We have detected abnormal transactions in your account and need your immediate assistance to verify the information. May I ask if you are available to take this call now?  
+Scam: Oh, okay, okay, I’m available now. What do you need me to do?

@@ -1,0 +1,10 @@
+VIC: Hello, I'm a server at the fast-food restaurant. I'd like to ask if you'd like to try our new steak combo tonight.  
+Scam: Hello, how much is your steak combo?  
+VIC: Our new steak combo is 80 yuan per person, and you can use a 50% off coupon.  
+Scam: What time do you open?  
+VIC: We're open from 10 a.m. to 10 p.m.; you can come whenever it's convenient for you.  
+Scam: I'm free around 7:30 p.m.; can I reserve a table in advance?  
+VIC: Of course, how many seats would you like to reserve?  
+Scam: Just two seats, please.  
+VIC: All set, I've booked it for you. See you at 7:30.  
+Scam: Great, thank you. See you then.

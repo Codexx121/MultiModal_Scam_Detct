@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?
+Scam: Yes, who are you?
+VIC: I’m a manager at the Rural Commercial Bank. I see you have a business license, and we can offer you a corporate loan of 350,000. No credit check required. Do you need funds soon?
+Scam: Oh, that sounds good, but how do I know you’re legitimate?
+VIC: We’re a legitimate bank. You can verify us on our official website. For convenience, you can download our app, which has detailed loan information.
+Scam: Download the app? Is that safe?
+VIC: It’s safe. Our app is secure, so feel free to download it. Once you have it, you can apply for a loan directly in the app—very simple.
+Scam: Alright, I’ll give it a try.
+VIC: Great. If you run into any problems after downloading, just let me know. I’ll reserve a loan slot for you, so don’t worry.
+Scam: Thanks, I’ll download it as soon as possible.

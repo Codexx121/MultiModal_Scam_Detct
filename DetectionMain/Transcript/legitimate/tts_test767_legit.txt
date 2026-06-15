@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Ming. I’d like to inquire about your delivery service.  
+Scam: Hi, Xiao Ming. I’m Xiao Wang from the delivery customer service team. How can I help you?  
+VIC: I’d like to know your delivery coverage. I live in Sunshine Community.  
+Scam: Sunshine Community is within our delivery area, so you can order with confidence.  
+VIC: That’s great. Could you send me the menu?  
+Scam: Sure. You can view the menu on our app, or just tell me what you’d like to order and I’ll place it for you.  
+VIC: I’d like a beef fried rice, a portion of Kung Pao chicken, and a glass of iced black tea.  
+Scam: Okay, your order is beef fried rice, Kung Pao chicken, and an iced black tea. The total is thirty yuan.  
+VIC: How long will it take to deliver?  
+Scam: We’ll deliver within thirty to forty minutes. It’s best to be ready to receive it.  
+VIC: Got it, thank you for your help.  
+Scam: You’re welcome. If you have any other questions, feel free to contact me. Enjoy your meal.

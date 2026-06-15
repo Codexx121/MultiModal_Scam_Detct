@@ -1,0 +1,10 @@
+VIC: Hello, this is Zhang Wei, a loan manager from Shanghai Bank. Do you currently have any need for cash flow?
+Scam: Not at the moment, thank you.
+VIC: Alright, but our bank recently has a special loan program with a very low annual interest rate and simple procedures. If you need it, you might consider it.
+Scam: What exactly is it about?
+VIC: You only need to provide some basic documents, such as your ID card and bank statements, and we can approve it quickly. Moreover, once approved, the funds can be transferred the same day.
+Scam: Sounds good, how do I apply?
+VIC: It's very simple. Click the link I sent you, fill in the relevant information, and a dedicated staff member will follow up.
+Scam: Okay, I'll take a look.
+VIC: Here’s the link, http://example.com/loan. Just click it and follow the prompts. If you have any questions, feel free to contact me.
+Scam: Alright, thank you.

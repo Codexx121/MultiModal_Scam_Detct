@@ -1,0 +1,7 @@
+VIC: Hello, I’m a customer service representative from XX Bank. We’ve detected suspicious activity on your account, and for your safety we need to take immediate action. Could you please provide your account number and the date of your most recent transaction so we can verify?
+
+Scam: Oh, really? My account has suspicious activity? That’s concerning. Okay, I understand this is important. My account number is 123456789, and the most recent transaction was last Tuesday. What do you need me to do?
+
+VIC: Thank you for your cooperation. We’ve recorded this information and will take immediate steps to protect your account. If any further issues arise, we’ll contact you again. Have a great day.
+
+Scam: Thank you so much. I really appreciate it. I hope my account is now safe. If there’s anything else you need from me, just let me know. Thanks!

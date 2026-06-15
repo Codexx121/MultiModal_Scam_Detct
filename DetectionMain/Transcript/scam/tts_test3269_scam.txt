@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a client manager at Rural Commercial Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, our bank has just launched a new investment and wealth‑management plan. The returns are very high and the risk is low. Would you like to hear more?  
+Scam: An investment plan sounds good. How does it work?  
+VIC: Great, you just need to download our bank’s dedicated app and follow the instructions. I can give you one‑on‑one service, and you can contact me anytime if you have questions.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is certified by the authorities, so you can use it with confidence. After you download it, you can try it out, and I’ll help you with any issues.  
+Scam: Alright, I’ll give it a try.  
+VIC: Excellent, you’re very wise. After downloading, remember to add me on WeChat so I can assist you. My WeChat is Xiao Wang Wealth Assistant.  
+Scam: Okay, thank you.

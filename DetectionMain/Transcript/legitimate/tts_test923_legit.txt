@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiao Zhang. I'm at the entrance of Baiweitang. Why hasn't my delivery arrived yet?  
+Scam: Hello, Xiao Zhang, I'm the delivery guy. I'm on my way to you, but there might be some traffic. Please wait a moment.  
+VIC: Okay, thanks. I see you're still two stops away. About how long will it take?  
+Scam: About ten minutes more. Please wait a bit longer; I'll call you when I arrive.  
+VIC: Alright, I'll wait for your call. Thank you.  
+Scam: You're welcome, that's my job. Wait for my call, and I'll deliver it as soon as I get there.  
+VIC: Okay, I'll hang up now and wait for your call.  
+Scam: Sure, go ahead and hang up. I'll contact you as soon as I arrive.

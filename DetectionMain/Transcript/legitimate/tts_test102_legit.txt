@@ -1,0 +1,10 @@
+VIC: Hello, hey, um
+Scam: Hello
+VIC: Wait for me a moment, I'm almost there
+Scam: Sure, I'm waiting for you downstairs
+VIC: Are you sure you're already downstairs?
+Scam: Yeah, I'm already here, just waiting for you
+VIC: That's good, I'll be right down
+Scam: Okay, be careful on your way
+VIC: Thanks, see you in a bit
+Scam: Yeah, see you in a bit

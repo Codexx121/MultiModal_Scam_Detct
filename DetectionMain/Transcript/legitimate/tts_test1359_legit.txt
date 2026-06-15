@@ -1,0 +1,12 @@
+VIC: Hello, is that the new coffee shop?
+Scam: Yes, hello, we're newly opened. You're welcome to come and try our coffee and pastries.
+VIC: What are your business hours?
+Scam: We're open from 9 AM to 10 PM. You can come by anytime.
+VIC: Do you have any specialty coffee recommendations?
+Scam: Our lattes and mochas are very popular, especially our signature mocha with caramel and cinnamon — it has a really unique flavor.
+VIC: That sounds great. Do you offer free Wi-Fi?
+Scam: Yes, we offer free Wi-Fi. The password is just our shop name — you can use it as soon as you come in.
+VIC: Great. So when I come by this afternoon, can I just sit down and take my time?
+Scam: Of course. We have plenty of comfortable seating, so you can relax and enjoy your time.
+VIC: Perfect. I'll probably come by around 3 PM. See you then.
+Scam: Sounds good. See you then — looking forward to your visit.

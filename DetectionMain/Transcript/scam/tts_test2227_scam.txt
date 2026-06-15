@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming from the customer service team at Global Shopping Mall. You recently purchased an item on our platform, but we found an issue with your order and need your cooperation to resolve it.  
+Scam: Oh, really? I did buy something recently, but I haven't heard about any problem.  
+VIC: The situation is that your order may have been affected by a system error. We need you to provide some information to verify your identity so we can address the issue.  
+Scam: What information do you need?  
+VIC: Just your name, mobile number, and bank card number, and we can quickly resolve the problem for you.  
+Scam: I see, okay then. My name is Zhang Wei, and my phone number is 13800138000.  
+VIC: Thank you, Mr. Zhang Wei, for your cooperation. We also need your bank card number so we can refund the amount directly to your account.  
+Scam: My bank card number is 6222 0800 0000 0000.  
+VIC: Thank you very much. We have recorded your information, and a staff member will contact you shortly to process the refund. Additionally, to speed up the process, we recommend you click the link below to verify your information: [fictional link].  
+Scam: Okay, I’ll click the link right away.

@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Wang. I'd like to inquire about your delivery service.
+Scam: Hello, Mr. Xiao Wang. I'm customer service representative Xiao Zhang. How can I help you?
+VIC: I'd like to know what dishes you have and how much they cost.
+Scam: We have a wide variety of options. For example, Spicy Hot Pot is 30 yuan, Sweet and Sour Pork Ribs is 45 yuan, and we also have various snacks and soups. You can check out our menu — it has all the details.
+VIC: Got it. What are your business hours?
+Scam: We're open every day from 11 AM to 9 PM. You can place an order anytime.
+VIC: I'd like to order now. About how long will delivery take?
+Scam: If you're nearby, it should arrive in about 30 minutes.
+VIC: Alright, I'd like to order one Spicy Hot Pot and one Hot and Sour Soup. Please make it extra spicy.
+Scam: Sure, your order has been recorded. We'll prepare it as soon as possible. Is there anything else?
+VIC: Nothing else for now, thank you.
+Scam: You're welcome. We look forward to serving you again. Enjoy your meal!

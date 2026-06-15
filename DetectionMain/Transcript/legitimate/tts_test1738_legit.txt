@@ -1,0 +1,10 @@
+VIC: Hello, is this the courier company?
+Scam: Hello, yes, this is courier customer service. How can I help you?
+VIC: I have a package that shows as delivered, but I haven't received it. Can you help me check?
+Scam: Sure, may I have your tracking number?
+VIC: My tracking number is 12345678901234567890.
+Scam: Okay, let me look that up. Please hold on a moment.
+VIC: Okay, thank you.
+Scam: I found it. Your package does show as signed for. It may have been signed for at the property management office or the front desk. Would you be able to go check there?
+VIC: Oh, I see. I'll go take a look. If I still can't find it, can I contact you again?
+Scam: Of course. If you can't find it, feel free to contact us anytime, and we'll look into it further.

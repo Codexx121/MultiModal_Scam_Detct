@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, who is this?  
+VIC: I'm Li, a client manager from the local rural commercial bank. Our bank has just launched a special loan product with a very low interest rate. Would you like to learn more?  
+Scam: I don't have time for this right now. What’s the benefit?  
+VIC: This loan product not only has a low interest rate but also fast approval. Just provide some basic documents and you can get the loan quickly—perfect for a business owner like you.  
+Scam: How do I know you’re legitimate?  
+VIC: You can download our bank’s official app, which has a detailed introduction. You can also apply directly through the app—very convenient.  
+Scam: Download an app? How can I be sure this isn’t a scam?  
+VIC: Search for our bank’s name; the official website link will appear. Download it from the official site—this is safer.  
+Scam: Okay, I’ll give it a try.

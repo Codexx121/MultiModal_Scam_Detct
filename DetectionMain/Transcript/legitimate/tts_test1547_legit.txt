@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about the route to the park this weekend.
+Scam: Hello, where are you departing from?
+VIC: I'm departing from Dongcheng District, specifically from Hepingli North Street.
+Scam: From Hepingli North Street to the park, you can take Metro Line 5 to Tiantan East Gate Station, then transfer to Bus No. 6, which goes directly to the park.
+VIC: How often does Bus No. 6 run?
+Scam: Bus No. 6 runs approximately every ten minutes. You can arrive at the bus stop a bit early to wait.
+VIC: Okay, how much is the park admission?
+Scam: The park admission is 20 yuan, and student tickets are half price.
+VIC: Is picnicking allowed in the park?
+Scam: Picnicking is allowed in the park, but please keep the environment clean and do not litter.
+VIC: Okay, thank you for your help. See you this weekend!
+Scam: You're welcome. Have a great weekend. Goodbye!

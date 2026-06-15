@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I saw a Huawei phone on your website and I'd like to learn more about it.
+Scam: Hello, Xiao Ming. I'm customer service representative Xiao Zhang. I'm happy to assist you. Which Huawei phone would you like to know about?
+VIC: The latest model, the Nova 10.
+Scam: Sure, the Nova 10 is our newest phone. It comes equipped with a high-performance processor, a large-capacity battery, and an excellent camera, making it perfect for photography enthusiasts.
+VIC: Sounds good. What's the price of this phone?
+Scam: The Nova 10 is priced at 3,500 yuan. If you purchase now, there's a special promotion where you can enjoy a direct discount of 100 yuan.
+VIC: Oh, if I place an order now, when will it be delivered?
+Scam: If you place an order now, we will ship it within 24 hours. Generally, it will arrive within two to three days after shipping.
+VIC: Alright, I'll place an order now.
+Scam: Great. You can place your order directly on our website. If you have any questions, feel free to contact our customer service anytime. Happy shopping!

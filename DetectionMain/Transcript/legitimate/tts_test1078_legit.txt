@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have red sneakers in your store?
+Scam: Hello, yes, we do. We have sneakers in many colors here, including red. What size are you looking for?
+VIC: I'd like a size 42.
+Scam: Sure, we have red sneakers in size 42 in stock. Would you be able to come in for a fitting?
+VIC: I'm free this afternoon, I can come by around four o'clock.
+Scam: Great, no problem. We'll see you at four this afternoon. Our store address is 108 Guangming Road. Please remember to bring your ID card, as we've been implementing a real-name purchasing system here recently.
+VIC: Okay, I'll be there on time. Also, does your store accept credit card payments?
+Scam: Yes, we accept credit cards, WeChat Pay, Alipay, and various other payment methods.
+VIC: That's great, I feel reassured. Thanks for your help.
+Scam: You're welcome. Feel free to contact me anytime if you have any questions. See you this afternoon.

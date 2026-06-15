@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, this is Xiao Li's Fruit Shop. How may I help you?
+VIC: Hello, I'd like to ask if you have any Hainan mangoes?
+Scam: Yes, we have fresh Hainan mangoes in stock, and they are very popular.
+VIC: What's the price like?
+Scam: The Hainan mangoes are fifteen yuan per jin. If you buy more, we can offer a discount.
+VIC: Alright, I'll take five jin. When can you deliver them?
+Scam: We can deliver them to your door tomorrow morning between nine and eleven o'clock.
+VIC: Great. The address is Unit 1, Building 2, Sunshine Community, Room 302.
+Scam: Got it. We'll deliver on time. Is there anything else you need?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. Have a great day. Goodbye.

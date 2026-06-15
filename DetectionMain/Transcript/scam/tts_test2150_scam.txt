@@ -1,0 +1,10 @@
+VIC: Hello, this is the loan department of Huaxia Bank. Are you Mr. Zhang?  
+Scam: Hello, I’m Zhang San.  
+VIC: Mr. Zhang, we have a no‑collateral, low‑interest credit loan product that’s perfect for the current economic climate. Do you have any funding needs lately?  
+Scam: Well, I do need some cash flow recently.  
+VIC: Great! I can offer you a loan of 50,000 yuan with very favorable interest and a quick, simple approval process.  
+Scam: That sounds good. What do I need to do?  
+VIC: Just download our bank’s official app, fill in some basic information, and we’ll process it for you immediately.  
+Scam: Okay, how do I download your app?  
+VIC: You can download it from this link: http://example.com/app. Follow the prompts after downloading.  
+Scam: Got it, thanks for your help.

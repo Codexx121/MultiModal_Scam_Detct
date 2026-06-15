@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Zhou?
+Scam: Yes, who is this?
+VIC: I’m a customer service representative from an e‑commerce platform. We’ve discovered an issue with your order and need your cooperation to resolve it.
+Scam: What’s the problem?
+VIC: Your order was lost during delivery. To compensate you, we need you to provide your bank card details for a refund.
+Scam: Okay, how do I provide that?
+VIC: Please click this link and fill in the required information. We’ll process it within 24 hours.
+Scam: A link? How do I click it?
+VIC: Open your phone’s browser, enter this URL: http://www.example.com, and follow the prompts on the page.
+Scam: Okay, I’ll try it.
+VIC: If you have any questions, feel free to contact me. My phone number is 13800138000.

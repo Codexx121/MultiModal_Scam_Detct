@@ -1,0 +1,12 @@
+VIC: Hello, I'm Li Xiaoming, a client manager at Industrial and Commercial Bank of China.  
+Scam: Hello, what can I do for you?  
+VIC: We've recently launched a low‑interest loan product, with rates as low as 0.29%, which is perfect for a high‑quality customer like you.  
+Scam: Oh, I've seen a text about that before, but I don't need a loan right now.  
+VIC: Really? Please think it over again; this product is truly a great deal, and the application process is very simple—just download our app and you can complete the application in a few minutes.  
+Scam: Download the app? Let me see first.  
+VIC: Sure, I have an exclusive link for you. Click the link to download our app directly—it's very convenient.  
+Scam: Is that link safe?  
+VIC: Absolutely safe. We're a legitimate bank, so you can use it with confidence. After clicking the link, follow the prompts and fill in some basic information, and we'll review it as soon as possible.  
+Scam: Alright, I'll give it a try.  
+VIC: Great, feel free to contact me anytime if you have any questions. The link is http://www.loanapp.com; be sure to open it in your phone's browser.  
+Scam: Okay, thank you.

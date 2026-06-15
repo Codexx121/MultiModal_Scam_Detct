@@ -1,0 +1,12 @@
+VIC: Hello, I'm a customer service representative from Quick Delivery Logistics. There's a package here, but due to some issues, we need your cooperation to handle it.  
+Scam: Hi, what's the problem?  
+VIC: Your parcel encountered an issue during transit. To ensure its safety, we need you to click this link and complete a simple verification.  
+Scam: Do I really have to click the link?  
+VIC: Yes, it's a necessary step; otherwise the package might be returned.  
+Scam: Okay, I understand.  
+VIC: Thank you very much for your cooperation. If you have any questions, you can contact me directly.  
+Scam: Thanks, I'll take a look.  
+VIC: Also, we've recently launched a promotional campaign. If you're interested, you can download our app to learn more details.  
+Scam: What kind of discounts are there for downloading the app?  
+VIC: After downloading and registering as a member, you'll get one free delivery service and can enjoy more discounts.  
+Scam: Sounds good, I'll give it a try.

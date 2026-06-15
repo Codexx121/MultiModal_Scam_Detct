@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?  
+Scam: Yes, who is this?  
+VIC: Hi, I'm Xiao Wang, a client manager at Huaxia Bank. We noticed your recent successful startup—congratulations!  
+Scam: Thanks, how can I help?  
+VIC: The thing is, our bank has a loan program specifically for small business owners, with amounts ranging from 200,000 to 1,000,000 yuan and very favorable rates. It could solve your cash‑flow needs.  
+Scam: That sounds good, but I don’t need a loan right now.  
+VIC: I understand. If you need it in the future, you can consider our service. We also have a dedicated financial advisor who can help you plan your finances and improve capital efficiency.  
+Scam: That sounds professional. How does it work?  
+VIC: It’s very simple. Just download our bank’s official app, register, and fill in the required information. Our financial advisor will contact you. If you can’t download the app, you can add me on WeChat and I can help you with the process.  
+Scam: Okay, I’ll think about it. Thanks for the suggestion.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I'm looking to buy a laptop recently. Could you help me with some recommendations?
+Scam: Hello Xiao Wang, of course. What will you mainly be using it for? For example, everyday office work, gaming and entertainment, or professional design?
+VIC: Mainly for office work, with some occasional gaming.
+Scam: Got it. Do you have a budget in mind?
+VIC: My budget is around 6,000 to 8,000.
+Scam: Alright, there are quite a few options in that price range. I'd recommend considering the Huawei MateBook D. This laptop has stable performance, is great for office work, and runs games quite smoothly as well.
+VIC: Sounds good. How is the battery life on this laptop?
+Scam: The battery life on this laptop is quite impressive. The official rating is around ten hours, and in real-world use you can expect about eight hours, making it very suitable for carrying around on the go.
+VIC: That's great. Do you have any other recommendations?
+Scam: If you have high requirements for the display, you could take a look at Dell's Inspiron series. The screen quality is excellent, and the price fits within your budget as well.

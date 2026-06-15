@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I'm Xiao Zhang. I just opened a new barber shop over here and wanted to ask how your booking situation is this week.  
+Scam: Hi, Xiao Zhang. I'm Xiao Li. Our schedule is pretty decent this week. Saturday and Sunday are quite full, but there are still some openings on weekdays.  
+VIC: That's great. I have a few clients who want to book. Do you have any slots between 4 p.m. and 6 p.m. on Friday?  
+Scam: Let me check. On Friday between 4 p.m. and 6 p.m., there's an opening at 5 p.m. that you can book.  
+VIC: Perfect, book the 5 p.m. slot. The client’s name is Xiao Wang, phone number 13500000000.  
+Scam: Got it. Xiao Wang is booked for Friday at 5 p.m. We’ll send a text reminder a day in advance.  
+VIC: Thank you very much. If anything changes, feel free to contact me.  
+Scam: No problem. We’ll keep you updated if anything comes up. Thanks for your trust and support.

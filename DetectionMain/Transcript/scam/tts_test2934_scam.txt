@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who am I speaking with?  
+VIC: I'm Manager Zhang from Industrial and Commercial Bank of China. We noticed you have a recent need for cash flow, so we'd like to recommend a low‑interest loan product for you.  
+Scam: Oh, really? I've actually been a bit short on funds lately.  
+VIC: Here's the deal: our loan offers a very favorable rate—just 0.2%—with simple paperwork and fast disbursement.  
+Scam: Sounds good. How do I apply?  
+VIC: Just download our bank’s official app, register, and fill in the required information. We'll assign a dedicated representative to assist you.  
+Scam: Okay, how can I be sure this is legitimate?  
+VIC: You can contact our official customer service line directly at 400‑100‑1000. I’ll also send you a link so you can download the app straight from there.  
+Scam: Alright, I’ll give it a try. Thank you, Manager Zhang.

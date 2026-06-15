@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang, a client manager at Tian'an Bank.  
+Scam: Hello, what can I help you with?  
+VIC: We've noticed you've been looking for a loan recently. I can offer you an unsecured loan with a very favorable rate.  
+Scam: Really? I do need some cash flow right now.  
+VIC: Yes, I can help you apply. You'll just need to download our bank's loan app first, which will allow for quick approval.  
+Scam: Okay, what's the app called?  
+VIC: It's called "Tian'an Quick Loan"; you can search for it in your mobile app store.  
+Scam: Got it, I'll download it right away.  
+VIC: After downloading, follow the prompts to fill in your information. If you have any questions, feel free to contact me.  
+Scam: Thanks, Mr. Wang.

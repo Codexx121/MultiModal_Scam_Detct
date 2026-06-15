@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of XYZ Bank. We have detected abnormal activity on your account, and to ensure the safety of your funds, we need to verify some information. May I have a few minutes of your time to take a call?
+
+Scam: Hello, I can take the call right now. However, I haven’t noticed any abnormal activity on my account recently. Could you explain what you mean?
+
+VIC: Of course. We found an unauthorized transfer attempt for 5,000 yuan. To prevent your funds from being stolen, we need to confirm your identity as soon as possible. Could you please provide your ID card number?
+
+Scam: This sounds serious, but I’m not aware of any such issue. Can you first tell me when exactly this problem occurred on my account? I need to verify it.
+
+VIC: The system shows the abnormal activity occurred around 2:30 p.m. today. Because the situation is urgent, we must act immediately. Please provide your ID number first, and we can freeze your account to protect your funds.
+
+Scam: I understand your concern, but before that, I need to confirm your identity. Could you tell me the last four digits of my account number? That way I can be sure we’re talking about the same account.

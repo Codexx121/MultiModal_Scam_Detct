@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li, a client manager from Shenzhen Bank.  
+Scam: Hello, what can I do for you?  
+VIC: Our bank has just launched a low‑interest personal consumer loan. I was wondering if you have any financing needs?  
+Scam: Actually, I do need to renovate my house. How do I apply for this loan?  
+VIC: Great, the process is very simple. You just need to provide some basic personal information and proof of income.  
+Scam: Do I have to go to the bank?  
+VIC: No, you just need to download our official app and fill in the required information there.  
+Scam: Okay, how do I download the app?  
+VIC: You can click this link; I'll send it to you right now.  
+Scam: Alright, I'll take a look in a moment.  
+VIC: Once you've downloaded it, if you have any questions, feel free to contact me directly. My phone number is 13812345678.

@@ -1,0 +1,16 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I saw on your website that you have a rental listing and I’d like to learn more details.  
+Scam: Sure, which property are you interested in?  
+VIC: The one that’s marked as having a kitchen and a parking space.  
+Scam: That unit is available, though parking has been a bit tight lately.  
+VIC: Is the kitchen inside the apartment?  
+Scam: No, the kitchen is outside, but it’s shared.  
+VIC: I see. How much is the rent?  
+Scam: The rent is 1,500 yuan per month, all utilities included.  
+VIC: When can I come to view the place?  
+Scam: Would tomorrow afternoon work for you? Around 3 p.m.  
+VIC: Okay, tomorrow at 3 p.m. What’s the address?  
+Scam: It’s 34 Guangming Road, the apartment is on the third floor.  
+VIC: Great, I’ll be there on time tomorrow. Thanks.  
+Scam: You’re welcome. See you tomorrow.

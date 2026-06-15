@@ -1,0 +1,11 @@
+VIC: Hello, this is the Beijing Bank Customer Service Center. I'm customer service manager Li Hua. We have recently launched a high‑limit credit loan service with a very low monthly interest rate. Are you interested in learning more?  
+Scam: Oh, that loan sounds good, but I'm a bit short on cash right now. I'm not sure if I can apply.  
+VIC: No problem. Our loan service is approved very quickly and has a low threshold—just a stable source of income and you can apply. I can help you get a pre‑approval; I only need some basic information.  
+Scam: What information do you need from me?  
+VIC: You just need to provide your ID number and mobile phone number. We'll verify them through our system. Once approved, you’ll need to download our official app, fill in some detailed information, and the application will be complete.  
+Scam: Okay, how do I download your app?  
+VIC: It's very simple. You can download our official app directly via this link: [a fake link]. After downloading, just follow the prompts to register and fill in your details.  
+Scam: Got it, I’ll download it right away. By the way, what is the loan interest rate?  
+VIC: Our monthly loan rate is very favorable, currently 1.2%, far below the market average. Moreover, if you make continuous repayments for three months with us, you can enjoy an even lower rate.  
+Scam: Sounds good. I’ll download the app now and fill out the information.  
+VIC: Great. Once you’ve downloaded it, if you have any questions, feel free to contact me. My phone number is 136‑1234‑5678. Wish you a smooth application!

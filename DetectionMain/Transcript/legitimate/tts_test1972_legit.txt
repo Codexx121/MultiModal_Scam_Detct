@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the points mall customer service. We noticed that the points in your account haven't been used, and all points will be cleared tonight. Did you know that?
+Scam: Oh, really? Why didn't I receive a text notification?
+VIC: Your messages might have been blocked. You currently have over a hundred thousand points, which can be redeemed for many great items, like a smartwatch, a high-definition TV, etc.
+Scam: How do I redeem them?
+VIC: You can go to our points mall website, choose the items you like, and use your points to directly offset the cash cost. I can apply a privilege for you, and any remaining points after redemption will stay in your account.
+Scam: I see, I'll give it a try right now.
+VIC: Okay, if you encounter any issues during the process, feel free to contact me. Happy redeeming!
+Scam: Thank you for your help, I really appreciate it.
+VIC: You're welcome, that's my job. I hope you're satisfied. If you need anything, you can contact us anytime.
+Scam: Alright, I’ll remember that. Goodbye.

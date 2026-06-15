@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your delivery service. Can you tell me roughly what time it will arrive?
+Scam: Of course. Usually our delivery time is between thirty minutes and an hour after placing an order, depending on your location and the current order volume.
+VIC: I'm in Happy Community. If I order now, how long will it take to arrive?
+Scam: For Happy Community, if you order now, it should arrive in about forty-five minutes, though there may be some traffic on the road. We'll try to get it to you as quickly as possible.
+VIC: Okay, I'll place the order now.
+Scam: Sure. You can place the order through our app, or tell me what you’d like to order and I can place it for you.
+VIC: I'd like a beef fried rice, a serving of sweet and sour pork ribs, and a glass of iced black tea.
+Scam: Okay, your order has been recorded. The total is thirty-five yuan. We’ll prepare it for you as soon as possible. May I have your phone number so the delivery person can contact you?
+VIC: My number is 1381236567.
+Scam: Got it, 1381236567. We’ll notify the delivery person to contact you promptly. It should arrive at Happy Community in about forty-five minutes. If you have any questions, feel free to contact us.

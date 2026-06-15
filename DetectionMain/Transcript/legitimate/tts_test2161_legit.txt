@@ -1,0 +1,16 @@
+VIC: Hey.  
+Scam: Oh, hi.  
+VIC: Finished work yet?  
+Scam: Just finished. How about you?  
+VIC: I'm still at the office, planning to head to the supermarket in a bit. Do you have any brand recommendations?  
+Scam: What are you buying?  
+VIC: Some snacks. I recently found a chip that tastes pretty good and want to buy more to try.  
+Scam: What’s the name of that chip? I’ll give it a go too.  
+VIC: It’s called Crispy Mountain. You’ll definitely find it.  
+Scam: Okay, I’ll try it. By the way, do you have any plans for tonight?  
+VIC: Nothing special. I’m planning to go home and read a book. How about you?  
+Scam: Same here. I’ve been watching a series lately; it’s pretty good.  
+VIC: What series? Recommend it.  
+Scam: It’s called “Ordinary Road,” about a group of young people. It’s pretty inspirational.  
+VIC: Sounds good. I’ll look it up.  
+Scam: Great, let’s discuss it when we have time.

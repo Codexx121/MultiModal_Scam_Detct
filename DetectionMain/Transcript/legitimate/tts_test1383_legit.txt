@@ -1,0 +1,13 @@
+VIC: Hello.
+Scam: Hello, who's calling?
+VIC: This is Xiao Li. I'd like to inquire about your food delivery service.
+Scam: Hello, Xiao Li. How can I help you?
+VIC: I'm in the Xintiandi residential complex near you. I'd like to order some food delivery. Can you deliver to this area?
+Scam: Yes, we cover the Xintiandi residential complex. What would you like to order?
+VIC: I'd like to order a beef fried rice and an iced black tea.
+Scam: Sure, beef fried rice and iced black tea, that's thirty yuan in total. It should arrive within thirty minutes.
+VIC: Great, I'll pay online later. Do you have any discount coupons?
+Scam: Yes, first-time orders can use a five-yuan discount coupon.
+VIC: That's great, I'll place my order then. Thank you.
+Scam: You're welcome. We look forward to your order. If you have any other questions, feel free to contact me anytime. Goodbye.
+VIC: Alright, goodbye.

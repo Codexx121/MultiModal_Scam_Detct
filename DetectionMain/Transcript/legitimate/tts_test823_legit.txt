@@ -1,0 +1,16 @@
+VIC: Hello, I'd like to ask if you have any rooms available this weekend.  
+Scam: Hello, we do. How many nights are you planning to stay?  
+VIC: I'm planning to stay two nights, from Saturday to Monday, for two people.  
+Scam: Okay, let me check. Hmm, from Saturday to Sunday we have standard rooms and king rooms. The standard room is 300 yuan per night, and the king room is 350 yuan per night.  
+VIC: Are there any king rooms left?  
+Scam: We have two king rooms available. Would you like to book one?  
+VIC: Yes, please book a king room for two nights.  
+Scam: Sure, I'll make the reservation. May I have your name and contact information?  
+VIC: My surname is Li, and the phone number is 138-1234-5.  
+Scam: Got it, Mr. Li, your reservation is confirmed. We'll hold the room until 6 p.m. on Saturday. If you have any questions, feel free to contact us.  
+VIC: Great, thank you. Are there any good restaurant recommendations near the hotel?  
+Scam: Yes, there's a very nice Chinese restaurant right next to our hotel called Mei Shi Xuan. The food is excellent—you'll definitely be pleased with it.  
+VIC: Hearing that, I can’t wait to go. Thanks for the recommendation.  
+Scam: You're welcome. I hope you enjoy your stay with us. Let me know if you need anything else.  
+VIC: Thanks again, goodbye.  
+Scam: Goodbye, and best wishes.

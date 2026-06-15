@@ -1,0 +1,10 @@
+VIC: Hey, have you arrived yet?
+Scam: I'm still on the way. There's a bit of traffic up ahead. Don't worry, I'm almost there.
+VIC: Okay, be careful on the road, and let me know when you arrive.
+Scam: Sure, I will. I'll call you as soon as I get there.
+VIC: Alright, drive safely.
+Scam: Don't worry. Go ahead and find a spot to wait for me. See you soon.
+VIC: Okay, I'll wait for you at the usual place.
+Scam: Sounds good. See you in a bit.
+VIC: Mm, be careful on the road.
+Scam: Will do. See you soon.

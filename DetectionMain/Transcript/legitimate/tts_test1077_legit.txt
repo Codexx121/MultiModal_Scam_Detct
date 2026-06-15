@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I just ordered a takeout from your restaurant. Why hasn't it been delivered yet?
+Scam: Hello, we have received your order. The rider is on the way. There might be a slight delay due to traffic.
+VIC: How much longer will it take to arrive?
+Scam: Based on the current traffic conditions, it should take about fifteen to twenty more minutes. Is that okay with you?
+VIC: That's fine, I'll wait a moment. By the way, I have a special request for this meal — no chili peppers.
+Scam: Alright, we have noted your special request. The chef will pay attention when preparing the meal.
+VIC: That's good, thank you. Also, I ordered a meal once before and forgot to leave a positive review. Can I still add one now?
+Scam: Yes, you can. You can find your order history in our app and leave a review there.
+VIC: Okay, I got it. Please remind me when the food arrives this time.
+Scam: Sure, we will notify you promptly. Thank you for your support, and enjoy your meal.

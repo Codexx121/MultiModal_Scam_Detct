@@ -1,0 +1,10 @@
+VIC: Hello, I saw your barbershop online and I'd like to inquire about making an appointment.
+Scam: Hello, I'm a customer service representative at the shop. How can I help you?
+VIC: I'd like to know how far in advance I need to book an appointment for a haircut. Also, what are your business hours?
+Scam: We recommend booking at least one day in advance to ensure we have enough time to prepare for you. Our business hours are from 9 AM to 8 PM.
+VIC: Would it be okay if I come in at 10 AM on Saturday?
+Scam: 10 AM on Saturday works, but that's a popular time slot, so I'll need to confirm it for you.
+VIC: Sure, thank you for checking.
+Scam: I've booked your appointment for Saturday at 10 AM. Please make sure to arrive on time.
+VIC: Great, thank you. See you then.
+Scam: You're welcome. We look forward to seeing you. Goodbye.

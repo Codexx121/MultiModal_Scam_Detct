@@ -1,0 +1,10 @@
+VIC: Hello, are you Xiao Li?
+Scam: Hello, I am Xiao Li. Who are you?
+VIC: I’m Xiao Wang. We arranged to meet at the library tomorrow at 10 a.m., remember?
+Scam: Oh, right, right. I remember. 10 a.m. tomorrow, see you at the library.
+VIC: Okay, so should we meet at the library entrance or just go straight in and find a seat?
+Scam: Let’s just go straight in and find a seat; that’s more convenient.
+VIC: Alright, see you tomorrow then.
+Scam: Okay, see you tomorrow. Take care on the way.
+VIC: Thank you, you too. Goodbye.
+Scam: Goodbye.

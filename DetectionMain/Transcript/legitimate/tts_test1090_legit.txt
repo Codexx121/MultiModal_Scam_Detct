@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I made a reservation at your restaurant for tonight at 7 PM, just wanted to confirm.
+Scam: Sure, may I have the name on the reservation?
+VIC: The reservation is under Mr. Lin.
+Scam: Alright, Mr. Lin's reservation is confirmed for 7 PM tonight. We'll hold the table for you.
+VIC: Great, one more thing — there are two of us, do you have any special recommendations for a two-person set meal?
+Scam: Yes, we do. Our two-person set meal includes an appetizer, main course, and dessert, with a choice of drinks. It's perfect for a couple's dinner.
+VIC: Sounds great, we'll go with that set meal then.
+Scam: Perfect, I've added the two-person set meal to your reservation. See you tonight.

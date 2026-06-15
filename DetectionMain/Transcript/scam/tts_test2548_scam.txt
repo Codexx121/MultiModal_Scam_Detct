@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service representative from Speedy Express.
+Scam: Hello, what can I help you with?
+VIC: We've found that one of your packages may have encountered an issue during transit, and we need your cooperation to resolve it.
+Scam: Oh, really? What should I do?
+VIC: Here's the thing— to protect your interests, we need you to download our official app and handle the issue through it.
+Scam: Okay, how do I download it?
+VIC: Open your phone's app store, search for "Speedy Express Official," install it, then register and log in. Follow the prompts and you'll be set.
+Scam: Do I need to provide any information?
+VIC: Yes, we’ll need your name, mobile number, and ID number for identity verification.
+Scam: Got it, thanks for your help.

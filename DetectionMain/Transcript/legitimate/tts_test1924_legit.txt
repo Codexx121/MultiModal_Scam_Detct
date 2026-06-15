@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hi, you just placed a food delivery order, right?
+VIC: Yes, I did. What's up?
+Scam: I noticed there are no special instructions in your order. Would you like to add anything?
+VIC: Oh, then add some vinegar and chili, please.
+Scam: Got it, vinegar and chili added. Anything else you need?
+VIC: No, that's all, thanks.
+Scam: You're welcome. Your order should arrive in about half an hour. Just confirming the address—118 Happy Road, correct?
+VIC: Yes, that's the address.
+Scam: Great. If you have any issues, feel free to contact me. Enjoy your meal.

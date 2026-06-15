@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'm waiting for you at the subway station exit.
+Scam: Xiao Li, I see you. Which exit are you at?
+VIC: I'm at the north exit. You'll see me as soon as you come out. I'm holding a sign.
+Scam: Okay, I'll be right at the north exit. Wait for me a moment.
+VIC: Sure, take your time. I'll be right here waiting for you.
+Scam: I'm at the north exit now. I see you. You're wearing red, right?
+VIC: Yes, I'm wearing red. Come on over.
+Scam: Okay, I'm coming over now.
+VIC: You're here. Everything is ready. Let's head out.
+Scam: Alright, let's go. The weather is nice today—perfect for going out.

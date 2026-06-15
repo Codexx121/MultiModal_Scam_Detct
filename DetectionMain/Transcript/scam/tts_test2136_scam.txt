@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the customer service center of China Merchants Bank. Do you have any funding needs recently?  
+Scam: Hello, I do actually need some money right now.  
+VIC: Great! Our bank currently has a very good loan program with an annualized interest rate as low as 0.23%, and the approval process is fast—apply and get the funds on the same day.  
+Scam: Really? What documents do I need to prepare?  
+VIC: You only need to provide your ID card and bank statements; we’ll take care of everything else.  
+Scam: Sounds good. How do I apply?  
+VIC: Just click this link, fill out the application form, and we’ll assign a dedicated officer to contact you.  
+Scam: Okay, I’ll click the link right now.  
+VIC: Once you click the link, we’ll review your information as quickly as possible. If you have any questions, feel free to contact me.  
+Scam: Thank you, I’ll handle it promptly.

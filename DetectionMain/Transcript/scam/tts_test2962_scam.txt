@@ -1,0 +1,9 @@
+VIC: Hello, this is the customer service center of XYZ Bank. Do you have any recent cash flow needs?  
+Scam: Ah, not at the moment.  
+VIC: I see. Have you considered investing in some financial products? We have a product with a very high return; you can just click a button and download our app to get started.  
+Scam: Download the app? How do I do that?  
+VIC: It's very simple. Just click this link and you'll be taken directly to the download page.  
+Scam: Okay, is this link safe?  
+VIC: Absolutely safe. We're a legitimate bank, so you can use it with confidence.  
+Scam: I'll give it a try, thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact us anytime. Wish you successful investing!

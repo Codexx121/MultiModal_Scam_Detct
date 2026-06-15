@@ -1,0 +1,10 @@
+VIC: Hello, is this the delivery guy?
+Scam: Hi, I'm the delivery guy. How can I help you?
+VIC: I just placed an order, but I haven't seen the delivery person accept it yet.
+Scam: Hang on a moment. There are a lot of orders in this area right now, so you might have to wait a bit. Don't worry.
+VIC: Okay, how much longer will it take?
+Scam: Usually during peak times you might have to wait twenty to thirty minutes. Is that okay with you?
+VIC: Fine, but I'm a bit in a hurry right now. Could you push for me?
+Scam: Sure, I'll push it for you right away. Just wait a moment; you should hear back soon.
+VIC: Thanks, I really appreciate it.
+Scam: No problem—it's my job. Don't worry, I'll let you know as soon as I hear anything.

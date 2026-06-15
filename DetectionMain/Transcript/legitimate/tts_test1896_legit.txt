@@ -1,0 +1,10 @@
+VIC: Hey, where are you now?  
+Scam: I just got to the intersection, how about you?  
+VIC: I'm at the front of the coffee shop, the one on the right.  
+Scam: Oh, I see it, I see it, I'll be right over.  
+VIC: Okay, I'll be here waiting for you.  
+Scam: Hang on a second, I have a call to take.  
+VIC: No problem, take your time. I'll go get a coffee first.  
+Scam: Sure, see you in a bit.  
+VIC: See you soon, and don't forget to bring an umbrella—it's likely to rain today.  
+Scam: Got it, thanks for the reminder. See you in a bit.

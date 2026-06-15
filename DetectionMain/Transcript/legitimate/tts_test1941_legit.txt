@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from the food delivery platform. You previously ordered a meal from us, and I'd like to ask if you were satisfied with the last service.  
+Scam: Hello, it was okay, just the delivery took a bit longer than expected.  
+VIC: We're very sorry for the unpleasant experience; we're working hard to improve delivery efficiency.  
+Scam: Yeah, I hope you can do better.  
+VIC: By the way, we have a new product launching today—would you like to try it?  
+Scam: What’s the new product?  
+VIC: It's our signature roast duck with a special sauce, very popular.  
+Scam: Sounds good, how do I order?  
+VIC: You can place an order directly in our app and use the promo code NEW2023 for a discount.  
+Scam: Okay, I'll give it a try.  
+VIC: If you have any issues, feel free to contact me. Hope you enjoy your meal!

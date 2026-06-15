@@ -1,0 +1,11 @@
+VIC: Hello, which location are you referring to?
+Scam: Hello, I'm calling from Xingfu Community. I heard you have a second-hand piano; I'd like to know if it's still available.
+VIC: It is still available. When would you like to come see it?
+Scam: Would around 10 a.m. tomorrow work?
+VIC: That works. I'll be in the shop at 10 a.m. tomorrow waiting for you.
+Scam: Okay, what's the price of the piano?
+VIC: The piano is priced at 35,000 yuan. You can come take a look first, and if you're satisfied we can discuss the price.
+Scam: How's the condition of the piano? Any damage?
+VIC: The piano has been very well maintained; both its appearance and tone are in great shape, so you can be assured.
+Scam: Then I'll come at 10 a.m. tomorrow to see the details.
+VIC: Great, see you tomorrow.

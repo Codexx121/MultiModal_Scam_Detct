@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: I saw the phone in your store yesterday and would like to learn more about it.  
+Scam: Sure, that phone is one of our best‑sellers. What information would you like to know?  
+VIC: Mainly the specs and price, and whether there are any promotions right now.  
+Scam: The phone is equipped with a Qualcomm Snapdragon octa‑core processor, 6.4 GB of RAM, 128 GB of storage, a 4.8 Ah battery, and fast charging support. It costs 3,999 CNY.  
+VIC: Wow, the specs are pretty high. Is there a promotion?  
+Scam: Yes, you can get a 200 CNY discount when you buy now, plus a free original phone case.  
+VIC: That sounds good. If I place an order, how long will it take to arrive?  
+Scam: We ship the same day. For the Jiangsu, Zhejiang, and Shanghai areas, it usually arrives the next day; other regions may take three to five days.  
+VIC: Okay, I’ll place the order. Thanks for the detailed information.  
+Scam: You’re welcome. If you have any questions, feel free to ask. Happy shopping!

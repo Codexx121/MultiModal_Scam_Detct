@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the Happy Shopping platform customer service. There’s an issue with the product you purchased, and we need to process a return or exchange for you.  
+Scam: Oh, really? I did buy a piece of clothing recently, and it does need to be returned.  
+VIC: Yes, to protect your rights we’ll need the order number you used when purchasing, so we can handle it.  
+Scam: Sure, my order number is 123456789. Could you check it for me?  
+VIC: Got it, I’ve found it. To speed things up, you’ll need to download our latest customer service app, which lets you process it quickly.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe—this is our official app, used by many customers. You can download it with confidence.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, after you download it, just register and log in, then find the return/exchange service and follow the prompts.  
+Scam: Okay, thank you for your help.

@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hmm, hello.
+VIC: I'm Xiao Li, and I'd like to ask about your fitness classes.
+Scam: Hello, I'm a customer service representative from the fitness center; you can call me Xiao Zhang. Which classes are you interested in?
+VIC: I'd like to know about your yoga classes. Are there any promotions right now?
+Scam: We have beginner yoga classes on Mondays, Wednesdays, and Fridays, and intermediate classes on Tuesdays and Thursdays. We currently have a new member promotion— the first twenty people who sign up get a 20% discount.
+VIC: If I sign up now, can I get that discount?
+Scam: Absolutely, you can receive the discount whenever you come to register.
+VIC: What do I need to bring?
+Scam: Just bring your ID card and a one-inch photo to the front desk to get a membership card.
+VIC: Okay, thanks for the information. I plan to come by tomorrow.
+Scam: No problem, see you tomorrow. You can call ahead to confirm before you come, to avoid a long wait.

@@ -1,0 +1,11 @@
+VIC: Hello, I'm customer service from the courier company. Your package has arrived.
+Scam: Oh, okay, thanks. Can I go pick it up now?
+VIC: Sure, you can come directly to our pickup point. If it's inconvenient for you, we can also deliver it to your home.
+Scam: I'll go pick it up myself then, that'll be faster.
+VIC: Alright, the pickup point is on the north side of East Street. When you come out of the subway station, turn left and walk for about five minutes, and you'll be there.
+Scam: Okay, got it. Do I need to bring any identification?
+VIC: Just bring your ID card. Once we verify the information, we can hand over your package.
+Scam: Alright, I understand. Thanks for your help.
+VIC: You're welcome. If you have any other questions, feel free to contact me anytime. Have a safe trip.
+Scam: Okay, thanks. Goodbye.
+VIC: Goodbye.

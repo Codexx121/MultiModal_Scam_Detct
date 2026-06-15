@@ -1,0 +1,10 @@
+VIC: Hello, sorry to bother you. This is Xiao Liu from Guangyuan Bank. I'm calling about a loan project you inquired about earlier.  
+Scam: Oh, hi. I don't really have any loan needs.  
+VIC: Actually, we have a special promotion right now—interest rates are extremely low, almost zero, and there's no collateral required. The process is also very simple.  
+Scam: Are you serious? That sounds too good to be true.  
+VIC: It's real. This promotion is a thank-you to our loyal customers. If you're interested, you can download our app first; after registering, you'll see all the details.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. We're a legitimate bank. If you have any questions after downloading, just contact me. Plus, there's a small gift for anyone who registers now.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! After you download, I'll send you a verification code. Enter the code to finish registration, and then I'll guide you through the next steps.  
+Scam: Okay, thanks.

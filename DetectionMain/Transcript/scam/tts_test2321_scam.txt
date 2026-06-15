@@ -1,0 +1,10 @@
+VIC: Hello, this is the loan department of Ping An Bank. I'm Manager Li.  
+Scam: Hello, what's going on?  
+VIC: We noticed that you recently searched for loan information online, so we'd like to find out if you have a loan need.  
+Scam: I do have some cash flow issues lately. Can you tell me more?  
+VIC: Of course. We have a very high-quality loan product—no collateral, no guarantee, a very favorable interest rate, and a fast approval process.  
+Scam: Sounds good. How do I apply?  
+VIC: It's very simple. Just click this link, download our official app, register, and fill in the required information to complete the application.  
+Scam: Okay, I understand. How do you send me the link?  
+VIC: Hold on. I will send the link to you via text message. Please check your messages and download it as soon as you receive it.  
+Scam: Okay, thank you.

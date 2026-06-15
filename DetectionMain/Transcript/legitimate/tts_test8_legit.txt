@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'd like to ask if you have any new sports shoes in stock.  
+Scam: Hello, we do. We just received a new batch of models. What type are you looking for?  
+VIC: I'm looking for a pair suitable for running, preferably lightweight.  
+Scam: Sure, we have a lightweight running shoe that's perfect for everyday training. Would you like to hear more about it?  
+VIC: That sounds good. How much is this pair?  
+Scam: This running shoe is priced at 568 yuan, and there's a 10% discount right now.  
+VIC: Oh, can I come by tomorrow when I'm free to try them on?  
+Scam: Absolutely. We're open daily from 9 a.m. to 9 p.m., so you can drop by anytime that's convenient for you.  
+VIC: Great, thanks. I'll come around 3 p.m. tomorrow.  
+Scam: Okay, see you tomorrow. If you have any other questions, feel free to contact me.

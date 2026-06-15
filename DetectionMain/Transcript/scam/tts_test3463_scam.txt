@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from Tianhai Technology's customer service. We noticed that you have made a purchase on our platform recently. To protect your rights, we need to confirm your order information.  
+Scam: Hi, is there a problem with my order?  
+VIC: There is no issue with your order at the moment, but we have detected a potential security risk with your account. For your account safety, we recommend that you download our official security software as soon as possible.  
+Scam: Security software? Where can I download it?  
+VIC: Just click the link I send you, follow the prompts to download and install, and your account will be protected.  
+Scam: Okay, I'll download it right away.  
+VIC: Great, thank you for your cooperation. If you encounter any problems during installation, feel free to contact me.  
+Scam: I've installed it. What should I do next?  
+VIC: Excellent. Now please follow the prompts in the software, enter your account information and verification code so we can verify your identity.  
+Scam: Will this ensure my account is safe?  
+VIC: Yes, this will secure your account. If any anomalies occur, our system will notify you promptly. Thank you again for your cooperation, and have a pleasant day.

@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, hi there.
+VIC: I'd like to inquire about your yoga classes. Are you still offering them?
+Scam: Hello, our yoga classes are still running. Which time slot are you interested in?
+VIC: I'd like to know about the evening classes. How long are they?
+Scam: The evening yoga classes start at 7 PM and run until 8:30 PM, held every Tuesday, Thursday, and Saturday.
+VIC: What about the pricing?
+Scam: Our yoga classes are offered on a monthly membership basis. It's four hundred yuan per month with unlimited attendance.
+VIC: That sounds good. I'd like to try a session first to see if it's a good fit.
+Scam: Sure, the trial class is free. You can come try it this Thursday, but you'll need to make a reservation in advance.
+VIC: Alright, I'll book the Thursday class then. See you then.
+Scam: Great, see you then. Feel free to reach out if you have any questions. Have a wonderful day.

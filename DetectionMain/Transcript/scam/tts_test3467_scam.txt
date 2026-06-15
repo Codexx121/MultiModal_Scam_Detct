@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Ming?  
+Scam: Yes, that's me.  
+VIC: Hello, I'm Zhang Hua, a client manager from Huaxia Bank. We noticed you might have encountered some issues with your credit card recently, so I'm giving you a call.  
+Scam: Oh, really? I haven't been using my credit card much lately.  
+VIC: The thing is, we've found that your credit card payments are a bit overdue. If you don't address it promptly, it could affect your credit record.  
+Scam: I see. What should I do?  
+VIC: It's very simple. Just click the link in the text message we sent, log into our official platform, and follow the prompts to resolve the issue.  
+Scam: Okay, I'll check my phone messages right away.  
+VIC: Great, the message has been sent. Also, if you have any questions, you can call our customer service line at any time, and our representatives will assist you.  
+Scam: Thanks, I'll take care of it now.

@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you, hello.  
+VIC: I'm a customer service rep from the e‑commerce platform. I noticed you have some shopping points, and they'll be reset to zero at midnight tonight.  
+Scam: Really? I didn't notice that.  
+VIC: Yes, those points can offset a good amount of cash. Please log into your account and check if there's anything you want.  
+Scam: Okay, how do I check?  
+VIC: Open our app, tap the Points Mall in the upper right corner, and you'll see the available points and products.  
+Scam: Got it, I'll take a look right away.  
+VIC: Great, if you have any questions, feel free to contact me. I hope you can redeem them in time and not miss this opportunity.  
+Scam: Thanks for the reminder, I'll handle it as soon as possible.

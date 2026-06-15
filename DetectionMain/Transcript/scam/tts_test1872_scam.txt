@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from the customer service of an e‑commerce platform. The product you recently purchased has an issue, and we need to process a refund for you.  
+Scam: Oh, really? What should I do?  
+VIC: To protect your rights, we need you to follow a few steps. First, please click the link we sent you to verify your identity.  
+Scam: Okay, but I haven’t received any link.  
+VIC: It might have been blocked by your phone. You can open this link directly: [fictional link]. We assure you it’s safe.  
+Scam: Oh, okay, I’ll try it.  
+VIC: Great. After you click it, you’ll see a verification page; just follow the prompts.  
+Scam: Got it, I see it. What’s next?  
+VIC: Once you fill in the information, we’ll generate a refund code. You’ll need to use that code on our page to confirm the refund.  
+Scam: Done, I’ve filled it out.  
+VIC: Thank you for your cooperation. We’ll process your refund request within 24 hours. If you have any questions, feel free to contact our customer service.

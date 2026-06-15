@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from the Alibaba e-commerce platform. The product you recently purchased on our platform has a quality issue, and we are preparing to refund you.  
+Scam: Really? That's great. How will you refund me?  
+VIC: To make the process easier, we need you to download our dedicated refund app, which will allow us to handle it quickly.  
+Scam: Download an app? That sounds a bit odd. Why can't it be done directly on the platform?  
+VIC: Because this is a temporary solution. Our system is being upgraded, so we need to process it through this app. Rest assured, the app is official and completely safe.  
+Scam: Alright, I'll give it a try. What's the name of the app?  
+VIC: The app is called “Alibaba Quick Refund.” You can search for it in the app store and download it. After installing, enter your order number and phone number, and the refund will be completed.  
+Scam: Okay, I'm going to download it right now.  
+VIC: If you encounter any issues after downloading, feel free to contact me. My phone number is 010-12345678.  
+Scam: Thanks for your help.

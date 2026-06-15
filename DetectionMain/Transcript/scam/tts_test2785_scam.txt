@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li's line?
+Scam: Yes, who is this?
+VIC: Hi, Mr. Li, good morning. I'm a customer service representative from Zhongzhou Bank. Based on the registration information of your company, we have a very good loan program that can offer up to one million in credit. Are you interested in learning more?
+Scam: Oh, a bit. What are the requirements for this loan?
+VIC: The requirements are very simple. As long as your company has been registered for at least one year and has stable operating income, you can apply. We also have dedicated customer service staff who will guide you through the entire application process.
+Scam: Sounds good. What documents do I need to prepare?
+VIC: You only need to provide a copy of the company's business license, a copy of the legal representative's ID, and the financial statements for the most recent year. To make it easier for you, we can send a link to your phone; clicking the link will allow you to submit the documents online directly.
+Scam: Okay, how do I know that the link is safe?
+VIC: The link is very secure. We are a legitimate bank and will never disclose your personal information. If you’re not comfortable, you can call our customer service line directly, and the staff will help you verify the link’s safety.
+Scam: Alright, I'll give it a try.

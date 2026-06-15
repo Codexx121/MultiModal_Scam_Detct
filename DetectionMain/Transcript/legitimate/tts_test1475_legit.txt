@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to speak with one of your customer service representatives.
+Scam: Hello, I am a customer service representative. How may I help you?
+VIC: I recently bought a piece of clothing on your platform, but I found that the size doesn't fit. I'd like to ask how I can return or exchange it.
+Scam: Sure. You can first log in to our platform, go to your order details, click on "Apply for Return or Exchange," and then follow the instructions.
+VIC: So do I need to send the clothing back?
+Scam: Yes, you'll need to send the clothing back to our return address. The address will be displayed on the return/exchange application page.
+VIC: Okay, I see the address. If I want to exchange it for a different size, how long will it take for the new item to arrive?
+Scam: Generally, once we receive your return and confirm everything is in order, we'll process the exchange within two business days. After the new item is shipped, depending on the logistics, it should arrive in approximately three to five days.
+VIC: I understand. Thank you for your help.
+Scam: You're welcome. If you have any other questions, please feel free to contact us anytime. Have a great day!

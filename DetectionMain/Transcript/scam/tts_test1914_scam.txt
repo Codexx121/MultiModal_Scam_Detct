@@ -1,0 +1,10 @@
+VIC: Hello, this is the Bank of China Customer Service Center, I'm Customer Service Manager Zhang Hua.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve noticed some unusual activity on your account recently. To protect your funds, we need you to cooperate with a simple verification.  
+Scam: Oh, I see. What do I need to do?  
+VIC: First, we need you to provide your ID number and bank card number so we can verify your information.  
+Scam: Sure, my ID number is 123456789012345678, and my bank card number is 6222020000000000000.  
+VIC: Thank you. Next, please download our official app and complete the identity verification through it.  
+Scam: Okay, what’s the app called?  
+VIC: The app is called “Secure Pay”; you can search for it in the app store and download it.  
+Scam: Got it, I’ll download it right away. Thanks for the heads‑up.

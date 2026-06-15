@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from Tianan Express. Your package has been lost, and we need to process compensation for you.  
+Scam: Really? What should I do?  
+VIC: Yes, to facilitate the process, we need some personal information from you, including your name, ID number, and bank card number.  
+Scam: I see. How can I be sure that you are actually from the express company?  
+VIC: You can check my employee ID, 00758, or call our official customer service number 400-123-4567 to verify.  
+Scam: Okay, I'll give you the information.  
+VIC: Great. To speed up the compensation, we need you to download our official app. Click this link: [link], download and install it, then follow the prompts.  
+Scam: Okay, I'll download it right away.  
+VIC: Once installed, you can find the compensation application process in the app. If you have any questions, feel free to contact me anytime.  
+Scam: Thank you, I'll handle it immediately.

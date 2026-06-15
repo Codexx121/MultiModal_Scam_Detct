@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from ttok Mall. Your store registration has encountered some issues, and you need to contact an online guide for assistance. I can help you resolve it.  
+Scam: Oh, I see. Then I need to take care of it right away.  
+VIC: Sure, just click this link and you can directly contact our guide.  
+Scam: Okay, I'll click it right away.  
+VIC: There's another thing—our mall is running a promotion. If you download our official app, you can enjoy an extra discount. Are you interested?  
+Scam: Downloading the app sounds good. How do I do it?  
+VIC: Just click the link you just used and follow the prompts to download it. It's very convenient.  
+Scam: Alright, I'll download it now. Thanks.  
+VIC: You're welcome. If you encounter any problems during the download, feel free to contact us. Happy shopping!  
+Scam: Okay, thanks, goodbye.

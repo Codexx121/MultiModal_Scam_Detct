@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I was wondering, do you offer restaurant reservation services here?
+Scam: Yes, we do. Which restaurant would you like to make a reservation at?
+VIC: It's that newly opened Blue Lake Restaurant. I heard the ambiance is nice, and I'd like to try it out this weekend.
+Scam: Blue Lake Restaurant is indeed very popular. What time would you like to reserve a table for?
+VIC: Saturday evening at 7 o'clock, for two people.
+Scam: Alright, Saturday evening at 7 o'clock, a table for two. Let me help you with the reservation.
+VIC: Great, thank you. Also, I heard they have live performances there in the evening. Is that true?
+Scam: Yes, Blue Lake Restaurant features live music performances every evening. You'll have a wonderful dining experience.
+VIC: That's fantastic. I'll head over on Saturday then.
+Scam: Great, we look forward to seeing you. If you need anything else, feel free to contact us anytime. Have a wonderful weekend!

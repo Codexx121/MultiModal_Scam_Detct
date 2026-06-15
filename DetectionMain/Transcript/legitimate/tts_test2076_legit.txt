@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming. I'd like to inquire about your fitness classes.  
+Scam: Hello, I'm a customer service representative from the fitness center. How can I help you?  
+VIC: I want to learn about your membership plans, especially the differences between the monthly and annual cards.  
+Scam: The main differences between the monthly and annual cards are price and validity period. The monthly card is suitable for those who work out occasionally and is relatively more expensive, while the annual card offers greater discounts and is ideal for members who work out regularly.  
+VIC: What specific benefits does the annual card have?  
+Scam: In addition to a better price, the annual card includes extra services, such as one free personal training session and a monthly member event.  
+VIC: Sounds good. I'm planning to get an annual card. Can I book a trial session?  
+Scam: Absolutely, we can schedule a free trial session for you so you can experience our facilities and services firsthand.  
+VIC: Great, when can I come for the trial?  
+Scam: You can come this Saturday at 3 p.m.; it's a less busy time slot, perfect for a trial.

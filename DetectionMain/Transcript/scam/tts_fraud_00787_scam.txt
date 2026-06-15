@@ -1,0 +1,2 @@
+VIC: Hello, this is your bank customer service center. We have detected unusual activity on your account. For your safety, please provide your ID number so we can verify your identity.  
+Scam: Oh, really? I haven't used my bank card much lately. I guess I need to sort this out quickly. My ID number is… wait, I need to confirm that you're actually a bank employee first. Can you tell me my name and the last four digits of my account?

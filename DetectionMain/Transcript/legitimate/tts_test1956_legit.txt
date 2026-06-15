@@ -1,0 +1,16 @@
+VIC: Hello, hi.
+Scam: Hey, hello.
+VIC: Are you from that housekeeping service company?
+Scam: Yes, that's me.
+VIC: I saw you were hiring housekeepers on 58.com, and I’d like to learn more.
+Scam: Sure, we do need a few housekeepers. Could you tell me a bit about yourself?
+VIC: My name is Li Hua, I’m 27, and I have two years of house‑cleaning experience. I can start immediately.
+Scam: Hmm, that sounds pretty suitable. Our working hours are from 8 a.m. to 5 p.m., with one day off per week.
+VIC: I can work those hours. What’s the pay like?
+Scam: We offer a base salary of 3,000 yuan per month, plus performance bonuses. If you do well, the bonus can be quite substantial.
+VIC: Sounds good. What documents do I need to prepare?
+Scam: You’ll need a copy of your ID, a health certificate, and references from previous employers.
+VIC: Okay, I’ll get those ready. When can I come for an interview?
+Scam: You can come tomorrow at 10 a.m. for an interview at our office, 108 Huayuan Road, Housekeeping Service Center.
+VIC: Thanks for your help. See you tomorrow.
+Scam: You’re welcome. See you tomorrow.

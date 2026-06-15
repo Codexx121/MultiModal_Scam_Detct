@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Shenzhen Bank. Do you currently need any cash flow assistance?  
+Scam: Hello, I actually do need some help recently. Can you help me with it?  
+VIC: Absolutely. We offer an unsecured loan—just provide some basic information and you can quickly obtain funds, very convenient.  
+Scam: That sounds good. What do I need to do?  
+VIC: Just download our bank’s official app, fill in some details, and once approved, the money will be disbursed immediately.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great. After downloading, be sure to use this invitation code: ABCD1234, which will give you faster approval.  
+Scam: Got it, thanks for your help.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. Wish you all the best.  
+Scam: Okay, thanks, goodbye.

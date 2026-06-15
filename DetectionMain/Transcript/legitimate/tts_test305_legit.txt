@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, I'd like to ask if your restaurant has a vegetarian menu.
+Scam: Yes, we offer a variety of vegetarian dishes, and you can choose according to your taste.
+VIC: Great, I'm planning to dine at your restaurant tomorrow at noon. Do I need to make a reservation in advance?
+Scam: We recommend booking ahead, especially on weekends or holidays, as the restaurant can get busy.
+VIC: Okay, I'd like to reserve a table for two at 12:00 PM tomorrow.
+Scam: Done, I've reserved a table for two at 12:00 PM tomorrow. Do you have any other requests?
+VIC: No, that's all. Thank you for your help.
+Scam: You're welcome. We look forward to seeing you tomorrow.

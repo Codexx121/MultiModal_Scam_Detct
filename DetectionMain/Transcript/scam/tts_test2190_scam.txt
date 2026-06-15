@@ -1,0 +1,10 @@
+VIC: Hello, this is the Jingbei Municipal Service Center. I'm customer service specialist Xiao Liu. You previously inquired about some services with us. Do you need any assistance right now?  
+Scam: Oh, hello. I don't need any help at the moment.  
+VIC: Alright, that's great. But if you have any questions, feel free to contact us anytime. By the way, we recently launched a promotion. Just click our link and you can enjoy a free service experience.  
+Scam: A free service experience? Sounds good. How do I do that?  
+VIC: It's very simple. Just click the link and follow the prompts. If it's inconvenient, I can send the link to your phone.  
+Scam: Okay, send it to my phone.  
+VIC: Sure, I'll send it right away. Please check your text messages. In addition, we have an exclusive app with many discounts and useful services. You can download and try it out.  
+Scam: Okay, thanks for the recommendation. I'll take a look.  
+VIC: You're welcome. If you run into any problems while using it, just let me know. For your convenience, you can add my WeChat; I'm online all the time.  
+Scam: Okay, I'll add you on WeChat.

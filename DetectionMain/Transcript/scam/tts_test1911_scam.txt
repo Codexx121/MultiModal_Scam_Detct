@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, who is this?
+VIC: I'm Xiao Zhang from Huaxing Bank. We noticed you have a good credit record with us and would like to offer you an unsecured loan to meet your recent funding needs.
+Scam: Oh really? I do need some cash flow right now.
+VIC: Yes, we understand your situation. If you're interested, you can click the link we sent you, fill out the required information, and a dedicated representative will handle your application.
+Scam: Okay, how will you handle my information?
+VIC: Rest assured, your information will only be used for loan approval and will not be disclosed to third parties. To speed up the process, you can download our app and complete the steps directly there.
+Scam: How do I download your app?
+VIC: Simply click the link in the text message we sent you, follow the prompts to install it. Once installed, log in, fill out the required details, and you can apply for the loan.
+Scam: Okay, I'll give it a try. Thanks for your help.

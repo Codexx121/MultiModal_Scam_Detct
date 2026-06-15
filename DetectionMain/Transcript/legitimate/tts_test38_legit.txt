@@ -1,0 +1,10 @@
+VIC: Hello, this is a server from the food court. You previously booked a dinner for four people with us, do you remember?  
+Scam: Yeah, I remember. I booked dinner for this weekend.  
+VIC: Right, the reservation is for Saturday night at 7 p.m. I’m calling to confirm whether you still need it.  
+Scam: Yes, we still need it. Our plans haven’t changed.  
+VIC: Great, I’ll hold the table for you. By the way, do you have any special dietary requests? For example, no spicy food or need for a children’s meal.  
+Scam: We have a little one who needs a children’s meal; otherwise, no special requests.  
+VIC: Okay, we’ll prepare the children’s meal. Also, we have a special seafood promotion this week. Would you like to hear about it?  
+Scam: For seafood, we might consider it. Any recommendations?  
+VIC: We have fresh sea bass and scallops, both very popular dishes. You can choose based on your family’s preferences.  
+Scam: Let’s try the sea bass then; it sounds good.

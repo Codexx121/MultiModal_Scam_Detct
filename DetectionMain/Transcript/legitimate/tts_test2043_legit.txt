@@ -1,0 +1,19 @@
+VIC: Hello, this is customer service from the food platform. You previously ordered a takeout from us, and I'd like to know how satisfied you are with the service and the food.
+
+Scam: Oh, hi. I think the takeout was pretty good—quite timely, and the food was decent.
+
+VIC: That's great to hear. Thank you for your feedback. We’re always working to improve our service, so feel free to share any comments or suggestions at any time.
+
+Scam: Sure, thanks. By the way, I saw you have a new user promotion. If I refer a friend to register, can they get a discount?
+
+VIC: Absolutely. We have a referral reward program: for each new user you successfully refer who places an order, both you and your friend receive a discount.
+
+Scam: Awesome, I'll send the link to my friends later.
+
+VIC: Thank you so much for your support. If your friends have any questions, they can also reach out to our customer service at any time.
+
+Scam: Okay, thanks for the reminder. I’ll let them know.
+
+VIC: You're welcome. We hope you and your friends have a pleasant dining experience on our platform. Is there anything else I can help you with?
+
+Scam: Not at the moment, thanks.

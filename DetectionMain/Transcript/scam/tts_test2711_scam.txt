@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from XX Express. Your package was returned because the address was incomplete, and we need your cooperation to resolve it.  
+Scam: Oh, really? My package was returned?  
+VIC: Yes, you have a package sent from Shenzhen, but we have been unable to reach you after several attempts. We now need you to provide a detailed address and phone number so we can resend it.  
+Scam: Okay, how do I provide that?  
+VIC: You can click this link and fill in the required information, and we’ll be able to resend it.  
+Scam: Alright, I’ll fill it out right away.  
+VIC: Once you’ve completed the form, we’ll process it. If you have any questions, feel free to contact me at any time.  
+Scam: Thank you, I’ll hang up now.  
+VIC: Okay, I’ll get back to you after you’ve submitted the information. Goodbye.

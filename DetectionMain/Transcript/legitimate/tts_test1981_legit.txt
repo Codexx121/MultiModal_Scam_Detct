@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have any new sports shoes in stock?
+Scam: Hello, we do. We just received a new batch. Which model are you interested in?
+VIC: The blue one—I saw it’s pretty popular online.
+Scam: That blue model is indeed very popular, and we still have stock. Would you like to know its size options and price?
+VIC: Yeah, I wear size 42. What’s the price?
+Scam: Size 42 is available, priced at 560 yuan. If you buy now you can enjoy a 10% discount.
+VIC: Oh, that’s a good deal. I’ll come by tomorrow to take a look. What time do you open?
+Scam: We open at 9 a.m. and close at 9 p.m. You can come any time tomorrow.
+VIC: Okay, I’ll be there around 3 p.m. tomorrow. Thanks.
+Scam: Great, see you tomorrow. Welcome!

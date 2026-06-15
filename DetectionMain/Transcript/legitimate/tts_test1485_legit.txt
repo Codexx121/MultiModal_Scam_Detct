@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I saw a computer on your website and I'd like to inquire about it.
+Scam: Sure, which model are you referring to?
+VIC: It's that laptop, model number Starlight 3080.
+Scam: Starlight 3080. This computer comes with an 8th generation Intel Core processor, an NVIDIA GeForce RTX 3060 graphics card, 16GB of RAM, and a 500GB solid-state drive.
+VIC: Sounds good. What's the price?
+Scam: The price of this computer is 8,300 yuan.
+VIC: Are there any promotions going on?
+Scam: We currently have a promotion where purchasing this computer comes with a free mouse and a laptop bag, plus an extended three-month warranty.
+VIC: When would I receive the product?
+Scam: If you place your order now, we'll ship it within one business day. Depending on your location, it generally takes three to five business days for delivery.
+VIC: Alright, I'd like to place the order now.
+Scam: Great, I'll process that for you right away. You'll receive a confirmation after placing your order. Thank you for your support!

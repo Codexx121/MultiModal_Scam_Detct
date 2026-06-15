@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, speaking. Who is this?  
+VIC: I'm Xiao Li, a client manager at Rural Commercial Bank. We’ve just launched a very favorable loan product with a monthly interest rate of only 0.2%. I was wondering if you have any financing needs at the moment?  
+Scam: Oh, I’m fairly well funded right now, but I can hear you out.  
+VIC: Great! This loan service is really cost‑effective and the paperwork is simple. You can add me on WeChat first; I have some detailed information I can send you.  
+Scam: Add you on WeChat? Sure, what’s your ID?  
+VIC: My WeChat is LM123456. Please add me; I also have some promotional offers that need your confirmation.  
+Scam: Okay, I’ll add you.  
+VIC: Thank you for your cooperation. I’ll send the materials to you as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Alright, thanks.

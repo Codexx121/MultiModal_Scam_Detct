@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Guangshen Communications. Our records show that the phone you recently purchased on our platform has a quality issue, and we need to process a refund for you.  
+Scam: Oh, is that really the case?  
+VIC: Yes. To confirm your information, we need you to provide the order number and the bank card number you used for payment.  
+Scam: Okay, the order number is 1234-5, and the bank card number is 6220808888888888.  
+VIC: Thank you. To speed up the process, please click the link we sent you in a text message to complete the refund verification.  
+Scam: Sure, I'll do that right away.  
+VIC: Hold on a moment. To ensure the safety of your funds, we also need you to provide a verification code that will be sent to your phone.  
+Scam: Got it, I received it. The verification code is 1234.  
+VIC: Thank you very much. We have processed your refund request; the money will be returned to your account within one to three business days.  
+Scam: Great, thank you for your help.

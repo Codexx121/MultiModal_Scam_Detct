@@ -1,0 +1,12 @@
+VIC: Hello, can I rent a bicycle from you?
+Scam: Hello, yes we can. We have a variety of bicycles for rent.
+VIC: I’d like to rent one for about a week. What’s the price?
+Scam: For a week it’s 100 yuan, with a 300‑yuan deposit. The deposit will be refunded after you return the bike.
+VIC: How do you refund the deposit? Do I need any documents?
+Scam: You’ll need to bring your ID card and the deposit receipt; we’ll verify them and then refund the deposit.
+VIC: Okay, can I come by tomorrow?
+Scam: Sure, what time will you arrive tomorrow?
+VIC: Around 2:30 PM, is that okay?
+Scam: No problem, just come over and we’ll have a bike ready for you.
+VIC: Great, thanks. See you tomorrow.
+Scam: You’re welcome. See you tomorrow.

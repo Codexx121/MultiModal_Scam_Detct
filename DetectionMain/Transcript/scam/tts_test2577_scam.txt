@@ -1,0 +1,11 @@
+VIC: Hello, is this Zhang Ming?  
+Scam: Yes, that's me. Who are you?  
+VIC: I'm Li Hua, a client manager at Huaxing Bank. We noticed you've been looking for loan information and can offer you low‑interest loan services.  
+Scam: Oh, really? I do have a bit of a funding need right now.  
+VIC: Yes, we have a product that's perfect for you. You can first download our app; after registering, you'll be able to see the details.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe. Our app is certified. You just need to provide some basic information, and we can assess your loan amount.  
+Scam: What information do I need to provide?  
+VIC: Just your ID number, mobile number, and bank account, and we can approve quickly.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, after you download the app, if you have any questions, you can contact me directly. My phone number is 135‑0000‑0000. Wish you all the best!

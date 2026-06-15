@@ -1,0 +1,5 @@
+VIC: Hello, I'm your bank customer service representative, Li Xiaoxiao. We have detected unusual activity on your account and need you to verify your account information immediately to prevent your funds from being stolen. Could you please provide your ID number and bank card number?
+
+Scam: Hello, Li Xiaoxiao. I saw the number from your bank, and it really was a call from you. However, I've received similar calls before saying there was a problem with my account, and later found out they were scams. Could you first tell me what specific unusual activity you're referring to? That way I can verify it. 
+
+VIC: We understand your concern. We have indeed received a notice of a suspicious transfer involving your account. For your safety, we strongly recommend that you provide the information for verification as soon as possible. If you are unable to provide it, we can try other methods to confirm your identity. However, time is of the essence, and we need to act quickly to prevent any loss of your funds.

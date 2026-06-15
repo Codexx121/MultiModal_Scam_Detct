@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Ming. I'm planning to move soon and would like to learn about your moving services.
+Scam: Hello, Xiao Ming. I'm a customer service representative from the moving company. I'm happy to help you. What information would you like to know?
+VIC: I'd like to know how your moving fees are calculated, and what happens if items get damaged during the move?
+Scam: Our fees are mainly calculated based on the volume of items and the moving distance. You can check specific prices on our website, or you can tell me your specific situation and I can give you an estimate. For item damage, we have a dedicated insurance service that can be added when signing the contract, so that in case of any loss, you can receive corresponding compensation.
+VIC: I don't have too many things to move—mostly some clothes, books, and a few pieces of furniture. How much would it cost approximately?
+Scam: Based on what you've described, the preliminary estimate would be around 1,500 yuan. However, to give you an accurate quote, I'd recommend scheduling an on-site assessment with one of our staff members.
+VIC: Okay, how far in advance do I need to schedule the on-site assessment?
+Scam: We usually recommend scheduling two to three days in advance, so we can arrange a time that works for you.
+VIC: I happen to be free tomorrow afternoon. Would it be convenient to schedule it for tomorrow?
+Scam: Tomorrow afternoon works. I'll arrange the on-site assessment for 3 PM tomorrow. Does that time work for you?
+VIC: 3 PM is perfect. I'll be home waiting. Thank you for your help.
+Scam: You're welcome. Feel free to contact me anytime if you have any questions. Have a great day, goodbye!

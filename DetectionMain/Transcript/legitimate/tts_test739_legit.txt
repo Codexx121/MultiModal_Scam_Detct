@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Are you free tonight?
+Scam: Yeah, what's up?
+VIC: I'd like to try that new restaurant; I heard it's pretty good.
+Scam: Sure, I've heard about it too. Let's go together.
+VIC: Does the restaurant require a reservation?
+Scam: It probably does. I'll try to make one.
+VIC: Okay, if it's convenient for you, just go ahead and book it.
+Scam: No problem, I'll book it right now and get back to you later.

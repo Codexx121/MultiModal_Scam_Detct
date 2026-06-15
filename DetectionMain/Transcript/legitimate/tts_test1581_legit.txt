@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Hello.
+VIC: Hello, I'm a customer service representative from the food delivery platform. You've ordered from our platform before, and we'd like to give you a coupon.
+Scam: Oh, really? That's great.
+VIC: Yes, this coupon gives you a 50-yuan discount on eligible orders, and it's valid until this Sunday.
+Scam: Should I use it now?
+VIC: Of course, you can place an order right now. I can help you complete the order quickly from here.
+Scam: Okay, let me see what I'd like to eat.
+VIC: Sure, you can check out our featured recommendations, like the spicy stir-fry pot and the newly launched seafood fried rice. Both are very popular.
+Scam: They both sound good. I'll try the seafood fried rice.

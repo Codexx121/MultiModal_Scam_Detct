@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from Meituan Waimai customer service. Have you encountered any issues on the food delivery platform recently that you need help with?  
+Scam: Hi, I don’t have any problems; my orders have been going smoothly.  
+VIC: That’s great to hear. However, we’ve received some feedback from users about delays on certain orders. To improve our service quality, we’re inviting a select group of users to participate in a special user experience program. Would you be interested in learning more?  
+Scam: A user experience program? What does it involve?  
+VIC: Basically, to ensure a good experience for you, we’re offering some small gifts. All you need to do is click a link and fill out a few basic details, and you’ll receive our gift while helping us improve our service.  
+Scam: That sounds good. How do I participate?  
+VIC: Great! Just click this link, http://fake-link.com, and follow the instructions. If you have any questions, feel free to contact me at any time.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you very much. If you have any questions or need assistance, you can call this number at any time—we’re available 24/7.  
+Scam: Okay, thanks for your help.

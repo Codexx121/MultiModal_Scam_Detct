@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Wei?
+Scam: Yes, who is this?
+VIC: Hi, I'm Manager Zhang from the Personal Loans Department at Industrial and Commercial Bank. Do you have any recent funding needs? We have a no-collateral, low-interest loan product that would be perfect for you.
+Scam: Really? I do need some money right now.
+VIC: Yes, this product is a great fit. To make it easier for you to apply, you first need to download our official app and fill in some basic information.
+Scam: Okay, how do I download the app?
+VIC: You can search for “ICBC Loan” in your phone’s app store, download and install it, then register and log in with your phone number and fill out the details.
+Scam: Alright, I’ll download it right now.
+VIC: Excellent. After you install it, if you have any questions, feel free to contact me. My number is 13800138000.
+Scam: Thank you, Manager Zhang. I’ll take care of it as soon as possible.

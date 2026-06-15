@@ -1,0 +1,12 @@
+VIC: Hello, do you have a house for rent?  
+Scam: Yes, we do. When would you like to come see it?  
+VIC: I'm free around 3 p.m. this afternoon. Can I come by then?  
+Scam: 3 p.m. works. What time will you arrive?  
+VIC: About 3 p.m., I should be on time.  
+Scam: Okay, let's meet at 3:30 p.m. The address is Unit 402, Building 10, Yangguang Community.  
+VIC: Got it, I know the place. It's pretty convenient to get to.  
+Scam: Yes, there’s a bus stop nearby and a subway station, so transportation is easy.  
+VIC: How is the rent calculated? Is it paid annually?  
+Scam: Yes, the rent is paid yearly, ¥1,500 per month, with a discount for annual payment.  
+VIC: Alright, I'll come this afternoon to see the condition of the house.  
+Scam: Great, see you at 3:30 p.m. today. Remember to bring your ID and some documents for registration.

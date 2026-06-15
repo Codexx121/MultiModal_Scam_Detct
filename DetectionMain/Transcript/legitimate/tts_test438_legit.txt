@@ -1,0 +1,12 @@
+VIC: Hello, I found a phone on your website that I'm interested in. I'd like to ask for more details.  
+Scam: Hello, I'm glad to help you. Which phone would you like to know about?  
+VIC: The new one you recommend on the homepage. What's the price and what are its features?  
+Scam: That phone is our latest flagship. It costs 3,999 yuan. It uses the newest processor, has a high‑definition large screen, and a 48‑megapixel camera.  
+VIC: Sounds good. How about battery life?  
+Scam: The battery is 4,500 mAh, and under normal use it can last about a day and a half.  
+VIC: I saw you have a promotion. What are the details?  
+Scam: Yes, we currently have a promotion. When you buy this phone you get a discount on the total price, plus free headphones and a phone case.  
+VIC: If I order now, how long will it take to arrive?  
+Scam: Typically we ship within 24 hours of ordering. Depending on your location, delivery should take about 2 to 5 days.  
+VIC: Okay, I'll place the order. Thanks for the detailed information.  
+Scam: You're welcome. If you have any other questions, feel free to ask. Have a pleasant shopping experience!

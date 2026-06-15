@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Agricultural Bank of China, Tianhe District.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve noticed that you’ve been using your credit card quite frequently lately. We have a new credit card promotion and would like to invite you to participate.  
+Scam: Really? What’s the offer?  
+VIC: Yes, if you click the link we provide and complete the registration, you’ll enjoy a free annual fee for the first month and double points.  
+Scam: Sounds good. How do I do it?  
+VIC: It’s very simple. Just click this link (simulated link) and follow the prompts.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you have any questions, feel free to contact me at 12345678901.  
+Scam: Thank you for the recommendation.

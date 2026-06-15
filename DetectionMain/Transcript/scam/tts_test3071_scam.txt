@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Guangfa Bank.  
+Scam: Hello, Manager Li, how can I help you?  
+VIC: The thing is, we’ve just launched a new wealth‑management product with very high returns and low risk—perfect for a client like you.  
+Scam: Oh, really? I’ve actually been looking to invest some money lately.  
+VIC: Great, the entry threshold is low—only 50,000 yuan to start, and the annualized return can reach 10%.  
+Scam: Sounds good. How does it work?  
+VIC: You just need to download our dedicated app, register, and complete real‑name verification, then you can purchase it.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our Guangfa Bank app is developed by a professional team and is very reliable. You can download it through this link: [insert link here].  
+Scam: Okay, I’ll give it a try.

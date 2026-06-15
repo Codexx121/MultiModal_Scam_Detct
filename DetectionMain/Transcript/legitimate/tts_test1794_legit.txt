@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if your restaurant has any vegetarian options?
+Scam: Yes, we have a variety of vegetarian dishes, such as stir-fried seasonal vegetables, vegetarian spring rolls, and vegetarian clay pot. Are you interested in any of these?
+Scam: That sounds great. I'd like to make a reservation for dinner this weekend. Do you have any special promotions?
+Scam: We happen to be running a promotion this weekend. The first five guests to make a reservation can enjoy a 20% discount, and you can choose any set meal.
+VIC: That's wonderful. I'd like to reserve a table for four, arriving around 7 PM.
+Scam: Alright, I've reserved a table for four for you, at 7 PM on Saturday evening. Please remember to arrive ten minutes early so we can prepare for you.
+VIC: Great, thank you for your help. See you then.
+Scam: You're welcome. We look forward to your visit. Have a wonderful day.

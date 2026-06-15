@@ -1,0 +1,9 @@
+VIC: Hello, hi,I'm a manager in the loan department of Zhongxing Bank, we have a special preferential credit loan, want to know if you have any funding needs recently?  
+Scam: Hello, I don't have any loan needs at the moment, thank you.  
+VIC: Oh, I see. However, our loan product is indeed preferential, and the approval process is very fast, if you ever have a need, you can consider it.  
+Scam: Okay, thank you for the recommendation.  
+VIC: Also, may I add you on WeChat? I can notify you of new promotions as soon as they happen, which is convenient and quick.  
+Scam: Adding WeChat is not necessary; I prefer to follow things myself.  
+VIC: Sure, I also have a promotional link; you can click it to view detailed loan information and apply online, which is very convenient.  
+Scam: I don't need the link; I'll just search online myself.  
+VIC: That's fine, but if you search yourself you might not find the best offer; we often have internal promotions.  Scam: Okay, thank you for the reminder; if I ever need it I will contact you.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the XX Express Customer Service Center. We have found that your package has been held by customs and we need you to provide your personal identification information for verification. May I ask if you can provide your name and ID card number?
+
+Scam: Huh? My package was seized? (a bit nervous) But I don’t think I’ve bought anything recently… Are you the official customer service of XX Express? Can you tell me my tracking number?
+
+VIC: Yes, your tracking number is SJ12345678. However, because the contents are suspected to contain prohibited items, customs requires further identity verification. To avoid unnecessary trouble, please cooperate with us as soon as possible.
+
+Scam: Oh, that number sounds familiar; maybe it was sent to me by a friend. But prohibited items? That doesn’t sound right… Can you tell me exactly what the prohibited items are? I need to confirm.
+
+VIC: We can only investigate further after you provide your identity information. For your safety and rights, please provide your name and ID card number promptly so we can verify. This step is very important; otherwise the package may be permanently held.
+
+Scam: Wait… (hesitant tone) I’m starting to doubt. Are you really the customer service of XX Express? Why is the official phone number I called different from the one you gave me? And usually a courier company would contact me directly to explain the situation, right?

@@ -1,0 +1,9 @@
+VIC: Hello, I'm Xiao Liu, a client manager at Dongguan Bank. We’ve recently launched an unsecured loan that’s perfect for small business owners. Do you have any funding needs at the moment?  
+Scam: Hello, I’m Xiao Zhang. I do need some cash flow right now. Could you give me more details?  
+VIC: Certainly. This loan offers a very favorable interest rate and fast approval; you only need to provide some basic documents. If you’re interested, you can first download our bank’s official app, fill in some basic information, and I’ll expedite the approval process from the back end.  
+Scam: Okay, how do I download your app?  
+VIC: Just search “Dongguan Bank” in your phone’s app store and download the official app. After installing, register and fill in the required information. If anything is unclear, feel free to contact me.  
+Scam: Got it, I’ll download it right away, but I’m not very tech‑savvy. What should I do if I run into problems?  
+VIC: No problem. After you download it, go to the online customer service within the app, give me your phone number, and I’ll get in touch with you immediately to help resolve any issues.  
+Scam: Thanks for your help. I’ll download it right now.  
+VIC: You’re welcome. Contact me anytime if you have questions. Good luck with the download—see you in the app.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from the Rural Commercial Bank. We recently launched a special credit loan with a low interest rate and fast disbursement. Are you interested in learning more?  
+Scam: Hi, I'm quite interested in the loan. Can you tell me more?  
+VIC: Of course. This loan product is ideal for friends who need funds. Just provide some simple documents, and you can get approval quickly. If you're interested, you can click the link for more details.  
+Scam: Okay, how do I click the link?  
+VIC: Just scan the QR code I send you with your phone, and you'll be taken directly to the application page. It's very convenient and fast.  
+Scam: How do you send me the QR code?  
+VIC: Hold on a moment; I'll send the QR code via text message. Once you receive it, just scan it.  
+Scam: Okay, I'll wait for the text.  
+VIC: The text will be sent to your phone right away. Also, if you have any questions, feel free to add me on WeChat for any time.  
+Scam: Thank you for your help.

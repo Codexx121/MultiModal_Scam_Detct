@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, who is this?
+VIC: Hi, I'm Xiao Li, a customer service specialist from Alibaba. We've noticed that your transaction volume on our platform has decreased recently, and we'd like to understand if there's anything we can help you with.
+Scam: Oh, I see. Actually, I've been having some issues lately; some of my products aren't selling well.
+VIC: I understand your frustration. Many merchants are now looking for new sales channels. We have a great platform that can help you expand your sales and increase profits.
+Scam: Really? How do I join?
+VIC: It's very simple. Just download our merchant app, register, and complete your profile, and you can start using it right away.
+Scam: Is this app safe? Are there any risks?
+VIC: Absolutely safe. It's an official Alibaba app, so you can use it with confidence. To make it easier for you, I can send you a link that you can click to download directly.
+Scam: Okay, send it to me.
+VIC: Sure, I'll send it right away. Please watch for a text message; the link will be sent to your phone shortly. After you download and install it, feel free to contact me if you have any questions.

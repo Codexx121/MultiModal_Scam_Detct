@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, can I make a haircut appointment here?
+Scam: Sure, what time would you like to book?
+VIC: Is 3 p.m. this Saturday okay?
+Scam: That works. Is this your first time with us?
+VIC: Yes, it’s my first visit.
+Scam: Great, first‑time customers get a 10% discount.
+VIC: That’s wonderful. I’d also like to know if you offer washing and conditioning services.
+Scam: We do. Our haircut includes shampoo and conditioning, and we have a variety of extra care products from different brands if you need them.
+VIC: Okay, I’ll come at 3 p.m. on Saturday.
+Scam: Got it—Saturday at 3 p.m. We’ll have everything ready and look forward to seeing you.

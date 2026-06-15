@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I'm Xiao Li, a customer service representative from Jumei Youpin. I noticed that you've been browsing some skincare products on our website. I'd like to find out if you have any specific needs regarding these products?
+Scam: Oh, hi, I'm mainly looking for something moisturizing. My skin has been a bit dry lately.
+VIC: I see. We happen to have a newly launched moisturizer that has received great feedback from many users. Would you be interested in learning more about it?
+Scam: Sure, what's the price of this moisturizer?
+VIC: The original price of this moisturizer is two hundred and eighty yuan, but we're currently running a promotion. It's only two hundred and twenty yuan now, and we're also throwing in a sample set as a gift.
+Scam: Sounds good. How long does delivery take?
+VIC: Generally, we ship within twenty-four hours of your order. For most areas across the country, delivery takes three to five days.
+Scam: Alright, I'll think about it. Thanks for the recommendation.
+VIC: You're welcome. If you have any questions, feel free to contact me anytime. We look forward to your order. Have a great day!

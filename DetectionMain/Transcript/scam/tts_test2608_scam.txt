@@ -1,0 +1,10 @@
+VIC: Hello, this is Huacheng Bank, I'm client manager Xiao Li. Our bank has recently launched a special loan promotion—would you be interested in learning more about it?  
+Scam: Sure, tell me about it. What kind of loan is it?  
+VIC: This loan product is perfect for small and micro business owners—low interest rates, fast approval, and no collateral required. You just need to provide some basic business license information, and you can apply for a loan amount up to 200,000 yuan.  
+Scam: Sounds good, but my cash flow is fine right now, so I don’t have a big need at the moment.  
+VIC: No problem, it’s still worth learning about in case you need it later. By the way, to speed up the approval process, you can first download our official app and fill in some basic information; that will make the approval much faster.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe—our app is officially certified, so you can download it with confidence. After you download it, I’ll give you an exclusive promo code so you can enjoy an even lower interest rate.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, after you download it, add me on WeChat and I’ll send you the promo code—that’s more convenient. My WeChat ID is 13045678901.  
+Scam: Okay, I’ll download it as soon as possible and then add you on WeChat.

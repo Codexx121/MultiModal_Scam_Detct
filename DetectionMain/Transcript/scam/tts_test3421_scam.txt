@@ -1,0 +1,13 @@
+VIC: Hello, this is Li Wen, a customer service representative from Global Express Shopping Platform.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we noticed you recently purchased an item on our platform, but due to logistics issues, your order has encountered an anomaly.  
+Scam: Really? What should we do?  
+VIC: No need to worry, we've already applied for a full refund for you. However, to ensure the security of your account, we need you to complete a simple verification.  
+Scam: What do I need to do?  
+VIC: Please open our customer service link and follow the prompts on the page. If it's inconvenient for you, I can send you a verification code; just tell me the code and I'll handle it for you.  
+Scam: Alright, send me the verification code.  
+VIC: Okay, I've sent the code; please check your messages.  
+Scam: Got it, the code is 123456.  
+VIC: Great, the code is correct. I've completed the verification for you, and the refund will be returned to your payment account within 24 hours.  
+Scam: That's wonderful, thank you for your help.  
+VIC: You're welcome. If you have any other questions, feel free to contact our customer service. Have a great day, goodbye.

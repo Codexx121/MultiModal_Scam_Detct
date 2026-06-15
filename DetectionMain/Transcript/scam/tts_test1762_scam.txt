@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Zhongxing Bank, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we noticed you previously applied for a loan with our bank, but it seems the paperwork hasn't been completed yet.  
+Scam: Oh, really? I did intend to, but my financial situation has been pretty good lately.  
+VIC: That's great, and if you need it, we have a special loan product with a very low interest rate and simple procedures.  
+Scam: Is that so? That sounds good, how do I apply?  
+VIC: You can add me on WeChat first; I have a dedicated loan application link that you can use to apply directly.  
+Scam: Alright, I'll add you on WeChat.  
+VIC: Perfect, my WeChat ID is zhangxiaoxiao123. Once you add me, I'll send you the link right away.  
+Scam: Okay, I'll add you in a moment.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li Financial Consulting Center, I'm your dedicated financial advisor, Xiao Li.  
+Scam: Hello, what's this about?  
+VIC: We've recently identified a fantastic investment opportunity with very high returns and low risk. Are you interested in learning more?  
+Scam: Really? Could you give me the details?  
+VIC: Of course. It's a brand‑new investment project; you only need to put in a small amount of capital to earn a substantial return. Just download our app, register an account, and you can start investing.  
+Scam: Download the app? Is it safe?  
+VIC: Completely safe. Our app is officially certified. Just scan the QR code I’ll send you and you can download it directly.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, I'll send you the QR code right away. Remember to download it, register, and then let me know your registration details so I can guide you through the process.  
+Scam: Alright, thank you.

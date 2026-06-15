@@ -1,0 +1,10 @@
+VIC: Hello, this is SF Express. Regarding the package you lost earlier, we have found it, and now we need you to provide some information to process the refund.  
+Scam: Really? That's great. What information do I need to provide?  
+VIC: You just need to click this link and follow the instructions to fill in your bank card details and verification code, and we can process your refund quickly.  
+Scam: Okay, I'll do it right away.  
+VIC: Hold on a moment. To ensure security, we also need your ID number so we can make sure the refund goes to your own account.  
+Scam: Sure, I'll fill it out now.  
+VIC: Thank you very much for your cooperation. If you encounter any problems during the process, you can contact our customer service at any time.  
+Scam: Okay, thanks.  
+VIC: You're welcome. We hope our service satisfies you. Have a pleasant day, goodbye.  
+Scam: Goodbye.

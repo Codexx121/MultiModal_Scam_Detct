@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have any short-term rentals for a month?
+Scam: Hello, yes we do. When would you need to move in?
+VIC: Probably this weekend. My friend is coming to visit and needs a place to stay.
+Scam: Sure. We have a one-bedroom, one-living-room short-term rental. The environment is nice and the price is affordable. Would that work for you?
+VIC: How much is the monthly rent for a one-bedroom, one-living-room unit?
+Scam: The monthly rent for a one-bedroom, one-living-room unit is 800 yuan, utilities included.
+VIC: Can I come take a look this weekend?
+Scam: Of course. You can come by at 10 a.m. on Saturday. I'll be here waiting for you.
+VIC: Great, I'll be there at 10 a.m. on Saturday. Thank you.
+Scam: You're welcome. Don't worry, I'll have everything ready. See you then.

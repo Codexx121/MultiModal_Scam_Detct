@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaoming.
+Scam: Hi, Xiaoming, I'm Xiaohua.
+VIC: Xiaohua, how have you been lately?
+Scam: I'm okay, just a bit busy with work. How about you?
+VIC: Same here, I've been preparing a project recently, it's pretty stressful.
+Scam: Sounds tough. Do you need any help?
+VIC: Thanks, if I really get overwhelmed, I'll reach out to you.
+Scam: No problem, just let me know. By the way, are you free this weekend? Want to go hiking together?
+VIC: Sure, hiking sounds good, it's a nice way to relax.
+Scam: Then it's settled. Shall we meet at the park entrance at 9 a.m. on Saturday?
+VIC: Sounds good, see you there.

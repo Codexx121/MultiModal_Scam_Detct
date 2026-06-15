@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Zhang from the Agricultural Bank.  
+Scam: Hi, what can I do for you?  
+VIC: We recently launched a new loan product with very favorable interest rates, and I wanted to see if you might be interested.  
+Scam: A loan? I don't need one right now.  
+VIC: Oh, I see. But you might want to learn about it just in case you need it in the future. We have a dedicated app with detailed information that you can download and check out.  
+Scam: Download an app? How do I do that?  
+VIC: It's very simple—you just click this link and it will download directly.  
+Scam: A link? How can I be sure the link is safe?  
+VIC: We are a legitimate bank, and the link is absolutely safe—rest assured. If you’re still unsure, you can add my WeChat first, and I’ll send you the link.  
+Scam: Okay, what’s your WeChat ID?  
+VIC: My WeChat is abcbank123. Add me, and I’ll wait for your message.

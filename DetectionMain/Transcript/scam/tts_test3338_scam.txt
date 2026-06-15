@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of Su Dai Bao. I'm Customer Service Manager Xiao Li. We noticed that your credit record is excellent and would like to invite you to apply for our low-interest loan service, which requires no collateral and has a quick approval process. Are you interested?  
+Scam: Oh, really? That sounds pretty good. I do have a funding need.  
+VIC: Great! We can definitely help you. To ensure your information is accurate, could you please provide your ID card number and bank card details? We will review them in the background.  
+Scam: I see. How can I be sure you’re legitimate?  
+VIC: You can verify us by logging into our official website at www.sudaibao.com, or download our official app directly from the app store. All information will be clear and transparent.  
+Scam: Okay, I'll give it a try.  
+VIC: Sure. To simplify the process, you can click this link http://sudaibao.com/apply, fill in the required information, and our customer service team will handle it promptly.  
+Scam: Okay, I’ll go ahead and try it now.  
+VIC: Thank you very much for your cooperation. If you encounter any problems during the process, feel free to contact us at any time. Wishing you all the best.  
+Scam: Thank you, goodbye.  
+VIC: Goodbye, and we look forward to working with you again.

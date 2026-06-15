@@ -1,0 +1,2 @@
+VIC: Hello, this is the Social Security Bureau. We have detected abnormal activity on your social security account and need to verify your identity immediately. May I have your name and ID number, please?
+Scam: Hello, my name is Zhang Ming, ID number 310110197901012345. However, I haven't performed any social security transactions recently. How did you discover this?

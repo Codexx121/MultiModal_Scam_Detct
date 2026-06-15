@@ -1,0 +1,11 @@
+VIC: Hello, this is Li, a client manager from the Rural Commercial Bank. Is it a good time to talk?  
+Scam: Yes, it's fine. Who am I speaking with?  
+VIC: I'm Manager Li. Our bank has just launched a special loan program that's perfect for small and medium-sized business owners. I was wondering if your company might have any financing needs?  
+Scam: A loan, actually I am having some cash‑flow issues right now, but I'm not very familiar with the loan process.  
+VIC: No problem, that's what we handle. As long as you meet the criteria and have the required documents, the loan can be approved quickly and at a very low interest rate.  
+Scam: What documents do I need to prepare?  
+VIC: Just your personal ID, your company's business license, and the latest financial statements. We'll take care of the rest.  
+Scam: Sounds good. How do I apply?  
+VIC: It's very simple. Just click the link we sent you, fill in some basic information, and our staff will get in touch with you as soon as possible.  
+Scam: Okay, I'll do that right away. Thank you, Manager Li. I hope this cooperation goes smoothly.  
+VIC: It will. If you have any questions, feel free to contact me. Wishing your business great success.

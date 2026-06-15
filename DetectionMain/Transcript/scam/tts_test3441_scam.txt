@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hmm
+VIC: Hello, this is the express delivery customer service representative. We’ve detected an issue with a recent package of yours and need to confirm some information with you.
+Scam: My package has a problem?
+VIC: Yes, your package was accidentally damaged during transit, and we suspect the product inside may have a quality issue. For your safety, we need you to cooperate with a simple verification.
+Scam: What do I need to do?
+VIC: Please click the link in the text message we sent you. It contains a short verification form; just fill it out.
+Scam: Okay, I’ll look for the text message.
+VIC: Sure, look for a message from the express service; it includes a link you can click to fill it out directly.
+Scam: Found it, I’ll open it and see.
+VIC: Great, just follow the instructions inside. If you have any questions, feel free to contact me.

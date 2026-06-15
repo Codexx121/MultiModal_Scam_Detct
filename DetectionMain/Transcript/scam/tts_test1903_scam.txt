@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hello, I'm Manager Li from a Shanghai investment consulting firm. We have a particularly good investment opportunity with a monthly return of up to 20%. Are you interested in learning more?
+Scam: Is that for real? Such a high return?
+VIC: It's real. Our project is very stable, and several clients have already profited. You can add me on WeChat, and I'll send you the detailed information.
+Scam: Add on WeChat? How do I add you?
+VIC: Add me using this WeChat ID: 1301301301. Once you add me, I'll send the materials right away.
+Scam: Okay, I'll add you.
+VIC: Great, after you add me, remember to send me a message and I'll reply immediately.
+Scam: Sure, thank you.

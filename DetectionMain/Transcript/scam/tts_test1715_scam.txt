@@ -1,0 +1,10 @@
+VIC: Hello, I'm a client manager from CITIC Bank, my name is Li Ming.  
+Scam: Hello, what can I help you with?  
+VIC: We have a very favorable loan service right now—extremely low interest rates, no collateral required. Are you interested in learning more?  
+Scam: Hmm, I actually need some cash flow lately. Could you give me the details?  
+VIC: Of course. This loan service is very convenient and fast. You just need to download our app, fill in some basic information, and you can apply.  
+Scam: Download an app? Which app do I need to download?  
+VIC: Yes, just search for “CITIC Quick Loan” in your phone’s app store, download and register. We have dedicated customer service staff who will guide you through the application process.  
+Scam: Sounds convenient, but I'm worried about security.  
+VIC: Rest assured, our app is officially certified and very secure. For your convenience, I have a special link you can click to download directly.  
+Scam: Okay, I'll give it a try. Could you send me the link?

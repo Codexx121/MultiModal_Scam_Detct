@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I just saw your job posting and wanted to know if the position is still hiring.  
+Scam: Hello, I'm recruitment officer Xiao Li. The position is still open. Could you give a brief introduction of yourself?  
+VIC: Sure, I have two years of work experience, mainly in software development, and I'm familiar with Java and Python.  
+Scam: That sounds great. Please send me your résumé and we'll look at the details.  
+VIC: Okay, I'll send it right away. Also, I'd like to know what the working hours are for this role.  
+Scam: The position follows a standard 9 am to 6 pm schedule, with weekends off and a fixed overtime allowance.  
+VIC: I see. When will the interview be scheduled?  
+Scam: After we receive your résumé, we'll review it as soon as possible and usually notify you of the interview time and location within a week.  
+VIC: Got it, thank you for your thorough answers. I'll keep an eye on my email.  
+Scam: You're welcome. If you have any questions, feel free to contact me anytime. Wish you all the best.

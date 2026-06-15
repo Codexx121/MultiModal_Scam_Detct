@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Wang, a client manager at CITIC Bank.  
+Scam: Hello, what can I do for you?  
+VIC: Our bank has just launched a low‑interest loan product with a very favorable rate. Would you like to learn more?  
+Scam: I actually need some cash flow right now; could you tell me about it?  
+VIC: Sure, this product is perfect for small‑business owners. As long as you provide basic qualification documents, you can get the loan quickly.  
+Scam: What do I need to do?  
+VIC: Just download our official app, fill in some basic information, submit the application, and once approved the loan will be disbursed directly.  
+Scam: Download the app, huh? That sounds convenient.  
+VIC: Yes, very convenient. You can search “CITIC Bank Loan” in your phone’s app store and download our official app.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great, and if you encounter any issues while using it, feel free to contact me. My phone number is 13800138000.  
+Scam: Thanks for your help.

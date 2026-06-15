@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, are you looking for a place to rent?  
+VIC: Yeah, I saw your ad on 58.com and would like to know more.  
+Scam: Sure. It's a two-bedroom, one‑living‑room unit with basic furniture. Rent is 2,500 a month, with a one‑month deposit and three months’ rent paid upfront.  
+VIC: Sounds good. Where exactly is it located?  
+Scam: It's at No. 7, Qingshe Road, near the subway station—very convenient.  
+VIC: That sounds nice. Can I see the place?  
+Scam: Of course. When would you like to come?  
+VIC: How about tomorrow at 3 p.m.?  
+Scam: Works for me. I'll be waiting at the entrance of the complex tomorrow at 3 p.m.  
+VIC: Great, see you tomorrow.  
+Scam: See you tomorrow.

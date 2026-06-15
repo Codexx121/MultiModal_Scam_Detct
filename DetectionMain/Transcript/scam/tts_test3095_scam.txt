@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, it's me. Who are you?
+VIC: I am an Alibaba Cloud customer service representative. We have detected abnormal login activity on your account, which may indicate a theft risk.
+Scam: Really? What should I do then?
+VIC: To protect your account, we need you to cooperate with an identity verification process.
+Scam: Okay, what do I need to do?
+VIC: Please click the link we sent you and enter your verification code so we can confirm your identity.
+Scam: Alright, I'll check my email in a moment.
+VIC: Please do so as soon as possible; the link is time‑limited and will expire.
+Scam: Got it, thank you.

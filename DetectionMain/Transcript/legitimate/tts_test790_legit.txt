@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello, what can I do for you?
+VIC: I'm Xiao Li. You previously inquired online about a smart watch, and I wanted to confirm whether you're still considering this product.
+Scam: Yes, I'm quite interested in that watch, but I still have a few questions.
+VIC: No problem, you can ask me anything about the watch and I'll do my best to answer.
+Scam: How long does the battery last on this watch?
+VIC: Under normal use, the battery lasts about two days; if you only use it occasionally, it could be even longer.
+Scam: Does the watch support fast charging?
+VIC: Yes, it supports fast charging—about ten minutes of charge gives you a day's use.
+Scam: Sounds good. One more question: is the watch waterproof?
+VIC: It’s water‑resistant up to 50 meters, so washing your hands or swimming isn’t an issue.
+Scam: Okay, that answers all my questions. I’ll think it over before deciding. Thanks for your patient answers.
+VIC: You’re welcome. Feel free to contact me anytime if you have more questions. I hope this watch becomes your ideal choice. Goodbye!
+Scam: Goodbye, thank you!

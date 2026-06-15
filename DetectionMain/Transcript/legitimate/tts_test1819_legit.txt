@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Ming?
+Scam: Yes, hello. Who is this?
+VIC: This is Xiao Hua. Remember me? We last met at the Li family’s gathering.
+Scam: Oh, right, right, Xiao Hua. Hello, hello. How have you been lately?
+VIC: I’m doing okay, just a bit busy with work. How about you? I heard you recently changed jobs?
+Scam: Yes, I just started a new position. I’m now working as a product manager at an internet company. It’s quite challenging.
+VIC: Wow, that sounds great. Congratulations. By the way, are you free this weekend? Let’s go out for a meal together.
+Scam: Sure, I’d also like to get out and relax a bit. Do you have any good places to recommend?
+VIC: There’s a newly opened Japanese restaurant with pretty good reviews. Let’s go there.
+Scam: Okay, how about Saturday at 6 p.m.?
+VIC: Sounds good. Saturday at 6. I’ll book a table in advance.
+Scam: Great, see you Saturday. I’ll contact you then.

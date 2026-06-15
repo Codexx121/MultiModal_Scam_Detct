@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, may I ask who you are?
+VIC: Hello, I'm a customer service representative from a certain platform. We noticed you have an order pending, which could affect your store's ranking. Please handle it as soon as possible.
+Scam: Oh, let me check. I'll take care of it right away.
+VIC: Great. Also, our platform has recently launched a new app that can help you manage your store better. Are you interested in learning more?
+Scam: A new app? How do I download it?
+VIC: It's very simple. Just click this link and you can download our latest app directly.
+Scam: A link? I don't see one.
+VIC: Open your phone's messages; we'll send you a text with a download link. Just click the link to download.
+Scam: Okay, I'll wait for the message. Thanks.

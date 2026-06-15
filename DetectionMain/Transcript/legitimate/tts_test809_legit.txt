@@ -1,0 +1,10 @@
+VIC: Hey, hi, this is Xiao Zhang. How have you been lately?  
+Scam: Hi, Xiao Zhang, I'm doing well, just a bit busy with work recently. How about you?  
+VIC: I'm fine too, just preparing to move, so there's a lot going on.  
+Scam: Moving, huh? You must be pretty busy. Need any help?  
+VIC: Thanks, I appreciate it. If it's convenient, could you help me move some stuff?  
+Scam: No problem. When?  
+VIC: Would this weekend work?  
+Scam: Sure, I'm free this weekend. What time exactly?  
+VIC: Around 10 a.m. would be good?  
+Scam: Sounds good. I'll be there at 10. Send me the address.

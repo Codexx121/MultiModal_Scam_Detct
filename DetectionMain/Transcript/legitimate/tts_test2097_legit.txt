@@ -1,0 +1,9 @@
+VIC: Hello, I'm Xiao Ming. I have a reservation at your restaurant for 6 PM.  
+Scam: Hello, Xiao Ming, this is server Xiao Zhang. Your reservation has been secured. How many people will be joining?  
+VIC: There are four of us. By the way, do you have any specialty dishes to recommend?  
+Scam: Our specialties are the spicy hot pot and steamed sea bass, both very popular. You might want to try them.  
+VIC: Great, we'll order those two dishes. Also, a friend of ours might arrive a bit later—can you wait for us?  
+Scam: Of course, we'll hold your table and can wait until 6:30 PM for your friend.  
+VIC: Perfect, that takes the worry out of it. See you then.  
+Scam: Alright, we look forward to your visit. If you need anything, feel free to contact us. Goodbye.  
+VIC: Okay, thank you, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hi, who are you?
+VIC: I'm your friend. How have you been lately?
+Scam: I'm good, how about you? What have you been busy with recently?
+VIC: I'm fine too, work's been pretty hectic. Anything new with you?
+Scam: I've started learning to cook lately, and I'm doing pretty well. I'll show you my skills next time.
+VIC: Really? That's great! I've been wanting to learn a few home-cooked dishes. Teach me next time.
+Scam: Of course, just pick a time to come over.
+VIC: How about this weekend?
+Scam: This weekend works. What time will you come?
+VIC: Around 3 p.m., but I might be a bit late because I have something to take care of.
+Scam: No problem, I'll be getting ready when you arrive.

@@ -1,0 +1,10 @@
+VIC: Hello, I’m a customer service representative from TPOS Mall. There’s an issue with a recent purchase you made on our platform, and I need your cooperation to resolve it.  
+Scam: Uh, what’s the problem?  
+VIC: Your order was mistakenly flagged as a violation. To prevent any impact on your account, you need to log into the backend as soon as possible.  
+Scam: How do I fix that?  
+VIC: You can log in through this link; we’ve already prepared the relevant documents for you.  
+Scam: Okay, I’ll click the link in a moment.  
+VIC: Alright. To ensure your account’s security, the link is only valid for ten minutes, so please act quickly.  
+Scam: Got it, I’ll go right now.  
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact me at any time.  
+Scam: Okay, thanks.

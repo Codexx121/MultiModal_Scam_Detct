@@ -1,0 +1,16 @@
+VIC: Hello, this is Xiao Zhang. You’re Boss Li, right?  
+Scam: Yeah, that’s right. Who am I speaking to?  
+VIC: I’m the Xiao Zhang you talked to before about the loan.  
+Scam: Oh, right, can you say it again? I’m a bit busy and can’t recall the details.  
+VIC: No problem. I’m a client manager at XX Loan Company. We offer fast loans for small and medium enterprises—no collateral needed, and approval is quick.  
+Scam: Really? That sounds good. I do have a funding need right now.  
+VIC: Great. How much do you need? We can lend up to one million.  
+Scam: I’m looking for around three hundred thousand, but I’m not sure how to proceed.  
+VIC: No worries. Just give us some basic information and we’ll handle the rest.  
+Scam: What documents do I need to prepare?  
+VIC: Just a copy of your ID, your business license, and your bank statements for the past three months.  
+Scam: Okay, I’ll get those ready.  
+VIC: Excellent. To speed up approval, you can first download our app and register an account—it makes everything easier.  
+Scam: Sure, I’ll download your app.  
+VIC: Once you’ve installed it, contact me directly and I’ll guide you through the registration.  
+Scam: Got it, thanks.

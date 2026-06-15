@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Can I book a haircut appointment for tomorrow?
+Scam: Sure, what time would you like to book?
+VIC: Is 2 PM available?
+Scam: 2 PM works, but you'll need to arrive half an hour early to check in.
+VIC: Alright, I'll come a bit early then. Also, this is my first time here—do I need to bring anything?
+Scam: You don't need to bring anything. We provide everything you'll need here. Just show up on time.
+VIC: Great, see you tomorrow then.
+Scam: See you tomorrow. Stay safe on your way.

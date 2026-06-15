@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I’m Xiao Li, a wealth‑management advisor from China Construction Bank. We’ve just launched a high‑yield investment product and I’d like to see if you’re interested in investing.  
+Scam: Investing? How safe is it?  
+VIC: Extremely safe. This product is managed directly by our bank, offers stable returns, and includes principal protection. All you need to do is download our bank’s official app, register, and you can view all the details.  
+Scam: How do I download the app?  
+VIC: It’s very simple. I can send you a download link via text message; just click the link and it will download right away.  
+Scam: Okay, please send me the text.  
+VIC: Sure thing—I’ll send it right away. Keep an eye out for the message; once you receive it, click the link to download. If you have any questions, feel free to contact me anytime.  
+Scam: Thanks.

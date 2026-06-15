@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Ming. I looked at a phone in your store yesterday and would like to know more details.  
+Scam: Hello, I'm the store's customer service, you can call me Xiao Zhang. How can I help you?  
+VIC: I want to know the exact specifications and price of that phone, and whether you have any promotions.  
+Scam: That phone is the latest model, with high specs, priced at 3,800 yuan. We currently have a promotion: a 5% discount on purchase.  
+VIC: With the 5% discount, how much do I need to pay?  
+Scam: After the discount, you only need to pay 3,610 yuan.  
+VIC: Okay, when can I pick it up?  
+Scam: We have it in stock; you can come anytime, or we can deliver it to you for free.  
+VIC: I'd like to come pick it up tomorrow afternoon, is that okay?  
+Scam: Of course, we're open from 3 p.m. to 6 p.m. tomorrow, so you can come at any time.  
+VIC: Great, I'll come at 4 p.m. tomorrow afternoon. Thanks for your help.  
+Scam: You're welcome. We look forward to your visit. If you have any other questions, feel free to contact me.

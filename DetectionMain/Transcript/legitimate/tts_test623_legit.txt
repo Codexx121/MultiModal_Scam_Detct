@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I recently bought a phone at your store and would like to know about the warranty policy.  
+Scam: Hello, I’m customer service Xiao Zhang. Regarding the warranty, could you tell me the exact purchase date and the product model?  
+VIC: Sure, I bought it on the 15th of last month, and the model is Xingchen 3.  
+Scam: The warranty period for the Xingchen 3 is one year, starting from the date of purchase. If any non-user-caused fault occurs during that time, it can be repaired for free.  
+VIC: What if I want to extend the warranty? How do I do that?  
+Scam: We also offer warranty extension services. You can choose to extend for one year or two years. I’ll send you the specific fees and service details via text message so you can review them.  
+VIC: Okay, after I receive the text, how do I reply?  
+Scam: Once you receive the message, simply reply with the corresponding number to confirm the service. If you have any questions, feel free to contact us directly.  
+VIC: Got it, thanks for your help, Xiao Zhang.  
+Scam: You’re welcome. If you have any further questions, feel free to ask anytime. Enjoy your use!

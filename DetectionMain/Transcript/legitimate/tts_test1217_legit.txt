@@ -1,0 +1,12 @@
+VIC: Hello, hi. I saw that you're hiring part-time workers here, is that right?
+Scam: Hello, yes, we are indeed looking for part-time workers.
+VIC: Then can I apply?
+Scam: Of course. Can you tell me roughly when you'd be available to come in?
+VIC: I'm free tomorrow afternoon, would that work?
+Scam: Tomorrow afternoon works. What time were you thinking of coming in?
+VIC: I was planning to arrive around two o'clock.
+Scam: Great, let's meet at the shop at two.
+VIC: Where is your shop located?
+Scam: Our shop is near Central Square. You should be able to find it easily once you get here.
+VIC: Okay, thanks. See you tomorrow.
+Scam: You're welcome, see you tomorrow.

@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Li. I'd like to inquire about your repair services.
+Scam: Hello, I'm Xiao Zhang from the repair center. How can I help you?
+VIC: The refrigerator at my home isn't cooling anymore. I'd like to schedule a repair technician to come take a look.
+Scam: Sure. Could you please provide your address and contact number?
+VIC: I live in Unit 3, Building 2, Sunshine Residential Complex, Room 402. My phone number is 135-8642-1976.
+Scam: Alright. We'll arrange for a technician to come between 9 and 10 AM tomorrow. Please keep your phone available.
+VIC: Okay, thank you. Is there anything I need to prepare?
+Scam: You don't need to prepare anything. The technician will bring all the necessary tools and spare parts. You just need to be present at the location.
+VIC: I see. How is the cost calculated?
+Scam: We'll first inspect the issue. If it's a simple repair, the cost is 200 yuan. If parts need to be replaced, additional charges will apply based on the price of the parts.
+VIC: Okay, we'll figure that out when the time comes. Thanks for your help.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day.

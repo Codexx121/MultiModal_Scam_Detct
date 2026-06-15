@@ -1,0 +1,12 @@
+VIC: Hey, where are you?
+Scam: I just got out of the subway station, how about you?
+VIC: I'm at the mall entrance. Did you see that big billboard?
+Scam: I saw it. I'm heading that way.
+VIC: Okay, I'll wait over here. Hurry up.
+Scam: Got it. I'm on my way.
+VIC: Look over there at the coffee shop. I'll wait over here.
+Scam: Okay, I see it. I'll be there right away.
+VIC: Which exit are you at?
+Scam: I'm at Exit 3. How about you?
+VIC: I'm at Exit 2 over here. Head that way.
+Scam: Okay, I'm coming over now.

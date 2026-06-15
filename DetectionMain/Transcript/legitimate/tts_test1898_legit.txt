@@ -1,0 +1,14 @@
+VIC: Hello, I'd like to order takeout. Could you recommend a place for me?  
+Scam: Hello, we have many options here. What type of food do you like? For example, Sichuan, Cantonese, Western, etc.  
+VIC: I want something light. Any recommendations?  
+Scam: I recommend our steamed sea bass and garlic broccoli; both are relatively light dishes.  
+VIC: That sounds good. How much are those two dishes?  
+Scam: The steamed sea bass is 35 yuan, and the garlic broccoli is 15 yuan.  
+VIC: Okay, I'll order both. Should I add rice and soup?  
+Scam: Rice is 3 yuan per bowl, and we have seaweed egg drop soup for 5 yuan per bowl.  
+VIC: Then I'll have a bowl of rice and a bowl of soup. What's the total?  
+Scam: The total is 63 yuan. Please confirm your address, and we'll arrange delivery right away.  
+VIC: The address is Unit 2, Building 3, Room 602, Xingfu Community. By the way, how long will delivery take?  
+Scam: Usually it arrives within 30 minutes; it may be slightly delayed during peak times.  
+VIC: Okay, thank you. I'll wait for the delivery.  
+Scam: You're welcome. Enjoy your meal, goodbye!

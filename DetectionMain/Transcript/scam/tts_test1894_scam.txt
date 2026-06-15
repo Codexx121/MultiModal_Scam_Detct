@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if this is Mr. Li?
+Scam: Hmm, yes, it is.
+VIC: I’m a customer service manager at China Merchants Bank. We’ve just launched a special loan product and I was wondering if you might be interested in learning more about it?
+Scam: A loan? I don’t have any need for that at the moment.
+VIC: Oh, I see. Well, this loan product has a very low interest rate—just 2% annualized—and the approval process is quick; you can get the funds on the same day you apply.
+Scam: That sounds good, but I’m not familiar with the details. How do I apply?
+VIC: It’s very simple. Just download our official app, fill in a few basic details, and you’ll be able to complete the application.
+Scam: The official app? Where do I download it from?
+VIC: You can click this link to download our app directly.
+Scam: Okay, I’ll give it a try.

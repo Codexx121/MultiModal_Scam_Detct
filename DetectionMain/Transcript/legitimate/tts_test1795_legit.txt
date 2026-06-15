@@ -1,0 +1,10 @@
+VIC: Hello, is this the front desk on the first floor?
+Scam: Hello, yes, how can I help you?
+VIC: I just moved into this neighborhood and can't find the exact location of my home. Could you give me directions?
+Scam: Of course. Which building is your home in?
+VIC: It's Building 3. I'm at the main entrance.
+Scam: Alright, go in through the main entrance, walk straight for about 100 meters, then turn left. Building 3 will be on your right-hand side, with a clear building number sign at the entrance.
+VIC: Okay, thank you. Also, my unit number is 302. I'm afraid I might get lost.
+Scam: No problem, Unit 302 is on the first floor of Building 3. Once you arrive at Building 3, you'll see it. If you have any other questions, feel free to contact me anytime.
+VIC: Okay, thank you for your help. Goodbye.
+Scam: You're welcome. I wish you all the best. Goodbye.

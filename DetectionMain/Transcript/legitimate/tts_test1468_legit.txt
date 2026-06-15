@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, I'm standing right in front of the fruit shop now. Do you see me?
+VIC: I see you, I'm waiting over here. Hurry up and come over.
+Scam: Okay, okay, I'll be right there.
+VIC: There's a newly opened dessert shop over there. Want to go check it out together?
+Scam: Sure, I've heard about it too. I happen to be free today, let's go take a look.
+VIC: I heard their mango smoothie is really good. Let's order one and give it a try.
+Scam: Sounds good, I'll go with whatever you say. I love mango the most.
+VIC: Let's go then, the shop is right up ahead, not far.
+Scam: Alright, let's head out.

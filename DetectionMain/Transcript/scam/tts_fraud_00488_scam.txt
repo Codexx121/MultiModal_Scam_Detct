@@ -1,0 +1,2 @@
+VIC: Dear customer, hello. This is the customer service center of XX Bank. We have detected abnormal transactions in your account and need you to verify and address them immediately to prevent any financial loss. May I ask if you are available to take this call now?  
+Scam: Hello, I’m Zhang Dashan. Why didn’t your bank call me, but sent a text instead? I rarely use mobile banking. Could this be a scam? I don’t want to fall for it.

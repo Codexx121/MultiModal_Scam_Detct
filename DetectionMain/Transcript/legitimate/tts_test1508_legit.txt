@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello there.
+VIC: Hey, are there any good restaurants near your new place?
+Scam: Yeah, there's a new Sichuan restaurant that just opened recently. The food's pretty good, you should give it a try.
+VIC: A Sichuan restaurant? I absolutely love spicy food.
+Scam: That's great, you'll definitely love it. Their boiled fish in chili oil is especially famous.
+VIC: Boiled fish in chili oil? That sounds really good. What are their hours?
+Scam: They open at 11 AM and close at 10 PM.
+VIC: Great, I'll go check it out this weekend. Thanks for the recommendation.
+Scam: No problem, I hope you like it. Let me know what you think afterward.
+VIC: Definitely, I'll let you know. Talk to you then.
+Scam: Sounds good, have a great weekend.
+VIC: Thanks, you too. Bye.
+Scam: Bye.

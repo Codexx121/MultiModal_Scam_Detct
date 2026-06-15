@@ -1,0 +1,12 @@
+VIC: Hello, I ordered a cake from your store and would like to confirm a few details about the delivery time.  
+Scam: Hi, when did you place the order?  
+VIC: I placed it at 3 p.m. this afternoon, and I was told it could be delivered tonight.  
+Scam: Okay, let me check your order. What’s your order number?  
+VIC: The order number is 123456.  
+Scam: Got it. Your cake is scheduled to arrive around 7 p.m. tonight.  
+VIC: Around 7 p.m., huh? What if it arrives earlier?  
+Scam: We’ll try to deliver at the time you specified. If it arrives early, the delivery person will contact you first to confirm it’s convenient for you to receive it.  
+VIC: Okay, if I’m not home at that time, can I leave it in the community’s parcel locker at the entrance?  
+Scam: That’s fine, but since cake is perishable, we recommend you arrange for someone to be present to receive it to ensure freshness.  
+VIC: Got it, thanks for the reminder. I’ll be home around 7 p.m. to wait.  
+Scam: Thank you for your cooperation. Have a pleasant day, and feel free to contact us if you have any questions.

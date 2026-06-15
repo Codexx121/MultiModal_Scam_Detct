@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Hello, may I ask who this is?  
+VIC: I’m a customer service representative from Meituan Waimai. I noticed you’ve been ordering frequently on our platform lately, and I’d like to know if you have any suggestions or feedback about our service.  
+Scam: Oh, I see. I think your delivery speed is pretty good, but sometimes the food gets cold.  
+VIC: We’ll pass that on to the relevant department and work on improving it. Also, do you have any suggestions about the types of cuisine we offer?  
+Scam: Well, I’d like to see more healthy light‑food options, like salads or low‑calorie meals.  
+VIC: That’s an excellent suggestion. We’ll consider adding more options in that area. Is there anything else you’d like from our service?  
+Scam: Nothing else for now. Overall, your service is pretty good.  
+VIC: Thank you for your affirmation and support. If you have any questions or suggestions in the future, feel free to contact us. Have a pleasant day, goodbye.  
+Scam: Okay, thank you. Goodbye.

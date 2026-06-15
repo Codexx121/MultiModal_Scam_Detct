@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of XX Bank. I'm customer service representative Xiao Li. We just received a system notification that there may be an abnormal transaction on your credit card, and we need you to cooperate in verifying it to avoid unnecessary loss. Are you available to talk now?
+
+Scam: Hello, Xiao Li. This is Teacher Zhang. It's quite convenient right now, but I just checked my credit card statement and didn't see anything unusual. Could there be a mistake?
+
+VIC: Teacher Zhang, thank you very much for your cooperation. We did receive an alert regarding your credit card, which might be a false alarm from the system. For safety, we need you to provide the last four digits of your credit card so we can verify further. This won't affect your account; it's just to ensure your funds are secure.
+
+Scam: Sorry, I'd like to confirm first. Can you tell me which specific credit card it is? Also, since you're from XX Bank's customer service, could you provide your employee ID and the phone number displayed on your caller ID? I need to verify your identity.
+
+VIC: Teacher Zhang, I am Xiao Li, employee ID 8899. You can call our bank's official customer service hotline 95558 to verify my identity. Since you have concerns, how about this: tell me whether you've recently received any SMS alerts from the bank about abnormal transactions? That information can help us locate the issue more quickly.
+
+Scam: Okay, Xiao Li. I did receive a text message, but I thought it was a marketing message and didn't pay much attention. The message said there was a large purchase on my credit card at a merchant I don't recognize. I'm still a bit worried, as I've heard of people being scammed in situations like this. You understand my concerns, right?

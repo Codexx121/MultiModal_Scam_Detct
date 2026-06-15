@@ -1,0 +1,12 @@
+VIC: Hello, hello.  
+Scam: Hey, hi. Are you looking to consult about a new residential community?  
+VIC: Yes, I saw your advertisement and would like to learn more details.  
+Scam: Sure. This is a newly developed community with a nice environment. What specifically would you like to know?  
+VIC: Mainly the price and the interior finish.  
+Scam: We have several floor plans. Prices range from 1,200 to 1,800, and the interiors are fully furnished—move‑in ready.  
+VIC: What about the maintenance fee? Is it included in the rent?  
+Scam: The maintenance fee is separate, about 100 per month.  
+VIC: I see. The rent plus maintenance is a bit over my budget.  
+Scam: Understood. You might want to look at our other units, which are slightly cheaper.  
+VIC: Okay, I’ll think about it. Thanks.  
+Scam: You’re welcome. Feel free to contact me if you need anything. Goodbye.

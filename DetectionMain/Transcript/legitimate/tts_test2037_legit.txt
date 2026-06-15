@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Is your restaurant open today?
+Scam: Yes, we're open from 9 a.m. to 9 p.m. How can I help you?
+VIC: I'd like to know about your specialty dishes.
+Scam: Our signature dishes are braised pork, steamed fish, and Kung Pao chicken, each carefully prepared by our chef.
+VIC: They all sound good. What are the prices?
+Scam: Braised pork is ¥35, steamed fish ranges from ¥50 to ¥80 depending on size, and Kung Pao chicken is ¥25.
+VIC: Hmm, what time would be best for me to come?
+Scam: Our dinner rush is usually around 5 p.m.; you could come at 4:30 p.m. or after 6 p.m. to avoid a long wait.
+VIC: Okay, thanks. I'll come at 6 p.m. tonight.
+Scam: Great, see you tonight. Welcome!

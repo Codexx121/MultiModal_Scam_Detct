@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Wenbo?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from JD Finance, Mr. Li Wenbo. You recently applied for a loan on our platform, right?  
+Scam: I never applied for a loan. Are you sure you have the right person?  
+VIC: Oh, I see. However, we do have a record of your application. Would you like to learn about our unsecured, fast‑approval loan service?  
+Scam: I do need some cash flow, but how do I apply?  
+VIC: Great, Mr. Li Wenbo. Just click the link and fill in the required information, and we'll review your details as soon as possible.  
+Scam: A link? I haven't received anything.  
+VIC: It might be a system issue. I'll send you a text message; please check it. The link will be in the SMS.  
+Scam: Okay, I'll wait for the text.

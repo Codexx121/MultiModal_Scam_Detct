@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hi, are you the one who booked the rideshare?
+VIC: Yes, that's me. Are you sure you're departing from the library?
+Scam: Yes, I'm departing from the library, heading to the train station.
+VIC: Alright, then please confirm the order details.
+Scam: Sure, I've already confirmed.
+VIC: We're scheduled to leave at 6:30, is that okay?
+Scam: That works, but won't that be a bit late? There might be traffic.
+VIC: Then we can leave ten minutes earlier, at 6:25.
+Scam: Okay, I'll adjust the time to 6:25.
+VIC: Great, I'll arrive a few minutes early. Please wait for me at the library entrance.
+Scam: Okay, I'll be at the library entrance on time. Thank you!

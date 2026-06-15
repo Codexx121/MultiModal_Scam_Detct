@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, this is Xiao Li from the smart home store. We noticed you still have some points left in your account—did you know that?
+Scam: Points? What points?
+VIC: The points you earned when you shopped with us. They can be redeemed for products or used as cash credit, and you have a decent amount left.
+Scam: Oh, I see. So what can I get with the points?
+VIC: You can exchange them for smart home devices, like smart bulbs, smart plugs, smart speakers, etc.—all very practical.
+Scam: When do these points expire?
+VIC: The points will expire at the end of next month, so you should act quickly.
+Scam: Okay, let me see what’s suitable.
+VIC: Sure, you can check on our website, or just tell me what you need and I can help you pick.

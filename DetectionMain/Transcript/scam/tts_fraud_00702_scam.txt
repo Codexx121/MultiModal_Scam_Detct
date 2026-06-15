@@ -1,0 +1,11 @@
+VIC: Hello, this is a follow-up call from the Social Security Bureau. We’ve noticed some irregularities with your social security account and need to verify your personal information for security purposes. May I confirm that I’m speaking with you personally?
+
+Scam: Hello, yes, this is me. However, I haven’t received any notice about any issues with my account. Could you tell me exactly what the problem is?
+
+VIC: Certainly. We found that someone attempted to use your social security card to claim a large medical expense at an out‑of‑town hospital, and the amount is unusually high, which could indicate identity theft. To protect your rights, we need to verify your information as soon as possible. Could you provide some basic details now?
+
+Scam: That does sound suspicious. But I’ve never encountered anything like this, nor have I heard of anyone using my card for a claim. For safety, could you first give me your employee ID number and name so I can confirm that you are actually from the bureau?
+
+VIC: I understand your concern, but the situation is urgent and we need to act quickly to prevent further misuse of your card. I am Zhang Wei, employee number 123456. You can call the official Social Security Bureau line to verify this. Please understand that time is of the essence, and we need to proceed immediately. Could you provide some basic information now?
+
+Scam: Mr. Zhang Wei, I just looked up the bureau’s official number on the 114 directory and it doesn’t match the number you’re calling from. Moreover, the Social Security Bureau never asks for personal sensitive information over the phone. This call seems suspicious; I’ll go directly to the bureau’s counter to verify. Thanks for the “reminder.”

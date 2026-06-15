@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from the loan service center at Huaxia Bank. Do you have any need for working capital recently?  
+Scam: Oh, hello. I don't have that need at the moment.  
+VIC: I see. If you ever need it in the future, you might consider our services. Even with a poor credit record, you can still apply—it's very convenient.  
+Scam: Okay, thank you for the introduction. I'll keep it in mind.  
+VIC: You're welcome. Let me add you on WeChat so you can contact me directly whenever you need. It's fast and convenient.  
+Scam: Sure, what's your WeChat ID?  
+VIC: My WeChat is my phone number: 135-023-6789. Add me.  
+Scam: Okay, I'll add you later.  
+VIC: Thank you so much. If you have any questions, feel free to reach out anytime.  
+Scam: Alright, goodbye.

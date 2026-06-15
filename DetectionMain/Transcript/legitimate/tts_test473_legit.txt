@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: I'd like to know your restaurant's opening hours.
+Scam: Our restaurant opens at 10 a.m. and closes at 10 p.m. every day.
+VIC: So can I come at 7 p.m.?
+Scam: Of course, 7 p.m. is within our operating hours.
+VIC: Great, I'd like to reserve a table for four.
+Scam: No problem, we can book it for you. May I have your name and contact information?
+VIC: My name is Zhang San, and my phone number is 130‑1234‑56.
+Scam: All right, Mr. Zhang San, your reservation is confirmed. See you at 7 p.m.

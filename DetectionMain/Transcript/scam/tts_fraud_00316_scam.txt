@@ -1,0 +1,6 @@
+VIC: Hello, I’m a customer service representative from XX Bank. Our system shows that there was an unusual transaction on your account just now, and it needs to be verified immediately. Please confirm whether you made this transaction.  
+Scam: Oh, really? I don’t think I made any transaction just now. What exactly is this transaction about?  
+VIC: Yes, it’s a transfer of 5,000 yuan to XXX Company. According to our records, this transaction looks highly suspicious, and for the safety of your account we need to confirm it as soon as possible. Could you provide your ID number so we can verify your identity?  
+Scam: Okay, this transaction does seem odd. My ID number is 310110198801011234; you can check it. What’s going on? I’m a bit worried.  
+VIC: All right, for your safety we have logged this incident and will start an investigation immediately. If we have any further questions, we will contact you. Thank you for your cooperation, and we wish you all the best. Goodbye.  
+Scam: Okay, thank you for your help. I hope you can get to the bottom of this quickly. Goodbye.

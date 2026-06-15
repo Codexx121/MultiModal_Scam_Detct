@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to make a reservation for tomorrow at noon, twelve o'clock. Is your restaurant still accepting reservations?
+Scam: Yes, we do accept reservations. How many people will be in your party?
+VIC: A table for four, please. Do you have any recommended dishes?
+Scam: Our signature dishes include steamed sea bass, garlic broccoli, and spicy stir-fry hot pot. They're all very popular.
+Scam: Sounds great. I'll go ahead and order those three dishes.
+Scam: Alright, I've reserved a table for you for tomorrow at noon, twelve o'clock, for four people, with the steamed sea bass, garlic broccoli, and spicy stir-fry hot pot.
+VIC: Great, thank you. By the way, does your restaurant have free parking?
+Scam: Yes, we have a free parking lot. You can drive right over.
+VIC: That's wonderful. Thank you for your help.
+Scam: You're welcome. We look forward to seeing you. If you need anything else, please don't hesitate to contact us.

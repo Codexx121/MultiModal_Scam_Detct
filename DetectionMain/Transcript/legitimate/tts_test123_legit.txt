@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaomei, customer service representative from Food Paradise. You made a reservation for a weekend dinner with us, correct?
+Scam: Yes, I reserved a table for two.
+VIC: Great, we have held your reservation. The specific time is 6 PM, is that right?
+Scam: Yes, that's the time.
+VIC: Perfect. Our restaurant is located near the city center plaza, close to the subway station, so transportation is very convenient.
+Scam: What time should I arrive?
+VIC: We suggest arriving about fifteen minutes early, so you'll have plenty of time to find your seat and enjoy your dinner at a leisurely pace.
+Scam: Okay, thanks for the reminder. I'll be there on time.
+VIC: You're welcome. If you have any other questions, feel free to call our service hotline anytime. Enjoy your meal!
+Scam: Thank you, goodbye.

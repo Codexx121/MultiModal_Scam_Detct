@@ -1,0 +1,11 @@
+VIC: Hello, this is Happy Restaurant. You made a reservation for a table for four at 7 PM tonight, correct?
+Scam: Oh, yes, yes, that was me. But I might be a little late.
+VIC: No problem. What time do you expect to arrive? We'll hold the table for you.
+Scam: Probably around 7:30. Is that okay?
+VIC: That's fine. We'll hold the table for you until 7:30. When you arrive, just give your name at the front desk.
+Scam: Great, thank you. By the way, do you have any special dishes recommended for tonight?
+VIC: Yes, tonight we're featuring braised pork belly and steamed sea bass, plus a fresh vegetable salad. All of them are highly rated by our guests.
+Scam: Sounds great, we'll give them a try. Also, do you have high chairs for children?
+VIC: Yes, we do have high chairs. If you need one, just let the server know when you arrive.
+Scam: Great, thank you for your help. See you in a bit.
+VIC: See you soon. Enjoy your meal.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service representative from the bank. You previously consulted us about a loan, and we now have a product that suits you with a very favorable interest rate. Are you interested in learning more?  
+Scam: Hello, I do have a funding need recently. Could you tell me about it?  
+VIC: Certainly. This loan product has the lowest rates in the industry, fast disbursement, and simple procedures—just your ID and proof of income are required.  
+Scam: Sounds good. Do I need to download your app to apply?  
+VIC: Yes, you can download our official app, register, and fill in the required information. We'll review it as soon as possible. To make it easier, I have a quick-access link; clicking it will take you directly to the download page.  
+Scam: Okay, how can I get that link?  
+VIC: Just reply with the number one, and I'll send the link to your phone.  
+Scam: Then I'll add you on WeChat first; that's more convenient.  
+VIC: Sure, my WeChat ID is 123056789. You can search and add me directly. After you add me, I'll send you the link and guide you through the process.  
+Scam: Great, I'll add you right away. Thank you.

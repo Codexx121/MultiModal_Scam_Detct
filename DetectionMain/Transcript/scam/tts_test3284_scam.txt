@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming, a client manager from Agricultural Bank.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, our bank recently has a special wealth-management product with very high returns. Would you like to learn more?  
+Scam: Hmm, I can take a look.  
+VIC: Great. To make it convenient, you can first download our bank's official app. I'll send you a link; just click it to download.  
+Scam: Okay, I'm waiting for your link.  
+VIC: Sure, just a moment, I'll send it right away. By the way, have you had any cash‑flow issues lately?  
+Scam: Not really, nothing at the moment.  
+VIC: That's good to hear. Still, if you ever need it, we also offer very convenient loan services—low rates, simple procedures, fast disbursement.  
+Scam: Sounds nice, I'll consider it.

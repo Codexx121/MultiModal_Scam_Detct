@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: I'd like to inquire about your haircut services
+Scam: Sure, we offer haircuts, perms, and coloring for both men and women. Which service are you interested in?
+VIC: I'm thinking of getting a new hairstyle and want to know the price for a haircut
+Scam: The price varies depending on the style and difficulty. A standard men's haircut is 30 yuan, and women's cuts are a bit more expensive at 50 yuan.
+VIC: What if I want to book a medium-length men's haircut?
+Scam: A medium-length haircut costs 60 yuan. Would you like to schedule an appointment?
+VIC: I'd like to book for the day after tomorrow at 3 p.m., is that possible?
+Scam: Yes, I’ll reserve a slot for you at 3 p.m. the day after tomorrow. Please bring your phone number to confirm the appointment.
+VIC: Okay, thank you.
+Scam: You’re welcome, we look forward to seeing you.

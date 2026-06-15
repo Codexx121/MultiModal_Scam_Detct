@@ -1,0 +1,10 @@
+VIC: Hello, I got it.  
+Scam: Oh, just wait a moment, I'll send you a WeChat.  
+VIC: Xiaomi, over here.  
+Scam: You can drive a bit forward, to the security booth, the other parking lot entrance.  
+VIC: Got it, I see the security booth. Where should I wait for you?  
+Scam: I'm right next to the booth. Do you see the blue sunshade? I'm under it.  
+VIC: I see it, I'm on my way.  
+Scam: Okay, be careful, it's busy with cars here.  
+VIC: Will do, thanks.  
+Scam: You're welcome. Let me know when you arrive.

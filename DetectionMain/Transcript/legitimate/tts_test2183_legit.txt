@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: I should be there in about twenty minutes.  
+Scam: Okay, that works. Let's go get the luggage now.  
+VIC: Uh, I'm just wondering if it's easy to find there?  
+Scam: Uh, why don't you head to the departure floor?  
+VIC: Well, I think that kind of place is hard to locate. Maybe send me a location so I can find it more easily.  
+Scam: Since I used T2 to hail a taxi before, the driver always told me to go to the departure floor, and the gate 42 area is easier to spot.  
+VIC: Uh, I rarely go to that place.  
+Scam: So that's the simplest way—just go to the departure floor, gate 42.  
+VIC: Okay, I'll give it a try.  
+Scam: I'll be waiting for you there.

@@ -1,0 +1,16 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I saw your job posting for courier positions online. Is it real?
+Scam: Yes, we are indeed hiring couriers. Would you like to learn more?
+VIC: Yes, I'd like to know more. What's the salary and benefits like for this position?
+Scam: The pay is piece-rate, averaging four to six thousand per month, plus performance bonuses.
+VIC: What about the working hours?
+Scam: Working hours are from 8:30 AM to 6:00 PM, with breaks for meals and rest in between.
+VIC: Do you get Sundays off?
+Scam: Sundays are on a rotating basis, with about four days off per month.
+VIC: Can I come in for an interview?
+Scam: Of course. You can come to our company for an interview tomorrow at 2 PM.
+VIC: Okay, could you give me the address?
+Scam: Our company is on the third floor of the City Logistics Center. You can come directly to find me when you arrive.
+VIC: Okay, thank you. See you tomorrow.
+Scam: See you tomorrow. Be safe on the road.

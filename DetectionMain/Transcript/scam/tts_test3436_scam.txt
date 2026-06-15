@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Speed Delivery Express. I'm customer service specialist Xiao Zhang.  
+Scam: Hi, what's going on?  
+VIC: We’ve discovered that your package was unfortunately lost during transit. To apologize, we’re prepared to offer you a one‑for‑one compensation.  
+Scam: Oh, that’s a real hassle.  
+VIC: It’s not a hassle at all. To make the process easier, you’ll need to download our new claims‑only app, which will allow us to handle the compensation quickly.  
+Scam: Download an app? Why can’t we just handle it over the phone?  
+VIC: Because the claims process requires you to upload some essential information, such as ID verification and an order screenshot. Using the app is safer and faster.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great. I’ll send you a link. Click it to download the app, and if you have any questions, feel free to contact me.  
+Scam: Okay, thanks.

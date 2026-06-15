@@ -1,0 +1,16 @@
+VIC: Hello, this is Li Xiaoxiao, a customer service representative from Bank of China. We recently received feedback that your package may have been mishandled, and we need to confirm some details with you.  
+Scam: Oh, really? What’s wrong with my package?  
+VIC: According to our records, your package may have encountered a slight issue during transit. To protect your rights, we need you to cooperate with an identity verification.  
+Scam: Okay, what do I need to do?  
+VIC: Just provide your name and contact information. We’ll generate a verification code for you. Once you receive it, let me know and we can resolve the issue.  
+Scam: Sure, my name is Xiao Ming, and my phone number is 13800138000.  
+VIC: Thank you, Mr. Xiao Ming. Please hold on a moment while I generate the code for you.  
+Scam: Okay, I’ll wait.  
+VIC: The verification code has been sent to your phone. Did you receive it?  
+Scam: Yes, I got it. The code is 123456.  
+VIC: Thank you. Your code has been verified successfully. To further confirm your identity, we also need your bank card number so we can process any refunds if the package is lost or damaged.  
+Scam: How does that relate to my package?  
+VIC: We need to ensure it’s really you handling this issue, and if the package is lost or damaged, we can refund you directly from your bank account.  
+Scam: Alright, my bank card number is 6222080000000000000.  
+VIC: Got it. We’ve recorded that. We’ll handle your package issue as soon as possible. Thank you for your cooperation. If you have any other questions, feel free to call our customer service hotline.  
+Scam: Okay, thank you.

@@ -1,0 +1,6 @@
+VIC: Hello, I am a customer service representative from **Bank. We have detected unusual activity on your account, and to protect your funds, we need you to cooperate with us for account verification immediately.  
+Scam: Hello, I have indeed been unemployed recently, so I am very concerned about my bank account activity. Could you tell me what specific unusual activity you detected? I need to confirm first.  
+VIC: Of course, we understand. Many customers have encountered similar situations lately. We found several unusual transfer records on your account, involving large amounts that appear to be fraudulent. To ensure the safety of your funds, we need you to provide detailed account information so we can handle this promptly.  
+Scam: Wait, I remember receiving a text message from the bank a few days ago warning about unusual activity. Could you first give me your employee ID and contact information? Also, I need to hang up and verify your identity through official channels.  
+VIC: We apologize, it seems my colleague has already handled your account issue. If you have any questions, you can call our customer service hotline at any time. Have a nice day!  
+Scam: Okay, thank you for your understanding and cooperation. I will contact customer service through official channels to confirm the situation. Have a nice day!

@@ -1,0 +1,10 @@
+VIC: Hello, this is the credit card center of Huaxia Bank. I'm customer service manager Xiao Li. Your recent credit card usage has been excellent, and we'd like to recommend a high-limit credit card with a limit up to 100,000. Are you interested in learning more?  
+Scam: 100,000? That's a lot. How do I apply?  
+VIC: Yes, you just need to provide some basic information and we can process it for you. If it's convenient, you can add me on WeChat and I'll send you detailed materials.  
+Scam: Sure, adding on WeChat works. Give me your WeChat ID.  
+VIC: Great, my WeChat ID is HuaXiaCredit. After you add me, I'll send you the application documents and a few small tasks; once you complete them, you can get fast approval.  
+Scam: Small tasks? What kind of tasks?  
+VIC: Just simple info verification, like sharing our promotional link to your Moments or downloading our latest app and registering—very easy.  
+Scam: I see, I'm not very good with those. Can you guide me?  
+VIC: Of course, just add me on WeChat and I'll walk you through each step, making sure it's hassle‑free.  
+Scam: Alright, I'll add you on WeChat and you can guide me step by step.

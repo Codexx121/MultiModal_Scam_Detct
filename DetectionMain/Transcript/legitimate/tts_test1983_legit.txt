@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the entrance of the residential complex.  
+Scam: Hello, I just arrived at the entrance, but I didn't see you. What are you wearing?  
+VIC: I'm wearing a blue jacket, standing on the left side of the main gate.  
+Scam: Got it, I'm heading over to you now.  
+VIC: Okay, I'll wait here.  
+Scam: Hold on, I'll be there right away.  
+VIC: Sure, take your time and be careful on the way.  
+Scam: Alright, thanks.  
+VIC: Driver, could you take me to the train station from here?  
+Scam: No problem, get in the car and we'll go straight to the train station.

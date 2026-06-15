@@ -1,0 +1,9 @@
+VIC: Hello, this is the XX Bank Customer Service Center, I'm customer service representative Xiao Li. We have noticed some unusual activity on your account recently, and to protect your funds we need you to cooperate with an identity verification. Are you available now?
+
+Scam: Hello, Xiao Li. I haven't used this account much lately, but I've heard there are many scams these days. Could you tell me what specific unusual activities you detected? That way I can have a better idea.
+
+VIC: I understand your concern. We found a large overseas transfer on your account, which clearly doesn't match your usual transaction patterns. To ensure the safety of your assets, we need to address this promptly. Please provide your ID number so we can verify your information; once we confirm it's you, we can proceed further.
+
+Scam: Oh, that does sound unlike something I would do. However, I have had some business overseas before, so it might be related to that. Still, I generally don't give out my ID number to anyone—security comes first. Do you have any other way to confirm my identity, like security questions?
+
+VIC: We understand your hesitation; security questions are an option. Do you remember the security questions you set up when you opened the account, such as your mother's full name or your elementary school teacher's name? We can use those to verify your identity. However, providing the ID number is the quickest method. If that's inconvenient, we can also verify you through the security questions.

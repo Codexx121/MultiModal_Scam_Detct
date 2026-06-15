@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from ttalk Overseas Mall. You have an order on our platform that needs to be processed.  
+Scam: Oh, really? I did shop online recently. Is there a problem?  
+VIC: There's a minor issue with your order; the item might be delayed in shipping, but we offer a fast‑track option that can ensure it arrives as soon as possible.  
+Scam: How does that work?  
+VIC: You can click this link and follow the instructions; we'll prioritize your order.  
+Scam: Okay, I'll check it out right now.  
+VIC: Thank you for your cooperation. If you encounter any issues during the process, feel free to contact me.  
+Scam: Sure, thanks.  
+VIC: Also, we have a promotion right now—download our app to enjoy even more discounts. Are you interested in learning more?  
+Scam: Sounds good, I'll give the download a try.

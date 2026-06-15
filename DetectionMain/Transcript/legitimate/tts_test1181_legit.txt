@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. Can you hear me?
+Scam: I can hear you. Hello, Xiao Ming.
+VIC: How have you been lately?
+Scam: Pretty good, and you?
+VIC: I'm doing okay too. Work has been quite busy recently.
+Scam: Even when work is busy, make sure to rest well. Don't overwork yourself.
+VIC: Thanks for your concern. The weather has been getting colder lately. How's the weather over there?
+Scam: It's starting to get cold here too. How about where you are?
+VIC: The weather here is pretty much the same. The temperature difference between morning and evening is quite big.
+Scam: Yeah, the weather changes a lot. Remember to wear more layers when you go out.

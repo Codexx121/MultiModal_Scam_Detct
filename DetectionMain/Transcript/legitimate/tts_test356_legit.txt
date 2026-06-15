@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I’d like to ask if you have a model 159 available for exchange? My current bike’s battery isn’t working well.
+Scam: Yes, swapping bikes is fine.
+VIC: That’s great, I’ll head to your return point now. Can you give me a brand‑new one on the spot?
+Scam: Sure, but first let me understand what’s wrong with your current bike.
+VIC: The battery doesn’t last long. It used to go about twenty kilometres on a full charge, now it’s only around thirteen.
+Scam: Hmm, it’s probably battery aging, and cold weather can affect it too.
+VIC: Could you give me a model with longer range? Something like the B60.
+Scam: Yes, the B60 does have a longer range. I’ll have it ready for you this afternoon. When will you come by?
+VIC: I’ll come in the afternoon, thanks.
+Scam: You’re welcome, see you this afternoon.

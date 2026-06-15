@@ -1,0 +1,7 @@
+VIC: Dear customer, hello! This is the customer service center of the courier company. We have found that your package has encountered an issue during customs inspection and we need to verify your identity information in order to process it. May I ask you to provide your name and ID card number?
+
+Scam: Oh, sure, sure. My surname is Li, and my ID card number is 1302198405123456. Do you need any other information from me?
+
+VIC: Thank you for your cooperation, Mr. Li. We will handle your package issue immediately. If we need anything further, we will contact you again. Have a pleasant day!
+
+Scam: Okay, thank you for your help. I hope the issue can be resolved quickly.

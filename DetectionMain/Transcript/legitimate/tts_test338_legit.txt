@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from the food delivery platform. You just ordered a spicy hot pot, right?
+Scam: Yes, that's what I ordered. When will it be delivered?
+VIC: It’s still being prepared right now; it should take about another twenty minutes. I’ll urge the restaurant to speed things up.
+Scam: Okay, thank you. I have a meeting later; could you try to get it here as early as possible?
+VIC: I’ll do my best. Once the restaurant finishes the dish, I’ll notify the rider right away.
+Scam: That’s great, I really appreciate it.
+VIC: You’re welcome, that’s my job. Your address is No. 123 Jiangning Road, correct?
+Scam: Yes, that’s the address.
+VIC: Okay, I’ll confirm with the rider to make sure it arrives on time.
+Scam: Thanks, you’ve been a big help.

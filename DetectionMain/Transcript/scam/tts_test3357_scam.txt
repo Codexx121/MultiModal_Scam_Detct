@@ -1,0 +1,19 @@
+VIC: Hello, this is a customer service representative from Ping An Bank. You previously applied for a loan with us; how is your recent cash flow situation?
+
+Scam: Oh, hi. I haven’t applied for a loan.
+
+VIC: That’s great. We’ve just launched a special loan program with very low interest rates, fast approval, and no collateral required. If you have any funding needs, you might want to consider it.
+
+Scam: Sounds good, but I’m fine for now; I don’t need a loan at the moment.
+
+VIC: Understood. You can add my WeChat, and if you need anything in the future, you can contact me directly—quick and convenient.
+
+Scam: Add WeChat? That seems a bit odd; we don’t even know each other.
+
+VIC: Rest assured, we’re a legitimate bank. Adding WeChat is just for your convenience. After you add me, I can send you detailed information about the loan and any promotional offers.
+
+Scam: Okay, I’ll add you on WeChat.
+
+VIC: Great! My WeChat ID is pabankloan. Once you add me, let me know, and I’ll send you the materials.
+
+Scam: Sure, I’ll add you.

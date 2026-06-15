@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiaoming. I bought a phone from your store, but it's not working. I'd like to find out what's going on.
+Scam: Hello, Xiaoming. I'm customer service representative Xiao Zhang. Could you give me your order number? That way I can look into it for you.
+VIC: Sure, my order number is 123456789. I placed the order yesterday and received it today, but it won't turn on at all.
+Scam: Thank you for providing the order number. I'll check it for you. Usually, this kind of issue could be due to a dead battery or a poor connection. You could try charging it and see if that helps.
+VIC: I already tried that, but it still doesn't work. Could there be something wrong with the phone itself?
+Scam: That's possible. Let's confirm it first. You can bring the phone to our store, and we'll run a diagnostic check for you.
+VIC: I'm pretty busy today, so I might not be able to come in until later. What time do you close?
+Scam: Our business hours are from 9 a.m. to 8 p.m. You can come by whenever it's convenient for you.
+VIC: Then I'll come by at 6 p.m. Is that okay?
+Scam: Of course. We'll be here waiting for you at 6. Remember to bring your phone and charger with you.

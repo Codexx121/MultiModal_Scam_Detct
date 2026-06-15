@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhao?
+Scam: Who is this?
+VIC: I'm a loan manager at Industrial and Commercial Bank. You previously inquired about a loan with us, and we now have a low‑interest loan product that would be a great fit for you. The amount ranges from 100,000 to 500,000. Do you have any loan needs at the moment?
+Scam: Oh, I’m doing fine for now, so I don’t need a loan right now.
+VIC: That’s great to hear. This product has a very special rate, and I can reserve it for you for three days. If you change your mind, just let me know anytime.
+Scam: Okay, thanks for the recommendation. I’ll consider it.
+VIC: No problem. By the way, if you’re interested, you can click the link we sent you. It contains a detailed description of the product.
+Scam: Sure, I’ll take a look.
+VIC: Excellent. If you have any questions, feel free to contact me. Have a great day.
+Scam: Thank you, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, who is this?
+VIC: It's Xiao Zhang. I booked a table for the weekend last time and wanted to confirm it.
+Scam: Oh, Xiao Zhang, sure, let me check. Did you book for Saturday evening at seven?
+VIC: Yes, yes, Saturday evening at seven, for two people.
+Scam: Alright, I've confirmed it for you — Saturday evening at seven, a table for two, no problem.
+VIC: That's great, thank you. Also, do you have any recommended dishes?
+Scam: Our signature dishes are Kung Pao Chicken and Steamed Sea Bass, both very popular. You should give them a try.
+VIC: Sounds good, we'll order those two dishes then.
+Scam: Great, I'll have them prepared in advance for you. Is there anything else I can help with?
+VIC: No, that's all. Thank you for your attentive service. See you this weekend.
+Scam: See you this weekend. Have a great day. Goodbye.

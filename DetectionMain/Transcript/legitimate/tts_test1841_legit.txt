@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hey, hello. Who is this?
+VIC: I'm Li Hua. I booked a housekeeping service on your website yesterday and would like to confirm the details.
+Scam: Hello, Li Hua. Which time slot did you book?
+VIC: I booked the cleaning service for tomorrow from 10 a.m. to 12 p.m.
+Scam: Alright, your appointment is tomorrow from 10 a.m. to 12 p.m. Where is the service location?
+VIC: The address is 168 Xingfu Road, Unit 3, Apt 402, Sunshine Community.
+Scam: Got it, I've noted the address. Just a reminder: if you need to cancel, please let us know at least two hours in advance.
+VIC: Okay, I understand. Also, I have a pet cat at home—will that affect the cleaning service?
+Scam: No problem. Our cleaning service includes pet hair removal. For safety, we recommend keeping the cat in a secure area during the visit.
+VIC: Thanks. See you tomorrow.
+Scam: See you tomorrow. Have a great day.

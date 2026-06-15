@@ -1,0 +1,2 @@
+VIC: Hello, I'm your bank customer service representative. We have found that your account may have been involved in illegal activity and immediate action is required. For your safety, please provide your full name and date of birth so we can verify your identity.  
+Scam: Hello, my name is Li Ming, and my date of birth is March 15, 1997. However, I'm a bit concerned this might be a scam; could you tell me more about this illegal activity?

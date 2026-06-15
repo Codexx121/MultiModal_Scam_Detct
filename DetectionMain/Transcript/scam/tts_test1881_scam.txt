@@ -1,0 +1,12 @@
+VIC: Hello, may I speak to Mr. Zhang?  
+Scam: Yes, that's me. What can I do for you?  
+VIC: Hi, I'm a customer service representative from Happy Mall. We noticed you recently purchased a phone from our store, but due to a logistics issue, your package may be delayed.  
+Scam: Really? What should I do?  
+VIC: To compensate you, we’re offering a special deal: you can either buy any item from our store at half price or receive a ¥100 cash voucher.  
+Scam: That sounds good. How do I claim it?  
+VIC: Just click the link we sent you and follow the instructions.  
+Scam: Okay, I’ll keep an eye out for it.  
+VIC: Also, if you have any questions, you can add our customer service WeChat. Our professional team will be happy to help.  
+Scam: WeChat? Could you give me the WeChat ID?  
+VIC: Of course. Our customer service WeChat is “HappyHelper”. When you add us, please note your order number so we can serve you more quickly.  
+Scam: Got it, thanks for your help.

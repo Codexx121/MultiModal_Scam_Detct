@@ -1,0 +1,15 @@
+VIC: Hello, is this Mr. Wang?  
+Scam: Yes, who is this?  
+VIC: Hey, Mr. Wang, good morning. I'm Manager Li from Huatai Bank. I saw that your company, Electronic Technology Co., Ltd., has a financing need, so I'm calling you. We can offer a corporate loan of 500,000 yuan.  
+Scam: Oh, what paperwork is required?  
+VIC: The process is very simple. We just need your company's business license, the legal representative's ID card, and the bank account details, and we can process it quickly.  
+Scam: I'm a bit busy right now. Can we talk later?  
+VIC: Of course, but the interest rate is currently very low—a rare opportunity. When would be convenient for you?  
+Scam: Let me see… Friday afternoon this week.  
+VIC: Okay, I'll contact you on Friday afternoon. By the way, we have a promotion: if you download our bank's app and complete registration, you can enjoy an even lower interest rate.  
+Scam: How do I download the app?  
+VIC: You can search “Huatai Bank” in your phone’s app store and download it, or I can send you a text message with a link that lets you download it directly.  
+Scam: That works, send me the text.  
+VIC: Sure, I'll send it right away. After you download it, you can add me on WeChat and I'll guide you through the process.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Take care of your business, and feel free to contact me if you have any questions. Wishing you prosperous business. Goodbye.

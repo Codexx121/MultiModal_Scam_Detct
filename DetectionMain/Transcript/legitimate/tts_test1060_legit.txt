@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm looking for Zhang Hua. Is he there?
+Scam: Oh, hold on a second, let me check if he's around.
+VIC: Sure, thank you.
+Scam: Zhang Hua, there's a call for you.
+VIC: Zhang Hua, this are you free right now?
+Scam: Oh, Li Ming, I'm here. What's up?
+VIC: I wanted to ask if you're free to go hiking together this weekend.
+Scam: Sure, I'm free this weekend. What time should we head out?
+VIC: Let's meet at eight in the morning at the park entrance.
+Scam: Sounds good, no problem. See you then.

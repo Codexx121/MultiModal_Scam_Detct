@@ -1,0 +1,10 @@
+VIC: Hello, hello, hello. This is Xiao Wang, a loan officer from the Rural Commercial Bank. I'm calling you.  
+Scam: Hi, what's going on?  
+VIC: We noticed that your credit record is excellent, and we have a special loan promotion that offers you a low‑interest loan with no collateral required.  
+Scam: Really? That's great—I'm in need of some cash right now.  
+VIC: Fantastic. We have a dedicated app that makes it easy for you to apply. Just download our app, fill in some basic information, and you’ll get a quick review.  
+Scam: Okay, how do I download the app?  
+VIC: You can search for our bank name in your phone’s app store and download the official app, or click the link I’ll send you to download it directly.  
+Scam: Alright, I’ll give it a try.  
+VIC: After you download it, you’ll find the loan application entry in the app. Once you fill out the information, we’ll review it as soon as possible. If you have any questions, feel free to contact me at any time.  
+Scam: Okay, thanks for your help.

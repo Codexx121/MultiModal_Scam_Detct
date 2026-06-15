@@ -1,0 +1,18 @@
+VIC: Hello, hi.  
+Scam: Hello, how can I help you?  
+VIC: I saw a smartwatch on your site and would like to learn more about it.  
+Scam: Sure, this smartwatch is our newest model. It supports health monitoring, message notifications, waterproofing, and more.  
+VIC: How much does it cost?  
+Scam: The price is 999 yuan.  
+VIC: Does that price include taxes?  
+Scam: Yes, it does. That is the final selling price; no additional taxes are required.  
+VIC: What colors are available?  
+Scam: Black, silver, and rose gold.  
+VIC: How long is the battery life?  
+Scam: Under normal use, the battery lasts about five days.  
+VIC: Sounds good, I’d like to buy one.  
+Scam: Great. You can purchase it on our official website or at a physical store. Would you like me to send you a link or address?  
+VIC: Send me a link to the official website.  
+Scam: Sure, I’ll text you the link shortly. Any other questions?  
+VIC: Not at the moment, thanks for your help.  
+Scam: You’re welcome. If you have any further questions, feel free to contact us anytime. Have a great day!

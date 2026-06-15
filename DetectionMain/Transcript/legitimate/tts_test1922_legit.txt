@@ -1,0 +1,10 @@
+VIC: Hello, are you home?  
+Scam: I am, what's up?  
+VIC: I just got back from the supermarket and bought some fruit. I brought some for you.  
+Scam: Really? That's great, thanks! Where are you? I'll come down right away.  
+VIC: I'm at the gate of the community, come down.  
+Scam: Okay, I'm coming down now.  
+VIC: When you come down, could you bring a trash bag? We're out at home.  
+Scam: Sure, I'll see if I have one.  
+VIC: By the way, the forecast says it'll rain tomorrow, remember to bring an umbrella.  
+Scam: Got it, thanks for the reminder. See you in a bit.

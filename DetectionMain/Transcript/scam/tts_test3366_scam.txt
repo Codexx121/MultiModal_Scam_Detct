@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from a certain bank, specializing in corporate loans. Is now a good time to talk?  
+Scam: Yes, now is fine. What's up?  
+VIC: The thing is, our bank has just launched a low‑interest loan program for small and medium‑sized enterprises, and I wanted to see if you might need something like that.  
+Scam: Low‑interest loans? Sounds good, but I don’t know much about them.  
+VIC: No problem, I can give you the details. The service is ideal for SMEs, and the application process is quite simple. If you’re interested, you can click the link I’m sending you; it contains a full description of the loan.  
+Scam: A link? I don’t see anything.  
+VIC: Oh, maybe it’s a phone issue. Let me text it to you instead—please check your messages; the link and my contact info will be there.  
+Scam: Okay, I’ll look at it in a moment.  
+VIC: Great. One more thing: to speed up the approval, you could provide some basic documents first, like your business license and ID, which would save a lot of time.  
+Scam: Sure, I’ll get those ready.

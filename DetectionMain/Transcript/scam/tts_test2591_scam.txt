@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li, your store operations consultant.  
+Scam: Hello, Xiao Li.  
+VIC: I noticed your store management has been a bit lax lately, and I wanted to see what issues you're facing.  
+Scam: Well, things have been busy at home recently, so I haven't had time to manage it.  
+VIC: I see. I have a suggestion: you could try our new feature, which can automate store management and save you a lot of time.  
+Scam: A new feature? How does it work?  
+VIC: It's our latest smart management system. You just need to download our app, register an account, and you can achieve automated management—very convenient.  
+Scam: Download the app? How do I do that?  
+VIC: You can search for “Smart Store Management” in your mobile app store, download our official app, and after registering you’ll be able to use it.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you encounter any problems while using it, feel free to contact me anytime. Wishing your store prosperous business, goodbye.  
+Scam: Thank you, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: I'm Xiao Wang. Have you been looking for rental listings recently?
+Scam: Yeah, I’ve seen a few listings online.
+VIC: Which one are you interested in?
+Scam: I'm pretty interested in that one-bedroom in the Garden Community.
+VIC: That place has good conditions. When are you free? I can take you to see it.
+Scam: I'm free this weekend. Can we schedule it?
+VIC: Sure, how about around 10 a.m. on Saturday?
+Scam: Okay, let's set it for Saturday at 10 a.m. I’ll be there on time.
+VIC: Great, see you Saturday. Take care on your way.
+Scam: Thanks, goodbye.

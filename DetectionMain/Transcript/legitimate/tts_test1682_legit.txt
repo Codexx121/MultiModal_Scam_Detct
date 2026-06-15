@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. We had an appointment to view the property this Saturday at 10 AM. I'd like to confirm if the time is correct.
+Scam: Hello, Xiao Wang. Your appointment is indeed this Saturday at 10 AM, the time is correct. However, I need to confirm something — on the day you come to view the property, someone will be home, so you can come right in when you arrive.
+VIC: Great, so I'll be there around 10. If no one is home when I arrive, how should I get in touch with you?
+Scam: In that case, you can give me a call when you arrive. My number is 555-888. I'll make sure someone is home waiting for you.
+VIC: Alright, I've noted it down. By the way, what's the size and floor of this property?
+Scam: This property is 120 square meters, located on the third floor. It's a north-south facing unit with great natural lighting.
+VIC: Sounds nice. I mainly want to know about the transportation and amenities around the property.
+Scam: The location is very convenient. There's a subway station nearby, about a 10-minute walk. Amenities are also comprehensive — there are supermarkets, hospitals, and schools, making daily life very convenient.
+VIC: That's great. I'll be coming from out of town on Friday evening. If I have any questions at night, can I still reach you?
+Scam: Of course. My phone is on 24 hours a day. You can contact me anytime if you have any questions. I hope you'll like this property.

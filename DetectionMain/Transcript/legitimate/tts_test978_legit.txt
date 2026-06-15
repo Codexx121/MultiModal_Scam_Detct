@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, this is GreenSource Home Services. I'm customer service Lin. You previously booked our cleaning service. Just confirming: tomorrow at 10 a.m., our staff will come to your home. Will someone be there?  
+Scam: Oh, okay. I’ll be home at 10 a.m. tomorrow.  
+VIC: Great. Our staff will arrive on time. Please make sure the areas that need cleaning are ready. Is there anything else I can help you with?  
+Scam: Hmm, I’d like to confirm the cost for cleaning the kitchen.  
+VIC: Kitchen cleaning costs vary depending on the size and level of dirt. Typically, the fee is 200 yuan. If the area is unusually large or there are special requirements, additional charges may apply.  
+Scam: I understand, thanks for the explanation.  
+VIC: You’re welcome. If you have any other questions, feel free to contact us. See you tomorrow!  
+Scam: Okay, see you tomorrow. Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is SF Express Customer Service Center. I'm customer service representative Xiao Li. Your package was unfortunately lost during transit, and we sincerely apologize.  
+Scam: Oh, really? What should I do?  
+VIC: To compensate for your loss, we have prepared a settlement amount, but we need you to complete a simple verification process first.  
+Scam: What does the verification process involve?  
+VIC: You just need to click the link we send you and follow the instructions on the page.  
+Scam: How can I know that the link is safe?  
+VIC: Rest assured, it's our official link and completely safe. To prove it, here's a verification code: 123456. Enter it and you can start the process.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, thank you for your cooperation. If you encounter any issues during the process, feel free to contact me at 12345678901.  
+Scam: Thanks, I'll do it right away.

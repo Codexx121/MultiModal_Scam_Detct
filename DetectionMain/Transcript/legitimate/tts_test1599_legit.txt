@@ -1,0 +1,12 @@
+VIC: Hello, how have you been lately?
+Scam: Hello, I've been pretty good. What have you been up to recently?
+VIC: I'm preparing for a trip next month. I'm planning to go to Hangzhou. Do you have any recommended attractions?
+Scam: Hangzhou has lots of great places. You definitely need to visit West Lake, and also Songcheng and Lingyin Temple — they're all well worth a visit.
+VIC: Sounds great. I'm planning to look up the routes over the weekend. By the way, have you ever had West Lake sweet and sour fish?
+Scam: I have. The taste is really unique — you should give it a try.
+VIC: Great, I'll definitely try it when I'm there. By the way, I'll probably need to book a hotel. Do you know where the hotels offer good value for money?
+Scam: Hotels near West Lake tend to be quite pricey, but you could consider staying in the city center — it's convenient for transportation and the prices are reasonable.
+VIC: Hmm, that's a good suggestion. I'll check out hotels in the city center. Thanks for the advice!
+Scam: You're welcome. Hope you have a great trip! Bring me back some local specialties when you get the chance.
+VIC: Sure, no problem, I'll definitely bring you some. Let's catch up again then. Bye!
+Scam: Alright, bye!

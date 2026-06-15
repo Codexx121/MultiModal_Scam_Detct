@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about making an appointment for a haircut.
+Scam: Hello, I'm happy to help you. What time slot would you like to book?
+VIC: I'm free next Saturday afternoon. I was wondering if there are any openings then?
+Scam: Saturday afternoon is still quite open on our end. What time would you prefer?
+VIC: Would around three o'clock be okay?
+Scam: Three o'clock works. However, we'll have a new hairstylist working that day — would you mind?
+VIC: I don't mind, as long as they're skilled.
+Scam: Alright, I'll book you for Saturday at three o'clock, and the new hairstylist will take care of you. Is there anything else I can help you with?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. Please remember to bring your ID when you come — we need it for registration. Goodbye.

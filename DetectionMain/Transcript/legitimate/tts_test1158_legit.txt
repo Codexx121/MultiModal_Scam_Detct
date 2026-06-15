@@ -1,0 +1,11 @@
+VIC: Hello, I'd like to know if you have any suitable positions you could introduce to me?
+Scam: Hello, yes, we do have some vacancies at the moment. What kind of work are you mainly interested in?
+VIC: I've worked in sales before, and also did some customer service. Do you have anything similar?
+Scam: Sure, we have both sales and customer service roles. Could you tell me more about your experience?
+VIC: Well, I worked in sales at an electronics company for two years, then moved to a customer service center for a while, mainly handling customer inquiries and complaints.
+Scam: It sounds like your experience is a great fit for our roles here. Would you be able to come in for an interview?
+VIC: Sure, I'm free tomorrow afternoon. Can I come by then?
+Scam: How about 2 PM tomorrow? We'll arrange an interview slot for you.
+VIC: 2 PM works. I'll be there on time tomorrow afternoon.
+Scam: Great, see you tomorrow.
+VIC: Okay, thanks, goodbye.

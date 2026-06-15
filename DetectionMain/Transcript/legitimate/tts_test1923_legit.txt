@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'm near your place and would like to book a haircut. What times are available?
+Scam: Sure, we offer haircut appointments from 10 a.m. to 8 p.m. When would be convenient for you?
+VIC: Is 3:30 p.m. okay?
+Scam: 3:30 p.m. works. May I have your name?
+VIC: My name is Li Ming.
+Scam: All right, Mr. Li Ming, I've scheduled a haircut for you at 3:30 p.m. Just come in at that time.
+VIC: Great, thank you. Also, do you provide shampoo and conditioner?
+Scam: Of course, we offer a full range of branded hair care products that you can use with confidence.
+VIC: That's wonderful, thanks.
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a great day.

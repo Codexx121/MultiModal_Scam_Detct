@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: I'd like to ask if you have any two-bedroom, one-living-room apartments for rent?
+Scam: Yes, we do. Did you see the information on your phone?
+Scam: Yes, I saw it online and would like to learn more about the details.
+Scam: Sure. The rent for a two-bedroom, one-living-room apartment is 2,500 per month. Would that be acceptable to you?
+VIC: That works. Could we add each other on WeChat to discuss further?
+Scam: Sure. I'll add you. This is my phone number, which is also my WeChat ID.
+VIC: Great, thank you. My WeChat ID is 1386889125651.
+Scam: Okay, I'll add you right away. Please wait a moment.
+VIC: Okay, thank you.

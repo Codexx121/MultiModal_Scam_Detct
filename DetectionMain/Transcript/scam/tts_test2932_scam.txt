@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from China Merchants Bank. Your loan application has been approved, and we now need you to complete the final procedures.  
+Scam: Oh, really? That's great, I’ve been needing some cash flow lately.  
+VIC: Yes, to ensure the safety of the funds, please first download our official app and use it to complete the final confirmation.  
+Scam: Okay, I’ll download it right away.  
+VIC: After downloading, you’ll find an option called “Quick Disbursement” in the app. Click it and follow the prompts.  
+Scam: Got it. What information do I need to provide?  
+VIC: You’ll need to enter your bank card number, ID number, and mobile phone number. We’ll then send a verification code to your phone; enter the code to complete identity verification.  
+Scam: Alright, I’ll do that now.  
+VIC: If you encounter any issues during the process, feel free to contact our customer service at any time.  
+Scam: Thanks for your help, I’ll get started right away.

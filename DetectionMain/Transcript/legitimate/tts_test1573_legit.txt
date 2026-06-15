@@ -1,0 +1,10 @@
+VIC: Hello, is Xiao Liu there?
+Scam: Hello Xiao Liu, I'm here. What can I do for you?
+VIC: Well, I just bought a phone from your store and noticed there's something wrong with the screen. I was wondering if I could exchange it?
+Scam: Sure, no problem. We have a seven-day no-questions-asked return and exchange policy. Just bring your receipt and the phone with you when you come in.
+VIC: Okay, would it be alright if I come by around 2 PM?
+Scam: Two o'clock works. We close at 6 PM, so come a bit earlier so we can get it sorted out for you sooner.
+VIC: Sounds good. I'll head straight to your service counter when I get there. Oh, and I didn't quite remember the exact address—could you tell me again?
+Scam: Of course. Our store is on the second floor of Central Square. Come in through the south entrance, go straight to the end, then turn right—you'll see our sign.
+VIC: Got it. Thanks for your help. See you this afternoon.
+Scam: You're welcome. See you then, and be safe on your way.

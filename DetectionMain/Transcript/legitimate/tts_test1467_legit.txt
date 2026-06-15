@@ -1,0 +1,10 @@
+VIC: Hello, this is Happy Restaurant. I'm a server. Would you like to inquire about our restaurant?
+Scam: Hello, I'd like to know if your restaurant has a private room suitable for a family dinner for four people?
+VIC: Yes, we have several private rooms of different sizes, perfect for family dinners. When are you planning to come?
+Scam: This weekend, around 6 PM on Saturday evening.
+VIC: Alright, Saturday at 6 PM. I'll reserve a private room for four for you. Would you like to pre-order any specific dishes?
+Scam: Yes, I'd like to pre-order your signature dishes, along with some seafood.
+VIC: Sure, we have both signature dishes and seafood available. I'll have your order prepared in advance. Is there anything else I can help you with?
+Scam: No, that's all. Thank you for your help.
+VIC: You're welcome. Feel free to contact us anytime if you have any questions. See you on Saturday!
+Scam: Alright, see you Saturday. Thank you!

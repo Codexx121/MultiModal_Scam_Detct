@@ -1,0 +1,19 @@
+VIC: Hello, this is the customer service center of a certain e‑commerce platform. I’m customer service specialist Xiao Wang. The item you recently purchased on our platform has been reported lost by the courier, and we can process a refund for you.
+
+Scam: Really? How do I do that?
+
+VIC: To ensure the safety of your funds, we need you to first download a security verification app. Through this app, you’ll verify your identity information.
+
+Scam: Download an app? Is it safe?
+
+VIC: Absolutely safe. It’s our official app. After downloading, just follow the prompts, enter some basic information, and we can quickly process your refund.
+
+Scam: Okay, how do I download it?
+
+VIC: You can search for our app name in your phone’s app store, or I can send you a download link. Just click the link and it will download directly.
+
+Scam: Then send me a link.
+
+VIC: Sure, just a moment. I’ll send it to you right away. Once you receive the link, click it to download. After the download completes, follow the prompts to finish the identity verification.
+
+Scam: Okay, I’ll download it later. Thank you.

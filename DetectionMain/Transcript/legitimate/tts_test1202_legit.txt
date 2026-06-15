@@ -1,0 +1,11 @@
+VIC: Hello, this is your delivery driver. Your food is here. Could you please come out? I'm in front of this building, but there are a few entrances, and I'm not sure which one is the right one.
+Scam: Okay, I'll be right out.
+VIC: Alright, I'll wait for you over here.
+Scam: I'm out now, but I don't see you.
+VIC: Oh, I'm over here. I might have gone to the wrong spot. Could you walk a little to the left?
+Scam: Sure, I'm walking over now.
+VIC: Do you see that streetlight over there? I'm right next to it.
+Scam: I see it. I'm coming over.
+VIC: Great, I'll wait for you.
+Scam: I'm here. Hand me the food, thanks.
+VIC: Sure, here's your order. Enjoy your meal.

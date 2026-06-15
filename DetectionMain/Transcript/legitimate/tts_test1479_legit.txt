@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of your neighborhood. Could you give me directions?
+Scam: Hello, where exactly are you trying to go?
+VIC: I'm trying to get to Building 3, but I can't find it.
+Scam: Come in through the main entrance, go straight, turn right at the second intersection, then keep walking all the way to the end. Building 3 will be on your left.
+VIC: Okay, how long will it take me to walk there?
+Scam: About five minutes. Take your time, no rush.
+VIC: Alright, thank you. I'll head over now.
+Scam: You're welcome. Give me a call when you arrive, and I'll come down to meet you.
+VIC: Sure, I'll contact you then. Goodbye.
+Scam: Goodbye.

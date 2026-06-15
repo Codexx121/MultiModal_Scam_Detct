@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu. I'd like to inquire about your bike rental service.  
+Scam: Hello, Xiao Liu. I'm a staff member here. How can I help you?  
+VIC: I'd like to know your rental rates and whether a deposit is required.  
+Scam: Our hourly rate is 5 yuan, and the deposit is 200 yuan. The deposit is fully refunded when you return the bike.  
+VIC: Oh, I see. If I rent for a whole day, is there a discount?  
+Scam: Yes, a full-day rental costs 50 yuan, and the deposit remains 200 yuan.  
+VIC: Okay, I'll be there around 2 p.m. tomorrow. Can I reserve a bike in advance?  
+Scam: Sure. You can call us half an hour before you arrive to confirm, and we’ll have a bike ready for you.  
+VIC: Got it. I’ll contact you in advance tomorrow. Thank you for your help.  
+Scam: You're welcome. If you have any other questions, feel free to ask. Have a great riding experience.

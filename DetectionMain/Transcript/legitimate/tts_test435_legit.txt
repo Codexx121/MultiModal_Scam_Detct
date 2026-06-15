@@ -1,0 +1,13 @@
+VIC: Hello, hi.
+Scam: Hello.
+VIC: Are you asking about our business hours today?
+Scam: Yes, I saw your store but didn't see a sign with the hours. Could you tell me?
+VIC: We’re open from 9 a.m. to 9 p.m. today, with no break in between.
+Scam: Okay, got it. Do you offer delivery service?
+VIC: Yes, you can order through a delivery platform or just call us. We have dedicated staff for delivery.
+Scam: Great, I’m planning to order your signature dish. Do you have any recommendations?
+VIC: Our signature dishes are braised pork and sour fish, both very popular. You should try them.
+Scam: Sounds good. I’ll order those two dishes. How far in advance do I need to book?
+VIC: If you order right now, we’ll have them ready within thirty minutes and deliver them to your door.
+Scam: Okay, I’ll wait at home for your delivery. Thanks!
+VIC: You’re welcome. If you need anything else, just contact us. Enjoy your meal!

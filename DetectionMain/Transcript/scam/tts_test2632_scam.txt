@@ -1,0 +1,10 @@
+VIC: Hello, this is a Shunfeng Express customer service representative. You have a package that needs confirmation of receipt. Could you please take this call?  
+Scam: Sure, go ahead. What's the matter?  
+VIC: Our system shows that your package was unfortunately lost during transit, and we now need to process a claim. Could you provide your bank card information?  
+Scam: Really? How did my package get lost?  
+VIC: We sincerely apologize for the inconvenience. We've verified the situation, and indeed there was an issue during transportation. To compensate you, we need your bank card details so we can process the claim quickly.  
+Scam: Alright, how should I provide it?  
+VIC: You can click the link we sent you and fill in the information online; we’ll handle it as soon as possible.  
+Scam: Okay, I’ll check it in a moment.  
+VIC: The link has been sent to your phone. Please click it promptly, and feel free to contact me if you have any questions.  
+Scam: Okay, thank you.

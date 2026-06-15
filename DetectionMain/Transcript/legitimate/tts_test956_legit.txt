@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: I saw a washing machine on your store’s website and would like more details.
+Scam: Sure, this washing machine is one of our best‑sellers. It has an energy‑saving mode that automatically adjusts water temperature and volume, making it perfect for home use.
+VIC: How much does this washing machine cost?
+Scam: The price is 2,500 yuan, and there’s a promotion right now— you can get a 5% discount.
+VIC: Sounds good. Can I come to the store now to see it?
+Scam: Of course, we’re open. Our address is No. 100 Xingfu Road. You’re welcome to stop by anytime.
+VIC: Okay, I’ll be there in about thirty minutes. Will you be able to wait for me before you close?
+Scam: No problem, we’ll be here waiting. If you have any other questions, you can call us in advance.

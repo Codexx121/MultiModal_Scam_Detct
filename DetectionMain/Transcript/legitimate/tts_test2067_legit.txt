@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to know what the specialty dishes are at your restaurant.
+Scam: Our specialties include spicy hot pot, steamed fish, and our signature roasted chicken—all very popular.
+VIC: Sounds good. What are your opening hours?
+Scam: We open at 10 a.m. and close at 10 p.m. every day. Feel free to drop by anytime.
+VIC: Okay, I plan to come by tomorrow evening at 7 p.m. Do I need to book in advance?
+Scam: It’s best to book ahead, especially on weekends when we’re busier. Would you like me to reserve a table for you?
+VIC: Yes, please reserve a table for tomorrow at 7 p.m.
+Scam: Done. Your reservation is confirmed. See you then!

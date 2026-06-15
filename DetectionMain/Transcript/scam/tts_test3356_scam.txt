@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from XX Investment Company. We have a high‑return investment project recently—would you like to hear about it?  
+Scam: Hello, high return? Sounds good. What kind of project is it?  
+VIC: It's a new blockchain investment venture, with stable returns and low risk. Many clients have been joining lately—are you interested in learning more?  
+Scam: Oh, I see. I actually have some spare cash right now. Could you give me more details?  
+VIC: Great, that's wonderful. For security reasons, I’ll need you to provide your ID number and bank card number so we can create an account for you in our system.  
+Scam: I see. How can I know this project is trustworthy?  
+VIC: Our company is nationally certified—absolutely reliable. And to make things easier, you just need to download our app; all operations can be done there, very convenient.  
+Scam: Download the app? How do I do that?  
+VIC: You can search “XX Investment” in your phone’s app store, download our official app, and follow the detailed guide after installation. If you have any questions, feel free to contact me.  
+Scam: Okay, I’ll give it a try. Thanks for the recommendation.

@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hey, did you hear? A new café just opened up near the neighborhood entrance. Looks pretty nice.
+Scam: Really? I hadn't noticed. How long has it been open?
+VIC: Just a few days. I saw it while passing by. I know you like coffee, so I was thinking we could check it out together next time?
+Scam: Sure, but I'm a bit busy this week. How about the weekend?
+VIC: The weekend works. Shall we meet at the café on Saturday at 10 AM?
+Scam: Alright, Saturday at 10 AM. It's a date.
+VIC: Great, see you then.
+Scam: Yeah, see you then. Check the weather beforehand — if it's raining, bring an umbrella.

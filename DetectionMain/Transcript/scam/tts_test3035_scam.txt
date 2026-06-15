@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Who are you?  
+VIC: I’m a customer service representative from Bank of China Consumer Finance. We noticed that you recently looked up loan information on our platform and wanted to see if you have any loan needs.  
+Scam: A loan? My financial situation is fine right now; I don’t have any plans for that.  
+VIC: That’s great to hear. We do have a special loan product with a very low interest rate and multiple repayment options. If you’re interested, we can quickly approve you after you provide some basic information.  
+Scam: What’s your interest rate?  
+VIC: Our annual rate is very low, and we offer several repayment methods for you to choose from. If you’re interested, you can start by filling out an application form, and we’ll prepare all the details for you.  
+Scam: Where can I find your application form?  
+VIC: Just click the link I’ll send you, and you can fill it out online directly. It’s very convenient and fast, and we guarantee the security of your information.  
+Scam: Okay, I’ll give it a try.

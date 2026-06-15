@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Tianan Bank. I'm Manager Zhang.  
+Scam: Hello, Manager Zhang. What's going on?  
+VIC: We’ve noticed some unusual activity on your account recently and need you to cooperate with us for a security check.  
+Scam: Oh, what do I need to do?  
+VIC: Please provide your bank account number and the verification code from your most recent transaction so we can verify it.  
+Scam: Okay, my account is 6222 0800 1234 5678, and the verification code for my last transaction is 123456.  
+VIC: Thank you very much. We also need you to download a security-check app to ensure your account stays safe.  
+Scam: Alright, I’ll download it right away.  
+VIC: The app is called “Security Guard.” You can find it in the app store. After downloading, open the app and enter the invitation code 123456, and we’ll start the security check immediately.  
+Scam: Okay, I’ll download it now. Thank you, Manager Zhang!

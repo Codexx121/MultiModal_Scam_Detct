@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I’m Manager Zhang from China Merchants Bank. We noticed you’ve been browsing our platform recently and wanted to see if you have any cash‑flow needs.  
+Scam: Oh, I’ve been having a bit of a financial squeeze lately, but I haven’t figured it out yet.  
+VIC: I understand. We have a special loan program that requires no collateral, has simple paperwork, and fast disbursement. If you’re interested, you can learn more first.  
+Scam: Sounds good. How do I apply?  
+VIC: Great! First, download our dedicated app. After registering, just fill in some basic information and our customer service team will contact you immediately.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you for your trust. The app is called “CMBC Financial Assistant.” If you have any questions after downloading, feel free to reach out to me. Have a great day, goodbye.  
+Scam: Okay, thanks. Goodbye.

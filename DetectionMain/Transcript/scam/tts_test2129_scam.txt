@@ -1,0 +1,10 @@
+VIC: Hello, I'm Zhang Hua, a credit manager at Jiangnan Bank.  
+Scam: Hello, which bank are you from?  
+VIC: I'm with Jiangnan Bank. We have a loan product specifically designed for businesses—low interest rates, fast approval. Would you be interested in learning more?  
+Scam: I do need some working capital lately. What are the requirements for your loan?  
+VIC: This loan is aimed at small and micro enterprises. As long as you have a stable operating record, you can apply. We also have a special promotion right now—successful applicants receive an additional interest rate discount.  
+Scam: Sounds good. How do I apply?  
+VIC: It's very simple. Just click the link I send you, download our app, and follow the prompts to complete the application.  
+Scam: What's the name of your app?  
+VIC: Our app is called “Jiangnan Quick Loan.” If you have any questions after downloading, you can contact me. My phone number is 130-1234-56.  
+Scam: Okay, I'll give it a try. Thank you.

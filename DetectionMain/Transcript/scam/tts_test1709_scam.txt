@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. We have detected suspicious activity on your bank card and need your cooperation to verify it.  
+Scam: Okay, go ahead. What do I need to do?  
+VIC: To ensure the safety of your funds, we need you to provide the last four digits of your card and a verification code, which we will send to your phone.  
+Scam: Sure, I’ll check my phone in a moment.  
+VIC: The verification code has been sent, please check.  
+Scam: Got it, the code is 1‑2‑3‑4.  
+VIC: Thank you for cooperating. We also need you to click this link to confirm the information.  
+Scam: Alright, I’ll click it right now.  
+VIC: After you click, just follow the prompts on the page. If you have any issues, feel free to contact me.  
+Scam: Okay, thanks.

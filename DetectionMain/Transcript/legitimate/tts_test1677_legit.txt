@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'd like to make a restaurant reservation. Can you help me?
+Scam: Hello, Xiao Ming, of course. Which restaurant would you like to book?
+VIC: I'd like to book the new Sichuan restaurant at City Square. I heard the food is quite good.
+Scam: Sure, that restaurant is indeed quite popular. When are you planning to go?
+VIC: I'm thinking this weekend. Do you know what time they close?
+Scam: They usually close at 10 PM, and on weekends they might stay open a bit later. What specific time would you like to reserve?
+VIC: Then let's book a table for 7 PM on Saturday. There will be about four people.
+Scam: Alright, a table for four at 7 PM on Saturday has been reserved for you. Any special requests? Like seating preference or dishes?
+VIC: A window seat would be great if possible. As for dishes, we'll decide when we get there.
+Scam: Sure, we'll try our best to arrange a window seat. See you on Saturday!

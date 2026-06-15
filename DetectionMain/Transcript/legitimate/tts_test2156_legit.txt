@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'd like to book a train ticket for tomorrow at 9 a.m.  
+Scam: Hello, Xiao Ming, this is the train station service desk. Which direction do you need a ticket for?  
+VIC: I want to go to Beijing.  
+Scam: Okay, we still have tickets to Beijing. Are you traveling alone?  
+VIC: Yes, just me.  
+Scam: All right, I'll book you a hard-seat ticket to Beijing for tomorrow at 9 a.m. I’ll need your ID number for real‑name ticketing.  
+VIC: My ID number is 1234567890123.  
+Scam: Got it. Your information has been recorded and the ticket is successfully booked. You can print the ticket at a self‑service machine before departure, or use the mobile e‑ticket to board.  
+VIC: Great, thank you. Also, it's my first time going to Beijing—any tips?  
+Scam: The weather in Beijing is currently quite dry, so bring some moisturizing skincare products. There are many attractions, so it’s wise to plan your itinerary in advance. Have a pleasant trip!

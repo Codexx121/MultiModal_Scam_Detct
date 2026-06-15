@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. I just saw your fitness courses on your website and I'd like to learn more about them.
+Scam: Hello, Xiao Li, I'm Xiao Wang, customer service at the fitness center. It's my pleasure to help you. Which courses would you like to know about?
+VIC: I'd like to learn about the basic yoga classes, as well as the pricing and class schedule.
+Scam: Sure. Our basic yoga classes are held every Monday, Wednesday, and Friday evening at 7 PM. Each session lasts 90 minutes, and there are 12 sessions in total, with a course fee of 1,200 yuan.
+VIC: Oh, that price sounds pretty good. I've been quite busy lately, so I might not be able to make it to every session. Would that affect my progress in the course?
+Scam: Not at all. Our class schedule is quite flexible, so you can adjust according to your own availability. If you can't make it to a particular session, we can also provide you with video lessons so you can practice at home.
+VIC: That's great. I'd also like to know about any membership card discount policies.
+Scam: We currently have a special promotion. If you purchase a three-month membership card, you can enjoy a 15% discount. Additionally, the membership card also gives you discounts on other courses.
+VIC: Alright, I'll think about it. If I decide to sign up, what do I need to do?
+Scam: If you decide to sign up, you can come directly to our front desk, or pay online through our official website. After that, a staff member will contact you to confirm your class schedule.
+VIC: Okay, thank you for the detailed introduction. I'll think about it.
+Scam: You're welcome. If you have any other questions, please feel free to reach out anytime. We hope you can join us and enjoy a healthy lifestyle. Goodbye!

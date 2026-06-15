@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your delivery service.
+Scam: Hello, I'm the delivery customer service representative. How can I help you?
+VIC: I saw that you have a set meal that includes a beef rice and a bowl of soup. I'd like to know more details about this set meal.
+Scam: This set meal is one of our restaurant's specialties. The beef rice uses premium beef, and the soup is made from fresh ingredients — very nutritious. The set meal is thirty-five yuan. You can check out the detailed photos and description on our app.
+VIC: Sounds good. How long does delivery usually take for this set meal?
+Scam: Under normal circumstances, we deliver about thirty-five minutes after you place your order. The exact time may vary depending on the volume of orders.
+VIC: Okay. I also wanted to ask — if I'm not home, can you deliver it to a nearby convenience store?
+Scam: Of course. You can leave a note with the delivery address when you place your order, and we'll do our best to deliver according to your request.
+VIC: Great. I'd like to order this set meal tonight. What's the latest I can place my order to make sure it arrives in time for dinner?
+Scam: If you'd like it to arrive before dinner time, I'd suggest placing your order before 5:30 PM. That way, we can ensure it's delivered on time.
+VIC: Okay, thank you for your help. I'll go ahead and place my order now.
+Scam: You're welcome. We look forward to your order. Enjoy your meal!

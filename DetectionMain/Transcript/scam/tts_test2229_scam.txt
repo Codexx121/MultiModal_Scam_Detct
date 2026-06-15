@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Starshine Bank. My name is Li Ming. Have you been considering increasing your credit limit recently?  
+Scam: Hi, increasing the credit limit? I haven’t really thought about it. What’s up?  
+VIC: We’ve noticed that you’ve been using your credit card responsibly, and we’d like to invite you to a special promotion where you can get your credit limit increased for free.  
+Scam: That sounds good, but how do I know this is legitimate?  
+VIC: Rest assured, we are Starshine Bank and this is a genuine offer. To make it easier for you to learn more, you can click the link I’ll send you, or simply download our official app where the full details are posted.  
+Scam: I haven’t received the link yet.  
+VIC: It might be a network delay; please wait a moment. Alternatively, if it’s convenient, you can give me your phone number and I’ll send you a text directly.  
+Scam: Okay, my phone number is 13700000000.  
+VIC: Got it. I’ve recorded it, and a text will be sent to your phone shortly. Please keep an eye out. Also, to verify your identity, I’ll need the last four digits of your credit card.  
+Scam: Sure, the last four digits are 1234.

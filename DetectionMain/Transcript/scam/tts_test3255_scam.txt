@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, who is this?
+VIC: Hi, I'm Manager Zhang from Quick Loan Company. We noticed that you've been looking for some financial support recently, and our company can offer you an unsecured loan up to 500,000 yuan with very favorable interest rates.
+Scam: Oh, really? I do need some money right now.
+VIC: Yes, our loan process is very simple. All you need to do is provide some basic personal information and a copy of your business license. Just download our app, fill in the relevant details, and the loan will be credited to you quickly.
+Scam: Download the app? That sounds convenient.
+VIC: Yes, our app is not only secure but also easy to use. You can scan this QR code to download it.
+Scam: Okay, I'll give it a try.
+VIC: Great! If you have any questions after downloading, feel free to contact me anytime. Also, we will need you to provide a verification code, which will be sent to your phone after you submit the information.
+Scam: Okay, got it.

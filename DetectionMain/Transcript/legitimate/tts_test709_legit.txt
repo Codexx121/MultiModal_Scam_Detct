@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your restaurant's signature dishes and opening hours.
+Scam: Our signature dishes are braised pork, steamed fish, and garlic broccoli, all very popular. We're open daily from 11 a.m. to 9 p.m.
+VIC: Oh, that sounds good. If I go now, is there a table available?
+Scam: We still have a few seats left; you can come straight over. If you’d like to reserve a table, just give me your contact information and I’ll hold one for you.
+VIC: I'll just head over, I'll be there in about twenty minutes.
+Scam: Great, we’ll keep a seat for you. Looking forward to your arrival.
+VIC: Thanks, goodbye.
+Scam: Goodbye, and welcome.

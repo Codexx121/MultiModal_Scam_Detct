@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Ming. Have you tried on the piece of clothing you bought at our store yesterday?
+Scam: Hello, yes, I've tried it on. It feels a bit small. Do you happen to have a larger size?
+VIC: Yes, we do. What size are you? Let me check if we have it in stock.
+Scam: I'm a size M. Do you have size L available?
+VIC: Yes, we still have size L in stock. Would you like to exchange it?
+Scam: Sure, I'll come by tomorrow to exchange it. What time does your store open?
+VIC: Our store opens at 10 a.m. and closes at 9 p.m. What time would be convenient for you to come tomorrow?
+Scam: Would around 2 p.m. tomorrow work?
+VIC: That works. Come by at 2 p.m. tomorrow, and I'll have the clothing ready for you.
+Scam: Great, thanks. See you tomorrow.
+VIC: You're welcome. See you tomorrow, and stay safe on your way.

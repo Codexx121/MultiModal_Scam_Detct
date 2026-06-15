@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I just placed an order for a cake on your website and would like to confirm it.  
+Scam: Hello, Xiao Ming, this is customer service Xiao Zhang. I can help you confirm the order. May I have your order number?  
+VIC: My order number is 1234567.  
+Scam: Okay, let me check. Please hold on a moment. I’ve found it—your order is confirmed, and the cake will be delivered to the address you provided before 4 p.m. today.  
+VIC: That’s great, thank you. By the way, I want to confirm the cake flavor; I remember choosing chocolate with strawberry.  
+Scam: Yes, your order notes do show that you selected chocolate with strawberry. We’ll prepare it as requested.  
+VIC: Good. Also, I have another question: when the cake is delivered, do I need to sign for it in person?  
+Scam: No, a personal signature isn’t required. Someone else at home can receive it on your behalf. If no one is home, our delivery person will leave the cake in the safe location you specified and call you to confirm.  
+VIC: That makes it much more convenient. Thanks for your help, Zhang.  
+Scam: You’re welcome, that’s what I’m here for. If you have any other questions, feel free to ask. Have a great day!

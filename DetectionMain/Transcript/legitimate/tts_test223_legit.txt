@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask about your restaurant's vegetarian menu. Do you have one?
+Scam: Yes, we have many vegetarian options here, such as spring rolls, mapo tofu, and various vegetable salads.
+VIC: Sounds good. What are your opening hours?
+Scam: Our restaurant is open from 10 a.m. to 10 p.m.; you can come anytime.
+VIC: Okay, I plan to come tomorrow at noon. Do I need to book in advance?
+Scam: If you want a quiet seat, it's best to book ahead. I can reserve a window seat for you. How does that sound?
+VIC: That's great—reserve a window seat, please.
+Scam: Sure, it's booked for you. See you tomorrow at noon.
+VIC: Thank you, see you then.
+Scam: You're welcome. Looking forward to your visit. Goodbye.

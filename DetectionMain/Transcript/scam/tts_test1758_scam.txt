@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li, a client manager at Huatai Bank, specializing in loan services.  
+Scam: Hello, what can I do for you?  
+VIC: Our bank has recently launched a special loan program—no collateral, low interest rates, fast approval—perfect for anyone needing cash flow.  
+Scam: Oh, my financial situation is fine right now, so I don't need a loan.  
+VIC: That's great, but if you ever have any funding needs in the future, feel free to contact me directly; I can provide professional advice and service.  
+Scam: Okay, thank you for the suggestion.  
+VIC: You're welcome. To make it easier for you to reach me, could we add each other on WeChat? I have detailed information I can send you.  
+Scam: Sure, go ahead. My WeChat is my phone number.  
+VIC: Got it, I'll add you right away. If you have any questions later, just contact me and I'll reply as soon as possible.  
+Scam: Okay, thank you.

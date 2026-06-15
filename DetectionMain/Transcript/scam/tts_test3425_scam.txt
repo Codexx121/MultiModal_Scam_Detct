@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?
+Scam: Yes, who is this?
+VIC: I'm Xiao Zhang, a client manager from Industrial and Commercial Bank. We noticed you might have some funding needs recently, so we'd like to see if you're interested in learning about our new loan product.
+Scam: A loan? I'm a bit tight on cash right now, but I'm thinking about buying a new car. Can you help me?
+VIC: Of course. Our loan product is a great fit for someone in your situation. To make it easier for you to learn more, I can send you a link that will show you the detailed loan plan and application process.
+Scam: Sure, that would be great.
+VIC: Okay, just a moment—I'll send it right away. You should receive a text from us on your phone with a link; just click it.
+Scam: Alright, I'll wait.
+VIC: Also, to speed up the approval, you'll need to provide some personal information, such as your ID number and bank statements. These are mandatory steps.
+Scam: Got it. I'll prepare those documents.

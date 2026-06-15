@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Li. Has your food delivery arrived yet?
+Scam: Hello, Xiao Li. I haven't seen the delivery yet. Could it have been delivered to the wrong place?
+VIC: No, I delivered it according to the order address. Could you double-check the house number?
+Scam: Okay, I'll go outside and check. Maybe it was left at the door.
+VIC: Yes, it might have been left at the door. Please check if it's there.
+Scam: Found it! It was left at the door. Thank you so much.
+VIC: You're welcome. Feel free to contact me if you have any issues. Enjoy your meal.
+Scam: Okay, thank you. Goodbye.
+VIC: Goodbye.

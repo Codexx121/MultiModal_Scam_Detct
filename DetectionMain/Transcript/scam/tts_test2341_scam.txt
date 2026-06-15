@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: I'm Xiao Li, a customer service representative from Happy Mall. We noticed that you might have encountered a small issue with a product you purchased from our store.  
+Scam: Really? I just bought a pair of pants a few days ago. What's wrong?  
+VIC: Yes, the pair of pants you bought has a quality issue, and we need to process a refund for you.  
+Scam: Oh, that's great—I was just about to request a return.  
+VIC: Great. To make it easier for you, you can click on this link and fill in your information, and we can process your refund quickly.  
+Scam: Okay, I'll do that right away.  
+VIC: Thank you very much for your cooperation. If you encounter any problems during the process, feel free to contact me. My phone number is 13800138000.  
+Scam: Okay, thanks. I'll get in touch.

@@ -1,0 +1,16 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I saw your job advertisement and want to learn more about the cleaning position.
+Scam: Oh, you saw the posting online?
+VIC: Yes, online.
+Scam: Okay, the cleaning position is still open. How old are you?
+VIC: I'm forty‑eight this year.
+Scam: Forty‑eight, hmm, that's still acceptable.
+VIC: When can I come for an interview?
+Scam: You can come anytime; we have interviews scheduled every day this week.
+VIC: Can I come tomorrow morning?
+Scam: Tomorrow morning works. Just remember to bring your ID card.
+VIC: Okay, I'll be there tomorrow morning. Where exactly are you located?
+Scam: We're at Mingzhu Yipin Community. When you arrive, tell the security guard you're here for an interview with us.
+VIC: Got it, thanks.
+Scam: You're welcome. Good luck with your interview.

@@ -1,0 +1,10 @@
+VIC: Hello, I contacted you yesterday.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, do you still have that wireless earphone model in stock?
+Scam: Yes, we do. This earphone is currently on promotion, it's a really great deal.
+VIC: What's the promotional price?
+Scam: The original price was five hundred yuan, but now it's only four hundred yuan on promotion.
+VIC: I heard there have been some quality issues with this earphone recently. Is that true?
+Scam: We have strict quality control procedures in place, so you can buy with confidence. If there are any issues, we offer a seven-day no-questions-asked return policy.
+VIC: Alright, I'll place an order then. How long will it take to be delivered?
+Scam: Generally, it will arrive the day after you place the order. If there's a peak period for deliveries, it might be delayed by one or two days.

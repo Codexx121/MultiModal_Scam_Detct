@@ -1,0 +1,7 @@
+VIC: Hello, this is the Credit Card Center of XYZ Bank. We have detected an unusual transaction on your credit card and need your cooperation for a security verification. Would you be able to provide your credit card number now?
+
+Scam: Oh, is there a problem with my credit card? I need to sort this out quickly. My credit card number is 4567 8901 2345 6789. Do you need any other information?
+
+VIC: Okay, I understand. I will record your situation and process it as soon as possible. Thank you for your cooperation, and have a pleasant day. Goodbye.
+
+Scam: Thank you, I hope the issue gets resolved soon. Goodbye.

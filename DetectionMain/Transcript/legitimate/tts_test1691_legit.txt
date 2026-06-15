@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang. Is it convenient for you to talk right now?
+Scam: Hello, Xiao Zhang, I'm available. What can I do for you?
+VIC: Well, I saw you mentioned in the group chat that you were looking for a tutor. I happen to know a suitable candidate.
+Scam: Oh, really? That's great. Could you tell me more about her?
+VIC: Of course. Her name is Xiao Li. She's a student at the Normal University, majoring in English Education, and she already has a year of tutoring experience.
+Scam: I see. How's her English level?
+VIC: Her English is very fluent. She's also participated in several English speech competitions and achieved some good rankings.
+Scam: That sounds great. My child actually needs to improve their spoken English. How do you charge for this?
+VIC: The rate is generally one hundred yuan per hour. This is a fairly reasonable price for the city.
+Scam: Alright, I'll think about it and get back to you if there's any news. Thanks.
+VIC: No problem. Feel free to contact me whenever you've made a decision. Hope we can work together. Bye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express. One of your packages was unfortunately lost during transit. We can now process compensation for you. Have you received the text message we sent recently?  
+Scam: No, how do I get compensated?  
+VIC: Oh, to make it easier for you, we’ve prepared a compensation link just for you. You only need to click the link, fill in the relevant information, and the compensation application will be completed.  
+Scam: Okay, how do I click the link?  
+VIC: Just reply with the number “1” in the text message, and we’ll send you a new message that contains the link. Click the link and follow the prompts.  
+Scam: Alright, I’ll wait for the text.  
+VIC: The message will be sent to your phone shortly. Please keep an eye out for it. For security, do not forward this message to anyone else.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you encounter any problems during the process, feel free to contact us. Have a great day, goodbye.  
+Scam: Goodbye.

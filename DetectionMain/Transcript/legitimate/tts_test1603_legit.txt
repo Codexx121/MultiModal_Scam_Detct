@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hi, is there anything I can help you with?
+VIC: Well, I'm a waiter at Xiaoming Restaurant. You reserved a private room at our restaurant yesterday, right?
+Scam: Yes, I remember it was for 6:30 in the evening.
+VIC: That's right. We received your reservation. However, there's a small issue today — the 6:30 time slot has some events going on here, so it might be quite noisy.
+Scam: Oh, what should we do then?
+VIC: We suggest you could come earlier at 5:30, or push it back to 7:30. Which time works better for you?
+Scam: Pushing it to 7:30 should be fine. Let's go with that.
+VIC: Alright, we'll adjust your reservation to 7:30 then. See you then!
+Scam: Great, thanks for your help. See you then!

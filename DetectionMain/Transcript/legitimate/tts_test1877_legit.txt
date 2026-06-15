@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I just checked—do you have any rooms available this weekend?
+Scam: Yes, when are you planning to come?
+VIC: I'd like to book a room for Saturday afternoon, is that possible?
+Scam: Sure, we have rooms available Saturday afternoon. Would you like me to reserve one for you?
+VIC: Yes, I’ll arrive around 3 p.m. Could you hold it until 4 p.m.?
+Scam: No problem, I’ll hold it until 4 p.m. and send you the room number in advance.
+VIC: Great, thanks. By the way, is parking convenient at your place?
+Scam: The parking lot is right behind the hotel, very convenient and free of charge.
+VIC: That’s perfect; I’ll drive over. Also, how is breakfast arranged?
+Scam: Breakfast is served in the restaurant on the first floor, from 7 a.m. to 10 a.m., with a wide variety of options.
+VIC: Thanks for the detailed information, see you on Saturday.
+Scam: See you Saturday, and travel safely.

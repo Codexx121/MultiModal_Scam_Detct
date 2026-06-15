@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Li, the credit card department manager at Guangfa Bank.  
+Scam: Hello, Manager Li, how can I help you?  
+VIC: The thing is, our bank has just launched a new wealth management product with very high returns and extremely low risk—perfect for a premium client like you.  
+Scam: Oh, really? I've actually been looking to invest some funds lately.  
+VIC: Great, I can give you a detailed introduction right away. To make it easier, you can click the link I’m sending you to download our official bank app, where you can see more detailed information about the product.  
+Scam: Okay, I’ll give it a try.  
+VIC: All right, I’ll send you the link now. After you install it, remember to open the app; our professional team will provide you with one‑on‑one service.  
+Scam: Got it, thank you, Manager Li.  
+VIC: You’re welcome. If you have any questions, feel free to contact me anytime. By the way, have you had any recent issues with deliveries or product quality? Our partner e‑commerce platform can offer you a fast solution.  
+Scam: I did have one incident recently, but it’s already been resolved.  
+VIC: Good to hear. If you need anything, just let me know and I can help coordinate a solution.

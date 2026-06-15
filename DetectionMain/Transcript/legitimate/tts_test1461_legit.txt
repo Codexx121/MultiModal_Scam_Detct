@@ -1,0 +1,10 @@
+VIC: Hello, is this Xiao Wang?
+Scam: Hello, this is Xiao Wang. What can I do for you?
+VIC: I just moved into this neighborhood and I'm not very familiar with the area yet. Could you tell me about the surroundings?
+Scam: Of course. There are several nice restaurants near our neighborhood, and there's also a large shopping mall. Do you like shopping?
+VIC: I quite like it. Do you have any recommended stores?
+Scam: There's a small electronics shop with a good selection and fair prices. There's also a clothing store with trendy styles. You can check them out when you have time.
+VIC: Great, thanks for the recommendations. By the way, how do I get to the nearest hospital from here?
+Scam: When you leave the neighborhood, walk about three hundred meters to the left and you'll see a bus stop. You can take Bus No. 10 and get off at People's Hospital Station.
+VIC: Got it. Thanks for your help. I'll keep that in mind.
+Scam: You're welcome. Feel free to reach out if you need any help. I wish you a happy life here.

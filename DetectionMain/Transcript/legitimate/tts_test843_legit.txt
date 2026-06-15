@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm at home. What's up?
+VIC: I just got to your area and wanted to grab a meal together.
+Scam: Sure, where are you? I'll come find you.
+VIC: I'm at Dahua Mall. Can you come over?
+Scam: Yeah, give me ten minutes, I'll be there right away.
+VIC: Okay, I'll wait for you at the mall entrance.
+Scam: Got it, I'll call you when I arrive.
+VIC: Alright, I'll find a spot to wait for you.
+Scam: Okay, see you in a bit.

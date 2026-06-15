@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang. I'm at your doorstep; your package has arrived.  
+Scam: Hi, Xiao Zhang. Please leave the package at the door; I'll come down right away to pick it up.  
+VIC: Sure, no problem. Just confirm the tracking number is 32165, right?  
+Scam: Yes, that's the one. Thank you.  
+VIC: You're welcome. By the way, the weather forecast says it might rain tonight—remember to bring an umbrella.  
+Scam: Got it, I'll keep that in mind. Thanks so much.  
+VIC: No problem—it's what I'm here for. Anything else I can help with?  
+Scam: Not at the moment. If anything comes up, I'll let you know. Thanks again.  
+VIC: Alright, just relax and wait for the delivery. If you have any questions, feel free to contact me.  
+Scam: Okay, goodbye.  
+VIC: Goodbye.

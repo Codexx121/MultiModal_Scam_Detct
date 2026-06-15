@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, have you arrived?  
+VIC: Not yet. I'm looking for the place you mentioned; it's a bit hard to find.  
+Scam: Oh, are you near the market?  
+VIC: Yes, I'm on the market side, but I can't find the shop you said.  
+Scam: Search for either Huimin Clinic or Xiongxin Convenience Store—they're right nearby.  
+VIC: Okay, I'll give it a try. I found it; now heading that way.  
+Scam: Great. When you see the iron gate, that's it; the stairs are behind the gate.  
+VIC: Got it, thanks.  
+Scam: You're welcome. Come up, I'll be waiting on the upper floor.

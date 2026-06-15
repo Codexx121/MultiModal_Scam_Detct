@@ -1,0 +1,10 @@
+VIC: Hello, are you at home?
+Scam: I'm at home. Where are you?
+VIC: I just left the subway station and am heading to your place, about ten minutes away.
+Scam: Okay, I'll wait for you. Did you bring an umbrella? The forecast says it might rain today.
+VIC: I did, but it looks fine right now, so it probably won't rain.
+Scam: Good. By the way, you mentioned wanting pizza earlier, so I ordered one in advance. It should be ready when you arrive.
+VIC: That's great, thank you! You're so thoughtful.
+Scam: You're welcome, that's what friends are for. Take care on the way.
+VIC: Will do, see you soon.
+Scam: See you soon.

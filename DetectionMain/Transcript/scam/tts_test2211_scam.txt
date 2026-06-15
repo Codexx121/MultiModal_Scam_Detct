@@ -1,0 +1,10 @@
+VIC: Hello, this is the credit loan service center of Shenzhen Bank. We recently launched a very attractive loan program—would you be interested in learning more?  
+Scam: Oh, a loan? My cash flow is fine right now, but go ahead and tell me what’s special about it.  
+VIC: It’s simple: no collateral, no guarantor. As long as you have a stable job and income, you can get a quick approval and the funds can be disbursed on the same day.  
+Scam: Sounds good. What do I need to do?  
+VIC: Very easy—you just download our official app, fill in some basic information, and submit your application.  
+Scam: Download the app? Where do I get it?  
+VIC: You can click this link directly, or I can send it to you via text message—very convenient.  
+Scam: Okay, send me a text and I’ll see the details.  
+VIC: Sure thing, I’ll text it right away. Also, to ensure your information is secure, we’ll need you to provide a verification code. The code will be sent via SMS; once you receive it, let me know so we can proceed to the next step.  
+Scam: Alright, I’ll wait for the text.

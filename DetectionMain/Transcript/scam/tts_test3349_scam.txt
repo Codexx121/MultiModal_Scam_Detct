@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from the Agricultural Bank. Do you have any need for working capital recently?  
+Scam: Hi, working capital? What's the situation?  
+VIC: We have a very good loan product—no collateral, low interest rate, fast disbursement—perfect for your situation.  
+Scam: Sounds good. How do I apply?  
+VIC: It’s very simple. Just download our bank’s official app, fill in some basic information, and you can apply right away.  
+Scam: Official app? How do I know it’s legitimate?  
+VIC: Rest assured, the Agricultural Bank app is available in all major app stores, and it’s definitely safe.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you have any questions, feel free to contact me. My phone number is 0001. Looking forward to your good news!  
+Scam: Alright, thanks.

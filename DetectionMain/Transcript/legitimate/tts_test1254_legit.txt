@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello.
+VIC: This is Xiao Wang. I'd like to ask how to make an appointment for a haircut.
+Scam: Hello, Xiao Wang. You can book a haircut appointment by calling us directly or through our official WeChat account. Which method is more convenient for you?
+VIC: Let me check how the appointment works on your official WeChat account. Could you send me a link?
+Scam: Sure, please wait a moment. I'll send it to you right away.
+VIC: Okay, thank you. I'd like to get a haircut tonight. Do you have any availability?
+Scam: Please wait, I'll check. We still have a few time slots available tonight: 7 to 8 PM, or 8:30 to 9:30 PM. Which time works better for you?
+VIC: 7 to 8 PM works. I'll take that slot.
+Scam: Alright, I've booked your appointment for 7 to 8 PM. Please arrive ten minutes early so we can serve you properly.
+VIC: Okay, thank you. See you then.
+Scam: See you then. Have a great day.

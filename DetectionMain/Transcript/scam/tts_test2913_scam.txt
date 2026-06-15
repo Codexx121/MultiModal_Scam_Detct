@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express. You have a missing package—do you need us to handle it?  
+Scam: Really? I do have a package that hasn't arrived for a long time.  
+VIC: Yes, we’ve confirmed that. To compensate you, we need you to click a link and fill out some information, and then we’ll transfer the compensation to your account.  
+Scam: Okay, how do I click the link?  
+VIC: Just open your text messages. We’ll send you a link; click it and follow the instructions.  
+Scam: Alright, I’ll check my messages in a moment.  
+VIC: The message will be sent to you right away. After you fill out the information, we’ll process it within 24 hours. If you have any questions, feel free to contact me.  
+Scam: Thank you, I’ll keep an eye on the messages.  
+VIC: You’re welcome. Contact me anytime if you need anything. Have a great day. Goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,23 @@
+VIC: Hello, this is Taobao customer service. We have an issue with the cosmetics you recently purchased on our platform, and we have decided to refund you. Can you cooperate with us?
+
+Scam: Oh, is this real? I did buy cosmetics recently, but I haven't received them yet.
+
+VIC: Yes, the item you purchased was damaged during shipping, so we have decided to refund you. However, we need you to provide your bank card information so we can send the refund directly to your account.
+
+Scam: Okay, how will you confirm that it's really me?
+
+VIC: To verify your identity, we need the phone number and order number you used when you made the purchase. Then we will send a verification code to your phone. Once you receive it, tell me, and we can process the refund.
+
+Scam: Okay, my phone number is this one, and the order number is 123456789.
+
+VIC: Got it. I have recorded that. The verification code has been sent to your phone—please check.
+
+Scam: Got it, the code is 1234.
+
+VIC: Okay, to speed up the refund, I need your bank card number and the name of the bank. We will transfer the money directly to your account.
+
+Scam: Won’t you scam me?
+
+VIC: We are official customer service and will never scam you. Rest assured. Provide the information, and we can proceed.
+
+Scam: Okay, my bank card number is 6222080000000000000, and the bank is Industrial and Commercial Bank of China.

@@ -1,0 +1,12 @@
+VIC: Hello, may I speak to Miss Wang?  
+Scam: Yes, that's me.  
+VIC: Hello, I'm Xiao Liu, a loan officer from Industrial and Commercial Bank. We have a special loan program that’s perfect for you.  
+Scam: A loan? I'm not really interested.  
+VIC: This loan offers a very low interest rate, no collateral, and fast approval. You can take a look first, and if you're interested we can discuss the details.  
+Scam: How can I learn more?  
+VIC: You can download our bank’s official app and register an account. I’ll send you an invitation code so you can see the full loan information.  
+Scam: Download the app? I'm worried about the risk.  
+VIC: Don’t worry, our app is officially certified and very secure. If you can’t download it, you can also click this link and I’ll text you the details.  
+Scam: I think I’ll just download the app directly.  
+VIC: Alright, I’ll send you a download link; just click it to install. After downloading, register with this invitation code: ABCD1234.  
+Scam: Okay, thank you.

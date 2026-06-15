@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your fitness classes. Do you have any special offers right now?
+Scam: Yes, we currently have a special three-month promotion. If you sign up now, you can enjoy a 20% discount, plus a complimentary personal training session.
+VIC: That sounds great. Do I need to make an appointment?
+Scam: Yes, you can come to the front desk to register first, and we'll arrange the right class and schedule based on your needs.
+VIC: Okay, when would be a good time for me to come by?
+Scam: Our gym is open from 6 AM to 10 PM. You can choose a time that's convenient for you.
+VIC: Can I come tomorrow at 3 PM?
+Scam: Sure, tomorrow at 3 PM. I'll be here waiting for you. Please let us know in advance if anything changes.
+VIC: Great, thanks for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a great day.

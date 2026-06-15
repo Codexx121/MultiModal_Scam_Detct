@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, are you looking for the location of our store?
+VIC: Yes, I'm at the subway station exit. Can you tell me how to get there?
+Scam: Which exit are you at right now? Our store is on the right side of Exit 2. Walk straight out for about 200 meters, and you'll see a red sign.
+VIC: Okay, I'll be out in a moment. How long will it take to get there?
+Scam: Walking takes about fifteen minutes. If you take a taxi, it should be around five minutes.
+VIC: Then I'll take a taxi; I'm a bit pressed for time.
+Scam: Sure, when you get a taxi, tell the driver to go to the red sign on the right side of Exit 2. The driver should know where it is.
+VIC: Okay, thanks for your help.
+Scam: You're welcome. Drive safely, and we can chat more when we meet.

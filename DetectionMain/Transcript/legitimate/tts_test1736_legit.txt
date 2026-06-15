@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello.
+VIC: This is Xiao Li. Do you have some time right now?
+Scam: I do. What's up?
+VIC: I wanted to ask if you could come over the day after tomorrow morning to help me move.
+Scam: The day after tomorrow morning? Let me check my schedule. I should be free.
+VIC: Great. How does nine o'clock sound?
+Scam: Nine o'clock works, but it depends on the weather. If it rains, we might need to postpone.
+VIC: Hmm, the weather forecast says it shouldn't rain, but just to be safe, let's prepare some rain gear.
+Scam: Alright, then it's settled. See you at nine o'clock.

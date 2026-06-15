@@ -1,0 +1,10 @@
+VIC: Hey, are you home?
+Scam: Yeah, I'm home. What's up?
+VIC: I'm coming over in a bit. Is there a parking lot near your place?
+Scam: Yeah, there's a parking lot right at the entrance to the neighborhood. It's pretty convenient.
+VIC: Great. I'll be there in about twenty minutes. Will you be home waiting for me?
+Scam: No problem, I'll be here waiting.
+VIC: Then keep an eye out for me. I'm driving a blue car.
+Scam: Got it, a blue car. I'll remember. Drive safe.
+VIC: Okay, thanks. See you in a bit.
+Scam: See you soon.

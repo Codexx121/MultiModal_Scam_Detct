@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello.
+VIC: You're the one selling houses, right?
+Scam: Yes, that's me.
+VIC: My son has taken a liking to one of your properties. I'd like to learn more about it.
+VIC: Sure, I understand. Which property are you referring to?
+VIC: It's the one in Seven-Year City, specifically near the high school.
+Scam: Oh, that's a great location — convenient transportation and plenty of amenities nearby.
+VIC: Yes, I think so too. Could you send me the specific floor plan and pricing?
+Scam: Sure, would you mind adding me on WeChat? I can send them over there.
+VIC: Sure, my WeChat is 139756816.
+Scam: Great, I'll add you right away.

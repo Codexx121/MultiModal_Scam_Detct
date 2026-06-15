@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hey, what's up?
+VIC: Yeah, what time can you get to the library today? We arranged to meet there.
+Scam: I should be there around 3 PM. Where are you now?
+VIC: I'm at the small café near the library. Call me when you arrive.
+Scam: Alright, got it. We'll talk more when we meet.
+VIC: Oh, and don't forget to bring your laptop—we'll need it.
+Scam: I won't forget. I'll bring it along. We'll chat more when we see each other.
+VIC: Okay, I'll wait for you here. Be safe on the way.
+Scam: Got it. See you soon.

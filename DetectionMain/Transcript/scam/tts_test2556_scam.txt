@@ -1,0 +1,10 @@
+VIC: Hello, this is SF Express customer service. I'm customer service representative Xiao Li. May I speak with Mr. Zhang?  
+Scam: Yes, what is it about?  
+VIC: We found that you have a package pending, but the address information is incomplete, so it can't be delivered.  
+Scam: What should I do? I really need that package right now.  
+VIC: Don't worry, we have a solution, but we need your cooperation.  
+Scam: Okay, tell me what I need to do.  
+VIC: We have a secure link; if you click it and fill in your address details, we can arrange delivery immediately.  
+Scam: Sure, I'll click it right now.  
+VIC: Great, once you complete the information, we'll process it right away. Also, we noticed your account may have security risks, so we recommend you update your account information as well.  
+Scam: I'll do that too—security first.

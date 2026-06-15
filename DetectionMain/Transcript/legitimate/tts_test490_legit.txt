@@ -1,0 +1,8 @@
+VIC: Hello, I'm at the subway exit. Where are you?  
+Scam: Hi, I just arrived at the parking lot. Walk straight along the main road and turn right at the first traffic light you see.  
+VIC: Got it, how long will it take me to get there?  
+Scam: About fifteen minutes or so; traffic's decent here.  
+VIC: Alright, I'm on my way. Are there any obvious landmarks?  
+Scam: Yes. After the traffic light, you'll see a big supermarket. Turn right onto the side street and go straight to the end—that's the parking lot.  
+VIC: Okay, I'll wait for you at the parking lot.  
+Scam: Fine, I'll be there right away. See you.

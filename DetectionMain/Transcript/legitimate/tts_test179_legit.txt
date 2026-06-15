@@ -1,0 +1,10 @@
+VIC: Hello, I'm almost there. Where are you?
+Scam: Oh, hello. I'm waiting for you at the entrance. Are you almost here?
+VIC: Yes, I'm almost there. Don't hang up. I'll call you when I arrive.
+Scam: Sure, sure. When you turn over, I'll give you a call.
+VIC: Okay. I'm in the middle lane. Can you see me?
+Scam: I see you. Move to the innermost lane. I'm waiting for you over here.
+VIC: Okay, I'm almost there. Make sure you can see this car.
+Scam: I see it. Drive forward a bit. I'm waiting for you over here.
+VIC: Okay, I'll call you when I get there. Don't worry.
+Scam: Okay, be safe. I'll be waiting for you here.

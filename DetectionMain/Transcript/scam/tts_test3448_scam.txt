@@ -1,0 +1,13 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who are you?  
+VIC: Good morning, Mr. Li. I’m a client manager from the Rural Commercial Bank. My name is Zhang. You previously inquired about a loan with us, and we now have a product that would suit you with very favorable rates. Would you like to learn more?  
+Scam: Oh, a loan product from your bank?  
+VIC: Yes, we’ve just launched a loan for small and micro business owners—no collateral, fast approval, and very low interest. If you’re interested, I can send you a link with all the details.  
+Scam: A link?  
+VIC: Right. I’ll text it to you right away. It contains full product information and the application process. Just follow the instructions.  
+Scam: Okay, I’ll take a look.  
+VIC: Great. Check your messages for the text. If you have any questions, feel free to contact me. Also, to make things easier, I recommend downloading our bank’s official app—operations are more convenient there.  
+Scam: Download the app?  
+VIC: Yes, once you have the app, you can apply for the loan directly, track the disbursement progress, and it’s very handy.  
+Scam: I’ll give it a try.  
+VIC: Go ahead. If anything comes up, just let me know. Wishing you all the best.

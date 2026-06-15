@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I saw a phone case promotion on your website and would like to know more details.
+Scam: Hello, happy to help you. Which model of phone case would you like to know about?
+VIC: The one for the Apple 13, I saw there's a buy-one-get-one-free deal.
+Scam: That's right, we do have this promotion. As long as you buy any phone case for the Apple 13, you can get another one of the same model for free.
+VIC: When does this promotion end?
+Scam: This promotion will last until the end of this month. If you're interested, you can place your order soon.
+VIC: Okay, I'll place an order then. By the way, how long does delivery usually take?
+Scam: Generally, we ship within 24 hours after you place your order. Delivery time varies depending on your location, but it usually arrives within one to three days.
+VIC: That's pretty fast, thanks for your help.
+Scam: You're welcome. If you have any other questions, feel free to ask. Happy shopping!

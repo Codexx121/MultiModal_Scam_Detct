@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: I just saw a job posting from your store—are you hiring?  
+Scam: Yes, we do have a job opening. Would you like more details?  
+VIC: Sure, what positions are available?  
+Scam: Mainly sales and customer service. Which one interests you more?  
+VIC: I'm more interested in the customer service role. What are the requirements?  
+Scam: The customer service position requires standard Mandarin, good communication skills and patience, and ideally at least one year of related experience.  
+VIC: I previously worked as a customer service rep at another company and have two years of experience, so I should meet your criteria.  
+Scam: That's great. Please send your resume to our email, and we’ll arrange an interview as soon as possible.  
+VIC: Okay, thanks. I’ll send it over. How long will it take to hear back?  
+Scam: Typically, we notify candidates within a week of receiving the resume. Keep an eye on your inbox.  
+VIC: Thanks for your help. I look forward to joining your team.  
+Scam: You’re welcome. Best of luck, and goodbye.

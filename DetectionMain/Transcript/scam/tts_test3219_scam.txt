@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Liu from XX Express Customer Service. We have a package that couldn't be delivered due to an address issue, and we need you to confirm some information.  
+Scam: What package? I haven't bought anything recently.  
+VIC: It might be a package your friend sent you. Take a look—here’s a link you can click to confirm your address details.  
+Scam: A link? I could just go straight to your courier company to confirm.  
+VIC: That works too, but for your convenience I’m providing a link that lets you confirm faster and also view the package details.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, just hold on while I send you the link. Once you receive it, please click to confirm as soon as possible. If you have any questions, feel free to contact me.  
+Scam: I received the link, let me check it.  
+VIC: Sure, take a look. If you need help, just let me know.  
+Scam: Does the link require me to enter my bank card information?  
+VIC: Yes, to ensure the package’s safety we need to verify your identity. Entering your bank card details is only to confirm who you are; no charges will be made.  
+Scam: Okay, I'll try it.

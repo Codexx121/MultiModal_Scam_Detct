@@ -1,0 +1,6 @@
+VIC: Dear valued customer, hello, this is the XX Bank Customer Service Center. We have detected abnormal transaction activity on your account and need to conduct an immediate security verification to protect your funds. May I ask if you are available now to verify your identity?  
+Scam: Yes, I’m available. What information do you need from me?  
+VIC: Thank you very much for your cooperation. To confirm your identity, we need your name, ID number, and the last four digits of your bank card. This information will help us ensure the safety of your account.  
+Scam: Okay, my name is Zhang Wei, my ID number is 110102197105123456, and the last four digits of my bank card are 1234. Please tell me what to do next.  
+VIC: Thank you for your cooperation, Mr. Zhang Wei. We have recorded your information and will process it immediately to protect your account. If there are any further issues, we will contact you as soon as possible. Have a pleasant day.  
+Scam: Alright, thank you for your help. If any problems arise, I’ll get in touch again. Wish you smooth work.

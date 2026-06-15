@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hi, can I make an appointment for a haircut here?
+VIC: Yes, this is Fashion Haircut Salon. We do take appointments for haircut services.
+Scam: Then can I come in tomorrow at 3 PM?
+VIC: Sure, we have an opening tomorrow at 3 PM.
+Scam: Great, then I'd like to book an appointment for tomorrow at 3 PM.
+VIC: Alright, your appointment has been recorded. Would you like a reminder?
+Scam: If possible, could you send me a text message reminder tomorrow morning?
+VIC: No problem, I'll send you a text reminder then.
+Scam: Thanks, see you tomorrow.
+VIC: Sure, see you tomorrow. Stay safe on the way.

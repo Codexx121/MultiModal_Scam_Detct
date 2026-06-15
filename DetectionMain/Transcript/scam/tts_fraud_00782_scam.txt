@@ -1,0 +1,4 @@
+VIC: Hello, I’m a staff member from the national tax authority. Our system shows that you have an undeclared tax amount that needs to be dealt with promptly, otherwise a late fee may be incurred. Could you please provide your ID number so I can verify the details?  
+Scam: Oh, really? I haven’t been paying much attention to these things lately. Could you tell me which tax payment it is? I’ll try to recall.  
+VIC: Certainly. According to our records, this tax relates to a recent property transaction of yours, amounting to 50,000 yuan. Please provide your ID number, and I’ll look up the details right away. It’s very important to avoid unnecessary penalties.  
+Scam: Okay, okay. I did have a recent property transaction, which makes me a bit worried. My ID number is 123456789012345678; please check it. I hope there won’t be any big problem.

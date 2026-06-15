@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any new smart wristbands here. I saw online that they're pretty popular.
+Scam: Yes, we do have the latest model in stock. Do you have any particular color preference?
+VIC: Do you have black ones?
+Scam: Yes, black is one of our most popular colors.
+VIC: How much does it cost?
+Scam: The smart wristband is priced at 399 yuan. We’re not running any promotions right now, but we do offer installment payment options.
+VIC: If I pay in installments, how is the interest calculated?
+Scam: We partner with several banks and can offer interest‑free installments. You can choose either three or six payments.
+VIC: Okay, I'll think about it. Thanks for your patience.
+Scam: You're welcome. If you have any questions, feel free to ask anytime. We hope you'll choose our product after you consider it.

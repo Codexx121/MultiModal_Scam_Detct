@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask about your massage services. I've heard they're great, right?
+Scam: Hello, yes, our massage services are very popular. When would you like to book?
+VIC: I'd like to see if there's any availability tomorrow afternoon.
+Scam: Tomorrow afternoon we have a slot between 3 p.m. and 5 p.m. Does that work for you?
+VIC: 3 p.m. is fine. How early should I arrive?
+Scam: We recommend arriving about fifteen minutes early so you can relax and get ready for the service.
+VIC: Okay, I'll be there at 3 p.m. tomorrow. Also, my friend wants to come too—can we book together?
+Scam: Of course, you both can enjoy the service together. I'll book a double massage for you at 3 p.m. tomorrow. Is that okay?
+VIC: Great, thank you. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a wonderful day.

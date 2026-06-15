@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Is your takeout service still operating normally?  
+Scam: Hi, Xiao Li. Our takeout service is running smoothly. How can I help you?  
+VIC: Great! I’d like to order your pickled fish. I’ve heard it’s delicious.  
+Scam: Yes, our pickled fish is very popular. If you order now, you can enjoy a 10% discount.  
+VIC: Awesome, I’ll place the order right away. By the way, what time do you start deliveries?  
+Scam: We start delivering at 11:00 a.m. and finish by 9:00 p.m. You can choose a convenient time.  
+VIC: Okay, I plan to order at noon. It should arrive in a little over an hour, right?  
+Scam: Yes, if you order at 12:00, it should arrive around 1:00. We’ll deliver it as soon as possible.  
+VIC: That’s great, thanks for the service. I’m looking forward to trying it.  
+Scam: You’re welcome. We look forward to your positive review. Enjoy your meal!

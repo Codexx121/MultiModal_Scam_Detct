@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I'm a customer service representative from the Rewards Mall. We've noticed that you have quite a few membership points in your account that haven't been used yet.
+Scam: Oh, really? I honestly haven't paid much attention to those points.
+VIC: Yes, the points can be redeemed for various products, such as electronics, household items, and more. It's a great deal.
+Scam: Are those points about to expire?
+VIC: That's right. Your points will expire at midnight tonight, and once they're reset to zero, they can no longer be used.
+Scam: I see. Let me take a look at what I can redeem then.
+VIC: Sure, you can log in to our Rewards Mall and browse the products you like. If you need any help, I can guide you online.
+Scam: Thanks, I'll take a look on my own first. I'll reach out if I have any questions.
+VIC: No problem, feel free to contact me anytime. I hope you find something you like.

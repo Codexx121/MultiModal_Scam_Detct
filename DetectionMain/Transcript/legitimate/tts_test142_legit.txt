@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, hi.
+VIC: Have you had dinner yet?
+Scam: Not yet, I'm just about to go eat. What do you feel like having?
+VIC: I'm in the mood for hotpot. How about we go to that new hotpot restaurant?
+Scam: Sure, I've heard that place is pretty good. Do you know the exact address?
+VIC: It's near the city center square. I'll look up the exact address and send it to you.
+Scam: Great, thank you. What time should we head over?
+VIC: How about 6:30? It shouldn't be too crowded then.
+Scam: Sounds good. See you at 6:30. See you on the way!

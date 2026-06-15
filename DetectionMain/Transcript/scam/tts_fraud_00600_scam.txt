@@ -1,0 +1,4 @@
+VIC: Dear customer, hello! This is the International Express Service Center. We have found that your package has been held by customs and we need you to provide identification information to verify your identity and pay the related fees. May I ask if you are able to handle this now?  
+Scam: Oh dear, what should I do? I do have a package recently, how did it get held? What information do you need? I'll just follow your instructions.  
+VIC: Okay, if you have any questions, you can contact us at any time. We will resolve your package issue as soon as possible. Have a nice day!  
+Scam: Thank you for your help, I’ll prepare the required information right away. Thanks for your effort, and take care of yourselves.

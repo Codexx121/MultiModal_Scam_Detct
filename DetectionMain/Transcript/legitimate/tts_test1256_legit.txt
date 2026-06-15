@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li, your residential property manager.
+Scam: Hello, Xiao Li, I'm Mr. Zhang from Building 3.
+VIC: Mr. Zhang, is there anything I can help you with?
+Scam: The water pipe in my apartment seems to be leaking a bit. Could you come take a look?
+VIC: Sure, Mr. Zhang. I'll send someone over to check it right away.
+Scam: Sorry to trouble you. It's already evening, so there's no rush.
+VIC: No problem at all. That's what we're here for. Would tomorrow morning work for you?
+Scam: Around 10 AM tomorrow would be fine.
+VIC: Alright, Mr. Zhang. We'll be there at 10 AM sharp tomorrow morning.
+Scam: Great, thank you. Goodbye.
+VIC: Goodbye, Mr. Zhang.

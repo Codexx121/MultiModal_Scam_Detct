@@ -1,0 +1,11 @@
+VIC: Hello, this is the property management of Qingyun Residential Community. I'd like to confirm the time for tomorrow morning's water and electricity maintenance with you.
+Scam: Hello, yes, this is the property management, right? Tomorrow morning works. What time exactly?
+VIC: Probably between nine and ten o'clock. It won't take up too much of your time.
+Scam: Alright, nine to ten o'clock. I'll be home.
+VIC: Great. If there are any special circumstances, we'll contact you in advance.
+Scam: Mm, got it. If there are any changes, just let me know ahead of time.
+VIC: Absolutely. We'll also try to arrive as early as possible so you won't have to wait long.
+Scam: That's good. Thank you.
+VIC: You're welcome. If you have any questions, feel free to call us anytime. We have dedicated staff handling this.
+Scam: Alright, see you tomorrow.
+VIC: See you tomorrow. Goodbye.

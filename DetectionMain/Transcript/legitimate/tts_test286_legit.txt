@@ -1,0 +1,10 @@
+VIC: Hello, this is a service representative from City Express. You have a package that needs to confirm the delivery address. Is that convenient?
+Scam: Hello, yes. I’m at home right now. Can you give me the package details?
+VIC: Sure. Your order number is a six‑digit code from 1 to 6. The package is coming from a distant city and is expected to arrive this afternoon. Do you need to change the delivery address?
+Scam: No, I’m at home all day, so just deliver it to the original address.
+VIC: Alright, I’ll arrange delivery to the original address. It should arrive between 2 p.m. and 4 p.m. Please stay home for a bit.
+Scam: Okay, got it. Thank you.
+VIC: You’re welcome. If you have any questions, feel free to contact me. My phone number is 138‑001‑380‑000.
+Scam: Okay, I’ll keep an eye on the call. Thanks for your service.
+VIC: No problem. Have a wonderful day. Goodbye.
+Scam: Goodbye.

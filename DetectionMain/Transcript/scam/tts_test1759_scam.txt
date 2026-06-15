@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, this is me. May I ask who you are?  
+VIC: Oh, Mr. Li, I’m a client manager at Tianan Bank. We’ve noticed your shop at Winton Market is doing well, so we’d like to recommend a low‑interest loan product specifically designed for small businesses. The maximum loan amount is up to 500,000 yuan, which could meet your expansion needs.  
+Scam: Oh, really? That sounds good. I’ve actually been thinking about expanding my business.  
+VIC: Great, Mr. Li! That’s exactly what we hoped to hear. To make the application process easier, you can click the link I’ll send you, download our official app, register, and fill out the required information. We’ll review it as soon as possible.  
+Scam: Okay, but how do I know you’re really a bank?  
+VIC: Rest assured, Mr. Li, we are a legitimate financial institution. You can verify us by searching the official Tianan Bank website. You can also add my WeChat; I’m available to answer any questions.  
+Scam: Alright, I’ll give it a try.  
+VIC: Excellent. I’ll send the link right away—please keep an eye out. If you have any questions, feel free to contact me. Wishing you great success in your business.  
+Scam: Thank you. Goodbye.

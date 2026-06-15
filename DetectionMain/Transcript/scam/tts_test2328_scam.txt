@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Happy Finance.  
+Scam: Hello, how can you help me?  
+VIC: We noticed you’ve been searching online for loan information recently, and we happen to have a loan product that would be perfect for you.  
+Scam: Oh, really? I do need some cash flow.  
+VIC: Yes, our loan product has fast approval, high limits, and very low interest rates. You only need to provide some basic personal information, and we can give you a pre‑approval.  
+Scam: Sounds good, but I need to know the exact terms.  
+VIC: Of course, just download our app and complete the registration, and we’ll immediately assess your credit limit.  
+Scam: Download an app? That sounds a bit inconvenient.  
+VIC: Not at all, it only takes a few minutes, and our app is very secure and won’t expose your personal data.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, here’s our download link—just click it to start the download.  
+Scam: Okay, I’ll download it right now.  
+VIC: If you have any questions, feel free to contact me. Thank you for your trust and support!  
+Scam: Thanks.

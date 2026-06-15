@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaomei, customer service from Food Court. We noticed you recently made a purchase with us, and we'd like to ask if you were satisfied with our service and dishes?
+Scam: Hello, it's okay, pretty good.
+VIC: That's great, thank you for your feedback. We've recently launched a few new items — would you be interested in giving them a try?
+Scam: New items? What do you recommend?
+VIC: Yes, for example, our signature dish, Pepper Chicken, and the newly launched Seafood Porridge — both are very popular.
+Scam: Sounds good, I'll give them a try next time I'm there.
+VIC: That's wonderful. If you have time, you can call us in advance to make a reservation so you can avoid waiting in line.
+Scam: Okay, I'll call ahead. Also, one more thing — the drink I ordered last time was a bit too sweet. Is it possible to adjust the sweetness?
+VIC: Of course, we offer sweetness adjustment. Next time you come, you can let us know your preference.
+Scam: Okay, thanks for your help. See you next time.

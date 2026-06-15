@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, this is BOC Online Customer Service. I'm Customer Representative Xiao Li. We’ve recently launched a special promotional offer—are you interested in hearing about it?
+Scam: What’s the promotion?
+VIC: We have a special investment product that promises a 10% annual return with very low risk. Would you like to learn more?
+Scam: Sounds good. How do I get involved?
+VIC: Great! You just need to download our dedicated software. I’ll send you a download link via SMS shortly. After you install it and complete registration, just give me your account details and I can handle the transaction for you.
+Scam: Okay, I’ll wait for your text.
+VIC: Sure, I’ll send it right away. Also, to ensure security, we recommend you add me on WeChat directly so we can communicate more easily.
+Scam: Alright, send me your WeChat.

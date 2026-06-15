@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, your package has arrived. Are you at home?  
+VIC: Yes, I'm at home. I just got in. Where did you leave it?  
+Scam: I left it in the guardroom. Can you come pick it up?  
+VIC: The guardroom, okay. I'll go get it right away.  
+Scam: Alright, hurry down. I'll be waiting here.  
+VIC: Sure, I'm going down now. Keep an eye on it so no one takes the wrong one.  
+Scam: No problem, rest assured. I'll be here waiting.  
+VIC: Thanks, I'll just put on my shoes and head down.  
+Scam: Got it. I'll be here. See you soon.

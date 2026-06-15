@@ -1,0 +1,3 @@
+VIC: Hello, I'm your bank's security officer. We've detected suspicious activity on your account and need to take immediate action to protect your assets. Could you please provide your ID number so we can verify your identity?  
+Scam: Oh, really? There's a problem with my account? That sounds serious. But I need to confirm, which bank are you with? I've been using Industrial and Commercial Bank of China recently.  
+VIC: Yes, I'm a security officer from ICBC. Because the situation is urgent, we're skipping the usual verification steps. To prevent further loss of your funds, please provide your ID number and bank card number right away, and we will freeze your account immediately.

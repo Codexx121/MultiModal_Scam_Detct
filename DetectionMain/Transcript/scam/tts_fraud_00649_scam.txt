@@ -1,0 +1,4 @@
+VIC: Dear customer, hello, this is the XX Bank Customer Service Center. We have detected abnormal transactions on your account and need to verify your identity immediately to protect your funds. May I ask if you are available to take a call now?  
+Scam: Ah, okay, I’m available now. Could you tell me what specific abnormal transaction it is? I haven’t really used this card lately.  
+VIC: Because your account security is very important to us, we will have a specialist contact you shortly to complete the identity verification. Thank you for your cooperation, and have a pleasant day!  
+Scam: Alright, thank you for the warning. I’ll keep an eye out for the call. However, could you let me know roughly when you’ll be contacting me? I’d like to schedule my time.

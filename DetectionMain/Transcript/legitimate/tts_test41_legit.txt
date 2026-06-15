@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your restaurant's specialty dishes and their prices.
+Scam: Our specialties are braised pork, steamed fish, and dry pot bullfrog. All are very affordable: braised pork is 35 yuan, steamed fish ranges from 40 to 60 yuan depending on size, and dry pot bullfrog is 50 yuan.
+VIC: Do you have any promotions?
+Scam: We currently have a set meal offer: a two‑person meal for just 150 yuan, which includes two main dishes and a dessert—great for couples or friends.
+VIC: Sounds good. What are your opening hours?
+Scam: We’re open from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+VIC: Okay, I plan to come on Saturday night at 7 p.m. Do I need to book a table in advance?
+Scam: Yes, Saturday nights are busy. I recommend booking ahead. I can reserve a table for two—does that work for you?
+VIC: Sure, that would be great.
+Scam: No problem, I’ve already booked it for you. Just come in when you’re ready. Anything else I can help with?
+VIC: No, thanks. See you then.
+Scam: Alright, see you then. Have a great day.

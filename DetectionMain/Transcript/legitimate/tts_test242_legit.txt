@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask about your take‑out service. What dishes do you offer?
+Scam: We have a variety of dishes, including Sichuan, Cantonese, Northeastern, and more. Which type would you like to learn about?
+VIC: I'd like to know about your Sichuan dishes, especially the spicy ones. Do you have any recommendations?
+Scam: Our water‑boiled fish and spicy hot pot are very popular. They’re spicy, numbing, and fragrant. If you like heat, you won’t be disappointed.
+VIC: Sounds great. What are the prices?
+Scam: The water‑boiled fish is 68 yuan per portion, and the spicy hot pot is 58 yuan per portion. Both are generous portions.
+VIC: Okay, I’d like to order one portion of water‑boiled fish and one of spicy hot pot. Can you deliver them to my home?
+Scam: Of course. We offer free delivery. Just give me your address and contact information, and we’ll arrange it right away.

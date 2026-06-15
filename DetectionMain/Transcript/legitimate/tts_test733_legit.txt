@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: I placed a delivery order with you, why hasn't it arrived yet?
+Scam: Please hold on a moment while I check your order.
+VIC: Okay, I'll wait for your update.
+Scam: Your order has been prepared and should arrive in about twenty minutes.
+VIC: Alright, I'll wait a bit longer.
+Scam: We’re very sorry—order volume has been high lately, so it may be a little slower.
+VIC: No problem, I understand.
+Scam: Thank you for your understanding. If you have any other questions, feel free to contact us.

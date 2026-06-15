@@ -1,0 +1,10 @@
+VIC: Hello, is that you?  
+Scam: Yeah, it's me. What's up?  
+VIC: Are you free tonight? Want to go see a movie?  
+Scam: A movie sounds good. Which one?  
+VIC: The new action film that just came out. I heard it's pretty exciting.  
+Scam: Sure, I like that kind of movie too. What time does it start?  
+VIC: The 7:30 showing. Can you get to the theater around 6:30?  
+Scam: I can. I'll leave at 6:20, should be there on time.  
+VIC: Great, see you then.  
+Scam: See you then. Pick a seat first, and I'll come find you when I arrive.

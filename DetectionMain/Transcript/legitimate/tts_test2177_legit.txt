@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I was wondering if you have any take‑out combo suitable for two people.
+Scam: Yes, we do. We have a two‑person combo that includes two main dishes, a soup, and a dessert—perfect for sharing.
+VIC: Sounds good. How much does that combo cost?
+Scam: The combo is 60 yuan. We’re currently running a promotion, so you can get 10% off.
+VIC: Great, I’ll order one. How long will it take to be delivered?
+Scam: Typically we deliver within thirty minutes of placing the order. If you order right now, it should arrive in about forty minutes.
+VIC: Okay, I’ll place the order now. By the way, can I add some drinks?
+Scam: Of course. We have a wide selection of drinks. Each drink adds 5 yuan to the bill.
+VIC: I’ll add two drinks, please. Thank you.
+Scam: Alright, your order has been recorded. The total is 70 yuan. It will arrive in about forty minutes. If you have any questions, feel free to contact us.

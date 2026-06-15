@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, this is you. Who are you?  
+VIC: Oh, Mr. Li, this is Zhang Ming, a client manager from the Bank of China. We’ve noticed that your company has a recent need for funds, so I’m calling to see if you might be interested in a loan.  
+Scam: A loan? I’m currently managing my cash flow well, so I don’t need one right now.  
+VIC: I understand. However, the loan product we’re offering right now is very attractive—low interest, fast approval, no collateral required. If you’re interested, I can give you a detailed explanation.  
+Scam: That sounds good, but I really don’t have any plans for that at the moment.  
+VIC: Mr. Li, could you add me on WeChat? I can send you the full loan information, and if you ever need it in the future, you can contact me directly. I won’t bother you otherwise.  
+Scam: Okay, send me your WeChat ID.  
+VIC: Sure, my WeChat ID is ZhangMing888. Add me and I’ll send you the details.  
+Scam: Alright, I’ve added you.

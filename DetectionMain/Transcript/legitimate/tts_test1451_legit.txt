@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, do you have any good barbers you could recommend?
+Scam: Of course, we have several very experienced barbers here. Which one would you like to book?
+VIC: Let me think, could you recommend one for me?
+Scam: Sure, I recommend a barber named Xiao Li. He's very skilled, and many customers are very satisfied with his work.
+VIC: That's great, I'd like to make an appointment. When is he available?
+Scam: Let me check. Xiao Li has an opening tomorrow afternoon from 3 to 5 PM. Would that time slot work for you?
+VIC: Sure, I'll take the 3 o'clock slot. Do I need to arrive early?
+Scam: No need, just arrive about ten minutes early so we can do some preparation first.

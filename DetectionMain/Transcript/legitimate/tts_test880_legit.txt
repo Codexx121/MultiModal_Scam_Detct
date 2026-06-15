@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello, I’m here.  
+VIC: Where are you?  
+Scam: I’m in front of the fruit shop, flashing my hazard lights.  
+VIC: Okay, let me check. Hang on a moment, I’ll be there right away.  
+Scam: Alright, stay safe.  
+VIC: Yeah, you too. See you in a bit.  
+Scam: See you soon.  
+VIC: I’m here. Where are you?  
+Scam: I’m still in front of the fruit shop. Did you see me?

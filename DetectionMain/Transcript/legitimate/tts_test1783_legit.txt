@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, is this Xiao Li?
+VIC: Yes, that's me. Who's calling?
+Scam: This is Xiao Wang from the property management office. I'm calling to confirm your home's water and electricity maintenance appointment.
+VIC: Oh, right. I remember I scheduled it for tomorrow morning.
+Scam: That's correct, tomorrow morning from nine to eleven. The technician will arrive at your home on time.
+VIC: Okay, I'll be home waiting. Also, about the hallway light I reported last time—when will that be fixed?
+Scam: We've already logged the hallway light issue. It's expected to be repaired sometime this week.
+VIC: Alright, thank you.
+Scam: You're welcome. Feel free to contact us anytime if you have any other questions.

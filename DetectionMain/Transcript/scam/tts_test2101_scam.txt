@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express in Beijing. Your package was accidentally lost during transit, and we are preparing compensation for you. Please cooperate with us.  
+Scam: Oh, really? What should I do?  
+VIC: Here's the situation: we need you to provide the recipient's name and phone number, as well as your bank card information, so we can transfer the compensation to your account.  
+Scam: Okay, how should I provide that information?  
+VIC: Just click the link we sent you and follow the prompts to fill in the required details.  
+Scam: Alright, I'll click the link right away.  
+VIC: Great. After you click the link, if you have any questions, feel free to contact me. My phone number is 400-168-168.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Wish you all the best. Goodbye.  
+Scam: Goodbye.

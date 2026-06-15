@@ -1,0 +1,12 @@
+VIC: Hello, may I speak to Mr. Li?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from XiaoDaiTong. We noticed you might have a cash‑flow need recently and wanted to see if you'd be interested in our low‑interest loan service.  
+Scam: Oh, I have been a bit tight on cash lately. What are your loan terms?  
+VIC: Our loan service is very simple and fast. You only need to provide some basic personal information to get quick approval. We don't require any collateral, and once approved, the funds are transferred within 24 hours.  
+Scam: Sounds good. What do I need to do?  
+VIC: It's very easy. Just click this link, fill in your personal details, and submit the application.  
+Scam: Okay, I'll give it a try. Is the link safe?  
+VIC: Absolutely safe. XiaoDaiTong is a legitimate financial institution and we guarantee the security of your information.  
+Scam: That's reassuring. I'll go ahead and apply now. Thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Good luck with your application, goodbye.  
+Scam: Okay, goodbye.

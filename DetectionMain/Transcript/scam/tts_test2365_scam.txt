@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Agricultural Bank.  
+Scam: Hi, how can you help me?  
+VIC: We recently launched a special loan product that offers quick disbursement, no collateral, and a very low interest rate. Would you be interested in learning more?  
+Scam: I do need some cash flow right now. Could you give me a detailed introduction?  
+VIC: Of course. This loan product is perfect for your needs. All you need to provide is some basic information, and we can approve it quickly. To make the application easier, you can click the link I send you, download our official app, and follow the instructions.  
+Scam: How do I know that link is safe?  
+VIC: It’s our official link and completely safe. Feel free to download it. If you have any questions after downloading, just contact me. To speed up the approval, you can also provide additional documents such as pay slips or property proof.  
+Scam: I’ll download it now. How do I contact you after downloading?  
+VIC: After you download the app, you can find my customer service number in the app and contact me directly, or you can add my WeChat. My WeChat ID is abcd1234, which makes communication even easier.  
+Scam: Okay, I’ll download it right away. Thank you.

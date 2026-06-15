@@ -1,0 +1,10 @@
+VIC: Hello, this is the Guangzhou Telecom Customer Service Center, I'm customer service representative Xiao Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: Your order shows a recent anomaly. Have you made any purchases on our platform lately?  
+Scam: I did buy something recently, but I haven't received any anomaly notice.  
+VIC: It could be a logistics issue. We need to verify your personal information and purchase records. Could you provide your order number?  
+Scam: Sure, the order number is 1234567.  
+VIC: Got it, let me check. Hmm, I found it. We now need you to cooperate with a short survey. Could you add me on WeChat? It will make further contact easier.  
+Scam: Okay, what's your WeChat ID?  
+VIC: My WeChat is XYZ123456. Add me as a friend, and we can continue the conversation there.  
+Scam: Alright, I'll add you.

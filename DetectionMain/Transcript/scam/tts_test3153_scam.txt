@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, what can I do for you?
+VIC: Hi, I’m a customer service representative from the courier company. We discovered that your package was lost during transit, and we can process a refund for you now.
+Scam: Really? That’s terrible. How do I get the refund?
+VIC: To ensure a smooth refund process, we need your bank card number and a verification code. We’ll transfer the refund directly to your account.
+Scam: Okay, my bank card number is six two two eight four eight zero zero zero zero zero zero zero zero zero.
+VIC: Got it, I’ve recorded it. I’ll now send a verification code to your phone—please check and let me know what it is.
+Scam: Okay, I received it. The verification code is one two three four five six.
+VIC: Thank you. We’ve completed the process; the refund will arrive within 24 hours. To prevent this from happening again, you can download our official app so you can track your package at any time.
+Scam: Okay, thanks for your help.
+VIC: You’re welcome. After you download the app, register an account, enter the invitation code “8888,” and you’ll also receive a new‑user coupon.
+Scam: Okay, I’ll download it.

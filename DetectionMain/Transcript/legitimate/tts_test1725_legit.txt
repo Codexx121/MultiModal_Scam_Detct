@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I've ordered from your restaurant a few times recently, and the food has been really great.
+Scam: Hello, I'm glad you enjoy our dishes. How can I help you?
+VIC: Well, I'm having a gathering with friends tomorrow evening, and I'd like to book a private room at your restaurant.
+Scam: Sure, what time tomorrow evening? And how many people will be joining?
+VIC: Around 6:30 PM, and there will be eight people in total.
+Scam: Alright, 6:30 PM, a private room for eight. That works. Let me note that down.
+VIC: Could you send me the menu in advance so I can take a look?
+Scam: Of course. I'll send the electronic menu to your email, and you can review it at your convenience.
+VIC: That's great, thank you. Also, does your restaurant have parking available?
+Scam: We have a parking lot behind the restaurant, and parking is free. You can park there directly when you arrive.

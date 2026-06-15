@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm Xiao Ming. I just moved here recently and was wondering if you could recommend any good restaurants nearby?
+Scam: Hmm, are you looking for Chinese food or Western food? Or do you have any specific taste preferences?
+VIC: Mainly Chinese food—Sichuan or Cantonese would be fine, preferably places with good reviews.
+Scam: Oh, I see. I’d recommend trying Lao Difang Sichuan Restaurant; the flavors are very authentic. There are also a few good Cantonese spots, like Si Ji Xuan.
+VIC: Sounds good. What are the typical opening hours for those places?
+Scam: They usually open at 11 a.m. and stay open until about 9:30 p.m. at the latest.
+VIC: Great, thanks for the suggestions. I’ll try to go this weekend.
+Scam: You’re welcome. Hope you enjoy your meals. If you need a reservation, you can call ahead—it’s more convenient.
+VIC: Will do. Thanks again, goodbye!
+Scam: Goodbye, have a pleasant weekend!

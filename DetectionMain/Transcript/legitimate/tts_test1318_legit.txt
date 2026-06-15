@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, what can I do for you?
+VIC: Oh, I was calling to ask — didn't you say you were moving a couple of days ago?
+Scam: That's right, I'm planning to move this weekend. Are you free?
+VIC: I'm free, definitely. Let me come by and see if I can help out.
+Scam: That would be great. My new address is Unit 3, Building 20, Xingfu Residential Community. Do you know how to get there?
+VIC: I have a rough idea, but send me the address anyway — I'm afraid I might not find it.
+VIC: Sure, I'll send it to you right away. By the way, what time will you come over?
+VIC: I'll probably get there around 10 a.m. Does that work for you?
+Scam: Ten o'clock is perfect — I should have most things packed up by then.

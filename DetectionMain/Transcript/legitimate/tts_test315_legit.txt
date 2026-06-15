@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management of your community. Your recent electricity bill is a bit high, and we’d like to confirm if there’s any issue.  
+Scam: Oh, hello. Actually, we’ve had more people at home lately, so the electricity usage has indeed gone up.  
+VIC: Got it, that’s fine. We’ll make a note of it. Is there any other service you need help with?  
+Scam: Well, I do have another problem. The water pipes at home have been leaking recently; could you take a look?  
+VIC: Sure, we’ll arrange for a maintenance technician to come by as soon as possible. What time works best for you?  
+Scam: Would around 4 p.m. tomorrow afternoon be okay?  
+VIC: Okay, 4 p.m. tomorrow afternoon. Our technician will arrive on time.  
+Scam: Thanks, I’ll wait for you.  
+VIC: You’re welcome. If you have any other questions, feel free to contact us. Goodbye.  
+Scam: Alright, goodbye.

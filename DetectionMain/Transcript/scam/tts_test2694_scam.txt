@@ -1,0 +1,10 @@
+VIC: Hello, this is a client manager from China Construction Bank. I have a special loan offer I'd like to recommend to you.  
+Scam: Oh, a loan? My finances are fine right now, so I don't need one at the moment.  
+VIC: Actually, this loan has a very low interest rate, a fast approval process, and a high limit—perfect for your current situation.  
+Scam: That sounds good. Could I get more details?  
+VIC: Of course. All you need to do is download our bank’s official app, register, and fill out some basic information. Our customer service team will then contact you to explain everything in detail.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! To make it easier for you, here’s a link that will let you download the app directly.  
+Scam: Alright, I'll download it right away.  
+VIC: Once you’ve finished downloading, remember to register with your phone number. If you have any questions, feel free to contact our customer service at any time.  
+Scam: Thanks for the recommendation.

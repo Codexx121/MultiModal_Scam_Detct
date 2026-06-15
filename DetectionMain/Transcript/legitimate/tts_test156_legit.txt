@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from the Smart Home Mall. I noticed that you browsed several smart locks on our platform earlier. I was wondering if you're still interested in learning more about them?
+Scam: Oh, really? I'm actually quite interested. Could you tell me more about them?
+VIC: Of course. Our latest smart lock not only supports fingerprint unlocking but can also be controlled remotely via your phone. It's perfect for someone like you who has a busy work schedule.
+Scam: That sounds good, but I'm not very familiar with these kinds of electronics. Would it be complicated to use?
+VIC: Don't worry at all. Our product is designed to be very user-friendly — even elderly people and children can easily get the hang of it. Plus, we provide a detailed user manual and video tutorials.
+Scam: I see. What about the price?
+VIC: We're currently running a promotion on this smart lock. The original price was 1,999 yuan, but now it's only 1,599 yuan, and we're also offering free installation.
+Scam: Hmm, that price is acceptable. Do you offer a warranty?
+VIC: We provide a two-year free warranty. If you encounter any issues during use, you can contact us anytime, and we'll resolve them as quickly as possible.
+Scam: Alright, I'll think about it then. I'll get back to you once I'm done with my busy schedule over the next few days.
+VIC: Sure, feel free to contact us anytime. We hope our product can bring you convenience. Have a great day, goodbye!
+Scam: Thanks, goodbye!

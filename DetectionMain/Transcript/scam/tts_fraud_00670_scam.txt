@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of the courier company. We found that there was an issue with your package during security inspection and need you to provide some information to help resolve it. May I speak with you now?  
+Scam: Hello, I'm at home and can talk. Could you please tell me what the specific problem is? I do have a package that’s currently being shipped.

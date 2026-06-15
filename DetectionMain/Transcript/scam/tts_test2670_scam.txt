@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from Happy Shopping Platform. There may be an issue with a recent purchase you made on our platform, and we need to address it for you. Are you available now?  
+Scam: Oh, really? I did buy some items recently. What's the problem?  
+VIC: Your order number 1668893 was lost in transit. We’re ready to process a refund for you, but we need your bank card information so we can transfer the money quickly.  
+Scam: Okay, how do I provide that information?  
+VIC: You can click the link we’ll send you to fill out the details—it's faster and more convenient. I’ll send the link right away.  
+Scam: Sure, I’ll check it later.  
+VIC: To ensure your funds are safe, we also need you to provide a verification code that will be sent to your phone shortly. Please let me know when you receive it.  
+Scam: Okay, I’ll check my phone later.  
+VIC: The verification code has been sent. Please check.  
+Scam: Got it. The code is 12345.  
+VIC: Thank you for your cooperation. We’ll process your refund as soon as possible. If you have any other questions, feel free to contact us.  
+Scam: Okay, thanks.

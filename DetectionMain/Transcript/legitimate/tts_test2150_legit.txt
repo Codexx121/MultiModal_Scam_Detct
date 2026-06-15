@@ -1,0 +1,11 @@
+VIC: Hello, is this a fast‑food restaurant?
+Scam: Hello, this is Delicious Fast Food. How can I help you?
+VIC: Um, I’d like to ask what your signature dishes are.
+Scam: Our signature dishes are Spicy Hot Pot and Soy‑Sauce Ribs, both very popular.
+VIC: Can I order a serving of the Soy‑Sauce Ribs?
+Scam: Of course. Would you like to place the order now?
+VIC: Yes, I’d like one serving of Soy‑Sauce Ribs and a vegetable salad.
+Scam: Alright, one serving of Soy‑Sauce Ribs and a vegetable salad. Do you need delivery?
+VIC: Yes, my address is near Tian Tan East Gate. Can you deliver there?
+Scam: Sure, it will arrive in about thirty minutes. Please place your order now and we’ll prepare it as soon as possible.
+VIC: Okay, thank you.

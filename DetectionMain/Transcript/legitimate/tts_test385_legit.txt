@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, who is this?
+VIC: I'm Li Ming. I saw your ad saying you offer furniture repair services and wanted to ask about it.
+Scam: Hello, Li Ming. We do provide furniture repair services. What piece of furniture do you need repaired?
+VIC: My bookcase is a bit wobbly; I'd like to see if it can be reinforced.
+Scam: That's fine; we handle that kind of situation often. Would you like to schedule a time?
+VIC: Is tomorrow afternoon okay?
+Scam: Tomorrow afternoon works. What time were you thinking?
+VIC: Is 3 p.m. okay?
+Scam: 3 p.m. works. What's the address?
+VIC: The address is 123 Xingfu Road.
+Scam: Got it. Tomorrow at 3 p.m., 123 Xingfu Road—we’ll be there on time. Anything you need to prepare in advance?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. If you have any other questions, feel free to contact us. See you tomorrow.

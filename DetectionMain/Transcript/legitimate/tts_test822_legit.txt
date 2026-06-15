@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I’d like to ask if you can reserve a table for tomorrow noon.  
+Scam: Yes, we can. How many people would you like to reserve for?  
+VIC: We’re a party of four, arriving around 12:30.  
+Scam: Got it. May I have your name, please?  
+VIC: My surname is Zhang, Mr. Zhang.  
+Scam: Thank you, Mr. Zhang. Your reservation for four people at 12:30 tomorrow noon has been confirmed.  
+VIC: Thanks. Also, do you have any vegetarian options?  
+Scam: Yes, we have a wide selection of vegetarian dishes. Do you have any particular preferences?  
+VIC: I’d like something light, not too greasy.  
+Scam: Understood. Our stir‑fry seasonal vegetables and cucumber salad are both great choices.  
+VIC: Okay, thanks for the recommendation.  
+Scam: You’re welcome. If you have any other questions, feel free to contact me. We look forward to your visit.

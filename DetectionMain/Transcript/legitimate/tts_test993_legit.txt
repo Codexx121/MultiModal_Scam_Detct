@@ -1,0 +1,11 @@
+VIC: Hello, this is Happy Restaurant. You had a reservation for 6:30 p.m. tonight; I just need to confirm it.  
+Scam: Hi, yes, I made the reservation.  
+VIC: Great. How many people will be in your party?  
+Scam: We’re four.  
+VIC: Understood. For a group of four, we’ll reserve a window seat so you can enjoy the beautiful night view.  
+Scam: Sounds good. We have some special dietary needs—can we let you know in advance?  
+VIC: Absolutely. Let me know any specific requirements, such as vegetarian, foods you need to avoid, or allergens, and I’ll note them.  
+Scam: One of my friends is allergic to seafood, and another is a vegetarian.  
+VIC: Got it. I’ll mark that in the notes to make sure no seafood is served and to prepare suitable dishes for your vegetarian friend.  
+Scam: Excellent. We’ll arrive on time.  
+VIC: Looking forward to your visit. If anything changes, feel free to contact us.

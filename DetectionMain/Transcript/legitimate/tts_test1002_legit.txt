@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who's this?
+VIC: I'm the one who visited your website yesterday and scheduled an appointment to view the house today. Are you the one handling the reception?
+Scam: Oh, right, right, you're the one who booked the 10 AM slot this morning, correct?
+VIC: Yes, that's right, 10 AM. I should be there by around 9:30. Is that okay?
+Scam: That's fine. When you arrive, just come in through the south gate and look for me.
+VIC: Got it, I'll remember that. The south gate, right?
+Scam: Yes, the south gate. Give me a call when you get here, and I'll be waiting for you.
+VIC: Alright, thank you. See you in a bit.
+Scam: See you soon. Drive safely.

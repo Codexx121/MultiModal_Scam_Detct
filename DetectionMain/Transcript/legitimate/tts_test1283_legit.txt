@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Lin. I saw a smartwatch on your store's website and would like to inquire about its specific features.
+Scam: Hello, Xiao Lin, I'm customer service representative Xiao Zhang. Which smartwatch are you referring to? We have several models of smartwatches, each with different features.
+VIC: It's the one featured on the homepage, the one with the black strap that can monitor heart rate and sleep.
+Scam: Sure, this watch does indeed have heart rate monitoring and sleep analysis functions. It can also track your steps and calories burned, making it perfect for those who care about their health.
+VIC: Sounds good. Is this watch waterproof? I usually enjoy swimming, so I'm wondering if I can wear it while swimming.
+Scam: This watch supports 50-meter water resistance, so it's fine for everyday handwashing and light rain, but we don't recommend wearing it while swimming, as prolonged submersion could potentially damage the precision components inside.
+VIC: I see. How is the battery life on this watch?
+Scam: The battery life is quite strong. A full charge can last about ten days, though the exact duration depends on how many features you have enabled.
+VIC: That's great. I was worried I'd have to charge it every day. Is this watch currently in stock?
+Scam: Yes, we have it in stock right now. If you place your order today, we can ship it out tomorrow.
+VIC: Great, I'll go ahead and place my order then. Thank you for the detailed introduction.
+Scam: You're welcome. If you have any other questions, feel free to reach out anytime. Happy shopping!

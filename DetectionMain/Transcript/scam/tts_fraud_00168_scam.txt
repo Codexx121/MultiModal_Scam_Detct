@@ -1,0 +1,6 @@
+VIC: Hello, this is the International Express Service Company. We have found that your package has been held at customs and you need to pay a clearance fee before we can continue delivery. Please tell me your full name and the package number so we can verify the information.  
+Scam: Hello, my full name is Li Ming, but I don’t remember the package number. Could you look it up? I do have a package being shipped recently.  
+VIC: Alright, Mr. Li Ming, I’ll check for you. Please hold on; I need you to provide some personal information to confirm your identity, including your date of birth and phone number. This will ensure the safety of the package.  
+Scam: Sure, my date of birth is May 12, 1992, and my phone number is 13512345678. However, I’m a bit worried—could there be any risk?  
+VIC: Mr. Li Ming, we have recorded your information and will verify and process it as soon as possible. If there are any issues, we will contact you. Thank you for your cooperation, goodbye.  
+Scam: Okay, thank you. I’ll wait for your message. If there’s any problem, I’ll get in touch. Goodbye.

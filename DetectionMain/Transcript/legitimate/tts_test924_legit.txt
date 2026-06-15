@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I work at the parcel station in your community, and I wanted to let you know that you have a package to sign for.  
+Scam: Hello, I just got home. I can come pick it up now.  
+VIC: Great, if it’s convenient for you, you can come right away. The parcel station is right next to the north gate of the community.  
+Scam: Next to the north gate, okay, I got it. I’ll be there in about ten minutes.  
+VIC: No problem, I’m here right now. Come over.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Call me when you arrive so I can help you locate the package.  
+Scam: Sure, I understand, thanks.  
+VIC: No need to thank me, drive safely.  
+Scam: Okay, goodbye.

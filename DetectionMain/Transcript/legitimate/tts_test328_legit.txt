@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hi  
+VIC: How is the beef noodle soup at your shop?  
+Scam: Our beef noodle soup is very popular. The broth is flavorful and the beef is stewed until tender; many customers say it's delicious.  
+VIC: What’s the price?  
+Scam: The beef noodle soup is twenty yuan a bowl.  
+VIC: Do you have any promotions right now?  
+Scam: Yes, you can get a 10% discount when you order now, and if you spend fifty yuan you’ll receive a free side dish.  
+VIC: Okay, I’ll come by this afternoon.  
+Scam: Sounds good, see you this afternoon.

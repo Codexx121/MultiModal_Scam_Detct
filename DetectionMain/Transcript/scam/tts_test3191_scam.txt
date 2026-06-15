@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li. Did you previously purchase a product on our platform?  
+Scam: Yes, I did. Is there a problem?  
+VIC: Actually, our system shows that the product you bought has an upgraded version with more powerful features and a better price.  
+Scam: Oh, really? How do I purchase it?  
+VIC: Yes, just click this link and follow the prompts.  
+Scam: Okay, I’ll do it right now.  
+VIC: Wait, to ensure your account’s security, we need you to provide your bank card number and verification code so we can verify your identity.  
+Scam: Fine, the card number is 6259001, I’ll check my phone for the verification code.  
+VIC: Got it, have you received the code?  
+Scam: Yes, it’s 6666.  
+VIC: Thank you, we’ll process your order as soon as possible. If you have any questions, feel free to contact me.

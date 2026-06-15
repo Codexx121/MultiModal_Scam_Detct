@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hmm, hello. Is there something you need?
+VIC: I saw you posted a rental listing on 58.com. Is it a house in a seaside community?
+Scam: Yes, it’s a one-bedroom, one-bathroom apartment in a seaside community, still available. When would you like to come by?
+VIC: I can come next Wednesday. Does that work for you?
+Scam: Sure, how about around 10 a.m. on Wednesday?
+VIC: That sounds good. I’ll be there around 10 a.m. on Wednesday.
+Scam: Alright, I’ll be waiting for you at the entrance of the community.
+VIC: Okay, thanks. See you Wednesday.
+Scam: No problem. See you Wednesday.

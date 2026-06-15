@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, yes, who is this?  
+VIC: I'm a client manager from Shenzhen Bank. I have a very favorable loan product to recommend—interest as low as 0.3%, which is perfect for small‑business owners like you.  
+Scam: Oh, a loan. I have enough cash right now, so I don’t need that at the moment.  
+VIC: That’s great, but if you ever need it in the future, you might consider our bank’s product. By the way, could you add me on WeChat? You can consult me anytime about any financial questions.  
+Scam: Adding on WeChat? That’s a bit awkward; we don’t know each other well.  
+VIC: No worries, I’m very professional and won’t cause you any trouble. Just add me—my WeChat ID is szbankmanager. Does that work for you?  
+Scam: Alright, I’ll add you.  
+VIC: Excellent, you’re very straightforward. Once you add me, I’ll send you some information about our bank’s products. Feel free to ask me anything you don’t understand.  
+Scam: Okay, thank you.

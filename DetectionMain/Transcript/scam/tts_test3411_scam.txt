@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello, what's up?  
+VIC: Hi, I'm Xiao Liu, a customer service representative from Huaxia Bank. We're currently promoting a low‑interest loan product and I was wondering if you might have a need for funds?  
+Scam: Oh, a loan? I actually do have a bit of cash flow needs right now.  
+VIC: That's great! This loan product is perfect for you—no collateral, quick approval, and low interest. You can start by applying for a pre‑screening on our official website; it's very simple.  
+Scam: How do I apply for the pre‑screening?  
+VIC: Just click this link and fill in some basic information; our system will automatically review it.  
+Scam: Okay, I'll give it a try.  
+VIC: By the way, it's best to use your phone for this—it’s more convenient. Also, remember to follow our WeChat official account for more offers.  
+Scam: The WeChat official account?  
+VIC: Yes, we frequently post special promotions there. Once you follow, you’ll stay up to date.  
+Scam: Alright, I’ll follow it.

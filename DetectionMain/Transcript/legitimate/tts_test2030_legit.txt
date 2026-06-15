@@ -1,0 +1,10 @@
+VIC: Hello, hi there.  
+Scam: Hello, what's up?  
+VIC: I'm at that intersection and I can't find the way.  
+Scam: Oh, which intersection is it?  
+VIC: The one right in front of the big supermarket.  
+Scam: Got it, just wait a moment—I’ll be there right away.  
+VIC: Okay, thanks, I’ll wait for you.  
+Scam: No problem. Traffic might be a bit heavy, so give me about ten more minutes.  
+VIC: Sure, no rush. Drive safely.  
+Scam: You too, see you soon.

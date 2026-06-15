@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask if you offer pick‑up and drop‑off services here?  
+Scam: Hello, we do offer pick‑up and drop‑off services. Where would you like to be picked up?  
+VIC: I’m at the train station and need to go to the Sunshine Hotel in the city center. How much would that cost?  
+Scam: From the train station to the Sunshine Hotel in the city center, it’s about 50 yuan. The exact price will be shown on the platform.  
+VIC: Okay, do you have luxury vehicles?  
+Scam: Yes, we have luxury models such as Mercedes and BMW. They’ll be a bit more expensive; you can see the details on the platform.  
+VIC: I’ll book a BMW. How long will it take to arrive?  
+Scam: If you book a BMW, it should arrive at the train station in about twenty minutes.  
+VIC: Alright, I’ll book it now.  
+Scam: Sure, you can book it on the platform. I’ve already reserved a car for you.

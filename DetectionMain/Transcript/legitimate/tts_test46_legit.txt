@@ -1,0 +1,16 @@
+VIC: Hello, I'm a customer service representative from the online education platform you contacted about our programming courses the day before yesterday.  
+Scam: Oh, hello, yes, I'm quite interested in programming.  
+VIC: That's great. We currently have a beginner programming class starting soon. Would you like to hear more about it?  
+Scam: Sure, sure. How is the course structured?  
+VIC: The classes are held live online every Tuesday and Thursday from 7 pm to 9 pm, lasting three months. Recordings are available for you to review at any time.  
+Scam: Sounds good. How much does it cost?  
+VIC: The regular price is 3,600 CNY, but you can enroll now with an early‑bird discount for only 2,800 CNY.  
+Scam: That price is acceptable. What do I need to prepare to sign up?  
+VIC: You’ll need a computer with internet access and the learning software we recommend. We’ll provide all the other materials and guidance.  
+Scam: Okay, how do I register?  
+VIC: Add me on WeChat and I’ll send you the registration link and more course details.  
+Scam: Sure, what’s your WeChat ID?  
+VIC: The WeChat ID is 0000000000, add me and we can discuss further.  
+Scam: Got it, I’ll add you, thanks.  
+VIC: You’re welcome. Looking forward to seeing you in the class. Goodbye.  
+Scam: Goodbye.

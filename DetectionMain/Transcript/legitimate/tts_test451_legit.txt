@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to book a table for two tomorrow at 6 p.m.
+Scam: Sure, which seating would you prefer—by the window or inside?
+VIC: A window seat would be better.
+Scam: Got it, I've reserved a window seat for you. May I have your name, please?
+VIC: My name is Li Hua.
+Scam: All right, Mr. Li Hua, we'll have everything ready for you at 6 p.m. tomorrow.
+VIC: Thank you. I'd also like to know what your specialty dishes are.
+Scam: Our specialties are braised pork, steamed fish, and sour cabbage fish—all very popular.
+VIC: Sounds good, I'll go with those dishes.
+Scam: Done, those dishes are now on your order. If anything changes, just let us know.
+VIC: Okay, thanks for your help. Goodbye.
+Scam: You're welcome. Have a pleasant dining experience. Goodbye.

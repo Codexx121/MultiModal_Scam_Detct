@@ -1,0 +1,14 @@
+VIC: Hello, how are you?  
+Scam: Hello, how can I help you?  
+VIC: I just placed an order on your website for an air purifier and would like to confirm the shipping date.  
+Scam: Sure, could you please provide your order number so I can check?  
+VIC: The order number is 2023040506.  
+Scam: One moment, let me look it up… Okay, your order has been processed and is expected to ship out tomorrow morning.  
+VIC: When can it be delivered then?  
+Scam: Typically, delivery occurs within two to three days after shipping, though the exact timing may vary slightly depending on logistics.  
+VIC: Okay, thanks. I also have another question—do you offer installation services? Can I schedule one?  
+Scam: Absolutely, we provide on‑site installation. You can choose a convenient time and I’ll book it for you.  
+VIC: Is 3 p.m. on Saturday convenient?  
+Scam: 3 p.m. on Saturday works. I’ll schedule it in the system and an installer will contact you to confirm the details.  
+VIC: Okay, thank you.  
+Scam: You’re welcome. If you have any other questions, feel free to ask. Have a great day!

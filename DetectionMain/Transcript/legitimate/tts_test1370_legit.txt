@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I just moved into a new residential community and I'd like to learn about some of the property management service policies. Could you help answer some questions for me?
+Scam: Hello, Xiao Zhang. I'm Xiao Li from the Property Management Service Center. How can I help you?
+VIC: I'd like to know, if something in my home needs repair, like a leaking water pipe, what should I do?
+Scam: You can call our service hotline at any time, and we will send professional maintenance personnel to your home. If it's an emergency, we also provide 24-hour emergency repair services.
+VIC: What if I discover a leak at around ten in the evening? Would someone still be able to come?
+Scam: Of course. We have staff on duty 24 hours a day, so you can contact us at any time.
+VIC: Alright. What if I just have some questions to ask and it's not an urgent repair? Can I come to the property management office during the day?
+Scam: Yes, you can. Our working hours are from 9 a.m. to 5 p.m. You can come to the office during that time to ask your questions.
+VIC: Would it be okay if I come by around ten tomorrow morning?
+Scam: Of course. We'll be in the office waiting for you at ten tomorrow morning. Any questions you have can be resolved in person.

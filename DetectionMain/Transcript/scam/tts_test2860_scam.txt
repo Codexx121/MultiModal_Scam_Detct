@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaolin, a client manager from Ningbo Bank. We recently launched a new credit loan product with an interest rate as low as 0.23%. Are you interested in learning more?  
+Scam: Oh, really? I do need some funds for a short-term cash flow. Could you give me more details?  
+VIC: Of course. This product is ideal for temporary cash flow needs—no collateral, simple paperwork, fast approval. You can simply download our official app, register, fill in the required information, and apply quickly.  
+Scam: Download the app? Is that app safe?  
+VIC: Absolutely safe. We are a legitimate bank, and the app undergoes proper review. You can use it with confidence. To make it easier for you, I can send you a link that you can click to download directly.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, just hold on a moment—I’ll send it over right away. Also, if you encounter any issues during the application process, feel free to contact me. My phone number is 133-1234-56.  
+Scam: Thank you.  
+VIC: You're welcome. Good luck with your application, and if you have any other needs, feel free to reach out anytime. Goodbye!  
+Scam: Goodbye!

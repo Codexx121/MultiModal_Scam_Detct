@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiao Li from the loan department at China CITIC Bank. We have a low-interest loan product tailored for your company’s employees, with an interest rate of 0.25% and a pay‑interest‑first, principal‑later structure. Would you like to learn more?  
+Scam: Hello, I don’t have any plans to take out a loan right now.  
+VIC: I understand. However, this loan product is truly very favorable. If you ever need it in the future, you might want to consider it. Would you like me to add you on WeChat so we can stay in touch?  
+Scam: Don’t add me on WeChat. If I ever need it, I’ll find you myself.  
+VIC: Okay, you can note my phone number. Feel free to call me whenever you need. It’s 13800138000.  
+Scam: Okay, I got it. Thank you.  
+VIC: You’re welcome. I’ll just record your information on my end. Contact me anytime if you need anything. Have a great day, goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management office. I'm calling to inform you that the neighborhood will be undergoing comprehensive landscaping maintenance tomorrow, which may affect your parking space. Would it be convenient for you to come and move your car?
+Scam: Oh, okay. What time tomorrow roughly?
+VIC: From 9 to 11 in the morning. We'll have staff at the entrance to guide you during that time. If that's not convenient, you can also come earlier or a bit later.
+Scam: Then I'll try to come as early as possible so I don't hold up your work.
+VIC: Great, thank you so much. Also, the weather has been dry lately, so please be mindful of fire safety at home. If you need any help, feel free to contact the property management anytime.
+Scam: Okay, I'll be careful. Thanks for the reminder.
+VIC: You're welcome. That's what the property management is here for. If you have any other questions, just give us a call anytime.
+Scam: Okay, I will. See you tomorrow then.
+VIC: See you tomorrow. Drive safely.
+Scam: Okay, goodbye.

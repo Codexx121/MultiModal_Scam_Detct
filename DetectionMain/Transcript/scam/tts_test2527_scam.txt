@@ -1,0 +1,11 @@
+VIC: Hello, this is Li Ming, a loan advisor from Industrial and Commercial Bank of China.  
+Scam: Hi, what can I do for you?  
+VIC: Our bank has recently launched a low‑interest loan product that's ideal for working‑capital needs or large purchases. Would you be interested in learning more?  
+Scam: Sure, I do need some funds right now.  
+VIC: Great! This loan is unsecured, no collateral required, and the approval process is fast—you just need to fill out the application online.  
+Scam: How do I apply?  
+VIC: It’s very simple. Just click the link, enter your basic information, and we’ll review it as soon as possible.  
+Scam: Can I trust you?  
+VIC: Absolutely. We’re a legitimate state‑owned bank, so you can rest assured. If you have any questions, feel free to call our customer service hotline.  
+Scam: Okay, I’ll give it a try. Thank you.  
+VIC: You’re welcome. If you need anything, just let me know. Good luck with your application. Goodbye.

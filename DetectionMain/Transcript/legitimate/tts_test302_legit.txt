@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your housekeeping services, especially the cleaning service.
+Scam: Of course. Our cleaning service includes daily cleaning, deep cleaning, and pre- and post-move cleaning. Which one do you need specifically?
+VIC: I'm moving soon and would like to know about the deep cleaning service before the move.
+Scam: The pre-move deep cleaning includes cleaning every corner of the house, thoroughly cleaning the kitchen and bathroom, etc. Our pricing is based on the size of the house, roughly around 500 yuan.
+VIC: That price sounds reasonable. How long do I need to book in advance to arrange it?
+Scam: Typically, we can arrange a service within three to five days. You can choose a specific time, and we will try to accommodate your needs.
+VIC: Okay, I plan to book for next Wednesday. Is that possible?
+Scam: Wednesday works. We will arrive at your home at 9 a.m. on the day of the appointment. If anything changes, we will contact you in advance.
+VIC: Thank you for your help. I look forward to your service.
+Scam: You're welcome. If you have any questions, feel free to contact us. Good luck with your move.

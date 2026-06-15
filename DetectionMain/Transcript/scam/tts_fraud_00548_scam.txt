@@ -1,0 +1,11 @@
+VIC: Hello, this is the Social Security Center. We have detected abnormal usage of your social security account. May I confirm if you are the account holder?
+
+Scam: Hello, yes, I am the account holder. What’s wrong with my social security account?
+
+VIC: There have been several suspicious transactions on your account recently. To ensure its security, we need to verify some information. May I have your full name and ID number?
+
+Scam: Really? That sounds serious. Okay, my name is Zhang Wei, and my ID number is 110102198205213456. Do you need any other information?
+
+VIC: Thank you for your cooperation. We have recorded your information and will address the issue as soon as possible. Please keep your line open in case further confirmation is required. Have a pleasant day!
+
+Scam: Okay, thank you for your help. I hope the problem can be resolved quickly.

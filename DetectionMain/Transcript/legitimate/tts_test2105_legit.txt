@@ -1,0 +1,14 @@
+VIC: Hello?  
+Scam: Hello, how can I help you?  
+VIC: Hi, I’d like to ask whether you have any small apartments suitable for two people.  
+Scam: Yes, we have several different layouts. What specific information would you like to know?  
+VIC: I’d like to know the rent, and also whether the surrounding transportation is convenient—are there any subway stations nearby?  
+Scam: The rent ranges from 3,000 to 4,000 yuan per month depending on the layout. As for transportation, there is a subway station within walking distance—about a ten‑minute walk from the apartment.  
+VIC: That sounds good. Are there supermarkets or convenience stores nearby?  
+Scam: Yes, there are two convenience stores within a five‑minute walk, plus a large supermarket—everything is very convenient.  
+VIC: Great, when can I come to view the place?  
+Scam: You can choose a convenient time. We have staff on duty from 9 a.m. to 6 p.m. every day, so you can book a specific time in advance.  
+VIC: I’m planning to come tomorrow at 3 p.m. Is that possible?  
+Scam: Yes, I’ll schedule a viewing for you at 3 p.m. tomorrow. Please remember to bring your ID for registration.  
+VIC: Okay, thank you. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and have a great day.

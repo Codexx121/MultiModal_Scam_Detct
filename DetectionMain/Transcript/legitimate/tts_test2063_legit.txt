@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your delivery service.  
+Scam: Hello, I'm a customer service representative. How can I help you?  
+VIC: I'd like to know the latest time you can deliver.  
+Scam: We can deliver up until 10:00 PM.  
+VIC: What if I place an order at 10:15 PM?  
+Scam: If you order at 10:15 PM, we may not be able to guarantee a delivery time; we recommend ordering before 10:00 PM.  
+VIC: Okay, I'd like to order a beef fried rice and a Kung Pao chicken today, is that possible?  
+Scam: Of course, both dishes are specialties at our restaurant. Please hold on while I place the order for you.  
+VIC: Alright, thank you.  
+Scam: You're welcome. Your order has been successfully submitted and will arrive in about half an hour. Would you like me to add any notes?  
+VIC: No, that's all, thank you.  
+Scam: Very well, enjoy your meal. Goodbye!

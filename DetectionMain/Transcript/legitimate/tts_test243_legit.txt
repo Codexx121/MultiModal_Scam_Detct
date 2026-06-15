@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I just placed an order for a piece of clothing on your website, but I can't see the order details. Could you check it for me?  
+Scam: Hello, Xiao Zhang, this is customer service Xiao Li. Sure, please tell me your mobile number and I'll look it up.  
+VIC: Okay, my mobile number is 1301234567.  
+Scam: Got it, one moment while I check... Found it. Your order number is 1234567, and you purchased a blue men's T‑shirt.  
+VIC: Yes, that's the one. When will it be shipped?  
+Scam: We will arrange shipment within 24 hours after the order is confirmed. Usually you'll receive the goods within three to five business days.  
+VIC: Okay, what if I don't receive it by then?  
+Scam: If you haven't received the product within the estimated time, you can contact our customer service at any time. We'll check the logistics information for you, and if there's indeed an issue, we'll resolve it as quickly as possible.  
+VIC: Can I get an invoice?  
+Scam: Of course. You can choose to issue an electronic invoice on the order detail page, or contact our customer service after receipt and we'll handle it for you.

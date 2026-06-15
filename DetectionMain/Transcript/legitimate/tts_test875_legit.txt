@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Are you ready over there? I’ll be about fifteen minutes away from your place.
+Scam: Okay, we’ll tidy things up right away. Just come up when you arrive.
+VIC: Sure, I’ll call you to confirm when I get there.
+Scam: Got it, drive safely.
+VIC: Yeah, you take care too, don’t rush.
+Scam: Alright, just come straight up when you arrive.
+VIC: Okay, see you in a bit.
+Scam: Bye.

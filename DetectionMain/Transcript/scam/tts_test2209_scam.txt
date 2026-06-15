@@ -1,0 +1,11 @@
+VIC: Hello, this is the Credit Department of Industrial and Commercial Bank of China.  
+Scam: Hello, what can I help you with?  
+VIC: We've recently launched a special loan product with a great promotion. Are you interested in learning more?  
+Scam: A loan? I'm a bit short on cash right now.  
+VIC: This loan requires no collateral, has fast approval, and offers a very favorable interest rate.  
+Scam: Sounds good. How do I apply?  
+VIC: Just download our official app, follow the instructions to fill in your information, and you can apply quickly.  
+Scam: Download the app, is it safe?  
+VIC: Absolutely, our app is officially certified and very secure. Feel free to use it.  
+Scam: Okay, I'll give it a try.  
+VIC: Thank you for your trust. If you have any questions, you can contact me anytime. Wish you a smooth application.

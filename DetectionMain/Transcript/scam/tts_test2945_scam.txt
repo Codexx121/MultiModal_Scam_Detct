@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li, a loan advisor from Rural Commercial Bank. Based on your credit record, you qualify for our low-interest loan program, with a maximum amount of 500,000. Would you like to learn more?  
+Scam: Oh, a loan? I'm doing fine at the moment, so I don't need one right now.  
+VIC: I see. However, the bank's loan rates are very favorable right now, and the process is simple—it only takes a few minutes to complete the application. Would you really consider finding out more?  
+Scam: Alright, I'll listen.  
+VIC: Great, you just need to download our official app and fill in the required information, and a representative will contact you for further review.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is nationally certified; you can search for our official name in the app store to download it.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. If you encounter any issues during download or use, feel free to contact me. My phone number is 13800138000. Wish you all the best!  
+Scam: Thank you, I will get in touch.

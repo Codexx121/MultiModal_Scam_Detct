@@ -1,0 +1,8 @@
+VIC: Hey, where are you right now?  
+Scam: I just arrived at the subway station, what about you?  
+VIC: I'm near the library. Come over and meet me at the library entrance.  
+Scam: Okay, I'll be there right away, about ten minutes from now.  
+VIC: Got it, be careful on the way. I'll wait for you at the library entrance.  
+Scam: Sure, it won't take long. Find a spot to sit while you wait.  
+VIC: Alright, hurry over. I'll wait so we can go eat together.  
+Scam: Will do, I'll speed up. See you soon.

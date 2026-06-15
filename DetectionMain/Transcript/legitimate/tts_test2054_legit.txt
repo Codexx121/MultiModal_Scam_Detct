@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask about your restaurant's specialty dishes, if that's okay.
+Scam: Of course. Our recommended specialties are spicy hot pot, steamed sea bass, and dry pot bullfrog, all very popular.
+VIC: Sounds good. How much are those dishes?
+Scam: The spicy hot pot is 60 yuan, the steamed sea bass is 80 yuan, and the dry pot bullfrog is 70 yuan.
+VIC: Okay, I'd also like to know your opening hours.
+Scam: We open at 10 a.m. every day and close at 10 p.m.
+VIC: If I want to come now, do I need to reserve a table?
+Scam: It's not very busy at this time, so you can just come straight over. If you plan to come later, we recommend booking in advance to avoid waiting.
+VIC: All right, thank you for your help.
+Scam: You're welcome, we look forward to your visit.

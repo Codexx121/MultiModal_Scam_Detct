@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Are you free today?
+Scam: I am, what's up?
+VIC: I want to check out that newly opened coffee shop. Want to go together?
+Scam: Sure, I heard their coffee is good too. What time?
+VIC: Is 3 PM okay?
+Scam: Works for me, see you at three.
+VIC: Where should we meet?
+Scam: Right at the coffee shop entrance. I'll send you the address.
+VIC: Got it, I'll call you when I arrive.
+Scam: Okay, take care on the way.

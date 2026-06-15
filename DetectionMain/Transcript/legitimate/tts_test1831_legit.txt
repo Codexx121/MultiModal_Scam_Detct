@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I’d like to ask if you have any household air purifiers available here.  
+Scam: Hi, Xiao Li. Yes, we do. We have several models of air purifiers. How large is your home?  
+VIC: My house is about 40 square meters, mainly for the living room, and I’d like it to remove formaldehyde if possible.  
+Scam: Sure. We have a model called A1 that’s suitable for a 40-square-meter space and it’s specifically equipped with formaldehyde removal, so it’s a great fit.  
+VIC: How much does this one cost?  
+Scam: The A1 model is priced at 2,500 yuan. We’re currently running a promotion, so you can get a 10% discount.  
+VIC: Sounds good. Can it be delivered tomorrow?  
+Scam: Yes, just give me a detailed address and we can arrange delivery for tomorrow.  
+VIC: Okay, the address is No. 33 Hongqi Road, phone number 13800138000.  
+Scam: Got it. I’ve noted that down. We’ll arrange delivery tomorrow. Is there anything else you’d like to ask?

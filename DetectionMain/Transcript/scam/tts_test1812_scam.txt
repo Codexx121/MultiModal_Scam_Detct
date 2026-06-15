@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from the Channel Department of Guangfa Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We’re running a special promotion for corporate customers right now. I was wondering if your company has any funding needs lately?  
+Scam: Hmm, we’ve been a bit tight recently, but I’m not sure how reliable this promotion is.  
+VIC: The promotion is completely reliable; many corporate clients have already applied successfully. I can send you a link that details the offer and the application process.  
+Scam: Send me the link, I’ll take a look.  
+VIC: Sure, I’ll text you a link in a moment; just click it to see the full information.  
+Scam: Okay, I’ll wait.  
+VIC: By the way, to ensure your information’s security, you’ll need to enter a verification code after clicking the link. I’ll give you the code over the phone.  
+Scam: Got it, thank you.

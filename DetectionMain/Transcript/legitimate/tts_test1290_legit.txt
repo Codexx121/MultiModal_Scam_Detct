@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your fitness classes. Do you offer personal training services?
+Scam: Yes, we do. Our personal training service is very popular. We can customize a training plan based on your physical condition and fitness goals.
+VIC: That sounds great. Do I need to book in advance?
+Scam: Yes, to ensure we can provide you with the best service, we recommend booking in advance. You can let me know a time that works for you, and I'll help you arrange it.
+VIC: Sure, would next Friday at 3 PM work?
+Scam: Friday at 3 PM works. I'll book the session for you. Please remember to bring your workout gear when you come.
+VIC: Got it, thanks for your help.
+Scam: You're welcome. We look forward to seeing you. If you have any questions, feel free to contact us anytime. Goodbye!

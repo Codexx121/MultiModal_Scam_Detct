@@ -1,0 +1,9 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, sorry to bother you right now. The meal you ordered earlier has run into a small issue on the restaurant’s end, so it might be delivered a little later. Would that be okay?  
+Scam: Oh, I see. A little delay is fine. How long will it take to arrive?  
+VIC: Hmm, it should be about another forty minutes. I’m really sorry for the inconvenience.  
+Scam: No problem, I’ll wait a bit. Thanks for your hard work.  
+VIC: Thank you so much for your understanding. We’ll handle it as quickly as possible. If you have any other questions, feel free to contact me.  
+Scam: Okay, thanks. I won’t bother you any further. Goodbye.  
+VIC: Goodbye, have a wonderful day!

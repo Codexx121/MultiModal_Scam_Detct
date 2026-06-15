@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: Hi, I'm Xiao Zhang from the Credit Department at Huaxia Bank. We currently have a very attractive loan product with a limit of up to 300,000 yuan and very low interest rates. Do you have any funding needs at the moment?  
+Scam: Oh, let me see. Is there anything special about it?  
+VIC: Of course. This product is specifically designed for high‑quality clients. The approval process is fast, and the funds can be disbursed quickly. All you need to do is provide some basic information. If you're interested, you can scan the QR code I sent you, which contains a detailed introduction to our product.  
+Scam: Okay, I'll scan it and take a look.  
+VIC: Great! After you scan, you can submit your information directly on the page. If you have any questions, feel free to contact me at any time.  
+Scam: Hmm, I see the page. What documents are required for this loan?  
+VIC: It's very simple. You just need to provide ID verification, proof of employment, and bank statements. Once we approve your application, the funds can be disbursed as soon as the same day.  
+Scam: Alright, I'll give it a try.

@@ -1,0 +1,10 @@
+VIC: Hey, have you arrived yet?  
+Scam: Oh, I just got here. Where are you?  
+VIC: I'm waiting for you at the subway exit. Why haven't I seen you yet?  
+Scam: I just got out of the station, probably almost there. Look to your left.  
+VIC: Okay, I see you. Hurry over.  
+Scam: Alright, I'll be right there.  
+VIC: How have you been lately? Is work going smoothly?  
+Scam: It's fine, just a bit busy. How about you?  
+VIC: Same here, been working overtime a lot, a bit tired.  
+Scam: Then take care of yourself and don't overwork.

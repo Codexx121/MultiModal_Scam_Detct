@@ -1,0 +1,18 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Is the little apartment above your shop for rent?  
+Scam: Yes, it is for rent. Do you need it?  
+VIC: Not right now; I'm just asking for a friend.  
+Scam: Oh, so is your friend planning to live there alone or share it?  
+VIC: He intends to live there himself, but wants to see the place first.  
+Scam: Sure. When would be convenient for your friend to come see it?  
+VIC: Could it be this weekend?  
+Scam: This weekend works. What time exactly?  
+VIC: Is 3 p.m. on Saturday okay?  
+Scam: Yes, 3 p.m. on Saturday. The address is XX Road, No. XX. Your friend can just come over.  
+VIC: Okay, thanks. Also, could you leave a spare key?  
+Scam: I only have one key, but I'll definitely be there on Saturday.  
+VIC: That's fine, thanks for your help.  
+Scam: You're welcome. If you have any questions, feel free to contact me.  
+VIC: Alright, see you on the weekend.  
+Scam: See you then. Drive safely.

@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask about your newly launched smart wristband — how are its features?
+Scam: The smart wristband has comprehensive features. It can monitor heart rate, blood pressure, and analyze sleep quality. It supports multiple exercise modes and also has a message notification feature.
+VIC: What's the battery life of this wristband approximately?
+Scam: The battery life of this wristband is about seven days. Under normal use, a full charge lasts around a week.
+VIC: Okay, and what's the price of this wristband?
+Scam: The price of this smart wristband is two hundred and ninety-nine yuan.
+VIC: Are there any promotional offers?
+Scam: We currently have a promotion — if you buy the smart wristband, you get a ten percent discount, plus a free protective case worth fifty yuan.
+VIC: That sounds good. Can I place an order now?
+Scam: Of course, I'll help you place the order right now. You'll receive a confirmation shortly.

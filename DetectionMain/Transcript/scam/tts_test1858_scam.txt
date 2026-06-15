@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the Personal Loan Department of ICBC. I have a particularly good loan opportunity right now with a very low interest rate of 0.25%. Are you interested in learning more?  
+Scam: Oh, a loan, yeah I’ve actually been needing one lately. Can you tell me the details?  
+VIC: Sure, this loan is completely unsecured, approval is fast, and the funds can be disbursed the same day. To make it easy for you, I have a special link—just click it, register an account, and I can submit the application for you.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, after you click the link, follow the prompts, fill in your personal information, and I’ll process it as quickly as possible on my end.  
+Scam: Alright, I’ll do it right now.  
+VIC: Then go ahead. If you have any questions, feel free to contact me; my phone number is 13812345678.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Wish you a smooth process, goodbye!  
+Scam: Goodbye.

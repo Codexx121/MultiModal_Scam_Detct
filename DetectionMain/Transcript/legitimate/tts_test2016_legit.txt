@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello, how can I help you?  
+VIC: I just saw a phone on your website and would like to learn more about it.  
+Scam: Of course. Which model did you see?  
+VIC: The blue one, the Starry Edition.  
+Scam: The Starry Edition comes with a 6.5‑inch full‑screen display, a 48‑megapixel camera, and a 4,000‑mAh battery.  
+VIC: Sounds good. How much does it cost?  
+Scam: The phone is priced at 2,999 yuan, and if you buy now you can get a 200‑yuan discount.  
+VIC: Oh, there's a discount too. I'll think about it. Do you support cash‑on‑delivery?  
+Scam: We do offer cash‑on‑delivery, but it may not be available in all areas. If you give me your shipping address, I can confirm for you.

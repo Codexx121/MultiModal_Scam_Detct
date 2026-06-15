@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your meal ordering service.  
+Scam: Hello, I'm happy to assist you. What information would you like to know?  
+VIC: I'd like to know if you have any vegetarian set meals.  
+Scam: Yes, we have several vegetarian set meals; you can choose according to your taste.  
+VIC: What are the prices like?  
+Scam: Vegetarian set meals range from 30 to 60 yuan, depending on the dishes you select.  
+VIC: Okay, what's the latest time you accept orders?  
+Scam: We accept orders until 9 p.m., but we recommend placing your order at least an hour in advance so we can deliver on time.  
+VIC: If I live near Jiangnan Road, how long would delivery take?  
+Scam: For locations near Jiangnan Road, it takes about 30 minutes, though the exact time depends on traffic conditions.  
+VIC: Got it, thank you for your thorough answers.  
+Scam: You're welcome. If you have any other questions, feel free to contact us. Enjoy your meal!

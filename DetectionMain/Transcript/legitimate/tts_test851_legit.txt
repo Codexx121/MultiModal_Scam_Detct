@@ -1,0 +1,12 @@
+VIC: Hello, how are you?
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your restaurant's signature dishes. Could you recommend a few?
+Scam: Of course! Our signature dishes include Kung Pao Chicken, Steamed Sea Bass, and Garlic Broccoli, all very popular.
+VIC: They all sound great. How much is a serving of Kung Pao Chicken?
+Scam: A serving of Kung Pao Chicken is 38 yuan.
+VIC: Okay, I plan to come by for dinner tonight. What time do you close?
+Scam: Our restaurant is open from 10 a.m. to 10 p.m. every day, and we no longer accept new orders after 9:30 p.m.
+VIC: So I should be able to arrive around 9 p.m.?
+Scam: Arriving at 9 p.m. is fine, but we recommend making a reservation to guarantee a seat.
+VIC: Okay, do I need to make a reservation? How do I do that?
+Scam: Yes, you do. Just give me your name and contact information, and I'll record it for you.

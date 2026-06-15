@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello
+VIC: Are you free this afternoon?
+Scam: I'm free, what's up?
+VIC: I bought that massager from the store you recommended the other day, and I was hoping you could help me set it up today.
+Scam: Sure, no problem. What time in the afternoon works for you?
+VIC: Would around three o'clock work?
+Scam: Three o'clock works, I should be able to make it by then.
+VIC: Great, the address is still the same as last time, right?
+Scam: Right, same address as last time, I remember it.
+VIC: While you're at it, could you also check if there are any other accessories I might need? If so, I'll buy them all at once.
+Scam: Sure, I'll bring the tools and some spare parts. If you need them, I'll install them together.
+VIC: Thanks so much, see you this afternoon.
+Scam: See you this afternoon, be safe on the way.

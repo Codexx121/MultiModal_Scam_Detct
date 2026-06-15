@@ -1,0 +1,13 @@
+VIC: Hello, this is Sunshine Restaurant, how may I help you?
+Scam: Hello, I'd like to know what your signature dishes are.
+VIC: Our signature dishes include braised pork belly, steamed fish, and kung pao chicken. They're all very popular. Which one would you like to know more about?
+Scam: I'd like to know the price of the kung pao chicken.
+VIC: The kung pao chicken is thirty-eight yuan per serving. You can choose to dine in or take away.
+Scam: What are your business hours?
+VIC: Our restaurant is open from 10 AM to 10 PM. You're welcome to dine with us anytime.
+Scam: Great, I'm planning to come by at 7 PM tonight. Do I need to make a reservation in advance?
+VIC: If it's convenient for you, you can reserve a table in advance, which would make things easier.
+Scam: Alright, then I'd like to reserve a table for four, thank you.
+VIC: Sure, I've made the reservation for you. Just come by when the time comes. We look forward to seeing you.
+Scam: Thank you, goodbye.
+VIC: Goodbye, have a wonderful day.

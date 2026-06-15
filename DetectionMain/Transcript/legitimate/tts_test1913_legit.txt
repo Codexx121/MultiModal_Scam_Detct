@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your best‑selling products, especially that smart watch.
+Scam: Sure, our smart watch is very popular—it has health monitoring, message notifications, and more. Which model are you interested in?
+VIC: I'm interested in the one that monitors heart rate. Could you give me more details?
+Scam: Absolutely. In addition to heart‑rate monitoring, this watch tracks sleep quality, steps, etc., making it ideal for health‑conscious users. It costs 2,500 yuan.
+VIC: Sounds good. Do you have this watch in stock?
+Scam: Yes, we have it in stock. If it's convenient for you, you can come by the store to try it out.
+VIC: I'm free this afternoon, around three o'clock.
+Scam: No problem, see you at three. I'll give you a detailed introduction to the watch then.

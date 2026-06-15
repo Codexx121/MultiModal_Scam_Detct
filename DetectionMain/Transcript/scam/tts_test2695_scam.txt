@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello.  
+VIC: Hi, I'm Manager Li from the Rural Commercial Bank. We have a special corporate loan program—do you currently need any working capital?  
+Scam: Not at the moment, thanks.  
+VIC: Oh, I see. Have you considered investing or wealth management? Our bank just launched a high-yield product; would you be interested?  
+Scam: Investing? I'm not very familiar with it.  
+VIC: No problem—I’ll give you a quick rundown. This product offers an annualized return of 12% with very low risk. If you’re interested, I can send you a link where you can learn more.  
+Scam: Sure, send it over.  
+VIC: Great, I’ll send it right away. Once you receive it, just click the link to see the details.  
+Scam: Okay, thanks.

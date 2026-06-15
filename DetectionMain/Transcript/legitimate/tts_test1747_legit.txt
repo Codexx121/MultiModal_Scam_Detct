@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Zhang. I'd like to inquire about your store's business hours.
+Scam: Hello, I'm a server at the store. We're open from 9 AM to 10 PM, with no break in between.
+VIC: That's great. I'll be coming by around 3 PM today and would like to reserve a window seat.
+Scam: Sure, I can reserve a window seat for you at 3 o'clock. How many people will there be?
+VIC: Two — me and a friend.
+Scam: Alright, a window seat for two has been reserved for you. Just come by when you're ready.
+VIC: Great, thank you. By the way, do you have any signature dishes you'd recommend?
+Scam: Our signature dishes are braised pork belly, steamed fish, and kung pao chicken. They're all very popular — feel free to give them a try.
+VIC: They sound great. We'll order those when we come in.
+Scam: Wonderful, we look forward to your visit. If you need any other assistance, feel free to contact us anytime.

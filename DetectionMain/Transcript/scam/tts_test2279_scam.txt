@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, hi.
+VIC: Hi, I'm Li Ming from Huaxia Bank. We recently launched a low-interest loan product—do you have any funding needs?
+Scam: No, thanks.
+VIC: Really? Shouldn't you consider it? The interest is very low, approval is fast, and no collateral is required.
+Scam: No, really, thanks.
+VIC: Alright, but if you ever need it, you can add my WeChat and contact me anytime.
+Scam: Adding WeChat is unnecessary, thanks.
+VIC: Okay, I'll send you a text with a link. When you need it, you can click the link for more information.
+Scam: No, really, thanks.
+VIC: Fine, I won't bother you. Contact me anytime if you need anything. Bye.
+Scam: Uh, bye.

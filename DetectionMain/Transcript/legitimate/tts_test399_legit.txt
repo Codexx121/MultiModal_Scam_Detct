@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I'm Li Ming. The air conditioner in your house has been acting up lately, and I was wondering if you could send a technician to take a look.  
+Scam: Hello, Mr. Li Ming. I'm Xiao Wang from customer service. What seems to be the problem with your air conditioner?  
+VIC: Whenever I start it up, it makes a strange noise, and the cooling performance isn’t as good as it used to be.  
+Scam: I understand. In this situation we recommend arranging for a technician to come by as soon as possible. Would it be convenient for you to set a time?  
+VIC: How about tomorrow afternoon?  
+Scam: Tomorrow afternoon works. Would you prefer 2 p.m. or 4 p.m.?  
+VIC: 2 p.m., so I can be home in advance.  
+Scam: Got it. We’ve scheduled the technician for 2 p.m. tomorrow. He will arrive on time. If you have any other questions, feel free to contact us.  
+VIC: Okay, thank you.  
+Scam: You're welcome. Have a pleasant day. Goodbye!

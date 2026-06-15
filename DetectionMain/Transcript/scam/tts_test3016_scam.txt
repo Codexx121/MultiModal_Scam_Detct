@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang, a client manager from Agricultural Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We’ve just launched a new loan product with a high limit and low interest rate, perfect for customers who need funds.  
+Scam: Oh, what are the requirements for this loan?  
+VIC: As long as you have a stable income and no bad credit record, you can apply. We also offer one‑on‑one service to help you with any loan issues.  
+Scam: Sounds good, but I’m not able to go to the bank right now.  
+VIC: No problem, just click this link to download our app and apply online.  
+Scam: Is this app safe? It’s my first time using it.  
+VIC: Absolutely safe. We’re a legitimate bank and all information is encrypted. Just follow the prompts and you’ll finish the application quickly.  
+Scam: Okay, I’ll give it a try. Thank you.  
+VIC: You’re welcome. Feel free to contact me if you have any questions. Good luck with your application.

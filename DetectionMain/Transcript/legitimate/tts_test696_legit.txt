@@ -1,0 +1,10 @@
+VIC: Hello, is this the courier service?
+Scam: Hello, yes, this is the courier service. How can I help you?
+VIC: I have a package, but I don't know when it will arrive. Could you check it for me?
+Scam: Of course. Please give me your tracking number and I'll look it up.
+VIC: Sure, my tracking number is 8624183.
+Scam: One moment, let me check.
+VIC: Okay, thank you.
+Scam: I found it. Your package arrived at your local distribution center yesterday and is expected to be delivered today or tomorrow.
+VIC: That's great, thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to ask.

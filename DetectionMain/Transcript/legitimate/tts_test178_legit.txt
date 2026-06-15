@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm Xiao Zhang. I'm looking for Xiao Li — I have something I'd like to ask him.
+Scam: Oh, Xiao Li. He's out right now, not home. What's the matter?
+VIC: Well, we had plans to go to the library together today to study, but he left without telling me. Do you know when he'll be back?
+Scam: He should be back around three in the afternoon. If it's urgent, you can come wait for him at his place. The address is 123 Xingfu Road.
+VIC: Okay, thanks for your help. I'll check the time, and if I can't wait, I'll just head over.
+Scam: No problem. Give him a call when you come over. If he's home, I'll have him wait for you.
+VIC: Alright, thanks in advance then. I'll come by when I have the chance. Goodbye.
+Scam: Sure, take care on the way. Goodbye.

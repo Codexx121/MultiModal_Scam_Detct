@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from the Happiness Shopping Platform customer service team. How has your shopping experience been on our platform recently?  
+Scam: It's okay. Anything I need to know?  
+VIC: Well, we noticed that one of your orders might have a delivery issue. To avoid any inconvenience, we’re preparing to process a refund for you.  
+Scam: Oh, that’s fine, thank you.  
+VIC: You're welcome. To handle this quickly, you need to download our official app. Through the app, you can process the refund directly, which is very convenient.  
+Scam: What’s the app called?  
+VIC: The app is called Happiness Quick Refund. You can search for that name in your phone’s app store to download it. After downloading, register and log in, then contact our online customer service—they’ll guide you through the refund process.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great! If you run into any problems during the download, feel free to call our customer service hotline at 4001666666. Thanks again for your cooperation, and have a pleasant day!  
+Scam: Thank you, goodbye.

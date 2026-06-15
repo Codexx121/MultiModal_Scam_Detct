@@ -1,0 +1,10 @@
+VIC: Hello, I'm at Building 5 and I can't find your store.
+Scam: Hello. First, exit Building 5, turn right, and then turn left when you see the first traffic light.
+VIC: Okay, after turning left, there's a wide road. Should I go straight?
+Scam: Yes, go straight for about 200 meters. You'll see a bus stop sign. After passing the sign, turn right.
+VIC: I see the bus stop sign. After turning right, there's a green belt. Should I keep going?
+Scam: Yes, follow the green belt for about 50 meters. You'll see a yellow signboard — that's our store.
+VIC: Okay, I see the yellow signboard. Thank you for your help.
+Scam: You're welcome. Is there anything else I can help you with?
+VIC: No, that's all. I'll head in now. Goodbye.
+Scam: Goodbye. Enjoy your meal.

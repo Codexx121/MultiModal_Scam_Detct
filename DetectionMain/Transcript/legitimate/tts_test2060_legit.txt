@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I saw that you’re hiring a customer service specialist, and I’d like to ask about the specific requirements for the position.
+Scam: Sure. A customer service specialist mainly handles incoming calls, answers customer questions, and needs strong communication skills and patience.
+VIC: Does the position require relevant work experience?
+Scam: We value attitude and ability more; experience isn’t mandatory, but it’s a plus if you have it.
+VIC: I previously worked in a small company as a customer service rep for about a year—does that count?
+Scam: Absolutely, that’s valuable experience for you, and we’ll take your background into account.
+VIC: Great! When can I come in for an interview?
+Scam: You can come by tomorrow at 2 p.m. We’ll schedule the interview; just bring your résumé.
+VIC: Okay, thanks for your help. See you tomorrow.
+Scam: You’re welcome. See you tomorrow, and best of luck.

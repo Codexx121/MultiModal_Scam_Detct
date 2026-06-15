@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, I'm the person who bought an electric scooter from your store earlier. I’d like to confirm that the battery model I purchased is correct.  
+Scam: Hi, we should have a record of the battery model you bought. It’s best if you double‑check it yourself to avoid any mistakes.  
+VIC: Okay, how do I confirm it?  
+Scam: You can look for the model number on the battery itself, or take a photo and send it to me and I’ll check it for you.  
+VIC: Oh, I’ll try to see if I can find the model number.  
+Scam: Sure, let me know once you find it. If the model is wrong, we can help you replace it.  
+VIC: Thanks, I’ll look for it first.  
+Scam: You’re welcome. Feel free to contact me anytime if you have any questions.

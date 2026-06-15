@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you offer delivery service here.
+Scam: Yes, we have several delivery options. What information are you looking for?
+VIC: I want to order lunch. Do you have any recommendations?
+Scam: We have a few very popular lunch combos, like Kung Pao chicken with rice and beef ramen, both are quite popular. Which one would you like to try?
+VIC: Kung Pao chicken sounds good, I'll have that.
+Scam: Sure, one Kung Pao chicken with rice. Would you like to add any other dishes or drinks?
+VIC: No, that's it. Could you tell me roughly how long delivery will take?
+Scam: Usually we deliver within thirty minutes after you place the order, though the exact time may vary depending on the current order volume.
+VIC: Okay, I'll wait then. Thanks!
+Scam: You're welcome. If you have any questions, feel free to contact us. Enjoy your meal!

@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hi, where are you now?
+VIC: I’ve already reached the parking lot. Can you tell me how to get to the store?
+Scam: Sure. Exit the parking lot, turn right, go to the first intersection and then turn left. You’ll see our shop there.
+VIC: Got it. How many minutes will it take?
+Scam: About three to five minutes. If you walk quickly, you’ll get there sooner.
+VIC: Okay, I’m heading over now. Wait for me a moment.
+Scam: Sure, I’ll be here waiting.
+VIC: Thanks, see you in a bit.
+Scam: No problem, see you soon.

@@ -1,0 +1,10 @@
+VIC: Hello, this is a server from Haoweitang Restaurant. You made a reservation for dinner today, and I’m just confirming whether you’ll still be coming.  
+Scam: Hello, I’m not quite sure—what time was the reservation?  
+VIC: Your reservation is for 7 p.m. tonight, for a table of four.  
+Scam: Oh, I remember now. We do have that plan, and we’ll be there on time.  
+VIC: Great. Do you need to let us know of any special dietary requirements, such as food allergies?  
+Scam: No special dietary needs, we can eat anything.  
+VIC: Got it. When you arrive, just give the name on the reservation. I’m Li Ming and I’ll be greeting you.  
+Scam: Okay, thanks for the reminder. See you then.  
+VIC: You’re welcome. We look forward to your visit—have a great day!  
+Scam: You too, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Who is this?  
+VIC: Good afternoon, Mr. Li. I'm with a small‑loan company that specializes in helping small businesses with cash flow. We offer unsecured loans ranging from 100,000 to 500,000 yuan. I was wondering if you have any recent funding needs?  
+Scam: I do have a bit of cash flow to manage. Can you tell me more?  
+VIC: Sure, Mr. Li. Our loan product is very flexible and the interest rates are low. All we need is some basic information, like your business license and ID, and we can approve you quickly. We also offer on‑site service for your convenience.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click this link and fill out a few basic details. Our account manager will contact you as soon as possible. (This is a simulated call scenario; no real link is provided.)  
+Scam: Okay, I'll give it a try.  
+VIC: Great, Mr. Li. Once you submit the information, we’ll arrange the review immediately. If you have any questions, feel free to reach out to me. Wishing you continued success. Goodbye.  
+Scam: Thank you, goodbye.

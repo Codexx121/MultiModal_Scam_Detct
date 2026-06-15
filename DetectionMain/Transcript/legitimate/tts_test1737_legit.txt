@@ -1,0 +1,13 @@
+VIC: Hello, I saw a washing machine on your website and would like to learn more about it.
+Scam: Hello, I'm happy to assist you. Which washing machine are you interested in?
+VIC: The one called Qingfeng No. 8. How is its washing performance and power consumption?
+Scam: The Qingfeng No. 8 washing machine is a very popular product. It has strong washing power and can handle all kinds of stains. Plus, it has a top energy efficiency rating and is very energy-saving, consuming approximately 0.6 kWh per wash on average.
+VIC: That sounds good. Is it noisy?
+Scam: This washing machine uses advanced silent technology, so the noise level during operation is very low, around 52 decibels, which will hardly affect your daily life at all.
+VIC: That's great. I was worried about noise issues when using it at home. By the way, is there any promotion for this washing machine right now?
+Scam: We are currently running an autumn promotion. Purchasing the Qingfeng No. 8 washing machine comes with a 10% discount, plus free gifts. It's a really great deal.
+VIC: When can I place an order?
+Scam: You can place your order right now. We will arrange shipment within 24 hours of your order, and it should arrive at your home within three to five days.
+VIC: Okay, thank you for the detailed introduction. I'll go place my order now.
+Scam: You're welcome. If you have any other questions, please feel free to ask. Happy shopping, goodbye!
+VIC: Okay, goodbye!

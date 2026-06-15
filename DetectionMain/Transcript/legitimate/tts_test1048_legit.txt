@@ -1,0 +1,10 @@
+VIC: Hello, this is your delivery driver. Your food has arrived. Where are you?
+Scam: Hello, I'm waiting for you at the company entrance. Hurry up and come over.
+VIC: Okay, I'll be right there. Wait for me, I'll be there in about two or three minutes.
+Scam: Okay, I'll wait here for you.
+VIC: By the way, can you confirm the order? It's two rice dishes with toppings and one serving of spicy shredded potato, right?
+Scam: Yes, that's right, that's the one.
+VIC: Okay, I'm heading over now. Keep an eye on your phone, I'll call you when I arrive.
+Scam: Okay, thank you.
+VIC: You're welcome. Be careful on the road. Goodbye.
+Scam: Okay, goodbye.

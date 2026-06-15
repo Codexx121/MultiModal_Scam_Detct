@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from Huaxia Bank. I saw that you previously applied for a loan with us, and we now have a new low‑interest loan product with a limit of 300,000. I was wondering if you have any funding needs at the moment.  
+Scam: Oh, I'm doing okay right now, but if there's a lower rate, I could consider it.  
+VIC: That's great, that's exactly our advantage. To verify your information, I need you to provide your ID number and bank card number; we’ll review them on our end.  
+Scam: Sure, my ID number is 123456789012345678 and my bank card number is 62220812345678901234.  
+VIC: Thank you for your cooperation; we’ll process it as soon as possible. Also, to ensure the security of your funds, please click the link we’ll send you to complete identity verification. The link will be sent to your phone right away.  
+Scam: Okay, I’ll check my phone in a moment.  
+VIC: One more thing: because this is a pilot project within our bank, you’ll need to download our dedicated app so we can serve you better.  
+Scam: Got it, what should I do after I download it?  
+VIC: After downloading the app, register and log in with your mobile number, then tap “Loan Application” on the home page and follow the prompts. If you have any questions, feel free to contact me; my phone number is 13812345678.  
+Scam: Okay, thank you for your help. I’ll take care of it promptly.

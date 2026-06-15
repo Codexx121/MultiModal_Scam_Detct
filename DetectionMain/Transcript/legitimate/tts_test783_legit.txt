@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, who are you looking for?
+VIC: Hi, I'm Xiao Li. We had arranged to meet this afternoon. Are you still at the office?
+Scam: Oh, Xiao Li, I just stepped out. What's up?
+VIC: I just wanted to confirm that our meeting this afternoon is at your company, right?
+Scam: Yes, in our conference room. It’d be best to come a bit early; traffic might be heavy.
+VIC: Got it, I’ll aim to arrive about half an hour early.
+Scam: Okay, see you then.
+VIC: All right, see you later, thanks.
+Scam: You’re welcome. Drive safely.

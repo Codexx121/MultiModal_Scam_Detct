@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, hi.
+VIC: I'm on the development side of North Road, and I can't find the place you mentioned.
+Scam: When you reach the end, turn right, and when you see the side road, go up.
+VIC: So I should keep walking along North Road, then turn right at the end, right?
+Scam: Yes, that's it. Once you reach the side road, go up and you'll be fine.
+VIC: Okay, I'll try that. What if I still can't find it?
+Scam: If you can't find it, call me and I'll give you directions.
+VIC: Okay, thanks. I'll try first.
+Scam: You're welcome. Be careful on the way.

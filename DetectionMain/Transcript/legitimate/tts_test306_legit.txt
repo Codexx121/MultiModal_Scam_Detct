@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm Xiao Ming. I have an appointment for a haircut at your shop today and want to confirm the time.
+Scam: Hello, Xiao Ming, your appointment is at 3 p.m., right?
+VIC: Yes, 3 p.m.
+Scam: Got it, we’ve reserved a slot for you. May I ask if you’re far from our shop?
+VIC: It’s okay, about a twenty‑minute drive.
+Scam: That’s fine. Just arrive ten minutes early. If you run into any issues on the way, feel free to contact us.
+VIC: Okay, thanks. So I can just come straight over then?
+Scam: Yes, just come over and we’ll be waiting at the door.
+VIC: All right, thank you, see you then.
+Scam: Sure, see you then, and travel safely.

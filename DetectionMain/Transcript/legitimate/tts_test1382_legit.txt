@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'd like to inquire—do you have any apartments suitable for two people?
+Scam: Yes, we have one-bedroom units as well as two-bedroom units. What specifically are you looking for?
+VIC: Preferably a two-bedroom unit, close to a subway station.
+Scam: Sure, we have a two-bedroom unit near Line 3 subway station. The transportation is quite convenient.
+VIC: What's the rent for that apartment?
+Scam: The rent is 3,500 yuan per month, including property management fees and internet.
+VIC: That sounds good. Can I take a look at the place?
+Scam: Of course. When would be convenient for you?
+VIC: I'm free this Sunday at 2 PM.
+Scam: Great, let's meet at the entrance downstairs of the apartment building this Sunday at 2 PM.
+VIC: Alright, see you Sunday at 2 PM. Thank you.
+Scam: You're welcome. See you then.

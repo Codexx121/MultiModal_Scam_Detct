@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, who are you looking for?
+VIC: I'm Xiao Zhang. We arranged to meet today. Where are you?
+Scam: Oh, Xiao Zhang, I'm at the café. Come over quickly; I'm waiting here.
+VIC: Okay, I'll be there right away. Um, I forgot the name—what café is it?
+Scam: It's the "Time Café" across from the park. You remember, right?
+VIC: Got it, got it. I'm on my way; I'll be there in about ten minutes.
+Scam: Great, I'll be here waiting. Take care on the way.
+VIC: Thanks, see you soon.
+Scam: See you soon.

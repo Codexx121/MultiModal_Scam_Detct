@@ -1,0 +1,12 @@
+VIC: Hello, I'm lost in the New World Shopping Center. Could you guide me to the cinema on B2?
+Scam: Hello, where are you right now?
+VIC: I'm near the Starbucks on the first floor.
+Scam: Okay, after you leave Starbucks turn left. You'll see a sign for stairs; go down to B1, then walk straight to the end. You'll see an elevator—take it to B2, and the cinema will be on the right side of the exit.
+VIC: Got it, thanks for your help. I'm heading there now.
+Scam: You're welcome. If you have any other questions, feel free to ask. Enjoy the movie!
+VIC: Sure, I understand. Also, could you tell me which movies are currently showing at the cinema?
+Scam: They're currently showing "The Kite Runner," "Zootopia," and "Interstellar." You can choose whichever you prefer.
+VIC: I want to watch "Interstellar." Do you know the ticket price for that?
+Scam: The ticket for "Interstellar" is 80 yuan, and students or members can get a discount.
+VIC: Okay, I got it. Thanks for your patient answers.
+Scam: No problem, happy to help. Enjoy the movie!

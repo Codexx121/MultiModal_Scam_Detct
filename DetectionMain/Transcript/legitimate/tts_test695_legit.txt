@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, you ordered takeout, right?  
+Scam: Yes, I ordered a dish of bean skin, radish, winter melon, and cauliflower with meat.  
+VIC: Okay, but cilantro, small chili peppers, and peanut sesame sauce might be out of stock for now. Can I replace them with something else?  
+Scam: What could I replace them with?  
+VIC: We can add more meat, or any other vegetables you like. How does that sound?  
+Scam: Can I also have it heated?  
+VIC: Of course. I’ll have the kitchen heat it for you and add extra meat to make sure you’re satisfied.  
+Scam: Okay, thank you.

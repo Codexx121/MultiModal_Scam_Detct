@@ -1,0 +1,12 @@
+VIC: Hello, this is Manager Li from Huaxia Bank.  
+Scam: Hello, Manager Li.  
+VIC: We’ve noticed you’ve been looking for loan services recently, and we have a low‑interest loan product that would be perfect for you.  
+Scam: Really? I do need some cash flow right now.  
+VIC: Yes, this product offers very favorable rates, simple paperwork, and quick approval.  
+Scam: That sounds great. How do I apply?  
+VIC: Just download our official app, fill in the required information, and you can complete the application quickly.  
+Scam: Download an app? I’m worried about personal data security.  
+VIC: Rest assured, our app is officially certified and very secure. Plus, we offer one‑on‑one service, so you can consult me directly with any questions.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent. If you have any issues after downloading, feel free to contact me. Here’s my personal WeChat for easy follow‑up.  
+Scam: Alright, I’ll consider it. Thank you for your help.

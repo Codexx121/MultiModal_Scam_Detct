@@ -1,0 +1,10 @@
+VIC: Hey, hello, how have you been lately?
+Scam: Hi, I've been pretty good. Work's been a bit busy recently. How about you?
+VIC: Same here, work's been pretty intense. By the way, are you free this weekend? I was thinking of checking out that new café that just opened.
+Scam: Sure, a new café sounds great. When were you thinking?
+VIC: How about Saturday at 3 PM?
+Scam: Works for me. Saturday at 3 PM, I'll be there on time.
+VIC: Great, I'll come find you then.
+Scam: Sounds good, see you then.
+VIC: Alright, see you Saturday. Be safe on the way.
+Scam: Will do, you too.

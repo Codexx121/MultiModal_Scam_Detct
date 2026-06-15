@@ -1,0 +1,10 @@
+VIC: Hello, I'm your fitness coach. Your recent workout plan needs some adjustments. Do you have time to talk?  
+Scam: Hello, I've been quite busy with work lately, but I can still find some time.  
+VIC: Great, how about we meet at the park entrance at 7 p.m. tonight?  
+Scam: 7 p.m. works, see you at the park entrance.  
+VIC: See you then. I'll bring some new training equipment for you to try out.  
+Scam: Okay, thanks for arranging this. I'll be there on time.  
+VIC: No problem. If you have any other needs or want to try different exercises, just let me know in advance.  
+Scam: I'll think about it and we can discuss it then.  
+VIC: Alright, see you tonight. Remember to wear workout clothes.  
+Scam: Got it, see you tonight.

@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Is this Langyue Barber Shop?  
+Scam: Yes, would you like to make an appointment?  
+VIC: Yes, I’d like to book a haircut for tomorrow at 2 p.m., is that possible?  
+Scam: 2 p.m. tomorrow works. What kind of service would you like?  
+VIC: I’d like a short cut and a simple styling.  
+Scam: Short cut plus styling will be 250 yuan. Is that okay?  
+VIC: That’s fine. Should I just come by tomorrow?  
+Scam: Yes, we’ll see you at 2 p.m. tomorrow at Langyue Barber Shop.  
+VIC: Okay, thank you. Goodbye.  
+Scam: You’re welcome. Goodbye.

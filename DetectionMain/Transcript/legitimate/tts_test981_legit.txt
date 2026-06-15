@@ -1,0 +1,12 @@
+VIC: Hello, I'm at the entrance to your mall's parking lot, but I can't find the entrance.  
+Scam: Hello, are you at the public vehicle entrance?  
+VIC: Yes, the public vehicle entrance.  
+Scam: Okay, do you see gates 5 and 6?  
+VIC: I see them, gate 5, right?  
+Scam: Right, go in through gate 5, then go straight to the end and turn left; you'll see a ramp leading upstairs.  
+VIC: Got it, I should go upstairs?  
+Scam: That's correct, go up to the second floor.  
+VIC: What after I get to the second floor?  
+Scam: Once you're on the second floor, you'll see our staff, and they'll guide you.  
+VIC: Okay, I see the staff now, thanks for your help.  
+Scam: You're welcome. If you have any other questions, just ask our staff. Goodbye.

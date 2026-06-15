@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I just moved into a new place and want to hire a housekeeping service for cleaning. Can you provide that?
+Scam: Hello, Xiao Ming, I'm a customer service representative for the housekeeping service. We can offer comprehensive cleaning services. May I ask roughly how many square meters your new home is?
+VIC: Hmm, about 120 square meters.
+Scam: Okay, for 120 square meters we recommend assigning four cleaners, which will take roughly one day. Does that schedule work for you?
+VIC: One day is fine, but I'd prefer it on the weekend since I'm not home on weekdays.
+Scam: No problem. Which is more convenient for you, Saturday or Sunday?
+VIC: Sunday, I’m free then.
+Scam: Great, we’ll schedule a cleaner to arrive at 9 a.m. on Sunday morning. Does that work for you?
+VIC: Yes, 9 a.m. is perfect. How is the cost calculated?
+Scam: For a 120‑square‑meter cleaning, according to our rates, the total is 360 yuan. You can pay online through our app or choose to pay cash after the service is completed.

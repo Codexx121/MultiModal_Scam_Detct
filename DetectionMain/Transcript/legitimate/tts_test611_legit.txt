@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the community property management. I’d like to confirm the usage status of your garage.  
+Scam: Hello, what’s up?  
+VIC: We’re currently reviewing the garage usage records and noticed that your garage hasn’t been used for several months.  
+Scam: Oh, really? I’ve been driving very little lately, so I haven’t used it much.  
+VIC: Understood. According to the community rules, if a garage is unused for three consecutive months, we may charge a management fee.  
+Scam: I see. Let me see if I can use it this week to avoid the charge.  
+VIC: That’s a good idea. Also, if you plan to be away from the garage for an extended period, just let us know in advance and we can arrange an alternative management plan for you.  
+Scam: Okay, thanks for the reminder. I’ll keep that in mind.  
+VIC: You’re welcome. If you have any questions, feel free to contact us anytime. Have a great day.  
+Scam: Thank you, goodbye.

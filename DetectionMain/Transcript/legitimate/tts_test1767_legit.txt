@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your repair service. My washing machine is broken.
+Scam: Sure, our repair service includes an on-site inspection and repair. You can book a time that's convenient for you.
+VIC: How long will it take approximately?
+Scam: Generally, we will arrive within 24 hours of the appointment. The specific time can be arranged at your convenience.
+VIC: Okay, would tomorrow at 3 PM work?
+Scam: Tomorrow at 3 PM works. I'll book the appointment for you.
+VIC: Thank you. How are the charges calculated?
+Scam: The on-site inspection is free. If parts need to be replaced, the cost will be communicated to you before the repair, and the replacement will only proceed after your confirmation.
+VIC: Understood. I'll see you tomorrow at 3 PM then.
+Scam: Great, see you tomorrow. If you have any other questions, feel free to contact me anytime.

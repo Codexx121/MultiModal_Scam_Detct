@@ -1,0 +1,10 @@
+VIC: Hey, where are you now?  
+Scam: I just got to the subway station, how about you?  
+VIC: I'm still on the bus, should be there in about ten minutes.  
+Scam: Okay, I'll wait for you at the subway station exit.  
+VIC: Sure, which exit are you at? I'll head straight to you when I get off.  
+Scam: I'm at Exit 1. Just follow the signs after you get off, it's easy to find.  
+VIC: Got it. Grab a coffee or something before you wait too long.  
+Scam: Will do. Stay safe on the way, I'll be waiting.  
+VIC: Thanks, see you in a bit.  
+Scam: See you soon.

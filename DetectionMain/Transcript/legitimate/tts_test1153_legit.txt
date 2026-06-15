@@ -1,0 +1,14 @@
+VIC: Hello, I'm calling to inquire about making a reservation at your restaurant.
+Scam: Hello, we do accept reservations. Which day would you like to book?
+VIC: I'd like to reserve a table for this Saturday at 6 PM. I'm wondering if there are any spots available?
+Scam: For Saturday at 6 PM, we still have some availability. How many people will be in your party?
+VIC: A table for four, please. We mainly want to try your signature dishes. What do you recommend?
+Scam: Our signature dishes include braised pork belly, steamed fish, and dry pot bullfrog. They're all very popular.
+VIC: That's great. We'd like to order one of each. Do we need to pay a deposit in advance?
+Scam: Yes, to secure your reservation, we require a fifty-yuan deposit paid in advance.
+VIC: Alright, how should I make the payment?
+Scam: You can pay via WeChat transfer or Alipay. I'll send you the account details to your phone shortly.
+VIC: Sure, I'll wait for your message. Also, if something comes up and we can't make it, is the deposit refundable?
+Scam: If you notify us at least one day in advance, the deposit will be fully refunded.
+VIC: Great, thank you for your patience and for answering all my questions.
+Scam: You're welcome. We look forward to seeing you. Goodbye!

@@ -1,0 +1,8 @@
+VIC: Hello, I've arrived at the place, the store you mentioned.
+Scam: Oh, hello, you're here, right? Let me see, where exactly are you?
+VIC: I'm on this side of the road, I can see the big billboard.
+Scam: Okay, okay, you can see the billboard. Turn right, and at the first intersection, turn left, and you'll see our store.
+VIC: Okay, I got it. I'll head over right now, should be there in a few minutes.
+Scam: Great, when you arrive, just come right in. We'll be waiting for you inside.
+VIC: Alright, I'll be there shortly. Thanks for the directions.
+Scam: No problem. Be careful on the way. See you in a bit.

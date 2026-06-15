@@ -1,0 +1,13 @@
+VIC: Hello, are you able to talk right now?  
+Scam: Hi, it's a good time, what's up?  
+VIC: I'm a staff member at the cinema. We have a new showing of the movie "The Time Traveler" that you asked about before. Are you interested?  
+Scam: Oh, that sounds nice. When is the showing?  
+VIC: There are two showtimes: one at 7:30 pm tonight, and another at 8 pm tomorrow night. Which works better for you?  
+Scam: How about the 8 pm showing tomorrow night?  
+VIC: We still have tickets for the 8 pm slot. How many would you like?  
+Scam: Two, I'll go with a friend.  
+VIC: Okay, two tickets total 160 yuan. Would you like to pick them up at the theater or have us mail them to you?  
+Scam: I'll pick them up at the theater and maybe check out the other movies playing.  
+VIC: Great, just bring your ID tomorrow when you come to collect the tickets; we'll need to verify your information.  
+Scam: Got it, thanks. See you then.  
+VIC: You're welcome. See you then, and enjoy the movie.

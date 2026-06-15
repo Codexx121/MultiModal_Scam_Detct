@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: No, you have the wrong number.
+VIC: Oh, then what’s your surname? I’m a client manager at XX Bank. We’re running a special loan promotion at the end of the year—do you have any funding needs?
+Scam: My surname is Li, and coincidentally I do need some cash flow right now.
+VIC: Mr. Li, that’s a perfect match. We have a loan product that’s just right for you—low interest, fast approval. All you need to do is provide a few basic documents, and you’ll get the funds quickly.
+Scam: Sounds good. What documents do I need to provide?
+VIC: Just your ID card, business license, and the last six months of bank statements. To speed up the process, you can add me on WeChat and I’ll help you submit the paperwork online.
+Scam: Okay, I’ll add you on WeChat. What’s your WeChat ID?
+VIC: My WeChat ID is XXX. Once you add me, we can communicate directly online—very convenient.
+Scam: Alright, I’ll add you right now.

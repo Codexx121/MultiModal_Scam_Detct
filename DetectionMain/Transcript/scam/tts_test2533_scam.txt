@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Taobao. The item you recently purchased has a quality issue, and we need to process a refund for you.  
+Scam: Really? I did buy something a few days ago, but I still haven’t received it.  
+VIC: Yes, there was a problem with your order. We have already initiated a refund for you, but we need you to provide your bank card information so we can complete the refund.  
+Scam: Okay, how do I provide the information?  
+VIC: You can click this link and fill in the relevant details; our system will handle the rest automatically.  
+Scam: A link? I’m worried it might not be safe.  
+VIC: Rest assured, this is our official link and it’s completely secure. If you’re still uneasy, you can also download our official app, which is even more convenient for handling the refund.  
+Scam: Okay, I’ll try downloading the app.  
+VIC: Once you’ve downloaded it, you can find the refund option in the app and follow the prompts. If you run into any issues, just let me know.  
+Scam: Okay, thank you.

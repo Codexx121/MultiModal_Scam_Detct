@@ -1,0 +1,12 @@
+VIC: Hello, this is the loan department of Happiness Bank. I'm your dedicated account manager, Li Hua. We noticed you've been looking at our loan products recently, and I wanted to find out if you have any financing needs.  
+Scam: I have indeed been having some cash‑flow issues lately. Could you tell me more about your loan products?  
+VIC: Certainly. Our loan products at Happiness Bank are very flexible, low‑interest, fast disbursement, and require no collateral. As long as you provide some basic information, we can do a preliminary assessment of your loan amount.  
+Scam: Sounds good. What do I need to do?  
+VIC: Great, I'll send you a link right now. Click the link to download our app, then fill in the required information. Our customer service team will review your details as soon as possible.  
+Scam: Okay, I'll download it right away.  
+VIC: Thank you for your cooperation. If you encounter any issues during the download, feel free to contact me. Also, to speed up the review, you can provide some necessary personal information to me first.  
+Scam: I'll give it to you now. What information do you need?  
+VIC: Just your ID number and bank account details, so we can verify your identity more quickly.  
+Scam: Sure, my ID number is 1234567890123, and my bank account is 622208765643210.  
+VIC: Got it, I've recorded it. We'll process it as soon as possible. Thanks again for your cooperation, and have a great day. Goodbye.  
+Scam: Thank you, goodbye.

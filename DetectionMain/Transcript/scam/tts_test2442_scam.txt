@@ -1,0 +1,12 @@
+VIC: Hello, this is the Tianhe District Technology Information Service Center. Are you Miss Zhang?
+Scam: Hello, I am Miss Zhang.
+VIC: Miss Zhang, I’m Manager Li. We’ve received a report that your personal information may have been used illegally.
+Scam: Really? I’ve been getting a lot of strange messages lately.
+VIC: Yes, to ensure the safety of your assets, we need you to cooperate with a simple security verification.
+Scam: Okay, what do I need to do?
+VIC: First, you need to download our official “Security Verification” app, which will keep your information safe.
+Scam: Download an app? Is it safe?
+VIC: Absolutely safe. It’s specifically designed for our clients. After downloading, just follow the instructions, enter your personal details, and we’ll verify them.
+Scam: Alright, I’ll download it right away.
+VIC: Thank you for your cooperation. Once the download is complete, remember to follow the prompts in the app. If you have any questions, feel free to contact me anytime.
+Scam: Okay, thanks, Manager Li. I’ll go download it now.

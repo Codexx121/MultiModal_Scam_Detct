@@ -1,0 +1,13 @@
+VIC: Hello, this is customer service from a certain food delivery platform. Did you happen to browse the job listings on our platform?
+Scam: Yes, I saw your recruitment notice for delivery drivers online.
+VIC: That's right, we do have that position available. Would you be free to discuss the details now?
+Scam: Sure, I have time right now.
+VIC: Great. First of all, thank you for your interest in our company. We mainly handle Meituan's dedicated delivery service. Do you have any relevant work experience?
+Scam: I haven't done this kind of work before, but I'm very willing to learn.
+VIC: That's not a problem. Our company provides the necessary training. Are you looking for a full-time or part-time position?
+Scam: I'm currently looking for a part-time job. I'm free after 8 or 9 PM.
+VIC: I see. We do have night shift positions available, from 8 PM to 2 AM. Does that time slot work for you?
+Scam: That works. I'm free after 9 PM.
+VIC: Perfect. You can start by downloading our crowdsourcing app. Once you register, you can begin accepting orders. It's very easy to use.
+Scam: Okay, I'll go download it. Thank you for your help!
+VIC: You're welcome. If you have any questions, feel free to contact me anytime. I wish you all the best with your work. Goodbye!

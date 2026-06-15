@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Huaxia Bank. May I ask if you are Mr. Zhang?  
+Scam: Yes, I am.  
+VIC: Mr. Zhang, we have noticed that you are one of our premium customers. We currently have a special promotion where you can enjoy a low-interest loan at 0.3%.  
+Scam: Really? I happen to need some cash flow right now.  
+VIC: Yes, you just need to provide some basic information, and we can approve it quickly for you.  
+Scam: What do I need to do?  
+VIC: Just click this link and fill in the relevant information.  
+Scam: Okay, I’ll do it right away.  
+VIC: Great, Mr. Zhang, feel free to contact me anytime if you have any questions.  
+Scam: Thank you, I’ll complete it as soon as possible.

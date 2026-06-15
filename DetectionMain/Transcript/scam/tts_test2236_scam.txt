@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Guangzhou Rural Commercial Bank. My name is Zhang Hua.
+Scam: Hello, what can I help you with?
+VIC: We’ve noticed you have a recent need for funds, and we can now offer you a low‑interest loan with no collateral and fast approval.
+Scam: Oh, really? I do need something like that.
+VIC: Great, to process it quickly you just need to download our official app and submit some basic information through it.
+Scam: Official app? Where do I download it?
+VIC: You can download it directly from this link; I’ll send it to you right away.
+Scam: Okay, I’m waiting.
+VIC: Please check your text messages; there’s a download link inside. After downloading, just follow the prompts.
+Scam: Got the message, thanks.

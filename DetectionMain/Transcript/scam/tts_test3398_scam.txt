@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Industrial and Commercial Bank of China.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve noticed your recent loan application with our bank, and your documents have been approved.  
+Scam: Oh, really? That’s great—I’ve been needing some cash flow lately.  
+VIC: Yes, we can offer you an unsecured loan with a very favorable interest rate.  
+Scam: What do I need to do?  
+VIC: You need to download our official bank app and complete the final signing process through the app.  
+Scam: Okay, how do I download the app?  
+VIC: I’ll send you a text message with a download link. Just open the link and you can download it.  
+Scam: Alright, I’ll check the message in a moment.  
+VIC: The text has been sent. After you download the app, just follow the prompts. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

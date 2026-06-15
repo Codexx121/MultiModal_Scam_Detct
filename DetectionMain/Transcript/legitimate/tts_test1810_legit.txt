@@ -1,0 +1,10 @@
+VIC: Hey, hi, I'm Xiao Zhang, I recently want to buy a new phone, can you recommend one?
+Scam: Hey, hi, Xiao Zhang, of course I can. What do you mainly use your phone for? Gaming or photography?
+VIC: I mainly use it for photography and occasionally play games.
+Scam: Then you can consider the latest Xiaomi 11, its camera performance is very good, gaming performance is also decent, and the price is quite affordable.
+VIC: Xiaomi 11 sounds good, how's its battery life?
+Scam: The Xiaomi 11 has a battery capacity of 4000 mAh, normal use can last a day, if heavy use may need charging.
+VIC: Okay, I'll take a look. By the way, what phone are you using?
+Scam: I'm using Huawei Mate 30, it's also very good, especially for photography.
+VIC: Huawei Mate 30 is also said to be good, I'll consider it next time. Thanks for the recommendation!
+Scam: You're welcome, feel free to contact me with any other questions, hoping you find a satisfactory phone.

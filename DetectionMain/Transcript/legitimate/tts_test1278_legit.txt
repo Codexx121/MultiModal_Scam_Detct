@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Where are you?
+Scam: I just got out of the subway station exit and saw a big billboard.
+VIC: Okay, I'm coming right away. Wait for me, I'm at the bus stop up ahead.
+Scam: Okay, I see the bus stop. Hurry up and get over here.
+VIC: Wait for me for five minutes, I'll be right there.
+Scam: Alright, I'll wait for you.
+VIC: Call me when you arrive. I can see you.
+Scam: Okay, I'll call you when I get there.

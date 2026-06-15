@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I was just looking at your restaurant's website and wanted to ask if I can make a reservation for tomorrow?
+Scam: Sure, what time slot would you like to reserve?
+VIC: Preferably around 2 PM. I'm wondering if there are any tables available at that time?
+Scam: For 2 PM, we still have a few tables available. You could choose a window seat — the natural lighting is great.
+VIC: That's wonderful, let's go with the window seat then. By the way, there will be about four of us.
+Scam: Alright, I've reserved a table for four for you. Just come by when the time comes.
+VIC: Thank you so much. By the way, this is our first time visiting. Could you recommend some of your signature dishes?
+Scam: Of course! Our signature dishes are Spicy Stir-Fry Pot, Boiled Fish in Chili Oil, and Dry Pot Bullfrog. They're all very popular — I'd recommend giving them a try.
+VIC: Hearing you talk about them, I can't wait to try them. So we can just come directly at that time, right?
+Scam: That's right, just come on over and give your name. Hope you have a wonderful dining experience!

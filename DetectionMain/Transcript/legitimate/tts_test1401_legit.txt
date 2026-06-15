@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Zhang.
+Scam: Hello, Xiao Zhang. What's up?
+VIC: The weather's been getting colder lately. How's it on your end?
+Scam: Not bad, just a big temperature difference between morning and evening. Got to remember to layer up.
+VIC: Yeah, same here. Speaking of layering up, didn't you say last month you were going to buy a new coat? Did you get one?
+Scam: I did. Got a black one. It's pretty warm.
+VIC: That's great. I'm planning to go shopping this weekend too, see if I can find something nice.
+Scam: Sure, now's the perfect time with all the end-of-season sales. You'll definitely find something you like.
+VIC: By the way, which mall do you usually go to? I'm thinking of heading there.
+Scam: I usually go to Starlight Plaza downtown. Lots of brands, plenty of options.
+VIC: Sounds good, I'll check out Starlight Plaza this weekend then. Thanks for the tip.
+Scam: No problem. Hope you find something you love. See you this weekend!
+VIC: See you this weekend. Bye.

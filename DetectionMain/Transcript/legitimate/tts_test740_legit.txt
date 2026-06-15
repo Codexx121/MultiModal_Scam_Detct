@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I just ordered takeout from your restaurant online, but it hasn't arrived yet. Can you tell me roughly how long it will take?  
+Scam: Hello, Mr. Li. I’m a server at the restaurant. Your order is ready, and it should be delivered in about fifteen minutes.  
+VIC: Thank you. I also want to confirm that my order includes the three‑cup Coke set?  
+Scam: Yes, the set you ordered does include three cups of Coke. We’ll make sure everything is complete and correct when it arrives.  
+VIC: Great, I’ll go to the locker in Building 4 to pick it up. What if I don’t see it?  
+Scam: In Building 4, there’s a shelf with a label showing your order number. If you don’t see it, feel free to contact us at any time.  
+VIC: Okay, I’ll keep an eye out. If I run into any problems when picking up, can I contact you again?  
+Scam: Of course. If you have any issues, just call our service line and we’ll resolve it as soon as possible.  
+VIC: Thank you so much. I’m looking forward to the meal. Goodbye!  
+Scam: You’re welcome. Enjoy your meal, goodbye!

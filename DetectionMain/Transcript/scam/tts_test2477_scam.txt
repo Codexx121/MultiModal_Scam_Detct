@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li, a client manager at the Agricultural Bank's Xinhe branch.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, I noticed you’ve had some recent shopping needs, and our bank is running a special promotion that can get you an interest‑free loan.  
+Scam: An interest‑free loan? Is that for real? Sounds good.  
+VIC: It’s real, but the promotion has limited slots, so you need to decide quickly. You just have to download our bank’s app, fill in some basic information, and you can complete the application.  
+Scam: Download the app? How do I know the app is safe?  
+VIC: Our bank’s app is very secure, and if you apply now you’ll also receive an extra gift. If you can’t download it, I can send you a link—you just click the link to apply quickly.  
+Scam: Alright, send me the link.  
+VIC: Sure, I’ll send it right away. The link can only be used once, so be sure to click it promptly to finish the application.  
+Scam: Okay, I’ll check it right now. Thanks for your help.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. My WeChat is L12345678—add me, and you can consult me anytime you need.  
+Scam: Okay, I’ll add you on WeChat.

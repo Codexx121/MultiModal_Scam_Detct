@@ -1,0 +1,11 @@
+VIC: Hello, hi there
+Scam: Hello, hi there
+VIC: Hi, I'm Xiaoming. I just reserved a table at your restaurant.
+Scam: Hi, Xiaoming. I'm a server at the restaurant. You reserved a table for 7 PM, right?
+VIC: That's right, 7 PM. But something came up on my end, so I might be about half an hour late.
+Scam: No problem at all. We can wait for you. Just give your name when you arrive.
+VIC: Great, thank you so much. Also, my friend said the steaks here are really amazing.
+Scam: Yes, our steaks are the signature dish. I'd definitely recommend trying them — we have several flavors to choose from.
+VIC: Then we'll order a steak and a seafood salad when we get there.
+Scam: Sure, I've noted it down. We'll have everything ready for you. Looking forward to your visit.
+VIC: Wonderful, see you then!

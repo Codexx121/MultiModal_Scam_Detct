@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Hello, yes I can hear you. What can I do for you?
+VIC: I'm calling from the food court customer service. I'd like to confirm the dinner reservation time you made.
+Scam: Oh, right. I reserved a table for 7 o'clock tonight, correct?
+VIC: That's correct. You have a reservation for 7 o'clock. How many people in your party?
+Scam: Four people in total.
+VIC: Great, we've reserved your table. Do you have any other special requests?
+Scam: Preferably a quiet corner, if possible. The kids can be quite noisy.
+VIC: Understood. We'll arrange a relatively quiet area for you. Also, would you need a baby high chair and children's utensils prepared?
+Scam: Yes, we do. Thanks for reminding me.

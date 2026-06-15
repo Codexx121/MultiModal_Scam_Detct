@@ -1,0 +1,12 @@
+VIC: Hello, is this Wang's house?  
+Scam: Hello, yes, this is me. What can I do for you?  
+VIC: The thing is, a friend told me you have a second‑hand bike for sale, and I'd like to know more about it.  
+Scam: Oh, you mean that mountain bike. When are you free to come take a look?  
+VIC: How's the bike's condition? Any problems?  
+Scam: It's in pretty good shape, just the chain is a bit rusty, but it rides fine.  
+VIC: What about the price?  
+Scam: It was originally 1,500 yuan, now you can take it for 300 yuan.  
+VIC: 300 yuan, huh. I can think about it. I can come by around 3 p.m. tomorrow afternoon to have a look.  
+Scam: Okay, 3 p.m. tomorrow, I'll be home waiting for you.  
+VIC: Great, thanks. See you then.  
+Scam: You're welcome, see you tomorrow.

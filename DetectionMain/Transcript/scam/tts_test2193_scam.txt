@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Galaxy Tech. We noticed that you recently purchased a smartwatch on our platform, but the system shows that there is an issue with your order.  
+Scam: Hmm, really? What should I do?  
+VIC: Don’t worry, we have a solution, but we need your cooperation to complete a few steps.  
+Scam: Okay, go ahead. What do I need to do?  
+VIC: First, we need you to download our official app so we can handle the issue more securely.  
+Scam: Alright, I’ll download it right away.  
+VIC: Great. Once the installation is finished, open the app, register an account, and then enter your order number in the problem feedback section.  
+Scam: Okay, I’ve downloaded it and am registering now.  
+VIC: Excellent. After you finish registering, please contact our online customer service; they will guide you through the remaining steps.  
+Scam: Got it, I’ll reach out right away. Thank you for your help.

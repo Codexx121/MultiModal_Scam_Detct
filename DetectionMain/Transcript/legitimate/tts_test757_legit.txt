@@ -1,0 +1,9 @@
+VIC: Hello.  
+Scam: Hello, where are you?  
+VIC: I'm at the park entrance, the place you mentioned.  
+Scam: Okay, go to the left, turn right at the first intersection, then go straight to the end.  
+VIC: Got it. Is that the house with the big red gate?  
+Scam: Yes, that's the one. When you get to the door, remember to ring the bell.  
+VIC: Okay, thanks.  
+Scam: You're welcome, I'll be waiting. Be careful on the way.  
+VIC: Will do, I'm almost there.

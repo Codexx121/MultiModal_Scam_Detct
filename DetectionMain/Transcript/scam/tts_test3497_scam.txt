@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service manager from Jiangnan Bank. Your loan limit has recently been adjusted, and I was wondering if you would be interested in learning more about it?  
+Scam: Oh, really? I do need some funds for a cash flow. What are your loan interest rates?  
+VIC: We’re offering a special promotion this time—an annual interest rate of only 3%, and the approval process is fast. You can apply and receive the funds on the same day.  
+Scam: That sounds good. What documents do I need to prepare?  
+VIC: It’s very simple. Just provide your ID card, proof of income, and fill out a short application form. To make it easier for you, I can send you a link via text message. Just click the link and you can apply online.  
+Scam: Okay, please send me the link.  
+VIC: Sure. Is your phone number 13800138000?  
+Scam: Yes, that’s the number.  
+VIC: Great. Hold on a moment; the text message will be sent to your phone right away. By the way, to confirm that it’s you, please pay attention to the verification code in the message. Enter the code to complete the registration.  
+Scam: Okay, thank you.

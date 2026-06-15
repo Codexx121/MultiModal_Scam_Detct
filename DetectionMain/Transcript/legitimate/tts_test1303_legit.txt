@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, I'd like to ask if your restaurant has private rooms.
+Scam: Yes, we have several private rooms that can accommodate different numbers of guests. How many people are you looking to seat?
+VIC: We have about ten people and would like to make a reservation for the weekend.
+Scam: Sure, for weekends, our private rooms need to be booked in advance. Could you let me know if it's Saturday or Sunday, and what time specifically?
+VIC: We'd like to book for Sunday at 6 PM.
+Scam: Sunday at 6 PM, great, that time is available. Could I have your name and contact number so we can record the reservation and reach you if needed?
+VIC: My name is Zhang Lei, and my phone number is 136-1236-5655.
+Scam: Alright, Mr. Zhang, your reservation has been noted. We'll have the private room ready for you on Sunday at 6 PM. If there are any changes, we'll contact you in advance.

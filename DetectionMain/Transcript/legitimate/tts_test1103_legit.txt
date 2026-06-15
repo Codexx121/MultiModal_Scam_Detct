@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I'm right at the mall entrance. Can you see me?
+VIC: I'm not there yet. Is there a convenience store next to you?
+Scam: Yes, there's a convenience store right next to me. Hurry up and come over.
+VIC: Okay, I'll be there right away.
+Scam: Send me your location when you arrive. I'll be waiting for you here.
+VIC: Okay, I'll send it to you as soon as I get there.
+Scam: Hurry up, I'm waiting for you here.
+VIC: Okay, I'll try to get there as fast as I can.
+Scam: Alright, be careful on the way.

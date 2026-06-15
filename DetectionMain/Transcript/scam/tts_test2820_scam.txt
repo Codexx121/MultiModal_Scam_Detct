@@ -1,0 +1,10 @@
+VIC: Hey, hello, is this Mr. Zhang?
+Scam: Yes, who is this?
+VIC: I'm Xiao Li, a client manager at China Rural Commercial Bank. We recently launched a special loan product—would you like to learn more about it?
+Scam: I actually need some working capital right now. What advantages does your loan product have?
+VIC: Our loan requires no collateral, the approval process is fast, and the interest rates are very favorable. You can first download our app, fill in some basic information, and we’ll assign a dedicated representative to assist you.
+Scam: Download an app? That sounds sketchy. Are you a legitimate bank?
+VIC: Of course. We are China Rural Commercial Bank, a legitimate financial institution. To make it easier for you, we specifically developed this app. Once you download it, you can apply immediately, and once approved, the funds will be credited to you right away.
+Scam: So how do I download your app?
+VIC: You can scan this QR code to download it, or simply click the link I’m sending you—very convenient.
+Scam: Okay, I’ll give it a try.

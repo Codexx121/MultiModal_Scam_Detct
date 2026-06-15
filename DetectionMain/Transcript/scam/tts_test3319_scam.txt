@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Hua, a client manager from Industrial Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We noticed you've had some inconvenience using your credit card lately, and we wanted to ask if you have any loan needs.  
+Scam: A loan? My finances are fine right now, I don't need one at the moment.  
+VIC: That's great, but if you ever need funds, we have very favorable loan policies that can offer you low‑interest, unsecured loans.  
+Scam: Low interest and unsecured? Sounds good, how do I apply?  
+VIC: It's very simple. You can click the link I sent you, download our official app, fill out the application, and once approved the funds will be disbursed quickly.  
+Scam: An official app? Is the link safe?  
+VIC: Of course, it's our official link and completely secure. After you download it, you can contact me directly and I'll guide you through the entire application process.  
+Scam: Okay, I'll give it a try.

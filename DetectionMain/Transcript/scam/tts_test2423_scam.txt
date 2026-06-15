@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang Qiang?
+Scam: Yes, who is this?
+VIC: I'm a client manager from Industrial and Commercial Bank of China. I have a very good loan product with a very low interest rate. Would you like to learn more?
+Scam: Oh, I don't need a loan right now.
+VIC: The thing is, this product not only has a low interest rate, but also has a fast approval process and requires no collateral. It's especially suitable for people like you who have a temporary cash need.
+Scam: That sounds good. How do I apply?
+VIC: All you need to do is download our bank's official app, register an account, and follow the prompts.
+Scam: Okay, what is the name of the app?
+VIC: The app is called "Gongyin Rong eLian". You can search for it and download it from your phone's app store.
+Scam: Alright, I'll download it right away.

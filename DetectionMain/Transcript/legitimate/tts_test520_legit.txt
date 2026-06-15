@@ -1,0 +1,10 @@
+VIC: Hello, this is a server from Dahua Restaurant. You booked a table with us yesterday for 6 p.m. tonight, correct?  
+Scam: Hello, yes, I did book a table yesterday for 6.  
+VIC: Great, just to confirm, will it be for two people?  
+Scam: Yes, just the two of us.  
+VIC: Perfect, we’ve reserved a table for two. We recommend arriving a little early so we can give you ample time to be served.  
+Scam: Okay, we’ll try to arrive about ten minutes early.  
+VIC: Thank you very much. Is there anything else you’d like us to know in advance? For example, special requests on the menu or other services.  
+Scam: No, we’ll decide what to order when we see the menu. Thanks for the reminder.  
+VIC: All set then. We look forward to your visit and wish you a pleasant day.  
+Scam: Thank you, goodbye.

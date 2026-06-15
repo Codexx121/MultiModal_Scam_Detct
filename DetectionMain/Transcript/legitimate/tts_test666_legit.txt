@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the fast‑food restaurant. Your order may have been delayed; did you receive it?  
+Scam: Yes, I did, but it was definitely late.  
+VIC: We’re very sorry for the inconvenience. We can offer you a 10% discount on your next order as a small compensation. Would that be acceptable?  
+Scam: That’s fine. Just make sure it’s delivered on time next time.  
+VIC: Absolutely, we’ll remind the delivery staff to watch the timing. Do you have any other comments about this service?  
+Scam: No, just hope it improves.  
+VIC: Thank you for your feedback; we’ll work on it promptly. Would you like me to record this feedback for you?  
+Scam: No, I’ll keep an eye on it myself.  
+VIC: Alright, have a great day and we look forward to serving you again.  
+Scam: Okay, goodbye.

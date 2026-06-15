@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, may I ask if you have the new model phones?
+Scam: Yes, which brand are you interested in?
+VIC: I'd like to see Apple, the latest model.
+Scam: We have the newest Apple phone, and there's a promotion right now. Come to the store and I can give you a detailed introduction.
+VIC: What’s the price?
+Scam: The promotional price is 6,500 yuan, a big discount off the regular price.
+VIC: 6,500? Can it be any cheaper?
+Scam: That's already the promotional price, but if you place an order now we can throw in an original case and a screen protector.
+VIC: Oh, I see. I’ll think about it.
+Scam: Sure, let me know whenever you decide and I’ll hold it for you.

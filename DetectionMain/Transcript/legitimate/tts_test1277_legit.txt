@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: I saw on 58.com that you have an apartment for rent, is that right?
+Scam: Yes, that's right. Are you interested?
+VIC: Well, I do actually need a place to stay recently. Could you give me more details about it?
+Scam: Of course. This apartment is two bedrooms and one living room, located in the city center with very convenient transportation and complete surrounding amenities.
+VIC: Sounds good. What's the rent?
+Scam: The rent is 3,000 yuan per month, including utilities and internet, but not including property management fees.
+VIC: Could you make it a bit cheaper? After all, the economy isn't doing so well right now.
+Scam: How about this — if you sign a one-year lease, I can give you a 100 yuan discount each month. What do you think?
+VIC: I can accept that price, but it's a bit big for just one person. Could I find someone to share it with?
+Scam: Sure, this apartment is actually designed for two people to live in, so finding a roommate to live with is no problem.
+VIC: That's great. Let me think it over and I'll give you an answer tomorrow, okay?
+Scam: No problem, it's important that you think it through. I'll wait for your reply tomorrow.

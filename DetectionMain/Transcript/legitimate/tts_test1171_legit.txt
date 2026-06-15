@@ -1,0 +1,15 @@
+VIC: Hello, this is Xiao Zhang. You previously inquired about a GAC Trumpchi vehicle at our dealership. I was wondering if you're still interested?
+Scam: Hello, I'm actually quite interested. Do you have any promotional offers right now?
+VIC: Well, we currently running a special promotion that can offer you a comprehensive discount of 50,000 yuan, including cash discounts and additional gifts.
+Scam: 50,000 yuan sounds pretty good. What documents would I need to provide?
+VIC: You just need to provide your ID card, driver's license, and bank statements. We can arrange financing procedures for you, or you can also pay in full.
+Scam: I'm considering installment payments. How long does the approval process usually take?
+VIC: Generally, the approval process takes about three to five business days, but we have a green channel that can expedite the process.
+Scam: Do you offer home delivery service? I've been quite busy lately and don't really have time to visit the dealership.
+VIC: Yes, we do offer home service. You can choose a time that's convenient for you, and our staff will come to your home to handle the relevant procedures.
+Scam: That's great. I'm free this weekend. Are you open on weekends?
+VIC: Of course, we have staff on duty during weekends. Let me note that down. Which specific day this weekend works for you?
+Scam: Saturday at 10 a.m. should work.
+VIC: Great, Saturday at 10 a.m. I'll have our staff arrive at your home on time. We'll remind you about the documents you need to prepare when the time comes.
+Scam: Alright, thank you for your help. See you on Saturday.
+VIC: You're welcome. See you on Saturday. Have a great day.

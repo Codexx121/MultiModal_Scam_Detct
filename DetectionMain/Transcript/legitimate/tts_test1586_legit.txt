@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Li. I saw online that you have a place for rent and I'd like to get some details.
+Scam: Hello, Xiao Li. I'm the landlord, Xiao Zhang. How can I help you?
+VIC: Well, I'd like to ask what the rent is, and whether the master bedroom has an en-suite bathroom.
+Scam: The rent is 3,000 yuan per month. The master bedroom does have an en-suite bathroom, and both the renovation and furniture are brand new.
+VIC: That sounds good. How are the utilities calculated?
+Scam: Utilities are calculated based on actual usage. On average, it comes to about 100 yuan per month.
+VIC: Okay, would it be possible for me to come take a look at the place?
+Scam: Of course. When works for you? I'm free on weekends.
+VIC: How about Saturday at 3 PM?
+Scam: Sure, Saturday at 3 PM. I'll be home waiting for you.

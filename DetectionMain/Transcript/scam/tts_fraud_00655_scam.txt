@@ -1,0 +1,4 @@
+VIC: Hello, I'm a classmate of your friend Xiao Wang. He's in a very urgent situation and needs your help.  
+Scam: Huh? What's wrong with Xiao Wang? What happened to him? (anxious tone)  
+VIC: Thank you for your cooperation. I hope you can resolve this matter quickly. Goodbye.  
+Scam: Wait, you haven't told me what exactly happened to Xiao Wang. How am I supposed to help him? (tone slightly puzzled and urgent)

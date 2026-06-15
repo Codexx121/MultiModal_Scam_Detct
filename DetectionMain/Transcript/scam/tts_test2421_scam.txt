@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank, employee number 852. I'm calling to inform you that you have a refund to claim.  
+Scam: A refund? I didn't buy anything that needs a refund.  
+VIC: Here's the situation: you previously purchased a product from one of our partner merchants, and due to a quality issue, the merchant has voluntarily offered to refund you. To make it convenient, we have provided a refund link that you can click to complete the process.  
+Scam: Oh, so how do I claim it?  
+VIC: It's very simple. Just click the link, and you'll be taken to the refund page where you can enter your bank card number and a verification code. The refund will be directly deposited into your card.  
+Scam: Okay, I'll give it a try. Send me the link.  
+VIC: Sure, I'll send it right away. Also, to ensure the security of your account, we need you to provide some personal information, such as your name and ID number, so we can safely return the funds to you.  
+Scam: Alright, I'll check the link later and then give you that information.  
+VIC: Great, the link has already been sent to your phone. Please check it. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

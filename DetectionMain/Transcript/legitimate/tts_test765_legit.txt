@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm Xiao Zhang. I reserved a bicycle at your shop yesterday. Can I pick it up today?
+Scam: Hello, Xiao Zhang. Yes, we did have a customer reserve a bike yesterday. Let me check your order details.
+VIC: Sure, thank you.
+Scam: I’ve found it. Your bicycle is ready, you can come pick it up anytime.
+VIC: Great, would around 3 p.m. this afternoon work?
+Scam: Of course, we’ll be waiting for you at the shop at 3 p.m.
+VIC: Okay, thanks. I’ll just come then.
+Scam: That’s right, just come by. If you have any other questions, feel free to contact me.
+VIC: Okay, thanks. See you this afternoon.
+Scam: Okay, see you this afternoon.

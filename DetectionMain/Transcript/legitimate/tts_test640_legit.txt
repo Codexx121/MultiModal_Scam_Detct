@@ -1,0 +1,14 @@
+VIC: Hello, I’d like to speak with a customer service representative.  
+Scam: Hello, I’m a customer service representative. How can I help you?  
+VIC: Hi, I found a washing machine on your website that I like, but I’m not sure if it will fit my apartment layout. I’d like to ask about it.  
+Scam: Of course. Could you briefly describe your apartment layout, such as the space size, door width, etc.?  
+VIC: We have a two-bedroom, one living room layout. The balcony has a door that’s about 80 centimeters wide. I’m not sure if this washing machine can fit through the door.  
+Scam: Based on the information you provided, this washing machine is 60 centimeters wide, so it should fit through your door. To be absolutely certain, we recommend measuring the door frame to ensure there’s enough clearance.  
+VIC: Okay, I’ll measure it tomorrow. Also, is this washing machine noisy?  
+Scam: The noise level is well controlled; it operates at about 54 decibels, so it shouldn’t disturb your daily life.  
+VIC: That’s great. I’m also worried about washing at night affecting my family’s rest. Do you offer home delivery?  
+Scam: Yes, we provide nationwide home delivery, and we also have a professional installation team that can set up and test the machine for you.  
+VIC: That’s very convenient. I’ve decided to purchase it. Do you have any current promotions?  
+Scam: Yes, you can enjoy a 10% discount when you buy now, and you may also receive a small gift. You can see the details at checkout.  
+VIC: Thank you for your help. I’ll place the order as soon as possible.  
+Scam: You’re welcome. If you have any questions, feel free to contact us anytime. Have a pleasant shopping experience. Goodbye!

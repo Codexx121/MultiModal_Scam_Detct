@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hi, how can I help you?
+VIC: I was wondering if you have any good restaurant recommendations here.
+Scam: Of course! What type of food are you in the mood for? Chinese, Western, or something else?
+VIC: I'd like some Chinese food. Any suggestions?
+Scam: There's a place called “Měiwèi Xuān.” Their Sichuan cuisine is excellent. Are you interested?
+VIC: Sounds good. How do I get there?
+Scam: Take Line 2 of the subway to Longyang Road Station. Exit and turn right; after about 500 meters you’ll see it.
+VIC: Great. What are the opening hours?
+Scam: They’re open from 11 a.m. to 10 p.m. Pick a time that suits you.
+VIC: Fantastic, thanks for the recommendation. I’ll try it tonight.
+Scam: You’re welcome. I hope you have a wonderful dining experience. If you need anything else, just let me know.

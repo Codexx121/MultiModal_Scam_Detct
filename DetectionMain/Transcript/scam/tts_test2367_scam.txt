@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Huaxia Bank. Have you recently lost a delivery?  
+Scam: Yes, I lost my package. Can you help me resolve it?  
+VIC: We can help you. To process your refund quickly, we need your bank card number and verification code.  
+Scam: Sure, my bank card number is 6222 0888 1234 5678, and the verification code is 123456.  
+VIC: Thank you for your cooperation. Please wait a moment while we process your refund. To ensure the security of your information, you can also download our official app to track the refund status.  
+Scam: Okay, how do I download your app?  
+VIC: You can download it by scanning a QR code. I have a QR code here; you can scan it with your phone.  
+Scam: Alright, I'll scan it right away.  
+VIC: Great, just follow the prompts after scanning. If you have any questions, feel free to contact me.  
+Scam: Thanks, I'm going to scan it now.

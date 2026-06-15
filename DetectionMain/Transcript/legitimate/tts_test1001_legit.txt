@@ -1,0 +1,14 @@
+VIC: Hello, I saw an air purifier on your website and I'd like to know more about it.
+Scam: Hello, I'm glad to help you. Which air purifier are you interested in?
+VIC: The latest model you have. I saw it has really good reviews.
+Scam: You're probably referring to our Nova series, right? This air purifier is our newest product, featuring high-efficiency filtration for PM2.5, formaldehyde, and more.
+VIC: Hmm, what's the price on that?
+Scam: This air purifier is priced at two thousand nine hundred and ninety-nine yuan. We currently have a promotion running, and if you purchase now, you'll also receive one year of free after-sales service.
+VIC: That sounds pretty good. Do you offer home delivery?
+Scam: Of course, we provide free delivery nationwide. All you need to do is provide a detailed delivery address and contact information, and we'll arrange delivery for you.
+VIC: Great, I recently moved. My new address is Room 402, Unit 2, Building 3, Xingfu Community, Chaoyang District. Can you deliver there?
+Scam: Absolutely, that address is no problem. When would you like to receive it?
+VIC: Would this weekend work?
+Scam: Sure, we can arrange delivery on either Friday or Saturday. We'll contact you in advance to confirm the exact time.
+VIC: Alright, thanks for your help. I'll wait to hear from you then.
+Scam: You're welcome. If you have any questions, feel free to contact us anytime. Have a great day, goodbye.

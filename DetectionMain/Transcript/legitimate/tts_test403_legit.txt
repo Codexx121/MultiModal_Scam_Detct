@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. Are you free to go out for a meal tomorrow?  
+Scam: Hello, Xiao Zhang. I’m free tomorrow. Any good place in mind?  
+VIC: There’s a newly opened hot pot restaurant. I’ve heard it’s pretty good and want to try it.  
+Scam: Sure, what time should we go?  
+VIC: How about six o’clock?  
+Scam: Six works. Let’s reserve a table for two.  
+VIC: Okay, I’ll call the restaurant right away to make a reservation.  
+Scam: Got it. Let me know once you’ve booked it.  
+VIC: No problem, I’ll tell you as soon as it’s set. By the way, remember to dress warmly tomorrow; it’s windy outside.  
+Scam: Thanks for the heads‑up. See you tomorrow.

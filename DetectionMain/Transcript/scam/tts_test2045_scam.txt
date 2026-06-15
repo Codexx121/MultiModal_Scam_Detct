@@ -1,0 +1,10 @@
+VIC: Hello, this is Zhongcheng Bank, Manager Zhang speaking.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we’ve noticed that your loan utilization with us has been low lately, and we wanted to see if you have any new funding needs.  
+Scam: Oh, I’m not considering that for now.  
+VIC: We have a special loan product with a monthly interest rate of just 0.25%, fast approval, no collateral required—perfect for a high‑quality client like you.  
+Scam: Sounds good, but I’m still not really interested.  
+VIC: You might not know, many customers have recently used our fast‑track service to get funding and solve urgent problems. If you’re interested, you can download our official app to learn more.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is officially certified, so you don’t have to worry about security. You can use this link to download it directly: [fictional link]. If you have any issues after downloading, just contact me.  
+Scam: Alright, I’ll give it a try.

@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask what special dish you’re offering today?  
+Scam: Hi, today’s special is braised fish. It’s a great deal—would you like to try it?  
+VIC: Braised fish sounds good. What’s the price?  
+Scam: The braised fish costs fifty yuan, and if you order now you’ll get a 10% discount.  
+VIC: Okay, I’d like to reserve a table for about two people at 7 p.m., is that possible?  
+Scam: Yes, we’ve already reserved a table for 7 p.m. Just come in when you’re ready.  
+VIC: Great. Also, does your restaurant have parking?  
+Scam: Yes, there’s a parking lot behind the restaurant, free for customers.  
+VIC: That’s very convenient. Thank you for your help.  
+Scam: You’re welcome. We look forward to your visit—feel free to contact us if you need anything else.

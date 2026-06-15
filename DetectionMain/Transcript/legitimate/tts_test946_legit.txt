@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the gate of the community, but the access control won't open.  
+Scam: Hello, the access control won't open?  
+VIC: Yes, I've pressed it several times and there's no response.  
+Scam: It might be a glitch in the system; don't worry for now.  
+VIC: So what should I do?  
+Scam: Try contacting the property management first to see if they can unlock it remotely.  
+VIC: What's the property management's phone number?  
+Scam: The number is 8888‑8888; give it a call.  
+VIC: Okay, I'll call right away, thanks.  
+Scam: You're welcome. If it still isn't resolved, get back to me.

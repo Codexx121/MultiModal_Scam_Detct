@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, this is Speedy Finance customer service, I'm Manager Chen.
+Scam: Hello, Manager Chen.
+VIC: We noticed you recently have a need for cash flow, so we'd like to recommend a low‑interest loan product.
+Scam: Oh, really?
+VIC: Yes, this loan requires no collateral, has fast approval, and the limit can be as high as 500,000.
+Scam: Sounds good, but I don’t really need it right now.
+VIC: It doesn’t hurt to learn about it, just in case it becomes useful later. You can download our app first; after registering, a dedicated representative will contact you.
+Scam: Okay, I’ll download and take a look.
+VIC: Great, after downloading remember to register with your mobile number; the registration code is 123456.
+Scam: Got it, I’ll keep that in mind.
+VIC: If you have any questions after downloading, you can contact me directly. My WeChat is chenshiping.
+Scam: Okay, I’ll add you on WeChat. Thank you.
+VIC: You’re welcome, have a pleasant day, goodbye.

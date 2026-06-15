@@ -1,0 +1,10 @@
+VIC: Hello, this is the China Construction Bank Personal Center. I'm customer service specialist Xiao Li. We recently launched a special wealth management project with a very high return rate. I'd like to know if you might be interested.  
+Scam: Ah, thank you, but I'm not in a position to invest right now.  
+VIC: No problem. This project is very flexible—you can withdraw at any time. To make it easier for you to understand, I have a link here that you can click to see the details.  
+Scam: A link? How do I use it?  
+VIC: It's simple. Just click this link, https://example.com, and follow the prompts.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you have any questions, feel free to contact me. Also, to ensure your information is secure, I recommend downloading our official app—it’s even safer.  
+Scam: The app? What’s the benefit of downloading it?  
+VIC: After downloading the app, you can view the latest wealth products and enjoy more member-exclusive offers. Plus, it’s more convenient and secure.  
+Scam: Alright, I'll try downloading it.

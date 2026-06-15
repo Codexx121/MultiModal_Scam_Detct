@@ -1,0 +1,10 @@
+VIC: Hello, this is the national logistics customer service center. One of your packages was unfortunately lost during transit, and we are actively handling it.  
+Scam: Oh, really? What should we do?  
+VIC: To compensate for your loss, we have prepared a settlement amount for you, and we need your cooperation to complete the claim process.  
+Scam: Okay, what do I need to do?  
+VIC: Just click the link in the text message we sent you, fill in the required information, and submit it after confirming everything is correct.  
+Scam: Alright, I'll check the text message right now.  
+VIC: The message has been sent; please look for it. If you have any questions, you can call our hotline at any time.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Have a great day, goodbye.  
+Scam: Goodbye.

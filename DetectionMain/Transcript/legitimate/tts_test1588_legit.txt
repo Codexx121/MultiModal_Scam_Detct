@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hi, I'm Xiao Ming. I just got back from Beijing and was hoping we could get together sometime.
+Scam: Oh, Xiao Ming! When did you get back?
+VIC: Got in last night. The weather here is okay, just a bit dry.
+Scam: Yeah, same here. That's just how autumn is.
+VIC: So are you free this weekend? A few of us old friends want to catch up.
+Scam: This weekend? I've got a meeting on Saturday, but Sunday should be fine.
+VIC: Great! How about we go to that old hotpot place in the south part of town on Sunday afternoon?
+Scam: Sure, I've always loved the hotpot there. What time?
+VIC: Let's say 5 p.m. We'll have dinner and take our time chatting.
+Scam: Sounds good. Sunday at 5 p.m., the old hotpot place in the south part of town. See you there.

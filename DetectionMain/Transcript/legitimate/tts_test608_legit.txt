@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. What's up, having any problems?  
+VIC: I'm wandering around the little restaurant you mentioned earlier, but I can't find the exact spot.  
+Scam: Oh, you mean that newly opened noodle place, right? It's right next to the big supermarket. Walk to the front of the supermarket, then turn left; after about fifty meters you'll see it.  
+VIC: Got it, I'll give it a try. But that supermarket has several entrances— which one should I go in?  
+Scam: Go in through the rightmost entrance. Once you're inside, you'll see a sign pointing toward the noodle shop.  
+VIC: Understood, I should be able to find it quickly. By the way, what's the signature dish at that noodle shop?  
+Scam: Their specialty is beef ramen—highly recommended. Their cold cucumber salad is also delicious.  
+VIC: Hearing that is already making my mouth water. I'll order that in a bit. Thanks for the detailed directions.  
+Scam: You're welcome. Hope you enjoy your meal. If you have any other questions, just let me know.

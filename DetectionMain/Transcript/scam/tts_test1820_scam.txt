@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from Huaxia Bank. We have a new loan policy with very low interest rates and fast approval. I wonder if you’d be interested in learning more about it?  
+Scam: Hello, Xiao Zhang, I’m Li Ming. Can this loan solve my cash flow problems?  
+VIC: Absolutely, as long as you have a business license we can provide up to 300,000 yuan in funding. You just need to fill out some basic information and we can approve it quickly.  
+Scam: Sounds good. What do I need to do?  
+VIC: It’s very simple. Just click this link, enter your personal details and business license information, and we’ll start the review right away.  
+Scam: Okay, how do I know the link is safe?  
+VIC: This link is provided by Huaxia Bank officially and is completely safe. For your security, you can also download our official app, which is even more convenient.  
+Scam: After I download the app, what should I do?  
+VIC: Once the app is installed, you’ll find the loan application entry on the home page. Follow the prompts to fill in the information, submit it, and we’ll review it as soon as possible. If you have any questions, feel free to contact me.  
+Scam: Great, I’ll download it right away. Thanks for your help.

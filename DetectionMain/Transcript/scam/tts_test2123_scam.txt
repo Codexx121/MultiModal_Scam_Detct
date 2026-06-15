@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?  
+Scam: It's me, hello, who are you?  
+VIC: I'm a Tmall customer service representative. I see that the product you purchased earlier has a quality issue, and we’re preparing to refund you.  
+Scam: Oh, really? That’s great, the item did have a problem.  
+VIC: That's right. To process the refund smoothly, we need you to provide your bank card number and verification code.  
+Scam: Okay, I’ll send it right away.  
+VIC: Thank you very much. To speed up the refund, we recommend you download our official app, where you can apply for the refund directly—it’s more convenient.  
+Scam: Download the app? How do I know it’s official?  
+VIC: We’re a legitimate channel; you can download it via the link in the text message—absolutely safe.  
+Scam: Okay, I’ll give it a try. Thanks for your help.

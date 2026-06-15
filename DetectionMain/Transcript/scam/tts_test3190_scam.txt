@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Tianyu Technology. We have noticed an issue with a recent purchase you made on our platform and need your cooperation to resolve it.  
+Scam: What issue?  
+VIC: Your order number is 123456789. We suspect that the item may have been lost during shipping. We need some information from you so we can process a refund.  
+Scam: Okay, what information do I need to provide?  
+VIC: Please give us the bank card number you used for the purchase, as well as the verification code you received, so we can confirm your identity.  
+Scam: I can provide the card number, but I haven’t received the verification code yet.  
+VIC: The code will be sent to the phone number you registered with us shortly. Please keep an eye out for it. Also, to speed up the process, you can click the link we send and fill in the required details.  
+Scam: Okay, I’ll watch for it.  
+VIC: We’ll handle this as soon as possible. If you have any questions, feel free to call our customer service line at 4001234567.  
+Scam: Thank you.

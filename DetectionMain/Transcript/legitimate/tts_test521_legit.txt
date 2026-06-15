@@ -1,0 +1,12 @@
+VIC: Hey, hello, I'd like to ask if your restaurant offers vegetarian set meals?  
+Scam: Hello, we do offer vegetarian set meals here. Would you like to know which dishes are available?  
+VIC: Okay, I'm interested in tofu and vegetables. Could you recommend a few dishes?  
+Scam: Of course, we have mapo tofu, stir-fried mixed vegetables, and stir-fried four-season beans—they're all very popular vegetarian dishes.  
+VIC: Sounds good. What are the prices for these dishes?  
+Scam: If ordered individually, each dish is between 30 to 50 yuan. Choosing our vegetarian set meal is more cost-effective, priced at 120 yuan, including three dishes and a soup.  
+VIC: Okay, can I book this set meal for tonight?  
+Scam: Of course, we're open from 5 to 10 tonight. When would you like to dine?  
+VIC: I plan to come around seven. Do I need to reserve a seat in advance?  
+Scam: Okay, I'll reserve a two-person seat for you. Don't forget to come on time. Any other assistance needed?  
+VIC: No need, thank you for your help. See you then.  
+Scam: You're welcome. See you then. Have a good time.

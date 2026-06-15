@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if you have encountered any financial difficulties recently?  
+Scam: No, I'm doing fine lately.  
+VIC: That's great to hear. If you need it, we have a loan product that might suit you—unsecured, low interest, quick approval.  
+Scam: Really? That sounds good.  
+VIC: Yes, I can help you apply. I just need some basic information, like your ID number and phone number.  
+Scam: How do I know you're legitimate?  
+VIC: We are a legitimate financial institution. You can verify us through our official website. I'll send you a link first; just click it and you'll see detailed information.  
+Scam: Okay, send it.  
+VIC: Sure, just a moment. I'll send you a text with a link. Click the link and follow the prompts to apply.  
+Scam: Alright, I'll wait.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the Guang'an Bank Loan Service Center, I'm Manager Zhang.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we've noticed you might have a funding need recently, and we have a low‑interest loan product. I wanted to see if you're interested.  
+Scam: I don't have any loan needs at the moment.  
+VIC: I see. Our loan approval is fast and disbursement is quick, so if you ever need it in the future, you can contact me directly.  
+Scam: Okay, thanks for the recommendation.  
+VIC: You're welcome. To make it easier for you to get in touch later, I have a link you can click to download our official app, which contains detailed loan information.  
+Scam: Download the app?  
+VIC: Yes, that way it's more convenient to view and apply. Just click this link: 【link here】, download and register, and if you have any questions you can contact me directly.  
+Scam: I'll give it a try.  
+VIC: Great, feel free to reach out anytime if you have any issues. Have a pleasant day.

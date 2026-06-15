@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'd like to ask if your restaurant has any special dishes today?
+Scam: Hello, Xiao Ming. Today's special dishes are sweet and sour spare ribs and steamed sea bass, both at very affordable prices.
+VIC: Great, I'd like to reserve a table for four, arriving around 7 PM.
+Scam: Sure, a table for four at 7 o'clock has been reserved for you. Do you have any special requests? For example, a baby chair or a window seat?
+VIC: A window seat would be best if possible. I'd like to enjoy the night view.
+Scam: Alright, a window seat has been arranged for you. Would you like us to prepare any drinks or beverages in advance?
+VIC: No need, we'll order drinks when we arrive. By the way, does your restaurant offer free parking?
+Scam: Yes, we have a free parking lot behind the restaurant. You can drive right in.
+VIC: That's great, I'll drive there directly then. Thank you for your help!
+Scam: You're welcome. We look forward to your visit. If you need anything else, please feel free to contact us. Goodbye!

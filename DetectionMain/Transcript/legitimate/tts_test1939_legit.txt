@@ -1,0 +1,8 @@
+VIC: Hello, I'm at the east gate. Have you arrived?  
+Scam: Not yet, I just got to the south gate. Wait for me a bit longer.  
+VIC: Okay, hurry up. It's a bit cold here.  
+Scam: Got it, I'll be there as soon as possible. Dress warmly so you don't get cold.  
+VIC: Yeah, drive carefully; there's a lot of traffic.  
+Scam: Don't worry, I'll watch out for safety. See you soon.  
+VIC: Alright, I'm waiting for you.  
+Scam: I'm on the way, see you in a bit.

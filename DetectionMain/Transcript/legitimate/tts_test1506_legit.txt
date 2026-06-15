@@ -1,0 +1,18 @@
+VIC: Hello.
+Scam: Hello, hi.
+VIC: Can I book housekeeping services here?
+Scam: Yes, of course. What service would you like to book?
+VIC: I'd like to book a cleaning service. My house needs a thorough cleaning.
+Scam: Sure. We offer comprehensive cleaning services, including the kitchen, bathroom, bedroom, and more.
+VIC: What are your service hours?
+Scam: We offer flexible scheduling. You can choose morning or afternoon, and each session generally lasts three to four hours.
+VIC: What about the price?
+Scam: Our cleaning service is charged at fifty yuan per hour, with a minimum booking of four hours.
+VIC: Can I book for this weekend?
+Scam: Yes, we have availability this weekend. Which day would you prefer?
+VIC: Saturday morning, then.
+Scam: Great, Saturday morning. We'll arrive on time. Is there anything you need to prepare in advance?
+VIC: No, just bring your own cleaning supplies.
+Scam: Alright, we'll take care of everything. See you then.
+VIC: Thanks, see you then.
+Scam: You're welcome. Have a great day.

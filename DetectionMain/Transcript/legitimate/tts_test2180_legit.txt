@@ -1,0 +1,8 @@
+VIC: Hello, I'm Xiao Wang. I'm at the entrance of your community and can't find the specific building number. Could you point me in the right direction?  
+Scam: Hello, Xiao Wang. After you enter through the main gate, there's a large elevator on your left, and the building numbers are displayed next to it.  
+VIC: Got it, I see it, but the signs here are a bit blurry and hard to read.  
+Scam: Hmm, you can look at the building on the far left; that's the most noticeable one.  
+VIC: The building on the far left? I see two buildings—should I take the middle elevator?  
+Scam: Yes, take the middle elevator, and the building on the far left is the one you're looking for.  
+VIC: Okay, thanks for your help. I'll go there right away.  
+Scam: You're welcome. If you have any other questions, feel free to contact me.

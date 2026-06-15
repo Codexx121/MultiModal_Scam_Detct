@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li. There's an issue with your package; I'm a customer service representative from ttalk Express.  
+Scam: Oh, really? What’s the problem?  
+VIC: Unfortunately, your package was lost during transit, and we need to arrange compensation for you.  
+Scam: What should I do?  
+VIC: To make the process easier, please click the link we provide and fill in the required information. We’ll process your compensation request as soon as possible.  
+Scam: Okay, how do I click the link?  
+VIC: You can use the link in the text message on your phone, or go directly through our app, which is called ttalk Express.  
+Scam: I didn’t receive any text, and I haven’t downloaded the app. What should I do?  
+VIC: Then you can download our app now; after installing it, you’ll find the compensation application entry on the home page.  
+Scam: Alright, I’ll download it right away.  
+VIC: Great. If you have any questions after downloading, feel free to contact our customer service. Enjoy using our service, goodbye.

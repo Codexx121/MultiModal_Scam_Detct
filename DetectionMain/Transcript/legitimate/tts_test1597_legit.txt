@@ -1,0 +1,10 @@
+VIC: Hello, I ordered takeout from your restaurant, why hasn't it been delivered yet?
+Scam: Hello, the food has already been prepared, there might be some traffic on the way, could you please wait a little longer?
+VIC: But I've already been waiting for over an hour, did you guys make a mistake?
+Scam: I'm very sorry for the inconvenience, I'll contact the delivery driver right away to check on the situation.
+VIC: Okay, okay, thank you for looking into it.
+Scam: I've reached him, he says it'll be there in about ten more minutes, I'm really sorry.
+VIC: Alright then, I'll wait a bit more, thanks for your help.
+Scam: You're welcome, feel free to contact us anytime if you have any issues, we'll resolve them as soon as possible.
+VIC: Okay, thank you.
+Scam: Enjoy your meal, and we hope you're satisfied with our service.

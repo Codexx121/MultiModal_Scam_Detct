@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang.
+Scam: Hello, Xiao Zhang, I'm customer service rep Xiao Li. How can I help you today?
+VIC: I'd like to ask about your store's return and exchange policy.
+Scam: Our store's return and exchange policy is that within seven days of purchase, items can be returned or exchanged as long as they are undamaged and do not affect resale.
+VIC: What if there's an issue with the product, say a quality problem?
+Scam: If it's a quality issue, we unconditionally accept returns and exchanges, and we'll process it for you as quickly as possible.
+VIC: Got it. I have one more question — what about custom-made products?
+Scam: Since custom-made products are specially crafted according to the customer's requirements, returns and exchanges are not supported. However, if a quality issue is found, we provide free repair service.
+VIC: I see, thanks for the detailed explanation, Xiao Li.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day, goodbye.

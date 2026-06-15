@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li, a client manager from Shanghai Bank. Our system shows that your credit status is good, and we can offer you a low-interest loan of 150,000 yuan, with interest of only 225 yuan per month. Do you have any funding needs right now?  
+Scam: Hello, the loan sounds nice, but I’m fine with my current cash flow and don’t need it at the moment.  
+VIC: Understood. However, this loan opportunity is quite rare and the rate is very favorable. If you ever need it, you can add me on WeChat and contact me anytime.  
+Scam: Alright, I can add you, just in case I need it later.  
+VIC: Sure, my WeChat ID is shbankloan. Add me, and feel free to ask any questions.  
+Scam: Okay, I’ll add you.  
+VIC: Great, once you’ve added me, let me know and I’ll prepare the relevant documents for you.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any questions, just contact me. Wish you all the best. Goodbye.  
+Scam: Goodbye.

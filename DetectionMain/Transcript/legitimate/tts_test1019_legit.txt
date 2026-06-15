@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to know about your restaurant's vegetarian set meal.
+Scam: Hello, we do have a vegetarian set meal at our restaurant. What information would you like to know?
+VIC: What dishes are included in the set meal, and what's the price?
+Scam: Our vegetarian set meal includes four dishes and one soup: stir-fried seasonal vegetables, tofu skin rolls, braised eggplant, and mushroom soup. The price is sixty yuan.
+VIC: That sounds great. Can I make a reservation for tomorrow at noon?
+Scam: Sure, is it just for one person? Do you need a special seating arrangement?
+VIC: Just me, any seat is fine.
+Scam: Alright, tomorrow at noon, correct? I've made the reservation for you.
+VIC: Great, thank you. Also, does your restaurant offer free parking?
+Scam: We do offer free parking. You can park your car directly in the parking lot behind the restaurant.
+VIC: Great, thanks for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, have a wonderful day.

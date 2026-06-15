@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'm a client manager at Construction Bank. We’ve launched a credit loan with a very low interest rate. Do you have any funding needs lately?
+Scam: I don’t have any funding needs at the moment, thank you.
+VIC: Oh, that’s a pity. But think about it—if you ever need it, you can contact me anytime. I have a link here; just click it to learn more details.
+Scam: Okay, I’ll consider it.
+VIC: Sure, take your time. By the way, have you had any issues with lost packages recently?
+Scam: No, why do you ask?
+VIC: Good to hear, but some friends have experienced that. They said they contacted our customer service representative and eventually received compensation. If you ever encounter that, you can reach out to me and I’ll help you.
+Scam: Alright, thanks for the heads‑up.

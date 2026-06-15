@@ -1,0 +1,11 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to ask if you offer bicycle repair services here?
+Scam: Yes, we do. We have professional bicycle repair services. What type of bicycle would you like repaired?
+VIC: I have a mountain bike. Recently, when I rode it, the chain felt a bit loose, and I’d like to see if it can be adjusted.
+Scam: Sure, we can adjust the chain. When would it be convenient for you to bring it over?
+VIC: Ideally tomorrow afternoon, around 3 p.m.
+Scam: Okay, we’ll see you at 3 p.m. tomorrow. Do you need to make an appointment in advance?
+VIC: It’s best to book ahead so you can prepare the tools.
+Scam: Alright, I’ll book it for you right now. See you tomorrow.
+VIC: Thank you, see you tomorrow.

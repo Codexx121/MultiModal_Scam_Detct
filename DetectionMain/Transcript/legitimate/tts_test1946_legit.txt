@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the ride-hailing platform. You just booked a taxi, right?  
+Scam: Hello, yes, I booked a car.  
+VIC: Okay, where are you located right now?  
+Scam: I'm at the train station exit, but I haven't seen my luggage yet.  
+VIC: I see. The vehicle will arrive at your booking location and wait for you.  
+Scam: Alright, it should be a few more minutes; my luggage hasn't come out yet.  
+VIC: You can contact the driver first to explain the situation. Our drivers usually wait for passengers.  
+Scam: If it times out, what will happen?  
+VIC: If it times out, a waiting fee may apply, but you can discuss it with the driver first.  
+Scam: Okay, thank you. I'll handle it as soon as possible.

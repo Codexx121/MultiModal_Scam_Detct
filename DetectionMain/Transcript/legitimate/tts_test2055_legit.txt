@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management customer service. I'd like to confirm the status of your pipe repair, is that convenient?
+Scam: Hello, that's fine. Has my pipe been fixed yet?
+VIC: Here's the situation: we've scheduled a maintenance worker to come and inspect, but the worker said part of the pipe needs to be replaced, which requires your approval.
+Scam: What do I need to do?
+VIC: You can choose a time for an appointment, and the worker will come again to do the replacement. The cost is about 300 yuan, which you will need to cover.
+Scam: Okay, would tomorrow at 3 p.m. work?
+VIC: Tomorrow at 3 p.m. works; I'll book it for you right away. Is there anything else we can help you with?
+Scam: No, just resolve this as soon as possible.
+VIC: Understood, we'll handle it promptly. If you have any questions, feel free to contact us. Have a good day, goodbye.
+Scam: Okay, thank you, goodbye.

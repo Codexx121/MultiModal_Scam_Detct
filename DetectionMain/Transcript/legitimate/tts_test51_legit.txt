@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Wang. I'd like to inquire about your appointment service.  
+Scam: Hello, Xiao Wang, this is customer service Xiao Zhang. How can I help you?  
+VIC: I want to book a car maintenance service for next Wednesday. Are you open on Saturdays?  
+Scam: We are open on Saturdays, but next Wednesday's appointments are already getting full. What time were you thinking of coming?  
+VIC: I'm planning to come around 3 p.m. in the afternoon. Is that okay?  
+Scam: 3 p.m. works. I'll make the reservation for you. May I have your license plate number?  
+VIC: My license plate is Jing A 12345. The maintenance I need includes an oil change and a brake system check.  
+Scam: Got it, Jing A 12345. We'll have everything ready for a 3 p.m. appointment next Wednesday, with an oil change and brake check. Any other special concerns?  
+VIC: Nothing for now. If you find any other issues during the inspection, please call me in advance.  
+Scam: No problem, we'll contact you promptly. The appointment is confirmed; just come by at the scheduled time. Anything else I can help you with?  
+VIC: No, that's all. Thank you for your help. Goodbye.  
+Scam: You're welcome. Have a great day. Goodbye.

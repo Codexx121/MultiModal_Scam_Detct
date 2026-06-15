@@ -1,0 +1,2 @@
+VIC: Dear customer, hello. I am a customer service representative from XX Bank. We have detected abnormal transactions in your account and need to verify your identity immediately to ensure account security. Are you available to take this call now?  
+Scam: Hello, this is Xiao Li. I'm a bit busy right now, but I can spare a few minutes. Is there really a problem with my account? I haven't made any large transactions recently.

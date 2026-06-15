@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hmm, yes.  
+VIC: Hi, I'm a client manager from XX Investment Co. We noticed that you've been looking for investment opportunities recently and wanted to see if you'd be interested in learning about our latest project.  
+Scam: Investment? What project?  
+VIC: We have a high‑yield investment that offers an annual return of up to 20% with very low risk. If you're interested, I can send you a link with the project details so you can learn more.  
+Scam: A link? How do I get it?  
+VIC: You can receive it via WeChat. I'll add you on WeChat and then send the link. Is that convenient?  
+Scam: WeChat? Okay, add me. My WeChat is my phone number.  
+VIC: Sure, I'll add you right away. Also, if you have any questions, you can add my company's QQ; our customer service is online 24/7 and can answer you anytime.  
+Scam: Okay, thanks.

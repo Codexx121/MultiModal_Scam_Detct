@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: I'd like to ask if your restaurant has private rooms?  
+Scam: Yes, we have several private rooms of different sizes that can accommodate various numbers of guests.  
+VIC: Then I'd like to book a private room for ten people tomorrow night at 6:30 pm. Is that possible?  
+Scam: That's fine. A ten‑person private room for tomorrow night at 6:30 pm. I’ll need your name and contact information to confirm the reservation.  
+VIC: Sure, I'm Zhang Ming, and my phone number is 138‑001‑3800.  
+Scam: All right, Mr. Zhang Ming, your reservation is confirmed: tomorrow night at 6:30 pm, a private room for ten. We’ll have everything ready for you.  
+VIC: Thank you, see you tomorrow.  
+Scam: You’re welcome, see you tomorrow. Have a great day.

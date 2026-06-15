@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any nearby weekend getaway tour routes?
+Scam: Of course we do. We have a couple of recommended routes. One is a nature tour in the mountains, and the other is a cultural tour of an ancient town. Which one are you more interested in?
+VIC: I'm more interested in the ancient town cultural tour. Could you give me more details about it?
+Scam: Sure. The ancient town cultural tour includes visiting old streets, tasting local snacks, and experiencing traditional handicraft making. The trip takes about a full day, departing at 8 a.m. and returning at 5 p.m.
+VIC: That sounds great. How much does this trip cost?
+Scam: The cost is 150 yuan per person, which includes round-trip transportation, lunch, and entrance tickets to the attractions.
+VIC: How can I sign up?
+Scam: You can sign up directly through our website, or add my WeChat and I'll help you register. My WeChat ID is 13579.
+VIC: Okay, I'll add your WeChat to learn more. Thank you.
+Scam: You're welcome. Looking forward to having you join us. Feel free to contact me anytime if you have any questions.

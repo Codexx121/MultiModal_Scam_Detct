@@ -1,0 +1,10 @@
+VIC: Hello, this is your delivery driver. Your food has arrived. Where are you right now?
+Scam: Hi, I'm at the coffee shop downstairs from my office. Come on over.
+VIC: Sure, I'll be right there. Roughly where in the coffee shop are you?
+Scam: I'm near the entrance, wearing a blue jacket.
+VIC: Got it, I see you. Hold on a moment, I'm coming over now.
+Scam: Okay, thank you.
+VIC: Here's your food. This is your order — could you check and make sure it's correct?
+Scam: That's right. Thanks, I appreciate the effort.
+VIC: You're welcome. Enjoy your meal. Goodbye.
+Scam: Goodbye, thank you.

@@ -1,0 +1,10 @@
+VIC: Hey, how have you been lately?  
+Scam: I'm doing pretty well, just a bit busy with work. How about you?  
+VIC: Same here, but it's okay. How about we go out to eat together this weekend?  
+Scam: Sure, do you have any restaurant recommendations?  
+VIC: There's a new place that just opened. I've heard it's pretty good—nice atmosphere and good service.  
+Scam: Sounds good, let's give it a try. When should we meet?  
+VIC: How about Saturday night at six?  
+Scam: Works for me. Saturday at six, just remember to book a table in advance.  
+VIC: Got it, I'll make the reservation tonight. See you then.  
+Scam: Alright, see you then. Drive safely.

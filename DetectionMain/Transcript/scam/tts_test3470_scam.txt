@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, I'm a client manager at the Rural Commercial Bank. Your stainless steel food store just passed our corporate loan review, so you’re eligible for an unsecured loan. Are you interested in learning more?  
+Scam: Really? I do need some working capital right now.  
+VIC: Yes, we have a special loan product designed for business owners, with very favorable rates and a quick approval process. All you need to do is download our app, fill in some basic information, and you can complete the application.  
+Scam: Download the app? That sounds convenient.  
+VIC: Exactly. Our app is very easy to use and highly secure. You can download it right now; if you have any questions, just contact me anytime.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great! If you run into any issues after downloading, remember to reach out. My phone number is 0755-12345678.  
+Scam: Thank you, I’ll keep that in mind.

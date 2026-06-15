@@ -1,0 +1,12 @@
+VIC: Hello, do you have any new discount promotions at your store?  
+Scam: Hello, we have a promotion this week. What type of products are you interested in?  
+VIC: I'm interested in your newly released smart watches. Can you give me the details?  
+Scam: The smart watches come in several styles, with main features including health monitoring, notification alerts, and activity tracking. Which model would you like to know the specific specifications for?  
+VIC: What is the price of the latest model?  
+Scam: The latest model's original price is 3,500 yuan. During the promotion, it’s discounted to 90%, so it’s only 3,150 yuan.  
+VIC: Sounds good. Can I come to the store to see the actual product?  
+Scam: Of course. Our store is on the third floor of Tech Plaza in the city center. You can come anytime. Our business hours are from 10 a.m. to 9 p.m.  
+VIC: Okay, I’m free tomorrow afternoon and plan to come at 2 p.m. Is that convenient?  
+Scam: 2 p.m. works fine. I’ll be waiting for you in the store. If you need any help, just let me know.  
+VIC: Great, thanks. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow.

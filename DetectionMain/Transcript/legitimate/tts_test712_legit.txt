@@ -1,0 +1,17 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Hi, I'm the server from Happy Restaurant—the one who called you this morning.  
+Scam: Hello  
+VIC: Right, you previously booked a private room for ten people at our restaurant, correct?  
+Scam: Yes, that's right.  
+VIC: Do you still need a reservation for this weekend?  
+Scam: Well, we have an important event this weekend, so we might need one.  
+VIC: Okay, I'll hold a spot for you. Could you let me know the exact time?  
+Scam: Sure, this weekend from 2 p.m. to 5 p.m.  
+VIC: Got it—2 p.m. to 5 p.m. noted. Also, how many appetizers and main dishes will you need this time?  
+Scam: About ten in total; we can discuss the exact menu later.  
+VIC: All right, I'll confirm the menu with you a day in advance. Does that work?  
+Scam: That works, thank you.  
+VIC: You're welcome. If you have any other requests, feel free to contact me. Have a great day!  
+Scam: Okay, thanks, goodbye.  
+VIC: Goodbye.

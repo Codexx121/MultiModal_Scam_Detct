@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hello, who are you?  
+VIC: Hi, you’re Mr. Zhang, right? I’m Manager Li from the Rural Commercial Bank. Does your company need working capital lately?  
+Scam: No, thank you.  
+VIC: Oh, don’t reject so quickly. We have a special loan offer right now—low interest, fast disbursement, no collateral required. Just think about it.  
+Scam: Is it really that good?  
+VIC: Of course. I have a product that’s perfect for you. Just download our bank’s app and follow the prompts.  
+Scam: Download an app? Is that safe?  
+VIC: Rest assured, our app is legitimate and secure. After you download it, I’ll be here to help you with any questions.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! Once you’ve downloaded it, remember to send me the verification code so I can help you finish the approval quickly.

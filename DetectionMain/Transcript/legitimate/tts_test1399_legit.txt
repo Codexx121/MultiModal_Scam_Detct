@@ -1,0 +1,10 @@
+VIC: Hello, is this Xiaoming Real Estate Agency?
+Scam: Hello, this is Xiaoming Real Estate Agency. How can I help you?
+VIC: I've been looking for a place to rent recently. I saw a listing you posted. What's the address?
+Scam: Oh, that listing is in Xingfu Garden in the northern part of the city, close to the subway station. The transportation is very convenient.
+VIC: That sounds good. How much is the rent?
+Scam: The rent is nine hundred yuan per month, with one month's deposit and three months' rent paid upfront. There are no additional fees.
+VIC: When can I go see the place?
+Scam: You can pick a weekend. For example, this Saturday at 2 PM. I can take you to view the apartment.
+VIC: Sure, I'm free on Saturday. Let's meet at 2 PM on Saturday then.
+Scam: Great, see you Saturday at 2 PM. Remember to bring your ID and the rent money.

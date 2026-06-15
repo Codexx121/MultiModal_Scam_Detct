@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'd like to inquire about your haircut services.  
+Scam: Hello, Xiao Ming, this is customer service representative Xiao Wang. I'm happy to assist you. How can I help?  
+VIC: Do you offer haircuts for children?  
+Scam: Yes, we provide children's haircut services and have a dedicated kids' area with a cozy atmosphere.  
+VIC: How far in advance do I need to make an appointment?  
+Scam: We recommend booking a day ahead to ensure an appropriate time slot.  
+VIC: Okay, I’d like to bring my child tomorrow. Is around 3 p.m. possible?  
+Scam: That works; we have an opening at 3 p.m., so you can come then.  
+VIC: Is there anything we need to prepare?  
+Scam: No special preparation is needed—just bring your child. If you have a photo of a preferred hairstyle, feel free to bring it for reference.

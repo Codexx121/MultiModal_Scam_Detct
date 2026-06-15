@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to inquire about your takeout service.  
+Scam: Hello, Mr. Wang. I’m a customer service representative from the delivery platform. How can I help you?  
+VIC: I’d like to order a spicy hot pot, but I’m not sure what time you start deliveries.  
+Scam: We start delivering at 10 a.m. You can place your order at a convenient time.  
+VIC: Okay, I’ll place an order around noon today. Will it arrive on time?  
+Scam: Yes, we usually deliver within thirty minutes of receiving the order. Feel free to place it.  
+VIC: What if there’s an issue, like something missing from my order? How do I handle that?  
+Scam: If you encounter such a situation, just call our customer service hotline. We’ll resolve it as quickly as possible.  
+VIC: Thank you for your help. I’ll stop here for today and will contact you if anything comes up.  
+Scam: Alright, enjoy your meal. If you have any questions, feel free to reach out anytime. Goodbye!

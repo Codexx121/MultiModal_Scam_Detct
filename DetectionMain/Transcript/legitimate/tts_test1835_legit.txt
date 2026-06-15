@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, who are you looking for?
+VIC: I'm Xiao Zhang. I ordered from you last time.
+Scam: Oh, Xiao Zhang, right. Got it. Anything you need?
+VIC: Well, I’d like to order again today, but I’m not sure what your business hours are.
+Scam: Our restaurant is open from 10 a.m. to 9 p.m. You can place an order anytime.
+VIC: That’s great. I’d like a beef rice bowl and a vegetable salad, if that’s possible.
+Scam: Of course. We have both the beef rice bowl and the vegetable salad. Delivery to you should take about thirty minutes.
+VIC: Okay, I’ll place the order online in a bit. Thanks.
+Scam: You’re welcome. Let me know if you need anything else. Enjoy your meal.

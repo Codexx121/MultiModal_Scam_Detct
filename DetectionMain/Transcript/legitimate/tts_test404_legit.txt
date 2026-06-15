@@ -1,0 +1,10 @@
+VIC: Hello, I can't find my way out of the subway station. Can you help me?  
+Scam: Hi, which exit are you at?  
+VIC: I'm at Exit 3, but there's a big roundabout here and I don't know how to get out.  
+Scam: Oh, Exit 3. Walk straight through the roundabout, then turn left onto the avenue. When you see the second traffic light, turn right, and you'll be there.  
+VIC: Okay, there are a lot of trees on the avenue, right?  
+Scam: Yes, there are many trees planted on both sides of the avenue. If you follow the trees, you won't get lost.  
+VIC: Is there a big billboard near the second traffic light?  
+Scam: Yes, there's a large billboard near the second traffic light, very noticeable.  
+VIC: Okay, I understand. Thank you for your help.  
+Scam: You're welcome. Have a safe trip.

@@ -1,0 +1,10 @@
+VIC: Hello, your recent purchase record on our platform shows that the product you bought may have a quality issue. I'm customer service representative Xiao Zhang, here to handle this problem.  
+Scam: Really? What should we do?  
+VIC: To protect your rights, we need you to cooperate with a simple verification, after which we will process your refund.  
+Scam: What do I need to do?  
+VIC: Just click the link we sent you and follow the instructions.  
+Scam: Okay, I'll check the link in a moment.  
+VIC: The link has been sent to your phone; please act quickly so we can process your refund.  
+Scam: Got it, I'll look at it right away.  
+VIC: One more thing— to ensure the refund goes smoothly, we need you to provide your bank account information.  
+Scam: Sure, my account number is…

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Liu. Your air conditioner is having problems and needs repair, right?  
+Scam: Hello, Xiao Liu, yes, the AC hasn't been cooling well these past two days. Could you come take a look?  
+VIC: Sure, we'll send a technician around 9 a.m. tomorrow morning. Does that time work for you?  
+Scam: 9 a.m. is fine, but I have a meeting at 9:30. Could you come a little earlier?  
+VIC: No problem, we'll aim for 8:30 so it won't interfere with your schedule.  
+Scam: That’s great, thank you. By the way, does the technician need to bring any tools?  
+VIC: The technician will bring all the necessary tools; you don't need to prepare anything—just make sure the AC can be powered on.  
+Scam: Okay, I'll be waiting for you tomorrow. Also, roughly how much will the repair cost?  
+VIC: The cost depends on the specific issue. The initial inspection is free, and if any parts need to be replaced, we'll confirm the price with you first.  
+Scam: Got it, that works. See you tomorrow.  
+VIC: All right, see you tomorrow. If you have any questions, feel free to contact us.

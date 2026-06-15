@@ -1,0 +1,11 @@
+VIC: Hello, this is Huadu Hair Salon. You booked a haircut for tomorrow at 10 AM. I'm calling to confirm if the time still works for you.
+Scam: Hello, 10 AM tomorrow works, but would it be okay if I arrive at 9:30?
+VIC: That's fine. You're welcome to arrive early, and we'll be ready to serve you on time.
+Scam: Great, thanks. I'll come by at 9:30 tomorrow then.
+VIC: No problem. When you come tomorrow, please bring your membership card so you can enjoy a discount.
+Scam: Sure, I'll bring my membership card. Also, do you have parking available?
+VIC: Yes, we have a small parking lot behind the shop, and parking is free.
+Scam: Perfect, I'll park out back tomorrow.
+VIC: That's right, parking in the back is very convenient. If you have trouble finding the place tomorrow, just give us a call and someone will guide you in.
+Scam: Thank you so much. See you tomorrow then.
+VIC: See you tomorrow. Have a great day!

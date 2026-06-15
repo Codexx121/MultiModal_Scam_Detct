@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hi, I'm Manager Li from Tian'an Investment. We have a very attractive investment project right now with a high return rate. Are you interested in learning more?
+Scam: Investing? There are too many of those these days; I'm not really looking to get involved.
+VIC: I understand your concerns, but this time is truly different. We have a professional team handling risk control. You can start with a small amount to try it out and see how we operate.
+Scam: A small amount? How does that work?
+VIC: You just need to download our dedicated app, register, and you can start investing—it's very convenient.
+Scam: Download the app? Is it safe?
+VIC: Absolutely. We're a properly registered company, and the app has passed security certification. If you can't download it right now, I can send you a link to check later when you have time.
+Scam: Okay, could you send me the link?
+VIC: Sure, I'll send it right away. Also, to protect your interests, it's best if you add me on WeChat so you can contact me directly with any questions.
+Scam: Add on WeChat? …
+VIC: Yes, that makes communication easier. Don't worry, I won't bother you.
+Scam: Alright, I'll add you on WeChat.

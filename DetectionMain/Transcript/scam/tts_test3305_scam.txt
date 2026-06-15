@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Quick Express. You recently had a package lost, and we are processing a compensation. We need your cooperation to provide some information.  
+Scam: Oh, really? I actually have a package that I haven't received yet.  
+VIC: Yes, to resolve your issue as quickly as possible, we need your phone number and bank card number so we can transfer the compensation directly to your account.  
+Scam: I see. Do I need to provide a verification code?  
+VIC: No, we only need your bank card number. However, for security, we will send you a verification code before the payment. Once you receive it, tell me, and we can process it immediately.  
+Scam: Okay, I understand. My bank card number is 1234 5678 9012 3456.  
+VIC: Got it. We have recorded it. Please keep your phone available; the verification code will be sent to you in a few minutes. Let me know when you receive it, and we can proceed right away.  
+Scam: Okay, I'll wait.  
+VIC: If you have any questions, feel free to contact me at any time.  
+Scam: Thank you. I will contact you as soon as I receive the verification code.

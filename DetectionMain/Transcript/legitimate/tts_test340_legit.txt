@@ -1,0 +1,10 @@
+VIC: Hello, this is Urban Gourmet Restaurant. You previously made a dinner reservation with us, and I'd like to confirm your booking details.  
+Scam: Hi, I did make a reservation, but I'm not sure if it's for tonight or tomorrow.  
+VIC: Your reservation is for tomorrow at 7 p.m., for a table of four, correct?  
+Scam: Yes, I remember it's for four people, though another person might join us.  
+VIC: Okay, if an extra guest arrives we can add an additional seat for you. Would you like to confirm now?  
+Scam: Sure, please add the extra seat.  
+VIC: No problem, I've added a seat. Do you have any special dietary requirements, such as vegetarian or seafood allergies?  
+Scam: One person can't handle spicy food; otherwise, no special requests.  
+VIC: Got it, we'll take special care of that. By the way, we have some featured dishes right now—would you be interested in hearing about them?  
+Scam: Yes, tell me what the featured dishes are.

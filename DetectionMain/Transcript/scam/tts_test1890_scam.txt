@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from SpeedExpress.
+Scam: Hello.
+VIC: We found that you have a package that may have encountered an issue during transit. To protect your rights, we need to handle it for you.
+Scam: Really? What should I do?
+VIC: Don't worry, we have a dedicated claim process. You can handle it through our official app—it's very convenient.
+Scam: How do I download the app?
+VIC: Search for "SpeedExpress Official" in your phone's app store, download it, register with your phone number, then contact me and I'll give you a personal claim code.
+Scam: Okay, I'll download it right away.
+VIC: Great, after downloading, be sure to add me on WeChat. My WeChat ID is my phone number. You can reach out anytime if you have any questions.
+Scam: Got it, thank you for your help.

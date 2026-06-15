@@ -1,0 +1,12 @@
+VIC: Hello, do you have any openings there?
+Scam: Hello, which service would you like to book?
+VIC: I'd like to book a haircut, and I'm wondering if you have any availability tomorrow morning.
+Scam: For tomorrow morning, we have two time slots available: ten o'clock and eleven o'clock. Which time works better for you?
+VIC: Would ten o'clock work?
+Scam: Sure, ten o'clock is fine. Would you like me to book it for you?
+VIC: Yes, please. I'd appreciate it.
+Scam: Alright, could you give me your name and contact number?
+VIC: My name is Li Ming, and my phone number is 139-0000-0000.
+Scam: Got it, Li Ming. I've booked your haircut for tomorrow morning at ten o'clock. Please arrive ten minutes early.
+VIC: Alright, thank you.
+Scam: You're welcome. See you tomorrow.

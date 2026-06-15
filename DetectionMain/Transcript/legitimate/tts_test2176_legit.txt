@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi, I'm near South Lake Park. Can you come pick me up?
+VIC: Sure, where exactly are you right now?
+Scam: Right at the main entrance of South Lake Park, there's a big fountain at the gate. You'll know it when you see the fountain.
+VIC: Okay, I should be there in about ten minutes. Please wait.
+Scam: Alright, I'll wait here. Please hurry, I'm in a bit of a rush.
+VIC: No problem, I'll get there as soon as I can.
+Scam: Thanks, give me a call when you arrive.
+VIC: Will do. I'll contact you when I get there. Drive safely.
+Scam: Okay, bye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from Shenzhen Bank. We see that you have a loan need and can offer you a low-interest loan of 200,000 yuan.  
+Scam: How does your bank contact me?  
+VIC: We reached you through your information and think you fit our premium customer criteria. Just click the link and fill in some basic details to complete the application.  
+Scam: How will you send me the link?  
+VIC: Sure, I’ll send the link to you via SMS. Just click it and follow the prompts.  
+Scam: Okay, I’ll check it in a moment.  
+VIC: By the way, to ensure your information’s security, we may need you to provide some verification codes during the review process, so be sure to watch for SMS messages.  
+Scam: Got it.  
+VIC: Also, to speed up the review, it’s best to finish the form within half an hour so we can disburse the funds as soon as possible.  
+Scam: Okay, thanks.

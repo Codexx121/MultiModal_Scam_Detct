@@ -1,0 +1,10 @@
+VIC: Hello, this is the China Bank Credit Card Center. I am your dedicated credit card advisor, Manager Zhang.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve noticed that your credit card usage has been quite frequent lately. To thank you for your support, we’ve prepared a special promotion just for you.  
+Scam: Oh, what’s the promotion?  
+VIC: We have a loan product with very low interest, high credit limit, and fast approval. Would you like to learn more?  
+Scam: Sounds good. How do I apply?  
+VIC: It’s very simple. Just add me on WeChat, and I’ll send you an application link. Follow the prompts and you’re done.  
+Scam: WeChat? I’m not very comfortable adding WeChat.  
+VIC: In that case, I’ll send you a text message with the application link. Just click it and you can apply directly. How does that sound?  
+Scam: Okay, I’ll give it a try.

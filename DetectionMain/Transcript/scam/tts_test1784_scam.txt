@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from XX Express Customer Service. Your package was returned due to an address issue, and we need to confirm a new delivery address.  
+Scam: Oh, really? I did make a recent purchase, so the address might have been written incorrectly.  
+VIC: Okay, to ensure your package can be delivered smoothly, I need some information from you, including your name, phone number, and the new delivery address.  
+Scam: Sure, my name is Zhang San, my phone number is 13512345678, and the new address is 123 XX Road, XX District, XX City.  
+VIC: Thank you for your cooperation, Mr. Zhang. To confirm your identity, we will send a verification code to your phone shortly—please keep an eye out for it.  
+Scam: Okay, I'll wait.  
+VIC: Please hold on. The verification code has been sent to your phone. Let me know what the code is.  
+Scam: I received it; the code is 123456.  
+VIC: Thank you. The code has been verified successfully. To ensure your package can be resent as quickly as possible, we recommend downloading our official app for easy tracking of logistics information.  
+Scam: Okay, I'll download the app.  
+VIC: Thank you very much for your cooperation. You can download our official app directly through this link: [link]. If you have any questions, feel free to contact our customer service. Goodbye!

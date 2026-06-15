@@ -1,0 +1,10 @@
+VIC: Hello, hi  
+Scam: Hello, who is this?  
+VIC: I'm a customer service representative from the Agricultural Bank of China, Tianhe Branch. My name is Li Xiao. We noticed that you've been using your credit card less frequently lately and wanted to see if there's anything we can help you with.  
+Scam: Oh, I see. I haven't really been using my credit card much recently. Is there anything you can help with?  
+VIC: To thank you for your support of the Agricultural Bank, we've prepared a small gift for you. Also, if you're interested, you can learn about our newly launched credit card services, which come with many promotional offers.  
+Scam: A small gift sounds nice—how do I claim it?  
+VIC: You can click the link in the text message we sent you; it contains a QR code that you can scan to receive the gift. We also have a dedicated app that offers lots of discount information—feel free to download and check it out.  
+Scam: Okay, I got the text message. I'll take a look right away. What's the name of the app?  
+VIC: The app is called “Agricultural Bank Discount Life.” After you download it, you can register with your mobile number. It has many useful features, such as browsing discounts and redeeming points.  
+Scam: Thanks for the recommendation; I'll give it a try.

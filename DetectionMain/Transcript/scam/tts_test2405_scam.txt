@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the Tianhe branch of the Agricultural Bank. We have a very good loan program that offers unsecured, low-interest loans. Would you be interested in learning more?  
+Scam: Hmm, I do need some working capital recently. What are your loan terms?  
+VIC: Great! Our loan amount can go up to 500,000 yuan, and the interest rate is very low. All we need is some basic personal information and property proof, and we can approve it quickly.  
+Scam: Sounds good. What do I need to do?  
+VIC: It’s very simple. Just click this link and fill out the application form; we’ll review it as soon as possible.  
+Scam: Okay, I’ll fill it out right away.  
+VIC: Excellent. To speed up the approval, you can add my WeChat. I’ll guide you through each step.  
+Scam: Sure, I’ll add you on WeChat.  
+VIC: My WeChat ID is abcdef123456. Let me know once you’ve added me, and I’ll contact you immediately.  
+Scam: Got it, thank you.

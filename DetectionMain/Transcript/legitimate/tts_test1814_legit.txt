@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if your store sells waterproof outdoor backpacks?
+Scam: Yes, we have various models of waterproof outdoor backpacks. What information would you like to know?
+VIC: I mainly use it for hiking. It needs to fit a 15-inch laptop and have waterproof functionality, preferably lightweight.
+Scam: We have a backpack that's perfect for your needs, specially designed for outdoor activities. It's not only waterproof but also fits a 15-inch laptop and is very lightweight.
+VIC: Sounds good. What's the price of this backpack?
+Scam: This backpack is priced at 350 yuan. If you place the order now, you can enjoy a 10% discount.
+VIC: That's great. I've decided to buy it. Can you deliver to my home?
+Scam: Of course. We support nationwide delivery. You can tell me your address and phone number, and we'll arrange the shipment as soon as possible.

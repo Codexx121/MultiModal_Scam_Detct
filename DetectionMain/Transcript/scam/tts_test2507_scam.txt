@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Everbright Bank, I'm customer service manager Li Hua.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we noticed some unusual transactions on your credit card recently. For the safety of your funds, we need you to cooperate with a simple identity verification.  
+Scam: Oh, I see. What do I need to do?  
+VIC: It's very easy. Just click the link I’m sending you, fill in some basic information, and we’ll verify your identity.  
+Scam: Okay, I’ll take a look in a moment.  
+VIC: Here’s the link: https://example.com/verify. Please handle it as soon as possible so it doesn’t affect your credit record.  
+Scam: Alright, I’ll take care of it right away. Thanks for the heads‑up.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. Also, we have a high‑yield investment product; if you’re interested, you can learn more about it.  
+Scam: An investment product? Could you tell me more?

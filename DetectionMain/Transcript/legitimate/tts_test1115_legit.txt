@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about the coffee machines you have in your store. I'm looking to buy one for home use.
+Scam: We have several coffee machines with different prices and features. What would you mainly use it for?
+VIC: Mainly to make coffee at home, and occasionally to entertain friends.
+Scam: Then I'd recommend our fully automatic coffee machine. It's easy to operate, and you can also adjust the strength. It's great for home use.
+VIC: What's the price of this coffee machine?
+Scam: This coffee machine is priced at 3,500 yuan. If you buy it now, you'll also receive a small gift.
+VIC: Sure, I'd like to know about the warranty policy.
+Scam: We offer a one-year free warranty. If you encounter any problems during use, you can contact us at any time.

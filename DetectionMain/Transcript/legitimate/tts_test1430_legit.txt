@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: Is your restaurant still hiring waitstaff?
+Scam: Yes, we are. What would you like to know about the requirements?
+VIC: I'd like to know what qualifications are needed and what the pay is like.
+Scam: First, you need to have relevant work experience, be between eighteen and thirty years old, and the salary is three to four thousand, plus commission based on individual performance.
+VIC: I previously worked at a restaurant for two years, and my age fits perfectly.
+Scam: That's great. You can come in for an interview to see if it's a good fit.
+VIC: What do I need to prepare for the interview?
+Scam: Bring your ID card and résumé. We'll review your situation here and then arrange a trial shift.
+VIC: Okay, thank you. I'll get everything ready as soon as possible.
+Scam: You're welcome. Feel free to contact me anytime if you have any other questions.

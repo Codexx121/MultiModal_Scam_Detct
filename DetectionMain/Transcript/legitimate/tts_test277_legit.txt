@@ -1,0 +1,10 @@
+VIC: Hello, this is the food court. You previously ordered a meal from us, and we’d like to confirm whether you’re satisfied with our service and dishes.  
+Scam: Hello, it’s okay, I don’t have any particular comments.  
+VIC: Great. We’ve recently launched a few new dishes—would you be interested in trying any?  
+Scam: Sure, what do you recommend?  
+VIC: Our new spicy hot pot is very popular, and we also have our signature grilled fish, both highly praised by customers.  
+Scam: Sounds good. What are the prices?  
+VIC: The spicy hot pot is 68 yuan. The signature grilled fish comes in two sizes: 80 yuan and 120 yuan.  
+Scam: Okay, I’ll try it next time.  
+VIC: You’re very welcome. If you have time, you can call ahead to make a reservation and avoid the line.  
+Scam: Thanks for the heads‑up, I’ll get in touch when the time comes.

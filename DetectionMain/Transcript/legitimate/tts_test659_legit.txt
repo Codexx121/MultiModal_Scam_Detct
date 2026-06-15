@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I’m a server at Little Bridge Café. You previously booked an afternoon tea with us, and I’d like to confirm the time.
+Scam: Oh, right, I booked for 2 p.m. today, is that correct?
+VIC: Yes, it’s 2 p.m. today, but we have a small change and need to move it to 2:30 p.m. Would that work for you?
+Scam: That’s fine. Could I come around 2:45 p.m. instead?
+VIC: Of course, 2:45 p.m. is perfect. We’ll have everything ready for you.
+Scam: Great, thank you. Should I just come straight there then?
+VIC: Yes, just come over and we’ll have everything prepared in advance.
+Scam: Okay, thanks. See you then.
+VIC: Alright, see you then. Have a wonderful day.

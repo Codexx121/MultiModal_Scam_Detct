@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a credit manager from Agricultural Bank. We have a special promotional credit loan program right now. I was wondering if you have any financing needs recently?  
+Scam: Hello, I actually do need some money lately. Could you give me more details?  
+VIC: Certainly. This loan program is designed for premium customers—no collateral, low interest rates, and you can borrow up to 500,000. You just need to provide some basic documents, and we can submit the application for you.  
+Scam: Sounds good. What documents are required?  
+VIC: You’ll need to provide a photo of the front and back of your ID card, your salary statements, and a personal credit report. If it’s convenient, you can submit these now through our app; I have an exclusive download link for you.  
+Scam: Okay, I can try it now.  
+VIC: Great, the link is https://example.com. Just click it and follow the prompts. If you have any questions, feel free to contact me at any time.  
+Scam: Alright, I’ll try it right away.  
+VIC: Thank you very much for your cooperation. If you have any doubts or need assistance, you can call me at 12345678901. Wish you a smooth application!  
+Scam: Okay, thank you for your help.

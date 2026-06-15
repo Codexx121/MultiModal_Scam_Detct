@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Good day, this is Manager Li from Shenzhen Bank. We’ve noticed you’ve recently needed cash flow, so we’ve prepared a credit loan of 200,000 yuan for you—no collateral, no guarantee, fast approval, low interest.
+Scam: Oh, really?
+VIC: Yes, you only need to provide your ID information and we can process it quickly. For your convenience, you can download our official app and complete the whole process online.
+Scam: How do I know you’re legitimate?
+VIC: You can call our official customer service line at 400-123-65 at any time to verify, or check the information on our website.
+Scam: Alright, I’ll give it a try.
+VIC: Great, you’re very kind. I’ll send you the download link now; just click it to get our official app.
+Scam: Okay, I’ll take a look in a moment.

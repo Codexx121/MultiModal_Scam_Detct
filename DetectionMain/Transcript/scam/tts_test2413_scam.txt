@@ -1,0 +1,11 @@
+VIC: Hello, this is the Hangzhou Bank Credit Loan Center. I'm Customer Service Manager Xiao Li.  
+Scam: Hello, what's going on?  
+VIC: We've noticed that you have a recent need for cash flow. We can offer you an unsecured, fast‑disbursement loan service. Would you like to learn more?  
+Scam: Oh, an unsecured loan—how high is the interest?  
+VIC: The interest is very low, only 0.05% per month, and the process is simple. Just provide some basic information, and we can apply for you immediately.  
+Scam: I see. What do I need to do?  
+VIC: Just click the link I send you, fill in the required information, and the application will be completed.  
+Scam: A link? How will I receive it?  
+VIC: I'll send it to you via text message. Please check your inbox; once you receive it, follow the prompts.  
+Scam: Okay, I'll wait for the text.  
+VIC: The text will arrive shortly. If you have any questions, feel free to contact me. My WeChat is 130123456, so you can add me if convenient. You can consult me directly for any future issues.

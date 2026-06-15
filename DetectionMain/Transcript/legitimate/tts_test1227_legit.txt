@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Zhang. I'd like to inquire about your car wash services.
+Scam: Hello, Xiao Zhang. I'm Xiao Li from the car wash center. How can I help you?
+VIC: I heard you have some good car wash packages here. Could you introduce them to me?
+Scam: Of course. We have three packages: basic wash, premium wash, and deluxe wash. The basic wash includes exterior cleaning and costs fifty yuan. The premium wash includes exterior cleaning, interior vacuuming, and glass cleaning, and costs one hundred yuan. The deluxe wash includes everything in the premium wash plus waxing and interior disinfection, and costs one hundred and fifty yuan.
+VIC: If I choose the premium wash, how far in advance do I need to make an appointment?
+Scam: The premium wash generally takes about one hour. When would be convenient for you?
+VIC: Would tomorrow at around three in the afternoon work?
+Scam: Tomorrow at three in the afternoon works. I'll book that for you. May I have your license plate number?
+VIC: My license plate number is Jing A12345.
+Scam: Alright, Jing A12345, tomorrow at three in the afternoon, premium wash service is successfully booked. Just drive over when the time comes.
+VIC: That's great. Thank you for your help.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Enjoy your drive. Goodbye.

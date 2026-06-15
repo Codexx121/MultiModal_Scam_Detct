@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China, employee ID 6789. Do you have any recent funding needs? We can offer unsecured low-interest loans.  
+Scam: Hello, I do actually need some money lately.  
+VIC: Great, our loan service is perfect for you. Just provide some basic information and you can get approved quickly.  
+Scam: What do I need to do?  
+VIC: Very simple, you can click the link I sent you, fill in the relevant information, and we will review it as soon as possible.  
+Scam: Okay, I’ll do it right away.  
+VIC: Hold on, to ensure the security of your information, you need to pay a deposit first, which will be returned to you once the loan is approved.  
+Scam: How much is the deposit?  
+VIC: You only need to pay 2,000 yuan; this is to prevent malicious applications, and the full amount will be refunded after approval.  
+Scam: Alright, I understand. I’ll make the payment now.

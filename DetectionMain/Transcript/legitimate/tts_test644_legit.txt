@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Happy Shopping. I’d like to remind you that a batch of your shopping points is about to expire and will be cleared at midnight tonight.  
+Scam: Oh, really? How did I miss that?  
+VIC: These points were accumulated from your previous purchases and can be used to offset cash. Check the text message—I’ve already sent it to you.  
+Scam: Okay, I’ll look it up right away.  
+VIC: Right, you see, these points can be used to buy many items, such as electronics, daily necessities, and even some coupons.  
+Scam: Great, I’ve been wanting to get a pair of Bluetooth earphones.  
+VIC: Exactly, you can redeem them with points and save a lot of money. Just make sure to act before tonight.  
+Scam: Got it, thanks for the reminder.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. Hope you enjoy your shopping!  
+Scam: Okay, thank you. Goodbye.

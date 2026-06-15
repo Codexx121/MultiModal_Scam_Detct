@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'd like to book a table for tomorrow at noon, is that possible?  
+Scam: Hello, Mr. Li. We can make a reservation for you. How many people will be in your party?  
+VIC: Okay, four people. Do you have a window seat?  
+Scam: Yes, we have window seats available. Do you have any special dietary requirements?  
+VIC: No, I just want a quiet spot to chat.  
+Scam: Understood. We will arrange a quiet window seat for you. Is that acceptable?  
+VIC: That's fine. Can I just come over tomorrow?  
+Scam: Yes, just come in at noon tomorrow. We'll have everything ready for you.  
+VIC: Thank you. See you tomorrow.  
+Scam: You're welcome. See you tomorrow, and have a great day.

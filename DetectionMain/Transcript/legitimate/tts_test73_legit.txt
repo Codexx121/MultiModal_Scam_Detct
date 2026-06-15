@@ -1,0 +1,13 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to learn about the specialty dishes at your restaurant.  
+Scam: Our signature dishes are Kung Pao chicken, spicy boiled fish, and beef noodles, all of which taste great.  
+VIC: That sounds wonderful. What are your opening hours?  
+Scam: We're open daily from 11 a.m. to 9 p.m., and we don't close on holidays.  
+VIC: Okay, I'd like to reserve a table for tomorrow at 7 p.m., if possible.  
+Scam: Certainly, how many people will be in your party?  
+VIC: There are four of us.  
+Scam: Got it, I've booked a table for four at 7 p.m. tomorrow. Just come by then.  
+VIC: Great, thank you for your help.  
+Scam: You're welcome. We look forward to your visit. Goodbye.  
+VIC: Goodbye.

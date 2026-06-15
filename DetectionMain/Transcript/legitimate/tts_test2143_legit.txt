@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from Happy Shopping. The shopping points in your account are set to expire tonight, and you haven't had a chance to use them yet.  
+Scam: Hello, I haven't had time to shop lately. What can these points be used for?  
+VIC: The points can be redeemed for items on our platform, essentially like cash. You currently have 12,000 points, which can be exchanged for goods worth 120 yuan.  
+Scam: Oh, what kind of items can I redeem?  
+VIC: You can redeem everyday household items, electronic accessories, and more. The specific products are listed in the SMS link I sent you.  
+Scam: Okay, I'll take a look. But I'm worried that these free items might be low quality.  
+VIC: All products on our platform go through strict selection, and their quality is guaranteed. You can redeem with confidence.  
+Scam: I'll think about it and get back to you.  
+VIC: Sure, if you have any questions, feel free to contact me. We hope you'll be satisfied.  
+Scam: Thank you, I'll consider it.

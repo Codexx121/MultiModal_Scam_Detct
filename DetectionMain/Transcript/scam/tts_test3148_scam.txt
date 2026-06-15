@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from ZTE Technology. The smartwatch you recently purchased on our platform has a quality issue, and we have applied for a refund for you. Could you please provide your bank card information?
+Scam: Oh, really? That's great, I've been waiting for this refund.
+VIC: Yes, to speed up the refund process, we need your bank card number and the name of the issuing bank. We will process it within 24 hours.
+Scam: Sure, my bank card number is...
+VIC: Got it, I've recorded it. Also, to ensure the security of your information, we need you to provide a verification code. The code has been sent to the phone number you registered with; please check.
+Scam: Okay, I received it, the verification code is...
+VIC: Thank you very much. We've completed your refund request, and the money will arrive soon. Additionally, you can download our newly launched app, which has many promotional offers.
+Scam: Okay, I'll download it right away.
+VIC: Great, after downloading, please register with your phone number and link your bank card so you can enjoy the offers faster.
+Scam: Okay, thank you for your help.

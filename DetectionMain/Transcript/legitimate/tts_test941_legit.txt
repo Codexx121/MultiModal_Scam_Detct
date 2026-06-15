@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiaoming. I saw your store’s phone number and would like to inquire about your bicycles.  
+Scam: Hello, Xiaoming. I’m Xiao Zhang, the customer service representative here. We have a wide variety of bicycles. Do you have any specific requirements?  
+VIC: I’d like to buy a bike suitable for commuting to work, priced between 2,000 and 3,000 yuan.  
+Scam: We have a city commuter bike that’s lightweight and durable—perfect for your needs. It’s currently on promotion: originally 3,000 yuan, now only 2,500 yuan.  
+VIC: That sounds good. How many colors does this bike come in?  
+Scam: This model is available in black, blue, and orange. You can choose the one you like.  
+VIC: Does this bike have anti‑skid tires? I’m worried about riding safely in the rain.  
+Scam: The tires are specially designed anti‑skid tires, so they maintain good grip even in wet conditions—very safe.  
+VIC: Great. Can I come to the store this weekend to take a look?  
+Scam: Of course. We’re open on weekends, so feel free to drop by. We’ll give you a detailed introduction.  
+VIC: Okay, thank you. See you this weekend.  
+Scam: You’re welcome. Looking forward to your visit. See you then.

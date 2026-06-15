@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to book a massage appointment for tomorrow.
+Scam: Hello, we're happy to serve you. What time slot would you like to book?
+VIC: I'd like to book 3 PM. Is that okay?
+Scam: 3 PM works. We'll need a contact number from you so we can confirm the appointment.
+VIC: Sure, my phone number is 138-1234-8888.
+Scam: Alright, we've noted your phone number. For tomorrow at 3 PM, we'll contact you in advance to confirm.
+VIC: How early should I arrive?
+Scam: We recommend arriving about 15 minutes early. If anything changes, feel free to contact us anytime.
+VIC: Got it, thanks. See you tomorrow then.
+Scam: You're welcome. See you tomorrow, and have a wonderful day.

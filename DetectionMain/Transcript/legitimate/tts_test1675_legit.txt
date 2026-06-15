@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask about your restaurant's signature dishes.
+Scam: We have many signature dishes, such as steamed fish, braised pork, kung pao chicken, and so on. Every dish is very popular.
+VIC: That sounds great. What are your restaurant's business hours?
+Scam: Our restaurant is open from 10 AM to 10 PM, and on weekends we stay open until 11 PM.
+VIC: Got it. I'd like to make a reservation for a table for four tomorrow evening. Is that possible?
+Scam: Of course. What time tomorrow evening would work for you?
+VIC: Around 7 PM.
+Scam: Alright, I've reserved a table for four at 7 PM tomorrow evening. Please arrive ten minutes early.
+VIC: Thank you. One more thing — does your restaurant offer free parking?
+Scam: Yes, we do offer complimentary parking. You just need to pick up a parking voucher at the front desk.

@@ -1,0 +1,11 @@
+VIC: Hello, may I ask if you are Li Hua?  
+Scam: Yes, who are you?  
+VIC: I’m Xiao Wang, a customer service representative from Agricultural Bank. We noticed that you previously applied for a loan with us, but it wasn’t successful for some reason.  
+Scam: Oh, really? I don’t remember that.  
+VIC: Perhaps you were too busy at the time and didn’t notice. We now have a special loan program with a very low interest rate, no collateral required, and fast approval.  
+Scam: That sounds good, but I don’t need a loan right now.  
+VIC: It’s worth learning about, just in case you might need it in the future. You can first download our bank’s official app; after registering you’ll see more details.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe. Our app has undergone strict review. After downloading, you can also join a new‑user lucky draw and have a chance to win a nice prize.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you have any questions after downloading, feel free to contact me. My contact number is 13500000000, and you can also add me on WeChat—my WeChat ID is the same as my phone number.

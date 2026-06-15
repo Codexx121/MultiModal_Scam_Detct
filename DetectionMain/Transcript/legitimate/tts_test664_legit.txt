@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask what time your delivery service is available.
+Scam: Hello, our delivery service runs from 10 a.m. to 9 p.m. Is there anything else you’d like to ask?
+VIC: I live in Xingfu Community. Can you deliver there?
+Scam: Yes, Xingfu Community is within our delivery area. What would you like to order?
+VIC: I’d like a bowl of beef fried rice and a glass of iced black tea. Do you have those?
+Scam: Yes, we have both beef fried rice and iced black tea. Would you like to add any side dishes?
+VIC: No, that’s it. Thanks for your help.
+Scam: Okay, once you place the order we’ll deliver within thirty minutes. Please have some loose change ready.
+VIC: Alright, thank you. I’ll place the order now.
+Scam: You’re welcome. If you have any questions, feel free to contact us anytime. Enjoy your meal.

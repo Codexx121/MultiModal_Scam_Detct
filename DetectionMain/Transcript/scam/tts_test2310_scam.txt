@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Wang from the Rural Commercial Bank, in charge of loan services.  
+Scam: Hi, Manager Wang, how can you help me?  
+VIC: I heard you have a recent funding need? We can offer low‑interest loans with no collateral and fast disbursement.  
+Scam: Oh, really? I do need some working capital.  
+VIC: Great! Just download our bank’s official app, fill in some basic information, and you can apply.  
+Scam: Download the app? Where do I get it?  
+VIC: Scan this QR code with your phone and you can download our app directly—very convenient.  
+Scam: Okay, I’ll give it a try.  
+VIC: After downloading, remember to enter accurate information. We’ll have a dedicated officer review your application. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you, Manager Wang.

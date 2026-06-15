@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Wang?  
+Scam: Hmm, who are you and what do you want?  
+VIC: Hi, I'm Li Ming, a client manager at Huaxia Bank. We noticed you've been looking for new investment opportunities, and I'd like to recommend our bank's latest wealth‑management product.  
+Scam: Oh, really? Can you tell me more about this product?  
+VIC: Certainly. This product offers a very high return rate with extremely low risk, making it perfect for successful individuals like yourself. If you're interested, you can click the link I sent you to download our dedicated app, which contains a detailed introduction.  
+Scam: Okay, I'll think about it. But I can't go online right now—could you send me a text message instead?  
+VIC: No problem, I'll send you a text right away with the download link. Also, if you have any questions, feel free to contact me directly; my phone number is 135‑0135‑0135.  
+Scam: Thanks, I'll take a look.  
+VIC: You're welcome. I look forward to your reply. Have a pleasant day and successful investments!  
+Scam: Alright, goodbye.

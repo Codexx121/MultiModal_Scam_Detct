@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management of the community. I'd like to confirm that you haven't paid your water bill for this month.  
+Scam: Oh, hello, I've been a bit busy lately and forgot. How much is it?  
+VIC: It's a total of 150 yuan. If it's convenient for you, you can come to the property office to pay, or I can help you pay online.  
+Scam: How do I make an online payment?  
+VIC: You just need to log into our community app, find the payment option, select water bill, and follow the prompts to complete the payment.  
+Scam: Okay, I'll give it a try.  
+VIC: If you encounter any problems during the process, feel free to contact me at any time.  
+Scam: Thanks, I'll try it first.  
+VIC: Alright, hope everything goes smoothly. If you have any other questions, you're always welcome to contact us. Goodbye.  
+Scam: Okay, goodbye.

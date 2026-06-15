@@ -1,0 +1,23 @@
+VIC: Hello, this is Xiao Ming. I’d like to ask if your restaurant has private rooms that can be booked?
+
+Scam: Hello, Xiao Ming. I’m waiter Xiao Wang. We do have private rooms. Which time slot would you like to book?
+
+VIC: I’d like to book for this weekend at 6 p.m., for about six people.
+
+Scam: That time slot is available. Do you have any special dietary requirements or foods you need to avoid?
+
+VIC: One of our friends doesn’t eat spicy food; otherwise, there are no special requests.
+
+Scam: Understood. We’ll prepare non‑spicy dishes for you. Anything else we can help with?
+
+VIC: If there’s a private room, could you have the tea ready an hour in advance for us?
+
+Scam: Of course. We’ll have the tea ready beforehand so you can enjoy it as soon as you arrive.
+
+VIC: Great. I’ll arrive ten minutes early. Is that okay?
+
+Scam: No problem. We’ll reserve the room for you. Rest assured, when you arrive you can go straight to the third floor; a waiter will guide you.
+
+VIC: Okay, thank you for your help. See you then.
+
+Scam: You’re welcome. We look forward to your visit. Goodbye.

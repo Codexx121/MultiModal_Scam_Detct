@@ -1,0 +1,11 @@
+VIC: Hello, the meal you ordered—can we deliver it now?  
+Scam: Yes, we can deliver. I've been waiting for a while.  
+VIC: Okay, where are you now so I can send the delivery person?  
+Scam: I'm at the building near Cultural Square, Building 5, Unit 3.  
+VIC: Got it, Building 5, Unit 3. I'll arrange it right away. It should arrive in about twenty minutes, is that okay?  
+Scam: That's fine, thank you, I appreciate it.  
+VIC: You're welcome. Anything else I can help with?  
+Scam: Nothing for now, just waiting for the food.  
+VIC: All right, keep an eye on your phone; our delivery person will contact you.  
+Scam: Okay, thanks, goodbye.  
+VIC: Goodbye, enjoy your meal.

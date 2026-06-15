@@ -1,0 +1,10 @@
+VIC: Hello, this is JD.com Customer Service. The item you purchased on our platform was unfortunately lost during shipping. We can process a claim for you now, but we need your cooperation.  
+Scam: Really? Why haven't I received any notice from you?  
+VIC: It was an unexpected incident with the courier during transit, and we just received the notification ourselves. To protect your rights, we can handle it for you; we just need your order number and bank card information.  
+Scam: How can I know you're not a scammer?  
+VIC: You can verify my identity on JD.com’s official website or check this claim directly with official customer service. To speed up the process, you can provide the relevant information now and we’ll handle it immediately.  
+Scam: Fine, what information do you need?  
+VIC: First, tell me your order number, then give us a bank card number so we can refund the compensation directly to your account. For security, we also need a mobile verification code from you.  
+Scam: I can give you the card number, but not the verification code—that's a security issue for my account.  
+VIC: I understand your concern, but without the verification code we can’t complete the transaction; it’s to protect your funds. You can provide the card number now, and we’ll process it right away. We’ll send the verification code via SMS; just reply to confirm.  
+Scam: Alright, my bank card number is 1234567890123456.

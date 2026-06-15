@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from an e-commerce platform. I'm calling to remind you that you have a batch of loyalty points in your account that are about to expire.
+Scam: Oh, really? How come I didn't know about these points?
+VIC: You've accumulated 100,000 points in your account. These points can be redeemed for many products, such as electronics, home goods, and more.
+Scam: Really? Then why haven't I ever received any notification about this?
+VIC: It's possible that your SMS notifications weren't enabled. But I'll send you a text message right now — please check it.
+Scam: Okay, let me take a look.
+VIC: The message has been sent. Just tap the link to see the products available for redemption.
+Scam: I see it — these items all look pretty great.
+VIC: Yes, they are. If there's anything you'd like, just let me know and I can help you with the redemption process.
+Scam: That's wonderful. I'd like to redeem a pair of Bluetooth earphones — could you help me with that?
+VIC: Of course. Let me check for you. What brand and model are you looking for?

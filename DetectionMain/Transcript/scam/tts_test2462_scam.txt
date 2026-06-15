@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang San?
+Scam: Yes, hello, who are you?
+VIC: I'm Manager Li from the bank. We noticed that you've been looking for a loan recently. We have a product that might suit you—a 500,000 yuan unsecured loan. Would you be interested in learning more?
+Scam: Really? I do need some cash flow right now.
+VIC: Yes, this loan product is very flexible. No collateral is required—just some basic information. To make it easier for you to understand the details, we can add each other on WeChat. I'll send you the information over there. How does that sound?
+Scam: Adding WeChat is fine, but how do I know you're a legitimate bank?
+VIC: We are a legitimate bank. You can verify my credentials on our official website. After we add WeChat, I'll send you my employee ID and the bank's authorization letter so you can feel at ease.
+Scam: Okay, my WeChat ID ends in 1234.
+VIC: Great, I'll add you right away. Also, to speed up the loan approval, you can prepare your ID card, bank statements, and other documents in advance. We'll process your application as quickly as possible.
+Scam: Okay, thanks for your help.

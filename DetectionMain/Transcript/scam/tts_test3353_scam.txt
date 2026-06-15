@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, who is this?
+VIC: I'm Li Hua, a client manager at Industrial and Commercial Bank. We've noticed large transactions in your account recently and would like to know if you have any investment management needs.
+Scam: Oh, I haven't thought about it yet.
+VIC: I see. Mr. Zhang, we recently launched a high‑yield investment product with an annual return of up to 10%. Would you be interested in learning more?
+Scam: That sounds good, but I'm not very familiar with these things.
+VIC: No problem, Mr. Zhang. This product is very simple—you just need to click the link I send you, fill in some basic information, and you’ll qualify for the investment.
+Scam: Alright, I'll give it a try.
+VIC: Great! I'll send the link right away. Mr. Zhang, please check your text messages.
+Scam: Okay, thank you.
+VIC: You're welcome. If you have any questions during the process, feel free to contact me. Mr. Zhang, your funds’ safety is our top priority, so invest with confidence.

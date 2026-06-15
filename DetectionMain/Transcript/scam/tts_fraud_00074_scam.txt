@@ -1,0 +1,15 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. We have detected abnormal transaction activity on your account, and for the safety of your account, we need to verify it immediately. Are you available right now?
+
+Scam: Oh, hello! I happen to be free. What’s wrong with my account? I haven’t bought anything recently.
+
+VIC: Thank you for your cooperation. The system shows a suspicious overseas transaction of 5,000 yuan at 10:30 a.m. today. To protect your funds, we need to confirm whether this transaction was made by you. Did you perform any related actions at that time?
+
+Scam: 5,000 yuan? That’s a lot of money! I definitely didn’t make such a transaction. I haven’t used this card much lately. This is really strange. Could there be a misunderstanding?
+
+VIC: The system indicates that this transaction was completed through your mobile banking app. To prevent further loss, we recommend that you log in to your mobile banking immediately to review the transaction details and provide them to us for further verification. Are you able to log in to your mobile banking right now? We’ll need your account balance and recent transaction history.
+
+Scam: Okay, I’ll log in right away. (operating…) Oh my, there really is a 5,000 yuan expense! I have no idea how this happened. I’ll send you the transaction record right now; you must help me figure this out!
+
+VIC: Thank you very much for your cooperation. To expedite the resolution, please provide your ID card number and the bank’s reserved phone number so we can verify your identity. Also, to prevent further unauthorized use of your account, we recommend that you change your mobile banking login password immediately.
+
+Scam: Okay, I understand. My ID card number is 110102199701012345, and the reserved phone number is 13812345678. I will change the password right away. This is so stressful, thank you for handling it so quickly!

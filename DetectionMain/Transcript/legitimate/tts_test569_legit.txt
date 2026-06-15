@@ -1,0 +1,12 @@
+VIC: Hello, is this Qinghua Supermarket over there?  
+Scam: Hello, yes, this is Qinghua Supermarket.  
+VIC: I heard you have a promotion going on. Could you tell me more about it?  
+Scam: Of course. This week we have several items on sale, such as shampoo, body wash, and rice, flour, and oil. Which product would you like to know about?  
+VIC: I'd like to know about the rice. How much does a bag cost now?  
+Scam: Our five‑kilogram bags are currently on sale for 28 yuan, and the ten‑kilogram bags are 52 yuan. The quality is very good, and many people recommend them.  
+VIC: Hmm, that sounds good. I plan to buy a ten‑kilogram bag. Can you deliver it to my home?  
+Scam: Absolutely. As long as you’re within the city limits, we offer free delivery. Could you give me your address?  
+VIC: Sure, I live in Xinyue Garden Community, Building 3, Unit 1, Apt. 902.  
+Scam: Okay, we’ll deliver the rice to your home around 10 a.m. tomorrow. Just be home to receive it.  
+VIC: Alright, thank you very much. See you then.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. Goodbye.

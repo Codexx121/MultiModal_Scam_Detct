@@ -1,0 +1,17 @@
+VIC: Hello, can you hear me?  
+Scam: Hello, I can hear you. Hi, what's up?  
+VIC: Hi, I'm Xiao Li. You're Xiao Zhang, right?  
+Scam: Yes, I'm Xiao Zhang. What do you need?  
+VIC: Our company has some new benefit policies, and I'd like to get your opinion.  
+Scam: Sure, go ahead, I'm listening.  
+VIC: We're planning to add some employee perks, like gym membership cards and extra vacation days.  
+Scam: That sounds great, especially the gym membership—I’ve been wanting to go.  
+VIC: That's wonderful. Do you have any specific suggestions or expectations?  
+Scam: It would be better if we could choose from different gyms, since everyone's location and preferences vary.  
+VIC: That's a solid suggestion; I'll pass it on to the company. Are there any other benefits you'd like to see added?  
+Scam: It would be nice to have regular team‑building activities, like outdoor outings or group meals.  
+VIC: That's also a great idea—team building is really important. Thanks for your feedback; I'll note it down in detail.  
+Scam: You're welcome. Hope the company keeps getting better.  
+VIC: It will. Thanks again for your suggestions. If I have any other questions, I'll get in touch.  
+Scam: Okay, let's stay in touch. Bye.  
+VIC: Bye.

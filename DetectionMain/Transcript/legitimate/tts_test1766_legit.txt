@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. Why hasn't the food delivery I ordered from you arrived yet?
+Scam: Hello, Mr. Xiao Li. I'm Xiao Zhang, customer service representative from the food delivery platform. Could you help me look up your order?
+VIC: Sure. My order number is 1102345. Could you please check it for me?
+Scam: Alright, please wait a moment while I check... Your order has already been prepared and is expected to arrive within thirty minutes.
+VIC: I've been waiting for so long, so why hasn't it shown up yet?
+Scam: I sincerely apologize for the inconvenience. It might be due to traffic congestion or the rider having trouble finding your exact location.
+VIC: I'm at a different place now. Can you contact the rider and have them deliver to the new address?
+Scam: Of course. I'll need the new address information, and I'll contact the rider right away to change the delivery address.
+VIC: Alright, I'm now at the Starbucks on Guangming Street. Thank you for your help.
+Scam: Alright, I've updated the delivery address on our end. The rider will deliver it as soon as possible. Thank you for your understanding.

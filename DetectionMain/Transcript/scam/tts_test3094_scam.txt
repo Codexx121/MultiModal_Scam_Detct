@@ -1,0 +1,10 @@
+VIC: Hello, this is the Rural Commercial Bank, I'm Manager Li.  
+Scam: Hello, Manager Li.  
+VIC: We've noticed that your company has a recent funding need. We have a special loan program that can provide a 450,000 yuan support loan, no collateral, fast disbursement.  
+Scam: Oh, that sounds good, but I'm not very familiar with loans.  
+VIC: No problem, this program is very simple. All you need to do is provide some basic company information, and we will complete the review within an hour.  
+Scam: What do I need to do?  
+VIC: Just click this link and fill out some information; we will process it immediately.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! After you click the link, you'll also see a QR code. Scan it to download our app, which makes the process even easier.  
+Scam: Alright, I'll do it right away.

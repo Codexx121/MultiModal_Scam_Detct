@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Everbright Bank. I am Customer Service Manager Li Hua.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve noticed that you’re using your credit card within your limit responsibly, so we’d like to recommend a high‑limit credit card that can meet your greater spending needs.  
+Scam: Oh, does that credit card have an annual fee?  
+VIC: The first year is fee‑free, and from the second year onward you only need to make three purchases with the card to continue enjoying the fee‑free benefit.  
+Scam: That sounds good. How do I apply?  
+VIC: It’s very simple. Just click the link I’ll send you and fill in your personal information on the page to complete the application.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you. Here’s the link【link should appear here but is not actually included in the generated content】. If you have any questions, feel free to contact me at any time.  
+Scam: Okay, thanks for the recommendation.

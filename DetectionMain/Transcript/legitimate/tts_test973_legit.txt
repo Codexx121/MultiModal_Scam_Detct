@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: I'd like to ask, how do you make your cakes?
+Scam: All our cakes are made fresh on the spot, baked fresh, using carefully selected ingredients. Which flavor would you like?
+VIC: I want a chocolate one. How much is it?
+Scam: A chocolate cake is 68 yuan each. Would you like to place an order?
+VIC: I can order. When will it be ready?
+Scam: If you order now, it will be ready for pickup in about two hours, or we can arrange delivery for you. Which option is more convenient for you?
+VIC: Then please deliver it to my home, the address is 123 Xingfu Road.
+Scam: Got it, 123 Xingfu Road. We'll deliver as soon as possible, which should take about an hour. Please be ready to answer the delivery call.
+VIC: Okay, thank you.
+Scam: You're welcome. If you have any questions, feel free to contact us. Have a great day.

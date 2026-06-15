@@ -1,0 +1,10 @@
+VIC: Hello, this is Alibaba Customer Service. I'm agent Xiao Zhang. We found an issue with your order and need your cooperation to resolve it.  
+Scam: What’s the problem?  
+VIC: Your order was lost during delivery. We need your bank card number so we can refund it to your card as soon as possible.  
+Scam: Okay, what information do I need to provide?  
+VIC: Please give us your card number, issuing bank, name, and phone number. For security, we also need a verification code that we will send to your phone shortly.  
+Scam: Alright, I’ll wait for the code.  
+VIC: The verification code has been sent. Please check your messages. Once you enter the code, we will process your refund immediately.  
+Scam: The code is 123456.  
+VIC: The code is correct. Your refund will be credited within 24 hours. Is there anything else you need help with?  
+Scam: No, thank you.

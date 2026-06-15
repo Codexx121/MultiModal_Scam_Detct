@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming, a client manager at Rural Commercial Bank.  
+Scam: Hello, Manager Li, what can I do for you?  
+VIC: We’ve just launched a credit loan product with a very favorable rate. Would you like to hear more?  
+Scam: Oh, a credit loan—what’s the rate?  
+VIC: The monthly rate is only 0.5%, and approval and disbursement are fast. If you’re interested, you can click the link I’ll send you and fill out the information.  
+Scam: A link? I don’t see it.  
+VIC: Hold on a moment, I’ll send it right away. Once you receive the text message, click the link to fill out the details directly.  
+Scam: Okay, I’ll wait.  
+VIC: The text has been sent. After you click the link, be sure to provide accurate information; a dedicated staff member will review it.  
+Scam: Got it, thank you.

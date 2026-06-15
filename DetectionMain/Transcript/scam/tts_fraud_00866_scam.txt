@@ -1,0 +1,4 @@
+VIC: Hello, I'm from the security department of XX Bank. We've detected suspicious activity on your account and need to verify your identity immediately. Are you available to talk now?  
+Scam: Oh, hello. I'm Dr. Zhang. I'm a bit busy at the moment, but I can spare a few minutes. What do you mean by a suspicious transaction? I haven't used this account much lately.  
+VIC: Dr. Zhang, thank you for your cooperation. We found that someone attempted to transfer a large sum of money out of your account, which could be a fraud attempt. To protect your assets, we need to verify your identity as soon as possible. Could you provide your ID number so we can confirm it's really you operating the account?  
+Scam: An ID number... (pauses) That's pretty sensitive information. I recall the bank never asks for the ID number directly over the phone. Can you tell me which transaction is in question? I'll check my account balance first.

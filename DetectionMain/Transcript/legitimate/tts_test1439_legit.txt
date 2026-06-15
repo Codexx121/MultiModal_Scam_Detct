@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. Your restaurant's spicy hot pot has been really popular lately. I'd like to know your business hours.
+Scam: Hello, Xiao Zhang. I'm Xiao Li, a server. Our restaurant is open from 10 a.m. to 9 p.m., and on weekends we extend to 10 p.m.
+VIC: That's great. I'm planning to come by around 7 p.m. tomorrow. Do I need to make a reservation?
+Scam: No reservation is needed, but it gets crowded on weekends, so you can call half an hour in advance to confirm a table.
+VIC: Okay, I'll call you at 6:30 tomorrow to confirm. Also, what signature dishes do you recommend for the spicy hot pot?
+Scam: Our signature dishes include beef balls, duck blood, and tofu skin. These are must-orders for our guests, and they taste amazing.
+VIC: Hearing you say that, I can't wait to try them. See you tomorrow.
+Scam: Sure, Xiao Zhang. See you tomorrow. You're welcome!
+VIC: Thanks, goodbye.
+Scam: Goodbye.

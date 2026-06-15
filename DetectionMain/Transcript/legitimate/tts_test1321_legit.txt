@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Yun, customer service from the Rewards Mall. I noticed that you still have quite a few points in your account that haven't been redeemed yet. Are you aware of that?
+Scam: Oh, really? How come I didn't notice?
+VIC: Yes, your account has accumulated 276,000 points. These points can be redeemed for many products, such as electronics, daily necessities, and more, and can be used to directly offset cash payments.
+Scam: That sounds great. Why didn't I receive any notification about this?
+VIC: You might have missed the previous SMS notification. But it's not too late. I'll send you a reminder text message now. Please check it when you receive it.
+Scam: Okay, I'll take a look in a moment. But will these points really expire?
+VIC: Yes, if they are not used before midnight tonight, the points will automatically expire. So I suggest you log in to the mall as soon as possible and choose the items you'd like to redeem.
+Scam: Can I use only part of my points and keep the rest?
+VIC: Of course. After you redeem your items, the remaining points will still be kept in your account. However, you must complete the redemption before midnight tonight, or they will truly expire.
+Scam: Okay, I'll go take care of it right away. Thanks for the reminder.

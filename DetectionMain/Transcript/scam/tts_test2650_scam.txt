@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from Guangfa Bank. May I ask if you are Wang Ming?  
+Scam: Yes, who am I speaking with?  
+VIC: I'm a client manager at Guangfa Bank. We noticed you might have a need for cash flow recently, and we have a loan product that would be perfect for you. Would you be interested in learning more?  
+Scam: Oh, a loan? I'm fine for now, but could you give me some details?  
+VIC: Of course. Our loan is unsecured, uncollateralized, with fast approval and very favorable rates. If you're interested, you can click the link I’ll send you or download our app, which has a full description.  
+Scam: A link? Your app?  
+VIC: Yes, I’ll send you a link right now. You can apply directly with one click—very convenient. Do you have WeChat? I can send it to you there.  
+Scam: Sure, let me add you on WeChat.  
+VIC: Great, my WeChat ID is gfbank123. Add me and I’ll send the link right away.  
+Scam: Okay, thanks.

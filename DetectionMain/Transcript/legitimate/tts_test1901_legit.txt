@@ -1,0 +1,10 @@
+VIC: Hello, I'm looking for a parking spot at the entrance of your store. Could you point me to a convenient place to park?  
+Scam: Hello, are you at our main entrance?  
+VIC: Yes, I just arrived at the main entrance, but it looks like all the spots here are taken.  
+Scam: Then walk a little to the right; after the first intersection there's an underground parking lot, and there should still be spaces.  
+VIC: Okay, I'll give it a try. Is the parking fee expensive over there?  
+Scam: The fee is reasonable—first two hours are free, then five dollars per hour.  
+VIC: That's great, I'll head over now. By the way, what time does your store close?  
+Scam: We close at 10 p.m., so you have time. Would you like to reserve a seat?  
+VIC: No need, I'm alone, I'll just go straight in. Thanks for your help!  
+Scam: You're welcome, enjoy your visit! If you need anything else, just let me know.

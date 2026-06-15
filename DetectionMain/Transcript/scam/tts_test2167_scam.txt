@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank. You previously applied for a loan with us, and we have a special offer with a very low interest rate. Would you be interested in learning more?  
+Scam: Hi, I'm Xiao Zhang. What’s the offer?  
+VIC: Xiao Zhang, this promotion is specifically for high‑quality customers. The interest rate is as low as 3%, and the disbursement is fast. All you need to do is download our app and fill in some basic information.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is officially certified, so you can download it with confidence. After downloading, remember to enter the referral code 123456 to enjoy an extra discount.  
+Scam: Okay, I’ll give it a try. What’s the name of the app?  
+VIC: The app is called “Kuai Dai Bao.” You can search for that name in your phone’s app store and download it. If you have any questions after downloading, feel free to contact me at 13800138000.  
+Scam: Alright, I’ll download it now. Thanks for the recommendation.  
+VIC: You’re welcome. Enjoy using it. If you have any questions, feel free to reach out. Goodbye!  
+Scam: Okay, goodbye!

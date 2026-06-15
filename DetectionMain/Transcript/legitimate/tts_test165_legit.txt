@@ -1,0 +1,10 @@
+VIC: Hello, I saw a phone I liked at your store and wanted to ask if it's still in stock.
+Scam: Hello, which phone are you interested in?
+VIC: It's the best-selling blue one in your store. I can't quite remember the model.
+Scam: You must be talking about the blue X5 phone. We still have that one in stock.
+VIC: Great! Can I come to the store to pick it up now?
+Scam: Sure, come on over. We'll have it ready for you.
+VIC: Okay, I'll be there in about half an hour. How do I get there?
+Scam: After you exit the subway station, walk straight for five minutes, turn right at the first intersection, and walk two more minutes. You'll be there.
+VIC: Okay, I got it. Thank you.
+Scam: You're welcome. We'll be waiting for you. Goodbye.

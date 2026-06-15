@@ -1,0 +1,10 @@
+VIC: Hello, I saw your pet boarding service online and would like to learn more about it.
+Scam: Hello, happy to be of service. Our pet boarding service provides a safe and comfortable environment, along with professional care staff. What specific information would you like to know?
+VIC: I'd like to know about the boarding prices and how you ensure the pets' safety.
+Scam: Our boarding prices vary depending on the size of the pet and the duration of the stay. Small pets are fifty yuan per day, and large pets are seventy yuan per day. In terms of safety, we have twenty-four-hour surveillance, along with professional pet care staff.
+VIC: What would you do if a pet gets sick?
+Scam: We would contact the pet owner immediately and, depending on the situation, take the pet to our partner veterinary hospital for treatment.
+VIC: Do I need to make a reservation in advance?
+Scam: Yes, to ensure we have suitable boarding space available, we recommend that you make a reservation in advance. You can book directly through our website or by calling us.
+VIC: Alright, thank you for your patient answers. I'm planning to bring my pet for a one-week stay next month, and I'll call ahead to make a reservation.
+Scam: Great, we'll confirm the specific time and pet details over the phone. We look forward to your visit. Have a wonderful day.

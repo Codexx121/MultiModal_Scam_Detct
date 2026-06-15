@@ -1,0 +1,10 @@
+VIC: Hello, I just placed a food order. When do you think it will arrive?  
+Scam: Hi, your order is ready to be cooked and should be delivered in about thirty minutes.  
+VIC: Okay, I’ll be at the community gate to pick it up.  
+Scam: No problem, I’ll call you in advance to confirm.  
+VIC: Which intersection will you pass when delivering?  
+Scam: We’ll go through the Guangming intersection and then head straight to the community gate.  
+VIC: Is Guangming intersection a bit congested?  
+Scam: Occasionally there’s a little traffic, but it usually doesn’t affect delivery time.  
+VIC: That’s good. I’ll wait for you at the community gate.  
+Scam: Alright, see you then.

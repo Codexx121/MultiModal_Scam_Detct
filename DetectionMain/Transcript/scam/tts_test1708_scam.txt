@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Chen?  
+Scam: Yes, that's me.  
+VIC: Good morning, Mr. Chen. I'm a client manager from Rural Commercial Bank. We noticed that your business license for Zhengyuan Department Store has been active for over a year, and we can offer you a corporate loan with preferential rates and simple procedures. Are you interested in learning more?  
+Scam: A corporate loan? I do need some working capital lately. How much can you provide?  
+VIC: Based on your situation, we can offer a loan up to 500,000 yuan. You only need to provide some basic documents, and once approved, the funds can be transferred quickly.  
+Scam: Sounds good. What documents do I need to prepare?  
+VIC: You’ll need a copy of your business license, bank statements, your personal ID, and similar paperwork. To speed up the approval, you can upload the documents through the link we’ll provide.  
+Scam: Okay, how do I get the link?  
+VIC: I’ll send a link to your phone right away. Just click it and follow the instructions.  
+Scam: Alright, I’ll take a look in a moment.  
+VIC: Great, Mr. Chen, feel free to contact me anytime if you have questions. Wishing your business prosperity—goodbye.  
+Scam: Thank you, goodbye.

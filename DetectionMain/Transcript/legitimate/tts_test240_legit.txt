@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hi, what's up?  
+VIC: I saw the new phone in your store and would like to learn more about it.  
+Scam: Sure, we have a few new models right now. Which one are you interested in specifically?  
+VIC: The one I saw in the recent ad—black, called "Stellar Explorer."  
+Scam: Oh, you mean the Stellar Explorer edition. This phone is high‑end, with the latest processor and flagship‑level cameras.  
+VIC: What’s the price?  
+Scam: It’s 3,800 yuan. We’re running a promotion—buy it and you’ll get a full year of warranty.  
+VIC: Sounds good. Can I come by the store to take a look?  
+Scam: Absolutely. We’re open every day from 9 a.m. to 9 p.m., so feel free to drop by anytime.  
+VIC: Okay, I’ll come by tomorrow afternoon.  
+Scam: Great, see you tomorrow.

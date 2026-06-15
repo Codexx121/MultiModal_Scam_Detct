@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hey, hi
+VIC: Hello, I'm Xiao Zhang from Ah Yun's customer service. Are you experiencing any issues on our platform?
+Scam: Oh, no problem
+VIC: Okay, I checked your account and noticed your recent transaction volume is quite low. Is there something troubling you?
+Scam: Uh, nothing wrong, it's just the market conditions right now; there's not much difference between operating and not operating.
+VIC: I see, I understand. However, we've just launched a new promotion tool that can boost your shop's visibility. Would you be interested in learning more?
+Scam: Oh, that sounds good. How does it work exactly?
+VIC: It's simple—you just need to download our dedicated app, and after registering you'll get a free promotion opportunity.
+Scam: Oh, okay, how do I download the app?
+VIC: You can click the link I sent you and follow the prompts to download it.
+Scam: Alright, I'll give it a try.
+VIC: Great, if you have any questions, feel free to contact me. Wishing your business prosperity!
+Scam: Thanks, goodbye.

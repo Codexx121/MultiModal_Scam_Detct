@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. My surname is Wang. We have a special promotional loan product—do you have any recent funding needs?  
+Scam: Hmm, I do need some money recently. Could you give me a detailed introduction?  
+VIC: Of course. This loan product has a very low annual interest rate of only 3%, and the approval process is fast—apply and receive funds on the same day. All you need to provide is some basic personal information and a credit report, and we can start the review.  
+Scam: Sounds good. What do I need to do to apply?  
+VIC: It’s very simple. Just click the link I’ll send you, go to our official website, fill in the required information, and submit the application. If you’re not comfortable using the internet, I can help you complete the application over the phone.  
+Scam: Okay, how can I confirm that the link is safe?  
+VIC: That link is our official one, and I guarantee it’s safe. You can also just give me your details over the phone and I’ll handle the application for you.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! I’ll send the link right away. Also, to speed up the review, you can download our app, which has convenient features to help you finish the application faster.  
+Scam: Okay, I’ll wait for the link. Thanks.

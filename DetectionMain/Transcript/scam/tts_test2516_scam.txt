@@ -1,0 +1,14 @@
+VIC: Hello, is this Mr. Wang?  
+Scam: Hmm, yes, this is me. Who is this?  
+VIC: I’m a customer service representative from CITIC Bank. We’ve noticed the status of your recent loan application with us and would like to know if you have any further loan needs.  
+Scam: Oh, a loan? I’m a bit tight on cash right now, so I don’t really need one.  
+VIC: I understand, but Mr. Wang, we’re currently offering a very attractive loan product—no collateral, fast approval, low interest rates—perfect for short‑term cash flow.  
+Scam: That sounds pretty suitable. Could you give me a detailed introduction?  
+VIC: Of course. To make it easier for you, I’ll add you on WeChat and send you the full details. How does that sound?  
+Scam: Okay, my WeChat ID is this number. Add me.  
+VIC: Sure, I’ll add you shortly. Please check your messages. Also, we have some limited‑time promotions; applying through a specific link can get you an even lower rate.  
+Scam: That sounds good. I’d like to learn more about those promotions.  
+VIC: Great. I’ll send you the link, and once you click it you’ll see all the details. If you have any questions, just let me know.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Wishing you all the best. Goodbye.  
+Scam: Goodbye.

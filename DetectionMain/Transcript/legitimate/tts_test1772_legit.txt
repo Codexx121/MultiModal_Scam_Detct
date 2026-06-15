@@ -1,0 +1,8 @@
+VIC: Hello, I'm Xiao Li. I just arrived at your store. Check your order — I've brought your pizza.
+Scam: Okay, I'll be right down. Wait for me — are you waiting at the entrance?
+VIC: Yeah, I'm waiting here. Hurry down, it's pretty windy outside.
+Scam: Okay, I'll grab a jacket and come down. Just wait a moment.
+VIC: Alright, hurry up. Remember to bring change. I'll wait for you.
+Scam: Got it. I'm heading down now. Don't worry.
+VIC: Okay, I'll wait here. Be careful.
+Scam: Alright, I'll be right there.

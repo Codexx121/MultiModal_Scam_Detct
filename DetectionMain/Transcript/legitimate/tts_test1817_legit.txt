@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, who is this?
+VIC: Hi, I'm Xiao Wang. I'm currently looking for design work and was wondering if you have any suitable recommendations.
+Scam: Oh, Xiao Wang, I work in design myself, but our company doesn't have any new openings at the moment.
+VIC: I see. What kind of design does your company mainly do?
+Scam: We mainly do graphic design and UI design, and occasionally some packaging design.
+VIC: Sounds great. I previously worked at an advertising agency and have two years of design experience.
+Scam: Then you can send me your résumé, and I'll get in touch if a suitable opportunity arises.
+VIC: Sure, my email is xiaowang@example.com. Thank you.
+Scam: You're welcome. Looking forward to your résumé, and I wish you success in finding a satisfying job.

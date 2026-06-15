@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello.
+VIC: Are you looking for that newly opened coffee shop?
+Scam: Yes, I saw it online. It’s new around here and pretty popular.
+VIC: Right, it’s at the end of this street. From this intersection, go right and walk straight for about two hundred meters; you’ll see a shop with a red sign.
+Scam: Got it. What time does it open?
+VIC: They usually open at 8 a.m. and close at 10 p.m. When are you planning to go?
+Scam: I’m thinking around 3 p.m. in the afternoon, but I’m not sure how crowded it will be then.
+VIC: Around 3 p.m. should be fine; it won’t be too busy. You can just go straight there and you should be able to get a seat.
+Scam: Thanks for your help. See you this afternoon.
+VIC: You’re welcome. Have a great time this afternoon. Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service representative from Meituan Waimai. Have you placed an order on our platform recently?
+Scam: Yes, I have. What's up?
+VIC: We noticed that you left a negative review for a recent order. We'd like to understand the specific situation and see how we can help resolve it.
+Scam: Oh, the delivery was extremely slow that time. I waited almost an hour, and the food was cold by the time it arrived.
+VIC: I'm really sorry for the bad experience. We usually deliver within 30 minutes. Could you tell me which day that order was from?
+Scam: It was last Friday. You're supposed to be a big platform—how can your service be this poor?
+VIC: I apologize again. Last Friday there were indeed some unusual circumstances—our delivery driver may have encountered traffic congestion. To compensate for the inconvenience, we'd like to offer you a free meal. How does that sound?
+Scam: That's alright, I guess. But you really need to deliver faster next time.
+VIC: Absolutely. We'll strengthen our driver training to make sure this doesn't happen again. Your free meal voucher will be credited to your account shortly, and you can use it anytime.
+Scam: Okay, thanks.

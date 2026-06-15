@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if your store has any new sports shoes.
+Scam: Yes, we just received a new batch of sports shoes with a variety of styles and colors. Which one would you like to learn about?
+VIC: I'd like to see if there's something suitable for running, something lightweight.
+Scam: We have a pair that's especially good for running. The sole is made of lightweight material and it's breathable—perfect for running. You can come to the store to try it on.
+VIC: How much does that pair cost?
+Scam: The promotional price for that pair is 399 yuan, and there's a 10% discount if you buy now.
+VIC: Sounds good. I can come by. What's your store address?
+Scam: Our address is No. 1 City Center Plaza. From the subway station, walk east about 500 meters and you'll see our store.
+VIC: Okay, I'll probably be there around 3 p.m. this afternoon.
+Scam: Great, we'll be here waiting for you. Hope you like our products.

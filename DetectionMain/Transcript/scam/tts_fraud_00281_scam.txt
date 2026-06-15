@@ -1,0 +1,11 @@
+VIC: Hello, I am a customer service representative from your bank. We have noticed some unusual transactions on your account, and for your safety, we need you to cooperate with us for an identity verification.
+
+Scam: Oh, okay, thank you for the reminder. My account does have some issues; I haven’t used it much lately. What do I need to do?
+
+VIC: Thank you very much for your cooperation. First, could you please provide me with your full name and account number so we can verify the information?
+
+Scam: My name is Wang Dali, and my account number is 123456789. I’ve always remembered this number, so it should be correct.
+
+VIC: Okay, I have recorded your information. We will process this as soon as possible and ensure your account’s security. Thank you for your cooperation. If there are any further issues, we will contact you again. Goodbye.
+
+Scam: Okay, thank you for your help. I hope the issue can be resolved quickly. Goodbye.

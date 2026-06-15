@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Shenzhen Ping An Bank. I'm Customer Service Manager Zhang Hua.  
+Scam: Hello, what's going on?  
+VIC: We've noticed that your recent credit card usage has been quite frequent. For your card security, we specifically contacted you to see if you would like to learn about the latest security measures.  
+Scam: Okay, I'll take a look.  
+VIC: Thank you for your cooperation. To ensure your account security, we need you to provide your ID number and the last four digits of your bank card. Also, to facilitate our subsequent actions, you can first click the link we sent you in a text message to download our latest security verification app.  
+Scam: Alright, I'll check the text.  
+VIC: This app was specially developed to protect our customers' funds. After downloading, just follow the prompts.  
+Scam: I've downloaded it. What next?  
+VIC: Great. Just complete the registration, then enter the verification code we provide. That will complete the security verification. The code is 123456—remember not to share it with anyone.  
+Scam: Got it, thanks.

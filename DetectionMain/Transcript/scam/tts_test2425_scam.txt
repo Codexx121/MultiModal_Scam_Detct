@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, I'm your friend Xiao Li. I'm a bit tight on cash lately—could you help me out?
+VIC: What do you need?
+Scam: There's an investment opportunity with very high returns, but it requires some startup capital. Could you lend me 50,000 yuan first?
+VIC: Investment? What exactly is it?
+Scam: It's a foreign exchange trading platform. My friend has already made a lot of money on it. If you're interested, I can send you the link so you can look it over.
+VIC: I see. Let me think about it. Send me the link first.
+Scam: Sure, add me on WeChat and I'll send it to you.
+VIC: Okay, what's your WeChat ID?
+Scam: My WeChat is Xiao Li Investment. Add me and we can discuss the details.

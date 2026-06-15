@@ -1,0 +1,10 @@
+VIC: Hello, what is your restaurant’s signature dish?  
+Scam: Hello, our signature dishes are spicy hot pot and steamed sea bass, both very popular.  
+VIC: What are your opening hours?  
+Scam: We’re open from 11 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.  
+VIC: Okay, I’d like to dine at 7 p.m. tomorrow. Do I need to book in advance?  
+Scam: It’s best to book ahead, especially on weekends and holidays when we’re busier.  
+VIC: Then I’ll reserve a table for four, is that possible?  
+Scam: Of course, I’ll reserve a four‑person table for you. Just bring your reservation details.  
+VIC: Thank you for your help. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow—looking forward to your visit.

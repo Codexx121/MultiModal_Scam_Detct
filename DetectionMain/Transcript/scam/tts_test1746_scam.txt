@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Global Tech Company. The smartwatch you purchased on our platform has a quality issue, and we’re ready to process a return and refund for you. Is that convenient?
+Scam: Oh, okay, I did buy a smartwatch. Is there a problem with it?
+VIC: Yes, we’ve detected a fault with your watch. To protect your rights, we can issue a refund. You just need to click this link and follow the instructions.
+Scam: Alright, how do I click the link?
+VIC: You can add me on WeChat, and I’ll send you the link—that way it’s easier.
+Scam: Sure, what’s your WeChat ID?
+VIC: My WeChat is XiaoLiTechSupport; add me and we’ll process your refund as soon as possible.
+Scam: Okay, I’ll add you on WeChat right away.
+VIC: Great. Once you add me, I’ll send the link. Just follow the prompts to complete the refund smoothly.
+Scam: Thanks.

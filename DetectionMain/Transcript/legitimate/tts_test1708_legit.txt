@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from the flower ordering platform. We noticed that you previously ordered flowers from us and wanted to ask if you were satisfied with our service. Do you have any feedback or suggestions?
+Scam: Hello, I'm quite satisfied with your service, and the quality of the flowers is good too. Could you give a heads-up notification before delivering the flowers?
+VIC: That's a great suggestion. We'll consider sending an SMS reminder to customers before delivery. Besides that, is there anything else I can help you with?
+Scam: Well, I also wanted to ask, do you have any birthday bouquet recommendations? A friend's birthday is coming up, and I'd like to order a bouquet for them.
+VIC: Of course! We have many bouquets suitable for birthdays, such as roses, lilies, sunflowers, and more. You can choose based on your friend's preferences.
+Scam: My friend prefers a minimalist style. Do you have any recommendations?
+VIC: For a minimalist style, we have one called "Elegant Love," which features mainly white and pink tones. This bouquet has a fresh color palette and a very simple design, making it perfect for friends who appreciate a minimalist aesthetic.
+Scam: That sounds nice. How much does this bouquet cost?
+VIC: This bouquet is 258 yuan. If you place your order now, we can also provide a complimentary birthday card service.
+Scam: Great, I'll go ahead and order this bouquet, and include a birthday card as well.
+VIC: Alright, your order has been recorded, and we'll arrange delivery as soon as possible. Is there anything else I can help you with?

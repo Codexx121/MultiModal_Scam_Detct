@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Li from Huaxia Bank. We have a loan service that would be perfect for you. Are you interested in learning more?  
+Scam: Hi, a loan service? I’m currently doing fine, but I’m open to hearing about it.  
+VIC: Great! This loan is ideal for small business owners and sole proprietors—no collateral required, fast disbursement, and very competitive rates.  
+Scam: Sounds good, but I’m not familiar with the loan process. Could you explain it in detail?  
+VIC: Of course. First, you need to register on our official app, fill out basic information, upload the required documents, and once approved you’ll receive the funds quickly.  
+Scam: How can I be sure that your app is the official one?  
+VIC: We provide a dedicated link that lets you download the official app directly, so you won’t risk installing counterfeit software.  
+Scam: Would it be problematic if I just search for your bank’s name and download the app that way?  
+VIC: You can search directly, but to ensure maximum safety I still recommend downloading via the link I give you.  
+Scam: Okay, I’ll give it a try. Thanks for the recommendation.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. Have a great experience, goodbye!

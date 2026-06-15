@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiaoming. I’ve been looking for a place to eat and saw your restaurant has good reviews. Do you have private rooms available?  
+Scam: Hi Xiaoming, we do have private rooms. When are you thinking of coming?  
+VIC: I’m planning to come this weekend, about six people. Are any private rooms still free?  
+Scam: We have a few private rooms available on the weekend. Which day were you thinking?  
+VIC: Saturday would be best; if Saturday doesn’t work, Sunday is fine too.  
+Scam: We still have rooms on Saturday. Do you need to book in advance?  
+VIC: Yes, we’d like to book. What time would be best for us to arrive?  
+Scam: Would you prefer noon or 6 p.m.?  
+VIC: 6 p.m. sounds good, so we’ll come at 6 p.m.  
+Scam: Alright, I’ll reserve a private room for you on Saturday at 6 p.m. for six people. Is there anything else you’d like to arrange beforehand?  
+VIC: Nothing else for now, thanks for your help. See you on Saturday.  
+Scam: You’re welcome. See you Saturday, and have a great day.

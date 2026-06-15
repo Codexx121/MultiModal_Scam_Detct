@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I’d like to get a haircut soon—do you have any openings?
+Scam: Hi, Xiao Zhang. We do have availability. When would you like to book?
+VIC: I’d like to book for tomorrow afternoon at 3:30 p.m., is that okay?
+Scam: 3:30 p.m. tomorrow works. Do you want a short cut or longer hair? Any special requests?
+VIC: I’d like a short cut, not too short, with a bit of layering. Thanks.
+Scam: No problem. Rest assured we’ll design it to your liking. When you come in, please bring a mask.
+VIC: Got it, thank you. Also, I just moved into a new place and I’m not familiar with the area—could you tell me how to get there?
+Scam: Of course. Where are you starting from? We’re near Xinjiekou. Take Line 1 of the subway to Xinjiekou Station, exit and walk north about 300 meters. On your left is a small park; we’re on the opposite side of the park.
+VIC: So from Xinjiekou Station, walk north, left side a small park, opposite the park, right?
+Scam: Exactly. When you arrive, give me a call and I’ll meet you at the entrance.

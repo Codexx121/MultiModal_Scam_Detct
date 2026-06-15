@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I saw on your website that you sell used bicycles, and I'd like to learn more.
+Scam: Hello, Xiao Ming. Yes, we do have used bicycles for sale. Do you have any specific requirements? For example, brand, price range, or condition?
+VIC: I'm looking for one priced between five hundred and one thousand, preferably a mountain bike, and the condition doesn't need to be too old.
+Scam: Sure, we happen to have a Merida mountain bike here, priced at eight hundred yuan. It's in pretty good condition and well-maintained.
+VIC: That sounds good. Can I come take a look at it?
+Scam: Of course. When would it be convenient for you to come by?
+VIC: I'm free around four o'clock tomorrow afternoon. Would that work?
+Scam: Four o'clock tomorrow afternoon works. Our shop address is No. 123 Guangming Road, Central District. We can go over the details when we meet.
+VIC: Great, I'll be there on time tomorrow. Thank you.
+Scam: You're welcome. Looking forward to seeing you. Stay safe on the way.

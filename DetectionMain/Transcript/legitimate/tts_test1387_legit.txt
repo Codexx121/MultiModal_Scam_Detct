@@ -1,0 +1,10 @@
+VIC: Hello, I'm looking for a bookstore nearby. Do you know where one is?
+Scam: Hello, are you looking to buy books or do you need to look up some information?
+VIC: I'd like to buy a few novels. I'm not sure if there's a bookstore nearby?
+Scam: You can try looking on Culture Street. There are a couple of nice bookstores there.
+VIC: Is Culture Street far from here?
+Scam: Not far. Take Bus No. 3 and get off at the Culture Street stop.
+VIC: Okay, so roughly how long will it take me to get there?
+Scam: The bus ride is about twenty minutes, and then it's a five-minute walk after you get off.
+VIC: Thank you, I'll head out now.
+Scam: You're welcome. Be safe on the road.

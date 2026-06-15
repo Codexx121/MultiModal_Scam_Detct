@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask about your delivery service.  
+Scam: Hello, this is the Delivery Assistant. How can I help you?  
+VIC: I'd like to know the latest time you can deliver.  
+Scam: We provide service until 10 p.m. at the latest, but it may vary by area. If you tell me your address, I can confirm.  
+VIC: Sure, I live in City Garden Community.  
+Scam: For City Garden Community, the latest we can deliver is 9:30 p.m.  
+VIC: That's great, I'll place my order around 9:15 p.m.  
+Scam: No problem, you can order in advance and we'll have your meal ready on time.  
+VIC: Also, I saw you have a membership promotion recently—could you tell me about it?  
+Scam: Of course. Our members enjoy a free delivery once a week and a special members‑day discount once a month. You can follow our mini‑program for more details.

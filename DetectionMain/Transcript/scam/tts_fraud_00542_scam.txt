@@ -1,0 +1,4 @@
+VIC: Hello, I'm your bank's customer service representative. I noticed some unusual activity on your account, and for your safety we need to take immediate action. First, could you tell me if you've made any large transactions recently?  
+Scam: Oh, really? I have bought a few things lately, but none of them were particularly large. How did you detect these anomalies?  
+VIC: We just received an alert showing that someone attempted to transfer a large sum of money from your account to an unknown account. This could be a fraud attempt. To ensure your account's security, we need to verify some information as soon as possible. Could you provide your full name and account number?  
+Scam: Ah, I see. My name is Li Jianguo, and my account number is 123456789. But how can you prove that you are actually bank customer service?

@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have a lunch set suitable for two people.
+Scam: Yes, we do. We offer a two‑person lunch set that includes two main dishes, a salad, and two drinks, priced at 90 yuan.
+VIC: Sounds good. What are your opening hours?
+Scam: We’re open every day from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+VIC: Okay, I plan to come on Saturday at noon. Do I need to book in advance?
+Scam: We recommend booking ahead so we can reserve a table for you. You can do so by phone or through our WeChat public account.
+VIC: Got it. One more question: do you have parking available?
+Scam: There’s a public parking lot next to our restaurant that offers free parking if you spend at least 100 yuan.
+VIC: Great, see you Saturday noon. Thanks for your help!
+Scam: You’re welcome. We look forward to your visit. If you have any other questions, feel free to contact us. Goodbye!

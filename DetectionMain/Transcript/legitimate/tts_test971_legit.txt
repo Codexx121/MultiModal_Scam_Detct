@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu. Where are you?
+Scam: Hi Xiao Liu, I'm at the subway station exit, about to head to your place.
+VIC: Oh, okay, the subway exit. I'll wait for you at the gate of the community.
+Scam: Got it, I should be there in about ten minutes. Please wait for me.
+VIC: No problem, I have some time right now. Take care on the way.
+Scam: Thanks, you too. See you in a bit.
+VIC: By the way, remember to bring an umbrella. The forecast says it might rain today.
+Scam: Oh, really? Let me check my phone. Got it, thanks for the reminder.
+VIC: You're welcome. Take care on the road, see you soon.
+Scam: Okay, see you soon.

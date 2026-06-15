@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of SuDaiBao, I'm Customer Service Manager Xiao Li.  
+Scam: Hi, what's going on?  
+VIC: We noticed that you recently have a need for working capital. We have a fast loan service that requires no collateral and has quick approval. Would you be interested in learning more?  
+Scam: Really? I do need some money right now.  
+VIC: Yes, this loan product is perfect for you. To make it easier for you to understand the details, you can click the link we sent you, or simply download our SuDaiBao app—it's very simple and quick to use.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! If you have any questions, just contact us and we’ll guide you through the entire application process.  
+Scam: Thank you, I’ll follow your instructions.  
+VIC: You're welcome. Enjoy using the service, and feel free to reach out if you need anything. Goodbye!  
+Scam: Goodbye.

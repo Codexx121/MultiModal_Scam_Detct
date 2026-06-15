@@ -1,0 +1,10 @@
+VIC: Hello, I'm a client manager from the Rural Commercial Bank. You can call me Manager Zhang.  
+Scam: Hello, Manager Zhang. How can you help me?  
+VIC: We have a very good loan product here that requires no collateral and is approved quickly, with a maximum limit of 500,000 yuan. Do you have any recent funding needs?  
+Scam: Hmm, I have been a bit tight on cash lately. Could you give me a detailed introduction?  
+VIC: Of course. You just need to provide some basic information, and we will review it immediately. To simplify the process, you can download our bank’s official app, which has detailed application steps.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great. After downloading, you can find the loan application entry on the home page. If you encounter any problems, feel free to contact me. My phone number is 13800138000.  
+Scam: Thank you, Manager Zhang. I’ll proceed as soon as possible.  
+VIC: You’re welcome. Good luck with your application. If you need further assistance, just let me know. Goodbye!  
+Scam: Goodbye, Manager Zhang.

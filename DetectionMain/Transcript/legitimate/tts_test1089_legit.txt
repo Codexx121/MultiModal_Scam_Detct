@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from the food court. You previously reserved a dinner with us. I'm calling to confirm whether you're still coming tonight.
+Scam: Hello, this is Wang Ming. Tonight should be fine. What time do you start serving?
+VIC: Hello, Wang Ming. We open at six o'clock. Your reservation is for seven-thirty. If there are any last-minute changes, please let us know in advance.
+Scam: Alright, I got it. I'll be there at seven-thirty sharp. By the way, do you have vegetarian dishes? A few of my friends don't eat meat.
+VIC: Yes, we do. We have a dedicated vegetarian menu with a wide variety of options. You can let me know in advance, and I'll have everything prepared for you.
+Scam: That's great. Thank you so much. Also, one of my friends is allergic to peanuts, so that needs special attention.
+VIC: No problem. We'll make a special note to ensure there are no peanuts in the dishes. Enjoy your meal, and feel free to ask the waitstaff if you need anything.
+Scam: Alright, thanks for the reminder and the service. See you tonight.
+VIC: See you tonight. We look forward to your arrival. Goodbye.
+Scam: Goodbye.

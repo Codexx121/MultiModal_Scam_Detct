@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Wu?  
+Scam: Yes, I am.  
+VIC: This is the customer service center of Industrial and Commercial Bank of China. You recently had an abnormal transaction on our platform, and we need your cooperation to verify it.  
+Scam: Really? What do I need to do?  
+VIC: To ensure the security of your account, we need you to provide your bank card number and ID number, and click the link we sent you to follow the instructions and verify your identity information.  
+Scam: Okay, I'll do it right now.  
+VIC: Great, after you click the link, if you have any questions, feel free to contact me. This is my WeChat ID—add me so we can communicate more easily.  
+Scam: Sure, I'll add you on WeChat.  
+VIC: Excellent. After adding me, follow the link's instructions, and let me know if you encounter any issues.  
+Scam: Okay, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if you are Mr. Li?  
+Scam: Hello, I am.  
+VIC: Good day, I'm Xiao Zhang, a loan manager from China Construction Bank. We’ve recently launched a low‑interest loan product and wanted to see if you have any financing needs.  
+Scam: Oh, I haven’t really thought about that.  
+VIC: Sure, let me give you a brief overview. This loan requires no collateral, has fast approval, and offers a very favorable rate. If you’re interested, you can download our official app, fill in some basic information, and we’ll assign a dedicated representative to assist you.  
+Scam: What’s the name of the app?  
+VIC: The app is called “CCB Loan Express.” You can search for it in your mobile app store and download it.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. If you encounter any issues while using it, feel free to call our customer service hotline at 400‑0000‑0000. Enjoy the service, goodbye.  
+Scam: Thank you, goodbye.

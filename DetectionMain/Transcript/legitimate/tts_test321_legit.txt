@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello  
+VIC: I saw a pair of blue sneakers in your store and would like to ask about the price and sizes.  
+Scam: Hello, this blue sneaker is currently available in sizes 38, 40, and 42, and the price is 385 yuan.  
+VIC: I wear a 41, do you have that?  
+Scam: We don’t have a 41 at the moment, but you can leave your contact information and we’ll notify you as soon as it arrives.  
+VIC: Can I pre‑order it?  
+Scam: Yes, you can. You’ll need to pay a 50% deposit first, and we’ll let you know when the shoes arrive so you can pick them up or have them delivered.  
+VIC: Okay, how do I pay the deposit?  
+Scam: You can pay directly through our WeChat or Alipay. I’ll send you a QR code.  
+VIC: Sure, add me on WeChat and I’ll transfer the deposit later.  
+Scam: Okay, I’ll add you on WeChat. Please wait a moment.

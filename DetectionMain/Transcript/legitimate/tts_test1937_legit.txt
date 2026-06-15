@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to ask about your restaurant’s specialty dishes and what time you’re open today.
+Scam: Our specialties are spicy hot pot and steamed sea bass, both very popular. We’re open until 10 p.m. today.
+VIC: Great, I’d like to book a window seat for about two people at 7:30 p.m., is that possible?
+Scam: Yes, the 7:30 p.m. slot has been reserved for you. Just give us your name when you arrive.
+VIC: Wonderful, thank you for your help. We’ll arrive on time.
+Scam: You’re welcome. We look forward to your visit. If you need anything else, feel free to contact me.
+VIC: Okay, thanks again. See you tonight.
+Scam: Sure, see you tonight. Have a great day.

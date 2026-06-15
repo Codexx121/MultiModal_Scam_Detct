@@ -1,0 +1,11 @@
+VIC: Hello, this is a loan officer from Industrial and Commercial Bank. Do you need some working capital recently?  
+Scam: Hmm, I’ve been having a bit of trouble lately. Can you help me?  
+VIC: Of course. We have a dedicated fast‑loan service. Just provide some basic information and we can approve it quickly.  
+Scam: That sounds great. What do I need to do?  
+VIC: First, you need to download our app. Submit your application through the app and it will be processed faster.  
+Scam: Okay, where do I download the app?  
+VIC: Click this link to download our official app—very convenient.  
+Scam: The link, okay, I’ll give it a try.  
+VIC: After downloading, register an account, fill in the application details, and if you have any questions, feel free to contact me.  
+Scam: Got it, thanks for your help.  
+VIC: You’re welcome. We also have a professional team ready to serve you, so feel free to ask if you have any questions.

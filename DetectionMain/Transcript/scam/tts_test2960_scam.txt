@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Liu?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from Speedy Express. Regarding a package you received a couple of days ago, we've found an issue and need your cooperation to resolve it.  
+Scam: What kind of issue?  
+VIC: Your package was unfortunately lost in transit. To compensate for your loss, we need to process a refund for you.  
+Scam: How do I get the refund?  
+VIC: Please click this link and fill in the required information. We'll process the refund as soon as possible. The link is: [fake link]. Are you able to do it now?  
+Scam: I'm not available right now; can I do it later?  
+VIC: Of course, but for your own benefit, please complete it as soon as possible. If you're unable to do it, I can guide you step by step.  
+Scam: Alright, I'll give it a try.  
+VIC: Great, click the link first, then follow the prompts to enter your bank card number, name, and phone number. Let me know when you're done, and I'll process it immediately.  
+Scam: Okay, I'm doing it right now.

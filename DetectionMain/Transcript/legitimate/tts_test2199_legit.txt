@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: May I ask if you are Li Ming?
+Scam: I am Li Ming, and you are?
+VIC: I'm Zhang Hua. We arranged last week to go see a movie together today.
+Scam: Ah, right, right, I remember now. Which cinema should I meet you at?
+VIC: I'm waiting for you at the entrance of Starlight Cinema, hurry over.
+Scam: Okay, I'm leaving right away; I'll be there in about twenty minutes.
+VIC: Great, I'll wait here. Take care on the way.
+Scam: Got it, see you in a bit.

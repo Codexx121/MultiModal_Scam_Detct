@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a customer service representative from Provincial City Technology Co., Ltd.  
+Scam: Hello, what can I help you with?  
+VIC: We’ve noticed unusual activity on your account, which may indicate a risk of it being compromised. Have you logged in on any unfamiliar websites recently?  
+Scam: No, I only use the official website.  
+VIC: I see. For your safety, we need to verify your account information. Could you provide your bank card number and the verification code from your most recent transaction?  
+Scam: Uh… okay, the most recent code I have is 123456.  
+VIC: Thank you. We also need you to click a link to complete the security verification for your account.  
+Scam: Sure, send me the link.  
+VIC: One moment, I’ll send it right away. To ensure your account’s security, please click the link immediately and follow the instructions.  
+Scam: Alright, I’ll wait for your link.

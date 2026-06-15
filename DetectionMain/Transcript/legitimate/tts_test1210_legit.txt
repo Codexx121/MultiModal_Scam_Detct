@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Is the sound clear on your end?
+VIC: Pretty clear. I'm calling from the food court's customer service. I'd like to ask if you have any feedback on your last dining experience.
+Scam: Oh, my last dining experience? It was okay, but the dishes took a bit too long to come out.
+VIC: Thank you very much for your feedback. We'll pass this along to the relevant department. By the way, we've recently launched several new dishes. Would you be interested in giving them a try?
+Scam: New dishes? Sounds good. Do you have any recommendations?
+VIC: Our new signature dishes are spicy crayfish and pickled fish, both made with carefully selected ingredients. Many customers have given them very high ratings.
+Scam: That really sounds great. I'm free this weekend, so I can come and give them a try.
+VIC: That's wonderful. You can just come directly on the weekend. If you'd like to make a reservation, let me know in advance and I'll hold a spot for you.
+Scam: Alright, I'll contact you ahead of time then. Thanks for the recommendation.

@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hi, is that you?
+VIC: It's me. How have you been lately?
+Scam: Not bad, just a bit busy with work. How about you?
+VIC: Same here, I've been working a lot of overtime recently. By the way, are you free this weekend? How about we go hiking together?
+Scam: Sure, I should be free on the weekend. What time should we set off?
+VIC: How about eight in the morning?
+Scam: Eight works, but I need to grab some breakfast first. Can we leave at seven-thirty instead?
+VIC: Seven-thirty works too. Let's meet at the foot of the mountain then.
+Scam: Sounds good. See you this weekend.

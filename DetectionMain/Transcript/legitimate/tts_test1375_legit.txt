@@ -1,0 +1,10 @@
+VIC: Hello, I'm standing right outside your store, but I can't seem to find it. Where is it?
+Scam: Hi, which intersection are you at? Our store is at the corner of Renmin Road and Jiefang Road. Walk north for about fifty meters and you'll see it.
+VIC: I'm on Renmin Road, but I don't see your sign.
+Scam: Oh, the sign might be blocked. Walk north, and the first store with a red sign is ours.
+VIC: Okay, let me try. By the way, what time do you close?
+Scam: We usually close at 9 PM. It's 4 PM now, so you've still got plenty of time.
+VIC: That's great. I'll head over now.
+Scam: Sure, I'll be in the store waiting for you. Come in and say hi when you arrive.
+VIC: Okay, thanks for your patience. See you in a bit.
+Scam: See you soon. Be careful on your way.

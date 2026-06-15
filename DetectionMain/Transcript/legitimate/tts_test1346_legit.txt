@@ -1,0 +1,9 @@
+VIC: Hello, this is the property management office of your residential complex. I'm calling to confirm whether your recent utility bills (water and electricity) have been paid.
+Scam: Hello, I haven't paid yet. How can I check the specific amount and payment methods?
+VIC: You can check through our WeChat public platform, or you can come directly to the property management office to handle it.
+Scam: How do I access the WeChat public platform?
+VIC: You can search for the name of our residential complex on WeChat, then follow our official account. There's a payment portal inside — it's very convenient.
+Scam: Alright, I understand. Thank you.
+VIC: You're welcome. If you have any other questions, feel free to contact us anytime.
+Scam: Okay, I'll take care of it as soon as possible. Thanks again!
+VIC: Sure, contact us anytime if you have questions. Have a great day!

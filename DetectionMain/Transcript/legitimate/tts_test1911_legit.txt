@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any suitable part‑time jobs.
+Scam: Yes, we have part‑time positions such as promoters and flyer distributors. You can choose.
+VIC: Oh, what's the schedule like for these jobs?
+Scam: Usually on weekends or holidays, about four to six hours a day.
+VIC: How about the pay?
+Scam: Pay depends on hours worked and performance, roughly 15 to 20 yuan per hour.
+VIC: What documents do I need to provide?
+Scam: You need to provide a copy of your ID, fill out a simple application form, and then we'll arrange an interview.
+VIC: Okay, thank you. I'll think it over.
+Scam: You're welcome. If you have any questions, feel free to contact me. Have a great day!

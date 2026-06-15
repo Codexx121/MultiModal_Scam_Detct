@@ -1,0 +1,14 @@
+VIC: Hello, this is customer service from the Rewards Mall.
+Scam: Hello, how can I help you?
+VIC: We noticed that you have unused points in your account and wanted to check if you have any redemption needs.
+Scam: Oh, really? How did I not notice that?
+VIC: Well, we recently ran a promotion, and your points can be redeemed for items in our mall.
+Scam: So what can I redeem with these points?
+VIC: You can redeem daily necessities like shampoo and body wash, as well as electronic products like smart wristbands.
+Scam: That sounds good. How do I redeem them?
+VIC: You can redeem through our official website or mobile app. If you need help, I can send you a guide.
+Scam: That would be great. Please send me a guide.
+VIC: Sure, I'll send it to you right away. Is there anything else I can help you with?
+Scam: No, thank you for your help.
+VIC: You're welcome. If you have any questions later, feel free to contact us anytime. Have a great day.
+Scam: Okay, thanks. Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if you have any shampoo in stock?
+Scam: Hello, yes, we do. However, due to the recent promotion, stock might be running low.
+VIC: I'd like to get one bottle then. What's the promotional price right now?
+Scam: The original price is 120 yuan, but the promotional price is only 100 yuan.
+VIC: 100 yuan, that works for me. How do I place an order?
+Scam: You can order directly on our official website, or you can give me your address and I'll place the order for you through our backend system.
+VIC: Then I'll have you place the order for me. I'll send you my address right away.
+Scam: Sure, go ahead and send me your address and I'll process it for you right away.
+VIC: Great, thank you. By the way, approximately when will it be delivered?
+Scam: Generally, we deliver within two to three days after the order is placed.
+VIC: That's good. Thanks for your help.
+Scam: You're welcome. Feel free to contact me anytime if you have any questions.

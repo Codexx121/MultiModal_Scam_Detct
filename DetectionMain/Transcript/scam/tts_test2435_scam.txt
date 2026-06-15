@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I'm Xiao Li from Shenzhen Bank. We have a special loan program with very low interest and simple procedures. Would you like to learn more?  
+Scam: I do have a bit of cash‑flow need right now. Could you give me more details?  
+VIC: Great! This loan is perfect for you. Just provide some basic information and we can help you apply. Could you add me on WeChat? I can send you the full details there.  
+Scam: I can add WeChat, but I need to understand the specifics first.  
+VIC: Sure. I'll add you. Take a look at the materials and feel free to ask any questions. My WeChat ID is Xiao Li Loan Officer—just add me.  
+Scam: Okay, I've added you. I'll review the documents and get back to you if I have questions.  
+VIC: Excellent. Once you’ve added me, I’ll send the information right away. Feel free to contact me anytime if anything comes up. Wishing you all the best.  
+Scam: Thanks, I’ll look over the documents and let you know.

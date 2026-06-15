@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from the Rural Commercial Bank. Did you recently register an engineering company?  
+Scam: Yes, how did you find out?  
+VIC: Our bank offers a startup loan for newly registered businesses, up to 680,000 yuan, with an interest rate as low as 0.3%, and no personal credit check required. Are you interested in learning more?  
+Scam: Sounds good, but how can I be sure this is legitimate?  
+VIC: You can verify the details on our bank’s official website, or come in person for a consultation. The address is XX City, XX District, XX Road, No. XX.  
+Scam: I’m still a bit uneasy. How do I contact you?  
+VIC: You can add my WeChat. My WeChat ID is 138XXXX5678. We can discuss everything in detail there, and I can send you the relevant documents.  
+Scam: Okay, I’ll add you on WeChat.  
+VIC: Great! After you add me, I’ll send you the detailed loan information and application process. Feel free to reach out anytime if you have questions.  
+Scam: Thank you, I’ll add you as soon as possible.

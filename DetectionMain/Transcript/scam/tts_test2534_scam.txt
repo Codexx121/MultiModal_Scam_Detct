@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from ZTE Bank.  
+Scam: Hello, what can I do for you?  
+VIC: Our system shows that you have an unused loan limit with a very favorable interest rate, repayable within two years. Would you consider it?  
+Scam: I don't really need a loan, thank you.  
+VIC: Oh, I see. Are you perhaps interested in investment and wealth management? We recently launched a high‑yield investment project that many customers have given positive feedback on.  
+Scam: I don't need investment or wealth management at the moment.  
+VIC: Understood. If you ever become interested, you can add my WeChat for any questions. I have a special QR code that will give you more information once you add me.  
+Scam: Okay, I'll think about it.  
+VIC: Great! Here’s my WeChat ID—just scan it.  
+Scam: Sure, I’ll scan it.

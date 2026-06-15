@@ -1,0 +1,9 @@
+VIC: Hello, this is the courier company. Your package will be delivered today, around 3 p.m. Would you like us to bring it to your door?  
+Scam: 3 p.m., I won’t be home then. Can it be delivered earlier?  
+VIC: Sure, I’ll try to get it to you before noon. Is there someone at home to receive the package?  
+Scam: Around noon there should be someone. Then please just leave it at the entrance of the residential complex.  
+VIC: Got it, I’ll tell the driver to deliver to the complex entrance before noon. Anything else I can help with?  
+Scam: No, that’s all. Thank you for your service.  
+VIC: You’re welcome, that’s what we’re here for. If any issues arise, feel free to contact me. Have a great day!  
+Scam: Okay, thanks, goodbye.  
+VIC: Goodbye, and best wishes.

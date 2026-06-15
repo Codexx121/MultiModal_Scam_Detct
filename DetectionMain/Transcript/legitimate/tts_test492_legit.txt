@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming. I recently bought a phone on your platform, but it seems to have some issues. I'd like to know how to resolve them.  
+Scam: Hello, Mr. Li. I'm customer service Xiao Wang. Could you describe the phone’s problem in detail?  
+VIC: The phone sometimes restarts on its own, and the battery drains very quickly when used heavily.  
+Scam: I understand. In this situation, we recommend you try a factory reset to see if the problem persists.  
+VIC: I’ve already tried that, but it still doesn’t work. The phone is brand new.  
+Scam: In that case, you can bring the phone to the nearest service center for inspection, or we can arrange a home visit.  
+VIC: Can you arrange a home visit? I’m busy at work and it’s inconvenient to go out.  
+Scam: Of course. Could you please provide your address and contact details? We’ll arrange an engineer to come to you as soon as possible.  
+VIC: Sure. My address is Room 302, Unit 2, Building 8, Yun Song Community. Phone number: 13800008888.  
+Scam: Got it. We’ll schedule the visit promptly and contact you in advance to confirm the appointment time.

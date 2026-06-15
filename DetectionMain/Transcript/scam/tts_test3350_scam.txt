@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from Taojin Mall. Your order has encountered some issues, and we need your cooperation to resolve them.  
+Scam: Oh, what's the problem?  
+VIC: There was an anomaly during the payment process. To protect your rights, we need you to reconfirm your payment information.  
+Scam: How do I confirm it?  
+VIC: Please click the link we sent in the SMS and follow the instructions to complete the confirmation.  
+Scam: Okay, I'll check it right away.  
+VIC: By the way, our mall now has a new investment project with very high returns. Would you be interested in learning more?  
+Scam: An investment project? That sounds good. Can I get more details?  
+VIC: Of course. For your convenience, you can download our official app, which contains a detailed introduction to the investment project. Is that okay for you?  
+Scam: Sure, I'll download it.  
+VIC: Great. If you have any questions after downloading, feel free to contact our online customer service. Have a pleasant experience!

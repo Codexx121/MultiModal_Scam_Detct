@@ -1,0 +1,7 @@
+VIC: Dear customer, hello! I am an international postal service representative. We have found that your package has been detained due to customs issues and we need you to provide personal information to verify your identity and pay the related fees. May I ask if it is convenient for you to handle this now?
+
+Scam: Oh, hello! I'm a retired teacher and don’t usually deal with this kind of thing. You say my package has been detained? That sounds quite troublesome. What information do I need to provide?
+
+VIC: Alright, if you have any questions, you can contact our customer service at any time. Have a nice day!
+
+Scam: Thank you for your help; I will take care of it as soon as possible. If there are any further issues, I will get in touch with your customer service. Have a nice day!

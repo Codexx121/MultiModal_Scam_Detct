@@ -1,0 +1,2 @@
+VIC: Hello, I'm a customer service representative from your bank. We have noticed some potentially abnormal activity on your account and need you to verify some information to ensure its security.  
+Scam: Hello, I haven't made any large transactions recently. However, to ensure my account's safety, I need to confirm your identity. Could you provide your employee number and name?

@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask if there are any parking spaces available here?  
+Scam: Hello, yes, we have a parking lot, but it might be a bit tight on weekends.  
+VIC: I’ll be coming this afternoon, around 3:30 to 4:00. Will there be a spot?  
+Scam: That should be fine; there should still be spots in that time frame.  
+VIC: Great, where would be best to park when I arrive?  
+Scam: You can park in the area near the entrance; it’s the most convenient.  
+VIC: Okay, thanks. Do I need to reserve a spot in advance?  
+Scam: No, just come and park. If there’s any special situation, we’ll let you know.  
+VIC: Got it, I’ll just come over then. Thanks for your help!  
+Scam: You’re welcome. If you have any questions, feel free to contact me. Safe travels!

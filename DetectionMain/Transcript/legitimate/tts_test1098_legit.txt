@@ -1,0 +1,9 @@
+VIC: Hello, I'm Xiao Zhang. The food I ordered from your restaurant hasn't been delivered yet. Could you check on it for me?
+Scam: Hello, Xiao Zhang. I'm customer service from the food delivery platform. I can help you check. Could you please provide your order number?
+VIC: My order number is 123456789. Could you please check it for me?
+Scam: Sure, please wait a moment while I look it up for you. Xiao Zhang, your order is currently out for delivery and is expected to arrive in about twenty minutes.
+VIC: Okay, I'll wait a bit longer. Will there be any compensation if it's late?
+Scam: If the delivery exceeds the estimated time by thirty minutes, we will provide certain compensation according to the platform's policy. You can rest assured and wait.
+VIC: That's good to know. Thank you for your help.
+Scam: You're welcome. Feel free to contact me if you have any questions. Enjoy your meal. Goodbye.
+VIC: Okay, bye.

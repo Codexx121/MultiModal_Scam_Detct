@@ -1,0 +1,14 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Is it convenient for you to talk right now?  
+Scam: Yes, go ahead. What's up?  
+VIC: I’d like to ask if you can reserve a table for tomorrow night.  
+Scam: Sure, how many people would you like to reserve for?  
+VIC: Four people, around seven o’clock.  
+Scam: Okay, a table for four at seven. I’ve noted it. Any special requests?  
+VIC: If possible, a window seat would be best; otherwise it’s fine.  
+Scam: Got it, we’ll try to arrange a window seat for you. May I have your name?  
+VIC: My name is Li Hua.  
+Scam: Mr. Li Hua, your table is booked. Just come in when you’re ready.  
+VIC: Thank you. See you tomorrow.  
+Scam: See you tomorrow. We look forward to your visit.

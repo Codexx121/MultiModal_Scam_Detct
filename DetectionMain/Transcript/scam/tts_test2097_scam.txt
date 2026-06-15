@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager at the Agricultural Bank Tianhe Branch. We have a very good loan opportunity—would you be interested in learning more?  
+Scam: Hello, I'm Xiao Wang. What kind of loan opportunity are you talking about?  
+VIC: It's a low‑interest loan we’ve launched for salaried workers, with an annual rate of only 3.5%, no collateral required, and fast approval—apply today and you could get the funds the same day.  
+Scam: Sounds good, but my cash flow is fine right now, so I’m not looking to borrow.  
+VIC: I see, but it’s a rare chance—maybe just learn the details in case you need it later. We also have a promotion: if you decide to apply now, we’ll give you an extra ¥500 cash bonus.  
+Scam: Alright, give me some time to think it over.  
+VIC: Sure, can I add you on WeChat? It’ll be easier to stay in touch and I can send you the loan details directly there.  
+Scam: Yes, my WeChat ID is 18600000000.  
+VIC: Great, I’ll add you right away and send the information shortly. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

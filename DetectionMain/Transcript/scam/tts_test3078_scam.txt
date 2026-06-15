@@ -1,0 +1,10 @@
+VIC: Hello, this is the Credit Services Center of the Bank of China, I'm customer service representative Xiao Wang.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed you've been looking at our credit products recently. There's a special promotion right now where you can get a zero‑interest loan.  
+Scam: Really? How do I apply?  
+VIC: It's very simple. Just download our official app, fill in some basic information, and we'll review your application.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is certified; just scan this QR code with your phone.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, if you have any issues after scanning, feel free to contact me anytime.  
+Scam: Thanks, I'll keep that in mind.

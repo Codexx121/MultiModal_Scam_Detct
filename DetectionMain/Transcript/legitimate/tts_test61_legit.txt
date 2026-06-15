@@ -1,0 +1,11 @@
+VIC: Hello, is your store still hiring?
+Scam: Yes, we are. When would it be convenient for you to come in for an interview?
+VIC: I’m free tomorrow afternoon. Is that okay?
+Scam: Tomorrow afternoon works. What time would be most convenient for you?
+VIC: Would 3 p.m. be fine?
+Scam: 3 p.m. is fine. Our store is at 105 Haicheng Road. Remember to bring a copy of your resume.
+VIC: Okay, I’ll be there on time. Thank you.
+Scam: No problem. If you can’t find the place when you arrive, call me. My number is 13000000000.
+VIC: Got it, I’ll remember. Thanks for your help.
+Scam: No worries. Be careful on the road tomorrow. See you then.
+VIC: Alright, see you tomorrow. Goodbye.

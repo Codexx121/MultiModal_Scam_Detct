@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your housekeeping services—how are they priced?
+Scam: We offer several packages, such as regular cleaning and deep cleaning. You can choose based on your needs. The price is calculated by area; how many square meters is your home?
+VIC: My home is about 120 square meters.
+Scam: For 120 square meters, a regular cleaning costs about 150 yuan per visit, and a deep cleaning will be priced higher depending on the situation, but it won’t exceed 200 yuan.
+VIC: If I book a cleaning once a week, will there be a discount?
+Scam: Yes. If you choose weekly service, we can offer a free deep cleaning once a month, and each visit will also receive a 10% discount.
+VIC: Sounds good. How do I book?
+Scam: You can book directly through our mini‑program, or leave your contact details and we’ll have a specialist reach out to confirm the exact time.

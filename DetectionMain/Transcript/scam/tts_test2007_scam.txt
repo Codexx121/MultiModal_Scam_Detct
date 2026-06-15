@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if this is Mr. Li?
+Scam: Yes, who are you?
+VIC: Hi, I’m a customer service representative from Speedy Delivery. One of your packages was unfortunately lost during transit, and we will compensate you. Please cooperate with us to complete the claim process.
+Scam: Okay, what should I do then?
+VIC: First, you need to click the link we sent you, fill in some basic information, and then we will transfer the compensation to your account.
+Scam: Alright, I’ll click the link right away.
+VIC: The link has already been sent to your phone. Please complete the steps as soon as you receive it. If you have any questions, feel free to contact me anytime.
+Scam: I received the link, I’ll fill it out immediately.
+VIC: Great. After you finish filling in the information, wait a few minutes and the compensation will be credited to your account. Is there anything else I can help you with?
+Scam: No, thank you.

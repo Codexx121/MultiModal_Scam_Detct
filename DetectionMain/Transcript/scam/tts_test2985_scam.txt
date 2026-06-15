@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from China Construction Bank. We’ve recently launched a special loan promotion—do you happen to need one?  
+Scam: Hello, I don’t have any loan needs at the moment.  
+VIC: Oh, I see. Our loan rates are extremely low, the process is simple, no collateral required, just some basic personal information.  
+Scam: Sounds good, but I’m not quite sure.  
+VIC: Understandable. If you’re interested, you can add me on WeChat and I’ll send you the detailed information for you to review.  
+Scam: Alright, I’ll add you on WeChat and take a look.  
+VIC: Great, my WeChat ID is XiaoZhangLoanAssistant. Feel free to contact me anytime after you add me.  
+Scam: Okay, I’ll add you.  
+VIC: Thank you very much. Once you’ve added me, I’ll send you the detailed loan materials. If you have any questions, you can reach out anytime. Wish you all the best!  
+Scam: Okay, thanks. Goodbye.

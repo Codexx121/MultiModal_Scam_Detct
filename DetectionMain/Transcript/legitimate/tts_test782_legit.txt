@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Hello, may I ask who I'm speaking with?  
+VIC: Hello, I'm a customer service representative from the e‑commerce platform. Your accumulated shopping points are set to expire at midnight tonight.  
+Scam: Oh, really? I didn't even know I had points.  
+VIC: Yes, the points in your account can offset more than ¥3,900 in cash. Haven't you redeemed them yet?  
+Scam: No, I haven't. I'm usually busy and don't pay much attention.  
+VIC: That's a shame, because those points can be used to purchase many items, like phones, digital gadgets, and so on.  
+Scam: Is it still possible for me to redeem them now?  
+VIC: Absolutely, but you need to act quickly. The redemption must be completed before midnight tonight.  
+Scam: Okay, I'll take care of it as soon as possible. Thanks for the heads‑up.  
+VIC: You're welcome. If you have any questions, feel free to contact me anytime. Happy shopping!

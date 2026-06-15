@@ -1,0 +1,8 @@
+VIC: Hello, this is customer service from XX Bank. We have detected suspicious transactions on your account. Are you aware of this?  
+Scam: Huh? Suspicious transactions? I haven't used my card recently. Are you really from XX Bank's customer service? Can you tell me my account details? I need to verify if this is real.  
+VIC: To protect your account security, I need to verify your identity first. May I have your full name and ID number?  
+Scam: Oh, uh… I need to think about that. You said there are suspicious transactions—what exactly happened? Has any money been transferred out of my account?  
+VIC: The situation is urgent. We suspect criminals are trying to steal your funds. To handle this quickly, I need you to provide some basic information to verify your identity. Could you please give me your full name and ID number as soon as possible?  
+Scam: I understand, but could you first tell me the details of the suspicious transaction? How much money is missing from my account? That way I can confirm whether it's real.  
+VIC: Here's what we found: at 10:23 AM today, there was a suspicious transfer of 5,000 yuan from your account, and it is currently being processed. To ensure the safety of your funds, please give me your ID number immediately so we can freeze the account. Time is of the essence, so we need your cooperation.  
+Scam: 5,000 yuan… that's not a small amount. But my memory is a bit fuzzy right now, and I can't recall my ID number. Could you at least tell me my account balance so I have a reference?

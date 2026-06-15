@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, hi. How may I help you?
+VIC: Hi, I noticed your restaurant has a special dish called Mala Xiang Guo. I'd like to know more about it.
+Scam: Sure. Mala Xiang Guo is one of our signature dishes. The main ingredients include chicken, bullfrog, lotus root, celery, and more. It's very spicy and flavorful — perfect for customers who enjoy bold flavors.
+VIC: That sounds great. How much does this dish cost?
+Scam: Mala Xiang Guo is sixty-eight yuan per serving. The portion is quite generous — enough for two people.
+VIC: If I want to make a reservation, how far in advance should I book?
+Scam: We recommend booking two to three hours in advance, so we can make sure your table and dishes are ready for you.
+VIC: Okay, I'd like to reserve a table for tomorrow evening at 7 o'clock. Is that possible?
+Scam: Of course. I've reserved a table for you at 7 PM tomorrow evening. Please remember to bring your confirmation details when you come.
+VIC: Alright, thank you.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Have a wonderful day. Goodbye.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaolin. I'd like to make an appointment for a haircut tomorrow.  
+Scam: Hello, Xiaolin, I'm a customer service representative from the barbershop. Happy to assist you. What time would you like to book for tomorrow?  
+VIC: I'd like to book for 3 p.m. Is that possible?  
+Scam: Yes, we have an opening at 3 p.m. Shall I hold that slot for you?  
+VIC: Yes, please book me for 3 p.m.  
+Scam: All right, your appointment is confirmed. Do you have any special requests or anything we should note?  
+VIC: I want a short haircut, not too short, something sharp and professional.  
+Scam: Got it, we'll design the style according to your preferences. By the way, have you been to our shop before?  
+VIC: No, this is my first time.  
+Scam: Great, we offer some special services for first‑time guests and hope you'll like them. See you tomorrow!  
+VIC: Okay, thank you. See you tomorrow.

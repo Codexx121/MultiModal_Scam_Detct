@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask if your restaurant has any tables available.  
+Scam: Hello, yes we do. When are you planning to come?  
+VIC: Around 7 p.m., for two people.  
+Scam: Alright, two people at 7 p.m., no problem. Would you like to make a reservation?  
+VIC: Hmm, it would be best to reserve, I’m afraid there might not be a seat.  
+Scam: Got it, I’ll book it for you. May I have your name?  
+VIC: My name is Zhang Wei.  
+Scam: Okay, Mr. Zhang, your reservation is confirmed for 7 p.m. See you then.  
+VIC: Great, thank you.  
+Scam: You’re welcome. If you need anything else, feel free to contact us. Goodbye!

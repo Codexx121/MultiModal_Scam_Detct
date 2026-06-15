@@ -1,0 +1,10 @@
+VIC: Hello, I can't find my car in the underground parking lot of your mall.
+Scam: Hello, are you here to pick up your car?
+VIC: Yes, I followed the location in the text message, but I couldn't find it.
+Scam: Which underground level are you on? What location does the text message say?
+VIC: The text message says it's on the second underground floor, twenty meters to the left after exiting the elevator.
+Scam: Right, did you come down from Elevator Number 7?
+VIC: Yes, I came down from Elevator Number 7, but I didn't see my car.
+Scam: Just turn left as soon as you exit the elevator, then walk a bit further forward, and you should be able to see it.
+VIC: Okay, I'll check again, thank you.
+Scam: You're welcome. If you still can't find it, you can call me and I'll help you look for it.

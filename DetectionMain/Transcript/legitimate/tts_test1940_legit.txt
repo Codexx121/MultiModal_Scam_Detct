@@ -1,0 +1,14 @@
+VIC: Hello, the weather's nice today. Have you gone out?
+Scam: Hi, yes, the weather is great. I just got back from the park.
+VIC: Was the park crowded? Did you have fun?
+Scam: Not really crowded, the air was fresh, pretty comfortable. How have you been lately?
+VIC: I've been pretty busy; I have some projects at work that need to be rushed.
+Scam: That sounds tough. Make sure you get some rest.
+VIC: Thanks, I will. By the way, are you free this weekend? Let's go eat together.
+Scam: Sure, I'm free this weekend. Where do you want to go?
+VIC: I heard a new BBQ place just opened and has good reviews. How about we try it?
+Scam: Sounds good, let's go to that BBQ place. What time works for meeting?
+VIC: How about 5:30 pm? I'll book a table in advance.
+Scam: Okay, see you at 5:30. Thanks for the invitation.
+VIC: You're welcome, see you then. See you this weekend!
+Scam: See you weekend, bye!

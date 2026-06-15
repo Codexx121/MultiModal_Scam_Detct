@@ -1,0 +1,13 @@
+VIC: Hello, is your restaurant open today?
+Scam: Hello, we're open today as usual, from 10 AM to 10 PM.
+VIC: I'll probably come by around 5 PM. Can I make a reservation?
+Scam: Of course. Will you be dining alone or with friends?
+VIC: A friend and I, so two people.
+Scam: Great, I'll reserve a table for two for you. Do you have any special requests or dietary restrictions?
+VIC: No special requests. I just want to try your signature dishes.
+Scam: We have several signature dishes that are very popular, such as braised pork belly, steamed sea bass, and garlic broccoli. Would you like us to prepare them in advance for you?
+VIC: Please prepare the braised pork belly and steamed sea bass then. They sound great.
+Scam: Sure, we'll have them ready in advance so you can enjoy them as soon as you arrive. You'll be coming around 5 o'clock, correct?
+VIC: Yes, around that time. Thank you.
+Scam: You're welcome. We look forward to having you. If you need anything else, feel free to contact us anytime. Goodbye.
+VIC: Alright, goodbye.

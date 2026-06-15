@@ -1,0 +1,10 @@
+VIC: Hello, this is Huayang Bank, I'm loan officer Xiao Li.  
+Scam: Hello, Xiao Li, what's up?  
+VIC: The thing is, we noticed you might have a cash‑flow need recently, and we have a special loan program—no collateral, low interest, fast approval.  
+Scam: Really? I've been a bit tight on cash lately.  
+VIC: Yes, this program is perfect for you. However, to ensure your information is accurate, we need you to provide some personal details, including your ID number and bank account.  
+Scam: Okay, how should I provide that information?  
+VIC: You can click this link and fill in the required details; we'll process it as soon as possible.  
+Scam: Alright, I'll fill it out right away.  
+VIC: Thank you very much. If you have any questions, feel free to contact me.  
+Scam: Okay, thanks.

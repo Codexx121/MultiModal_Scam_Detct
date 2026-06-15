@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Yeah
+VIC: Hey, how have you been lately?
+Scam: Not bad, just a bit busy with work. How about you?
+VIC: Same here, I'm preparing a project.
+Scam: Sounds interesting, need any help?
+VIC: I'm fine for now, thanks. By the way, are you free this weekend?
+Scam: I should be. What's the plan?
+VIC: I'd like to go out for a walk; the forecast says the weather will be nice.
+Scam: That sounds good. Where do you want to go?
+VIC: I haven't decided yet. Do you have any recommendations?
+Scam: You could go to East Lake Greenway; the scenery is nice and it's great for relaxing.
+VIC: Sounds good, let's set it. Saturday morning at 9 a.m., East Lake Greenway?
+Scam: Okay, see you Saturday at 9 a.m.

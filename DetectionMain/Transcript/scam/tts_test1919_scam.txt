@@ -1,0 +1,12 @@
+VIC: Hello, may I speak to Mr. Li?  
+Scam: Yes, who is this?  
+VIC: I'm Xiao Zhang from Huaxia Bank. We currently have a special loan program—no collateral, low interest, fast approval. I wonder if you'd be interested in learning more?  
+Scam: A loan? I don't need one right now, not interested.  
+VIC: Oh, I see. Could you add me on WeChat? That way you can contact me easily if you ever need it.  
+Scam: No need to add WeChat. Just call me directly if there's anything.  
+VIC: Alright, then I have a link for you to check out. It contains detailed information about our loan program; see if anything fits your needs.  
+Scam: A link? How about you just tell me the basic requirements.  
+VIC: Sure. Our loan offers a very low rate—just 3%—and approval is extremely fast, with funds disbursed as early as the same day, and no collateral required.  
+Scam: Sounds good, but I really don't need it right now. Just give me your contact info, and I'll reach out if I ever need it.  
+VIC: Okay, my phone number is 135‑0000‑0000. Feel free to call anytime. I won't bother you further—thanks.  
+Scam: Alright, goodbye.

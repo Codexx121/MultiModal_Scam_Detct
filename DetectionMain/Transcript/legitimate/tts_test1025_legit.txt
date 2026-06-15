@@ -1,0 +1,15 @@
+VIC: Hello, hi.
+Scam: Hi, who are you looking for?
+VIC: I'm Xiao Liu. Is the computer repair service you posted on your Moments real?
+Scam: It's real. I can provide on-site service.
+VIC: My computer has been running really slow lately. I want to see if it's a hardware issue.
+Scam: Sure, I can help you check. Usually, this kind of issue might be due to insufficient memory or a virus.
+VIC: How much would it cost approximately?
+Scam: The inspection fee is fifty yuan. If hardware replacement or virus removal is needed, additional charges will apply based on the actual situation.
+VIC: Okay, I'll be home tomorrow afternoon. Would it be convenient for you to come over?
+Scam: Tomorrow afternoon works. What time?
+VIC: Would around two o'clock be okay?
+Scam: Sure, I'll be there at two. What's your address?
+VIC: The address is Unit 2, Building 3, Room 402, Xingfu Residential Complex.
+Scam: Got it, I know how to get there. See you tomorrow.
+VIC: Okay, thanks. See you tomorrow.

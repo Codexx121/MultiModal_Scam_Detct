@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Industrial and Commercial Bank of China. We’ve recently launched a new loan product with low interest rates and fast approval. I’d like to know if you have any short‑term financing needs.  
+Scam: Hello, I’ve been a bit short on cash lately. Could you give me more details?  
+VIC: Certainly. This product is perfect for you; you only need to provide some basic personal information and we can approve it quickly. For your convenience, you can click this link to download our app, which makes the process easier.  
+Scam: Okay, I’ll give it a try. Is the app safe?  
+VIC: Absolutely safe. We’re a reputable bank, so you can use it with confidence. After downloading, follow the prompts to register and submit your documents. If you have any questions, feel free to contact me.  
+Scam: Alright, I’ll download it and try. What documents do I need to provide?  
+VIC: You’ll need to provide your ID card, bank card, and some proof of income. Once you’ve downloaded the app, you can upload the documents directly within it.  
+Scam: Got it, I’ll download it right away. Thank you for your help.  
+VIC: You’re welcome. If you have any issues, just let me know. Good luck with your application!

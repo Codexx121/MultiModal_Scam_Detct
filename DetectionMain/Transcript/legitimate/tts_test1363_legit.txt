@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Has this house been rented out yet?
+Scam: Not yet. Are you interested in it?
+VIC: Yes, I'm quite interested. Could you give me a detailed introduction?
+Scam: Of course. This is a two-bedroom, one-living-room apartment, located in a quiet part of the community with great natural lighting. There's a supermarket and a park nearby, so it's very convenient for daily life.
+VIC: What's the rent for this place?
+Scam: The rent is 3,500 yuan per month, with one month's deposit and three months' rent paid upfront. Utilities and internet are billed separately.
+VIC: That sounds good. Can I come take a look at the place?
+Scam: Sure, when would work for you? I'm free every afternoon this week.
+VIC: How about tomorrow at 2 PM?
+Scam: Great, tomorrow at 2 PM. I'll meet you at the entrance of the community.

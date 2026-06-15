@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Wen?  
+Scam: Hello, who is this?  
+VIC: I'm a customer service representative from SpeedExpress. One of your parcels was lost during transit, and we're processing compensation.  
+Scam: Really? What should I do?  
+VIC: Don't worry, we have a dedicated compensation procedure. To facilitate the process, we need some personal information, including your name, phone number, and ID number.  
+Scam: Okay, I'll cooperate.  
+VIC: Thank you for your cooperation. Also, to ensure the compensation is credited quickly, we need you to provide a bank account.  
+Scam: A bank account works, but is it safe?  
+VIC: Completely safe. We're a legitimate company, and the compensation process is transparent. To speed things up, you can click our official link and fill in the required information.  
+Scam: Alright, I'll do it right now.

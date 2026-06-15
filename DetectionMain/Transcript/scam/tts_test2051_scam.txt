@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang from Postal Savings Bank. Do you have any funding needs recently?  
+Scam: Oh, hello. I don't have any funding needs at the moment.  
+VIC: That's great. But if you ever do, you might consider our low‑interest loan service—it's very convenient and fast.  
+Scam: I see. How do you apply?  
+VIC: It's very simple. Just download our bank's official app, fill in some basic information, and once the review is approved, the loan can be disbursed quickly.  
+Scam: Sounds good, but I'm not entirely comfortable with the app download step.  
+VIC: You don't have to worry at all. Our app is officially certified and very secure. To make it easier for you, I can send you a download link—just click it and it will download.  
+Scam: Okay, send it to me.  
+VIC: Sure, I'll send it right away. Also, to ensure your account security, you may need to provide some verification information.  
+Scam: What information do I need to provide?  
+VIC: Mainly your ID card number and bank account details—this will speed up the review process.  
+Scam: Got it. Thanks for your help.

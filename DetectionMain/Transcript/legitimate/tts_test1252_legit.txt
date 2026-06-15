@@ -1,0 +1,10 @@
+VIC: Hello, are you out yet?
+Scam: Yeah, I'm already out. I'm at the parking lot on this street.
+VIC: Which side is the parking lot on?
+Scam: It's the parking lot right across the street. I took the elevator up to the second floor.
+VIC: Which entrance did you come in through?
+Scam: I came in through entrance number seven. The parking lot is on the second floor, right across from entrance seven.
+VIC: Alright, I got it. I'll be there in two minutes.
+Scam: Okay, I'll wait for you here.
+VIC: Go to pickup point number six and wait for me there. I'm on my way.
+Scam: Okay, I'm already there.

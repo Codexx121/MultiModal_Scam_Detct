@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaoming. How have you been lately?  
+Scam: Hi Xiaoming, I'm doing well. Work has been pretty busy lately. How about you?  
+VIC: Same here. I'm currently preparing a new project and feeling a bit overwhelmed.  
+Scam: That sounds interesting. Do you need any help?  
+VIC: Thanks for asking. I’m fine for now, but I’ll reach out if I run into any problems.  
+Scam: No problem—just give me a call whenever you need. By the way, are you free to grab a meal together this weekend?  
+VIC: Sure, I’m free on the weekend. Where should we go?  
+Scam: I heard a new seafood restaurant opened up with good reviews. Want to try it?  
+VIC: That sounds great—I’ve heard about that place too. Let’s do it.  
+Scam: Perfect. How about Saturday at 6 p.m.?  
+VIC: Sounds good—Saturday at 6 p.m., see you then.

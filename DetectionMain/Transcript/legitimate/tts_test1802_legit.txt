@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?
+Scam: Hello, I can hear you. Who is this?
+VIC: Hello, I'm a customer service representative from HappyGo e-commerce platform. You have a batch of points in your account that are about to expire. They will be reset to zero at midnight tonight. Have you not used them yet?
+Scam: Oh, really? How come I didn't notice?
+VIC: Yes, you have three hundred thousand points in your account, which can be redeemed for products worth over four thousand yuan. Please log into your account and check it out as soon as possible.
+Scam: Okay, I'll go check right now. How did I get these points?
+VIC: These points were accumulated from your regular purchases on our platform. Points are awarded for every certain amount you spend.
+Scam: I see. So what can I redeem right now?
+VIC: You can redeem various products, such as electronics, daily necessities, food, and more. You can log into your account to see the full list.
+Scam: Okay, thanks for the reminder. I'll go take a look right away.
+VIC: You're welcome. Feel free to contact me if you have any questions. Happy shopping!

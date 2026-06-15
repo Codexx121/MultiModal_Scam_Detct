@@ -1,0 +1,12 @@
+VIC: Hello, are you there?
+Scam: I'm here. What's up?
+VIC: I just saw that your store has a promotion and I'd like to learn more about it.
+Scam: Sure, which promotion are you interested in?
+VIC: The one where you get a $100 gift when you spend $500.
+Scam: Oh, that promotion runs from today until this weekend. Spend ¥500 and you receive a ¥100 shopping voucher you can use on your next purchase.
+VIC: Does the voucher have an expiration date?
+Scam: Yes, the voucher is valid for one month; after that it can't be used.
+VIC: Got it. If I go to your store now, can I still join the promotion?
+Scam: Absolutely. We're open until 9 p.m., so you can come by anytime.
+VIC: Great, I'll head over in a bit. Thanks.
+Scam: You're welcome. We look forward to your visit.

@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, this is customer service from XYZ e‑commerce platform. There’s an issue with a recent purchase you made on our site, and we need to process a refund for you.  
+Scam: Oh, really?  
+VIC: Yes. To ensure the safety of your funds, we need your bank account number and a verification code so we can transfer the refund directly to your account.  
+Scam: Okay, my bank account number is…  
+VIC: Got it, we’ve recorded it. We’ll send a verification code to your phone shortly—please keep an eye out for it.  
+Scam: Alright, I’ll wait.  
+VIC: Once you receive the code, let us know as soon as possible so we can complete the refund.  
+Scam: Okay, I understand. Thank you.

@@ -1,0 +1,11 @@
+VIC: Hey, hello, can you get the car now?  
+Scam: Ordered it.  
+VIC: Right, right, right, I mean can you pick it up right away?  
+Scam: Sure, the tank is 300, what time is the new one?  
+VIC: After 7 o’clock. I plan to pick it up two hours early. What’s the last four digits of your phone?  
+Scam: I’m not there yet, and there’s no car available at the moment.  
+VIC: Is there one around 9 o’clock?  
+Scam: Around 10 o’clock. Is your order for 9:30 still open on the other side?  
+VIC: Is the store open now?  
+Scam: Hmm, it’s not open yet.  
+VIC: Okay, got it. Around 9 o’clock, right? Okay, if there is one, give me a call. Thanks.

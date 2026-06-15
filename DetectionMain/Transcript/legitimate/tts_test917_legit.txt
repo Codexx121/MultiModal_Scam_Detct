@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to book a table for tomorrow night for two people.
+Scam: Sure, which restaurant would you like to book at?
+VIC: Just your place. Do you have private rooms?
+Scam: Yes, we have several private rooms. Do you need a particularly large one?
+VIC: No, just a regular room for two people is fine.
+Scam: Okay, what time tomorrow night?
+VIC: Around seven o’clock.
+Scam: All set. Your reservation is confirmed. Just show your name at the front desk when you arrive.
+VIC: Thanks.
+Scam: You're welcome. Enjoy your meal. Goodbye!

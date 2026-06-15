@@ -1,0 +1,14 @@
+VIC: Hello, are you Mr. Li?
+Scam: Yes, hello.
+VIC: This is a customer service representative from Speedy Express. We have discovered an issue with your package during transit.
+Scam: Oh, really? What happened to my package?
+VIC: Your package may have been mishandled. To protect your rights, we need you to cooperate with a quick verification.
+Scam: What do I need to do then?
+VIC: Please provide your name and phone number first, and we will send a verification code to your phone. Just tell us that code, and we can resolve the issue for you.
+Scam: Okay, my name is Li Ming, and my phone number is 13755558888.
+VIC: Thank you, Mr. Li. We have sent the verification code—please check your messages.
+Scam: I received it; the code is 123456.
+VIC: Thank you for your cooperation. We have recorded your information. To further confirm your identity, please click the link we sent and follow the instructions on the page. It won’t take much time.
+Scam: Okay, I’ll do that right away. Thank you for your help.
+VIC: You’re welcome. If you encounter any problems during the process, feel free to contact us. Have a pleasant day, goodbye.
+Scam: Goodbye.

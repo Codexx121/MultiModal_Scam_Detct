@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Spring Breeze Bank. We have a special credit loan service—no collateral, fast disbursement. Would you like to learn more?  
+Scam: Sure, I'm a bit short on cash lately. Can you give me more details?  
+VIC: Of course. To serve you better, I need some personal information, such as your name, ID number, and bank account, so I can apply for the loan on your behalf.  
+Scam: That sounds good. What should I do next?  
+VIC: Great. To speed up the process, you can click this link to download our official app, fill in the required information, and we’ll review your details as soon as possible.  
+Scam: Okay, I’ll download it right away.  
+VIC: Thank you. If you have any questions, feel free to contact me. My WeChat is chunfengloan, I’m on standby.  
+Scam: Alright, I’ll add you on WeChat. Thanks for your help.  
+VIC: You’re welcome. I wish you all the best. I’ll notify you of any updates immediately. Goodbye.  
+Scam: Goodbye.

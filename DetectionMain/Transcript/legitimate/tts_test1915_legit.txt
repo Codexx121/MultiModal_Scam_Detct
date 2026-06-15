@@ -1,0 +1,10 @@
+VIC: Hello, is this Xiao Li?  
+Scam: Hello, this is Xiao Li. How can I help you?  
+VIC: I'm interested in the phone I looked at in your store yesterday. Could you tell me the exact specs and price?  
+Scam: Sure, that model is a best‑seller for us. It has an octa‑core processor, 64 GB of memory, and costs 3,200 yuan.  
+VIC: I see. Do you have it in stock right now?  
+Scam: Yes, we have a good inventory at the moment. You can come by anytime to pick one out.  
+VIC: I'm free this afternoon, around 3 p.m. Can I come then?  
+Scam: That works. I'll reserve a phone for you at 3 p.m.; just come over.  
+VIC: Great, thanks. See you then.  
+Scam: You're welcome. See you then, and take care on the way.

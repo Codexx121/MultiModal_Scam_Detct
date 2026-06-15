@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XYZ Bank. We have detected abnormal activity on your account. To protect your funds, please provide your ID card number so we can verify your identity.  
+Scam: Hello, abnormal activity on the account? That sounds serious. Do I really need to provide my ID number? I'm a bit worried, after all personal information is so important.

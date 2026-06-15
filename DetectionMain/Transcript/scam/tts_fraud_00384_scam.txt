@@ -1,0 +1,5 @@
+VIC: Waiting for the user to ask a question or respond.  
+Scam: Hello, I’m a retiree. What can I do for you? I’m usually free, so just let me know if you need any help. I’m a bit wary of strangers, but you don’t look like a bad person, so I’m at ease. Do you have something for me?  
+VIC: Hello, sir. I’m sorry to bother you. I’m a customer service representative from a bank. We’ve noticed some unusual activity on your account, and for your safety we need to verify it. Would you have a few minutes to cooperate with us?  
+Scam: Oh, a bank representative. Hello, hello. I haven’t used my card much lately, so I’m not sure what’s unusual. But if the bank is calling, it must be real. How do you want me to cooperate? I’m old and not very comfortable with phones, so please be patient in teaching me. By the way, can you tell me which bank this is? I’d like to confirm.  
+VIC: Sir, please don’t worry. I understand. I’m from XX Bank. Do you have an account with us? To ensure security, I need to verify your name and ID number first. If the information matches, we can proceed further. Is that okay?

@@ -1,0 +1,10 @@
+VIC: Hello, this is the Shenzhen Telecom Customer Service Center. I'm customer service specialist Xiao Liu. May I ask if you are Zhang Hua?  
+Scam: Yes, that's me. What's going on?  
+VIC: We have received a notification that your phone number may be involved in an illegal activity. For your safety, we need you to cooperate with us for identity verification.  
+Scam: That can't be right. I've never lent my number to anyone.  
+VIC: We understand your concern, but there is indeed a record. To keep you safe, we recommend you follow our instructions. First, please provide the last six digits of your ID number.  
+Scam: Okay, how do I give that to you?  
+VIC: You can tell me directly, or click the link we sent you and enter the information on the secure page.  
+Scam: Is the link you sent safe?  
+VIC: Absolutely safe. It's our official link, so you can use it with confidence. Just click and follow the prompts on the page.  
+Scam: Alright, I'll give it a try.

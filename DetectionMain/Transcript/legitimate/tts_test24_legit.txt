@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: I saw that you're hiring maintenance workers. What exactly does the job involve?
+Scam: Yes, we mainly handle water and electricity repairs within the community, including circuit inspections, pipe repairs, and so on.
+VIC: Do I need an electrician's certificate?
+Scam: It's best to have one, but if you don't, we can provide training.
+VIC: What about the compensation?
+Scam: The base salary is 4,000 yuan per month, plus performance bonuses, and there are extra bonuses for good work.
+VIC: How are the working hours arranged?
+Scam: Usually from 8 a.m. to 5 p.m., with weekends off, but sometimes you may need overtime for emergencies.
+VIC: Can I think it over?
+Scam: Of course, let us know when you've decided. This position is open long‑term.
+VIC: Okay, thank you.
+Scam: You're welcome, goodbye.

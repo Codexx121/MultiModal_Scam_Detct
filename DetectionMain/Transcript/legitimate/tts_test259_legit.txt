@@ -1,0 +1,11 @@
+VIC: Hello, hi.
+Scam: Hello, hi. What is your restaurant’s signature dish?
+VIC: Hello, our signature dishes are braised pork and steamed sea bass, both very popular with guests.
+Scam: Oh, how much do they cost?
+VIC: The braised pork is 38 yuan per portion, and the steamed sea bass is 60 yuan per fish.
+Scam: Okay, I plan to come around six o’clock tonight. Do I need to make a reservation?
+VIC: No need, but if you have special requests, like a private room, it’s best to let me know in advance.
+Scam: Then I’ll just come over directly. I might bring one or two friends with me.
+VIC: Sure, feel free to bring friends. I’ll have a spot ready for you all.
+Scam: Thank you, see you then.
+VIC: You’re welcome. See you tonight.

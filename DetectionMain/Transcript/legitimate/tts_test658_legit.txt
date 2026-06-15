@@ -1,0 +1,10 @@
+VIC: Hello, is this the person looking to rent a house?  
+Scam: Hello, yes, you’re the one who contacted me yesterday, right?  
+VIC: Yes, yes, yes. I couldn’t reach you yesterday, so I’m trying again today.  
+Scam: Oh, I didn’t have my phone with me yesterday, sorry about that.  
+VIC: No problem. Are you free today? I’d like to see the house.  
+Scam: Sure, where are you now? I can come pick you up.  
+VIC: I’m at the subway station. Turn right after you exit the station and you’ll see a small park.  
+Scam: Got it. I’ll be there in about ten minutes.  
+VIC: Okay, I’ll wait for you. Thanks.  
+Scam: You’re welcome. See you soon.

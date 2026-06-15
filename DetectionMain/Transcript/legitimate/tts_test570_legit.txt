@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'm nearby and wanted to ask if you still have any seats available.
+Scam: Yes, we still have a few seats. What time are you planning to come over?
+VIC: I should be there in about half an hour. Is that okay?
+Scam: Sure, we’ll be waiting for you in about half an hour.
+VIC: Great, I’d like to reserve a table for two.
+Scam: Okay, a table for two has been reserved for you.
+VIC: Do you have a parking lot here?
+Scam: Yes, our parking lot is right behind the restaurant. You can park there as soon as you arrive.
+VIC: Okay, thank you.
+Scam: You’re welcome. Safe travels, and see you soon.

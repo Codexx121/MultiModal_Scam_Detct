@@ -1,0 +1,10 @@
+VIC: Hello, this is the loan service center of Dongguan Bank. I'm Customer Service Manager Xiao Li. We've just launched a very attractive credit loan program—would you like to learn more about it?  
+Scam: No, thanks. I don't need a loan right now.  
+VIC: Oh, I see. But this loan program is really a great deal—very low monthly interest, fast approval, no collateral required. All you need is some basic information.  
+Scam: I really don't need it, thank you for the recommendation.  
+VIC: That's a pity. If you ever need it in the future, feel free to contact me. I have a dedicated app that lets you apply for a loan directly—very convenient.  
+Scam: Okay, thanks. I'll consider it.  
+VIC: Great! I'll send you a link. Just click it, download the app, register, and you'll see all the loan details.  
+Scam: Okay, I'll check it out later.  
+VIC: Here’s the link: [reads the link aloud]. After you open it, just follow the prompts. If you have any questions, you can contact me anytime.  
+Scam: Okay, thanks for your help.

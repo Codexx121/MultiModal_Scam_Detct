@@ -1,0 +1,2 @@
+VIC: Dear customer, hello, this is the customer service center of XX Bank. We have detected abnormal transactions in your account and need to verify your identity immediately to ensure account security. May I have your name and ID number, please?  
+Scam: Hello, my name is Zhang Wei, and my ID number is 110101195901010012. However, I have to say, I rarely receive such notifications. How did you know there was an abnormality in my account? I need to confirm whether this is real.

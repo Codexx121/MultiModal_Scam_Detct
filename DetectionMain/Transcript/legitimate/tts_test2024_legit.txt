@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, hi. Where are you?
+VIC: I just arrived at your community gate, but I can't find the entrance. Can you come out and pick me up?
+Scam: Sure, wait for me a moment, I'll be down in a minute. Did you see the north gate of the community?
+VIC: I did. I'm waiting here for you.
+Scam: Okay, I'll be there shortly. Wait a few minutes.
+VIC: Alright, no problem.
+Scam: Did you see the security booth? I'll wait for you there.
+VIC: I saw it. I'll be over right away. Thank you.
+Scam: You're welcome. See you in a bit.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the delivery guy for your order. I'm at your community now. Are you there?
+Scam: Okay, I'll come down right away. Just wait for me for a few minutes.
+VIC: Sure, I'll be here. When you come out, give me a call.
+Scam: Sure, no problem. I'll contact you in a bit.
+VIC: I'll wait here. Which gate are you coming out from?
+Scam: I'll come out from the east gate. Did you see the red sign at the east gate?
+VIC: I saw it. I'm waiting here. Hurry up and come over.
+Scam: Okay, I'll try to get there as fast as I can.
+VIC: Alright, stay safe on your way.
+Scam: Thanks, see you soon.

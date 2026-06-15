@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the downtown plaza. How do I find that newly opened coffee shop?
+Scam: Hello. Exit from the north gate of the plaza, then turn left and walk about two hundred meters. You'll see a large clock tower, and the coffee shop is right next to it.
+VIC: Great. Does that coffee shop have outdoor seating?
+Scam: Yes, there's a small garden in front of the coffee shop. When the weather is nice, many customers enjoy sitting there.
+VIC: Wonderful. My friend says the lattes here are really good, and I'd like to try one.
+Scam: That's right, our lattes are indeed very popular. We also have handmade pastries that pair perfectly with coffee.
+VIC: That sounds great. I'm heading over now.
+Scam: Great, we'll see you at the coffee shop. Hope you have a wonderful afternoon.
+VIC: Thanks, see you in a bit.
+Scam: See you soon. Take care on your way.

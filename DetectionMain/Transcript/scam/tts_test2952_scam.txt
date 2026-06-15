@@ -1,0 +1,11 @@
+VIC: Hello, this is the Credit Center of China CITIC Bank.  
+Scam: Hello.  
+VIC: I'm Manager Zhang. We noticed that you've been looking for loan information recently, and we have a new product that offers a very attractive interest rate of 2.5%.  
+Scam: Oh, really? That sounds good.  
+VIC: Yes, this product is perfect for friends who need quick cash flow. If you're interested, you can click the link I send you, download our app, fill in the required information, and we can process your loan.  
+Scam: Okay, what documents do I need to provide?  
+VIC: You only need to provide your ID card, bank card, and phone number. We'll review everything on the back end, and once approved, the loan will be credited to you immediately.  
+Scam: Sounds simple. Do I have to pay any fees?  
+VIC: No, we don't charge any fees. Just provide accurate information, and once approved, the funds will be disbursed.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! I'll send you the link right away. After you download the app, feel free to contact me if you have any questions.

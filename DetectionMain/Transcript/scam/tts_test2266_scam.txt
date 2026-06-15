@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, who is this?
+VIC: I'm Xiao Liu, a client manager from the Bank of China. Good morning. How's the operation of your company in Chashan Town lately?
+Scam: It's okay. What can I do for you?
+VIC: We recently launched a special loan program. With just a business license, you can apply for a 500,000 yuan loan—no collateral, fast approval, low interest.
+Scam: Sounds good, but I have some concerns about taking out a loan.
+VIC: I completely understand your concerns. This program is specifically designed for small and medium-sized enterprises, and we have a professional team to provide one‑to‑one service. You can learn more first; if you're interested, just click the link we provide for details.
+Scam: A link? How do you give it to me?
+VIC: You can add me on WeChat first, and I'll send you the link through WeChat—it's more convenient that way.
+Scam: Okay, I'll add you on WeChat.

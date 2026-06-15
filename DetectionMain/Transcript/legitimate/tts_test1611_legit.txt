@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Yeah
+VIC: Hi, I'm Xiao Lin. I'd like to book a haircut appointment.
+Scam: Hi, I'm Xiao Wang from the barbershop. Happy to help you. What time would you like to book?
+VIC: Is Saturday at 4 PM available?
+Scam: Let me check. Yes, Saturday at 4 PM is open. I can book that for you.
+VIC: Great, I'll take that slot then.
+Scam: Alright, your appointment is confirmed. How should I record your name and contact info?
+VIC: My name is Xiao Lin, and my phone number is 138-0000-0000.
+Scam: Got it, Mr. Xiao Lin. Your appointment details are saved. See you Saturday at 4 PM.
+VIC: Okay, thanks. Goodbye.
+Scam: You're welcome. Goodbye.

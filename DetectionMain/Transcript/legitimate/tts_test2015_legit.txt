@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, are you looking for me to repair your home air conditioner?
+VIC: Yes, it seems my air conditioner is broken. When would you be available to take a look?
+Scam: Sure, I’m free around 10 a.m. tomorrow morning and can come by to check it.
+VIC: That’s great. Our address is Unit 602, Building 2, Block 3, Xingfu Community.
+Scam: Got it, see you tomorrow.
+VIC: Okay, thanks. Let me know in advance if you need me to provide anything.
+Scam: No need, I’ll bring all the tools. As long as we can fix the problem, that’s all that matters.
+VIC: Alright, I’ll wait for you tomorrow. Thank you.
+Scam: You’re welcome, it’s my job. See you tomorrow.

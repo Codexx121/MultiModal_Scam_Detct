@@ -1,0 +1,10 @@
+VIC: Hello, this is Everbright Bank, I'm customer service manager Zhang Wei.  
+Scam: Hello, how can you help me?  
+VIC: The thing is, we’ve just launched a new wealth management product with an annualized return of up to 10% and very low risk. I wonder if you’d be interested in learning more?  
+Scam: Sounds good, but how do I know this product is real?  
+VIC: Rest assured, we’re a legitimate bank and all our wealth products are regulated by the state. To make it easier for you to get details, you can download our official app, which contains a full product description.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you for your trust. After downloading the app, you can find this product right on the home page, and you can contact me anytime if you have questions.  
+Scam: Once I’ve downloaded it, how do I reach you?  
+VIC: You can find my contact information within the app, or call me directly at 150‑1345‑4321.  
+Scam: Alright, thanks for your help. I’ll consider it.

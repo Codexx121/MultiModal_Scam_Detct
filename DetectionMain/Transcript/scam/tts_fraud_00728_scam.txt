@@ -1,0 +1,2 @@
+VIC: Hello, I'm a customer service representative from XX Bank. Our system shows that your account may have encountered some security issues, and we need to address this promptly to prevent any loss of your funds. For your safety, please do not hang up.  
+Scam: Hello, may I ask how you know my information? I have indeed received some strange text messages recently, but I haven't had a chance to verify with the bank yet. Could you tell me exactly what's going on?

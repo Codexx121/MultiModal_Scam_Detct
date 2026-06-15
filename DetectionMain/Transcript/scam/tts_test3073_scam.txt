@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service of Ping An Finance, I'm customer service representative Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: You previously applied for a loan on our platform, and there's a promotional offer that can lower your loan interest rate and save you a lot of interest.  
+Scam: Really? That's great, how do I proceed?  
+VIC: Yes, but you need to first download our latest app, and use the app to complete identity verification and the process.  
+Scam: Okay, what's the app called?  
+VIC: The app is called “Ping An Finance Assistant.” You can search for it in your phone's app store and download it. After downloading, I'll send you a verification code; just enter the code to enjoy the discount.  
+Scam: Alright, I'll download it right away.  
+VIC: Great, once you've finished downloading, let me know and I'll send you the verification code immediately.  
+Scam: Okay, thank you for your help.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Wen, a customer service representative from Tianteng Technology Co., Ltd.  
+Scam: Hi, what's going on?  
+VIC: We’ve detected some potentially abnormal activity on your account and need you to cooperate with us for a security verification.  
+Scam: Really? What should I do?  
+VIC: Don’t worry. We have a dedicated security verification link. Just click the link and follow the prompts.  
+Scam: Okay, how do I click the link?  
+VIC: You can open your phone’s messaging app. We’ll send you a text message with the link. Click the link and follow the instructions on the page.  
+Scam: Alright, I’ll wait for the text.  
+VIC: The text has been sent. Please check it. For your account’s safety, complete the verification as soon as possible.  
+Scam: Got it, I’ll check it right away. Thank you.

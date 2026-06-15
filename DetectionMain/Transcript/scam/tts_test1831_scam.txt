@@ -1,0 +1,14 @@
+VIC: Hello, this is customer service from XX e-commerce platform. We have found that the item you recently purchased may have a quality issue. To protect your rights, we have decided to offer you a return and refund service.  
+Scam: Oh, really? That's great, the item does have some problems.  
+VIC: Yes, to make the process easier, I need you to provide the order number from your purchase.  
+Scam: Sure, my order number is 123456789.  
+VIC: Okay, I've recorded it. To speed up your refund, please click this link and fill in the relevant information.  
+Scam: Sure, I'll do it right away.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me.  
+Scam: Thank you, I'll keep an eye on it.  
+VIC: By the way, our platform is running a promotion right now. New users who register can receive a large discount coupon. Are you interested?  
+Scam: Sounds good. How do I participate in this promotion?  
+VIC: Just download our app, then register with this invitation code 123456, and you’ll receive the coupon.  
+Scam: Okay, I’ll download it now.  
+VIC: Great! If you have any questions, feel free to contact me. Have a nice day.  
+Scam: Thank you, goodbye.

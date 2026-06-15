@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Where are you? I'm waiting for you at the subway exit.
+Scam: I just left the office building, just give me a moment.
+VIC: Okay, hurry up, the subway is coming soon.
+Scam: Got it, I'll be as fast as I can.
+VIC: Which restaurant shall we go to for dinner today?
+Scam: There's a newly opened hot pot place with good reviews, want to try it?
+VIC: Sure, I'd like to check out the new spot too.
+Scam: Let's meet at 7 p.m. and go together.
+VIC: Sounds good, see you at seven. Take care on the way.
+Scam: Okay, see you on the way.

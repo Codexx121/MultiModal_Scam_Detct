@@ -1,0 +1,10 @@
+VIC: Hello, this is East China Logistics customer service. There's an issue with your package during transit, and we need your cooperation to resolve it.  
+Scam: Oh, what's the problem?  
+VIC: Your package was unfortunately lost at a transfer hub, but rest assured, we will handle the compensation for you as soon as possible.  
+Scam: What should I do? The item is quite important.  
+VIC: To expedite the resolution, we need some basic information from you, including your name, phone number, and order number.  
+Scam: Okay, I'm Li Ming, phone number 13812345678, order number 123456789.  
+VIC: Thank you, Mr. Li Ming. We have recorded your information. For convenience, you can click the link we sent and fill in the relevant details.  
+Scam: Alright, I'll keep an eye on it.  
+VIC: The link includes a field where you need to enter your bank card information so we can process the refund quickly; please cooperate.  
+Scam: Got it, thank you.

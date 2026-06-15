@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, I'm Xiao Li. I saw your store is hiring part‑time staff and wanted to learn more.
+Scam: Yes, that's right. We're indeed looking for part‑timers right now. Do you have any specific time constraints?
+VIC: I'm free in the evenings and on weekends. I'd mainly like to know about the pay and the job duties.
+Scam: The part‑time wage here is 20 yuan per hour. The main tasks are stocking shelves, attending to customers, and occasionally helping pack items.
+VIC: Sounds good. Do I need to interview?
+Scam: No interview required. If you're interested, just come to the store and find me, and I'll set you up.
+VIC: Okay, can I come by tomorrow at 6 p.m.?
+Scam: That works. Tomorrow at 6 p.m., I'll be waiting for you at the store.
+VIC: Great, thanks. Bye.
+Scam: You're welcome. Bye.

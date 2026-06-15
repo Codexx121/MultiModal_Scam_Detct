@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'm thinking about buying a new phone recently. Do you have any recommendations?
+Scam: Hello, Xiao Ming. There are quite a few new phones on the market lately. Do you have any specific needs? For example, battery life, camera quality, or gaming?
+VIC: I mainly use it for taking photos and occasionally playing games. Battery life should also be good.
+Scam: Then you might want to consider the latest flagship phone from Brand X. The camera quality is excellent, the battery capacity is large, and it runs games very smoothly.
+VIC: That sounds good. How much does this phone cost?
+Scam: The current price of this phone is three thousand eight hundred yuan. If you buy it now, you'll also have a chance to get a free phone case and screen protector.
+VIC: Are there any promotional offers?
+Scam: Yes, if you place an order today, you can enjoy a one hundred yuan cash deduction, plus free shipping.
+VIC: Then I'll place an order. Thanks for the recommendation.
+Scam: You're welcome. Feel free to contact me anytime if you have any questions. Happy shopping!

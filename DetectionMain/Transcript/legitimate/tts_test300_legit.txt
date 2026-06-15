@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I bought an air purifier from your store and would like to ask about the installation.  
+Scam: Hello, Mr. Wang. I’m Xiao Zhang from customer service. I can help you with the installation. What specific needs do you have?  
+VIC: I’d like to know if an appointment is required for installation, and approximately how much it will cost.  
+Scam: An appointment is required. We have a professional installation team, and the fee varies by model. Which model did you purchase?  
+VIC: I bought the A2000 model.  
+Scam: The installation fee for the A2000 is 200 yuan. You can call during business hours to make an appointment. Our number is 400‑123‑4567.  
+VIC: Okay, I’ll call tomorrow to book. Also, how long will the installation take?  
+Scam: The installation takes about an hour, assuming everything goes smoothly.  
+VIC: Got it, thank you for your help.  
+Scam: You’re welcome. If you have any other questions, feel free to ask anytime. Have a pleasant day, goodbye.

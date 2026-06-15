@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Xiang, a customer service representative from our platform.  
+Scam: Hello, how can you help me?  
+VIC: I noticed you have a lot of points in your account that haven't been redeemed yet, did you know?  
+Scam: Really? I didn't know I had any points.  
+VIC: Whenever you shop on our platform, you earn points as a reward. Those points can be exchanged for many useful items.  
+Scam: Oh, I see. How many points do I have now?  
+VIC: You currently have over 268,000 points, which can be redeemed for a lot of great products, such as a high‑definition TV, a smartwatch, and more.  
+Scam: That sounds good. How do I redeem them?  
+VIC: It's very simple. I'll send you a text message with a redemption link; just click it and choose the items you like.  
+Scam: Okay, I'll look out for the message.  
+VIC: Great, the text will be sent to your phone shortly. Also, a reminder: if you don't redeem before midnight tonight, the points will be cleared.  
+Scam: Got it, thanks for the heads‑up.

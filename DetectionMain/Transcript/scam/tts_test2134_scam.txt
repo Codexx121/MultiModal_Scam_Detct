@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a client manager at the Rural Commercial Bank. We recently launched a special loan product and I’d like to see if you might be interested.  
+Scam: A loan? I’m a bit tight on cash right now—how do I apply?  
+VIC: This product is especially suited for people who need working capital. You can start by downloading our official app; once you register, you’ll see all the details.  
+Scam: The official app? How do I know it’s legitimate?  
+VIC: Rest assured, our app is available in all major app stores. After downloading, register and fill in some basic information, and a dedicated representative will contact you to guide you through the next steps.  
+Scam: What documents do I need to prepare?  
+VIC: Just bring your ID card, phone number, and a work verification letter. You can submit these through the app. Once we approve your application, the funds will be transferred directly to your bank account.  
+Scam: Sounds good, I’ll download it right away.  
+VIC: Great! If you have any questions during the download or use, feel free to contact me. My phone number is 1-337-000-0000. Wishing you all the best!  
+Scam: Okay, thank you for your help.

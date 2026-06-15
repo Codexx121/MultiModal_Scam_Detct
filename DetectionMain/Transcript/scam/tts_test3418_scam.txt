@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from the Bank of China Customer Service Center. The product you recently purchased on our platform may have an issue, and we need your cooperation to resolve it.  
+Scam: What’s the problem?  
+VIC: We’ve received feedback that your order might be at risk of fraud, and we need you to provide some information for verification.  
+Scam: What do I need to do?  
+VIC: To protect your interests, I need you to provide your bank card number and verification code; we’ll refund the money through the original payment method.  
+Scam: Okay, how should I provide that information?  
+VIC: You can click this link and fill in the required details; we’ll process it as soon as possible.  
+Scam: A link? How do I know it’s safe?  
+VIC: This is our official link, absolutely safe—don’t worry.  
+Scam: Alright, I’ll give it a try.

@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from SomeShop. We found a quality issue with the electronic product you purchased on our platform, and we need to process a return and refund for you.  
+Scam: Oh, really? What should I do?  
+VIC: Don't worry, we'll handle everything for you. To make the process easier, you need to download our official processing software first.  
+Scam: Download software?  
+VIC: Yes, this ensures the refund process is safer and faster. You can search for "SomeShop Assistant" in the app store and download it.  
+Scam: Oh, okay, I'll download it right away.  
+VIC: Great, after downloading, log in with the phone number you used when placing the order, and follow the prompts to complete the refund.  
+Scam: Got it.  
+VIC: Also, to keep your information secure, we recommend that you don't share any verification codes with anyone, including our customer service.  
+Scam: Okay, I'll be careful.

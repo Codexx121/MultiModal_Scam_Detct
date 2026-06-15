@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from Speedy Express. You have a package that needs to be processed.  
+Scam: Oh, really? What's wrong with my package?  
+VIC: Your package was unfortunately lost during transit, and we now need your cooperation to file a claim.  
+Scam: What should I do?  
+VIC: You need to provide some basic information, including your name, phone number, and ID number, and also download our claims app so we can handle it.  
+Scam: Okay, how do I download the app?  
+VIC: You can click the link I sent you to download our dedicated claims app, then just follow the prompts.  
+Scam: Alright, I'll download it right away.  
+VIC: Great, after downloading, please log in immediately and fill in the required information. We'll process your claim within 24 hours.  
+Scam: Thanks, I'm going to download it now.

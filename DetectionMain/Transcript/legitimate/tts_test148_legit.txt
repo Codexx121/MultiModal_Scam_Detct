@@ -1,0 +1,9 @@
+VIC: Hello, this is customer service from a courier company. You have a package that has arrived. Would you be able to come pick it up?
+Scam: Hello, I just got back from out of town and I'm a bit busy right now. Could you help me check which courier company it's from?
+VIC: Sure, this package is from YTO Express. If it's not convenient for you right now, we can hold it for you for a few days.
+Scam: That's great. I should be free tomorrow morning. Would it be okay if I come pick it up then?
+VIC: Of course. We're here from 9 AM to 6 PM tomorrow morning, so you can come by anytime.
+Scam: I'll probably come around eleven. Please make sure to keep it for me.
+VIC: Sure, no problem. See you at eleven tomorrow.
+Scam: Okay, thanks. Goodbye.
+VIC: You're welcome. Goodbye.

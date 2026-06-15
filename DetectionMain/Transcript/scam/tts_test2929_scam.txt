@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: Good day, I’m Xiao Li, a client manager at China Construction Bank. We’ve recently launched a special loan program that can provide you with a 300,000 yuan standby fund. Have you been considering needing funds lately?  
+Scam: Hmm, that sounds good. I do need some cash flow right now.  
+VIC: Great! This program is perfect for you. To make the process easier, could you add me on WeChat? I can send you the detailed information, and you can contact me anytime if you have questions.  
+Scam: Sure, I’ll add you on WeChat.  
+VIC: Thank you. My WeChat ID is abc123456. Once you add me, I’ll send you the materials. Also, to speed up the approval, you’ll need to download our bank’s dedicated app. I’ll send you a link; after downloading, just fill in the required information.  
+Scam: Okay, I’ll add you on WeChat and download the app shortly.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me. Have a pleasant day, goodbye.  
+Scam: Okay, goodbye.

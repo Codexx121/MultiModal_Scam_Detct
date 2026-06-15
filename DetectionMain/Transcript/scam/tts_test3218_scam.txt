@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Li from Huitong Bank.  
+Scam: Hello, Manager Li.  
+VIC: We noticed that you recently registered for our services. Congratulations—you have been selected as one of our premium customers.  
+Scam: Really? What are the benefits?  
+VIC: Of course. We have a special promotion that can provide you with an unsecured loan up to 500,000 yuan at a very favorable interest rate.  
+Scam: That sounds good, but this is my first time dealing with this. I’m not sure how it works.  
+VIC: It’s very simple. Just download our bank’s official app, submit some basic information through the app, and once the review is approved, the loan will be disbursed immediately.  
+Scam: That sounds convenient. What documents do I need to prepare?  
+VIC: Just a copy of your ID card, bank card, and a copy of your business license. Once the documents are complete, we’ll finish the review within two business days.  
+Scam: Okay, I’ll download the app right now.  
+VIC: Great! If you encounter any problems during the download, feel free to contact me at any time. Best of luck!

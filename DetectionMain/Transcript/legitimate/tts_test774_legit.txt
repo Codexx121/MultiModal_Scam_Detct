@@ -1,0 +1,10 @@
+VIC: Hello, this is the property manager from the apartment building. I’d like to confirm the appointment time for your water and electricity maintenance.  
+Scam: Hi, I booked it for 10 a.m. tomorrow.  
+VIC: Got it. The technician will arrive on time tomorrow. Your address is 12 Xingfu Road, correct?  
+Scam: Yes, that’s right.  
+VIC: Great. Is there anything else we need to prepare, like tools or materials?  
+Scam: I don’t think so. Mainly just to check if the drainage pipe is clogged.  
+VIC: Understood. The technician will bring professional unclogging tools. If any parts need to be replaced, he will confirm with you first.  
+Scam: Okay, thanks. I’ll just wait at home tomorrow.  
+VIC: Sounds good. See you tomorrow. If anything changes, we’ll contact you in advance.  
+Scam: Thanks for your help.

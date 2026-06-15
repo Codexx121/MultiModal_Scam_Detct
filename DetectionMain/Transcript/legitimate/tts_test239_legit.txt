@@ -1,0 +1,16 @@
+VIC: Hello  
+Scam: Hello  
+VIC: I'd like to ask if you have any three-bedroom, one-living-room apartments for rent?  
+Scam: Yes, we have several options. What specific features are you looking for?  
+VIC: Preferably with air conditioning, and floor heating would be even better.  
+Scam: Sure, we have a three-bedroom, one-living-room unit with two bathrooms, four air conditioners, and floor heating. Does that sound suitable?  
+VIC: That sounds good. How much is the rent?  
+Scam: The monthly rent is 2,300. Since the market is a bit slow right now, we can negotiate the price a bit.  
+VIC: Could it be cheaper?  
+Scam: Yes, if you sign a one-year contract, we can lower it to 2,200.  
+VIC: Okay, I'll come to see the place tomorrow.  
+Scam: Great, is between 9 am and 10 am tomorrow morning convenient for you?  
+VIC: That works, see you tomorrow.  
+Scam: Alright, see you tomorrow. Have a nice day.  
+VIC: Thank you, goodbye.  
+Scam: Goodbye.

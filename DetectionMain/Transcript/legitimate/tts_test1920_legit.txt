@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: What time does your store close?
+Scam: We close at 9 p.m. Is there anything I can assist you with?
+VIC: I want to buy a new phone. How long will it take to get it?
+Scam: If you place an order now, it usually can be delivered by tomorrow afternoon at the earliest.
+VIC: That’s great, I’ll place the order right now.
+Scam: Okay, after you order, be sure to check the shipping information. If you have any issues, feel free to contact us.
+VIC: All right, thank you for your help.
+Scam: You’re welcome. If you have any other questions, feel free to ask. Have a great day!

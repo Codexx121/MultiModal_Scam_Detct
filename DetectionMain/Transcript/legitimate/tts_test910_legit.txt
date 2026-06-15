@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to inquire about your appointment services.  
+Scam: Hello, happy to assist you. Which service would you like to book?  
+VIC: I'd like to schedule a beauty treatment and see if there's a suitable time.  
+Scam: Sure, which time slot are you interested in? Our hours are from 10 a.m. to 8 p.m.  
+VIC: I'd like to book Saturday afternoon, around 3:30 p.m. to 5:30 p.m.  
+Scam: Let me check. We do have availability that Saturday from 3:30 p.m. to 5:30 p.m., so I can book you in.  
+VIC: Great, let's go with that time.  
+Scam: Done, your appointment is confirmed. Please arrive ten minutes early so we can prepare for you.  
+VIC: Okay, thank you. By the way, do you have a parking lot?  
+Scam: We offer free parking; you can just drive over—it's very convenient.  
+VIC: That's wonderful, thanks for your help.  
+Scam: You're welcome. If you have any other questions, feel free to contact us anytime. Have a great day!

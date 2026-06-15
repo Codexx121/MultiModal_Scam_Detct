@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang from the China Bank Loan Center, handling loan services.  
+Scam: Hi, what can I do for you?  
+VIC: We have a great loan program right now—low interest, fast disbursement—perfect for someone like you who runs a business.  
+Scam: How low is the interest?  
+VIC: Extremely low—just 0.02%—and no collateral required. Once approved, the funds can be released the same day.  
+Scam: Sounds good. How do I apply?  
+VIC: Just click the link I’ll send you and fill out the required information.  
+Scam: A link? How do you send it to me?  
+VIC: I can text it to you. Once you receive it, click the link and follow the prompts to apply.  
+Scam: Okay, send me the text.  
+VIC: Sure, just a moment—I’ll send it right away. Remember to click the link as soon as you get it; the offer is limited.  
+Scam: Got it, thanks.

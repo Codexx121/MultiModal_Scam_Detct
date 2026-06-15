@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from Zhongzhou Bank customer service. I'd like to recommend a special loan offer to you.  
+Scam: Hi, a loan? I'm a bit short on cash right now. Can you help me?  
+VIC: Absolutely. This loan product is designed for customers who need funds, with very favorable rates and fast approval—apply today, get the money today.  
+Scam: Really? What documents do I need to prepare?  
+VIC: It's very simple. Just provide a copy of your ID card and bank card. Once we approve your application, we'll send a link to your phone. Click the link to complete identity verification and you can sign the contract.  
+Scam: A link? Is it safe?  
+VIC: Completely safe. We're a legitimate bank, and the link is our official website. You can click it with confidence.  
+Scam: Okay, I'll wait for you to send the link.  
+VIC: Sure, we'll send the link to your phone as soon as possible. Also, to speed up approval, you can have the copies of your ID and bank card ready in advance.  
+Scam: Got it, thank you for your help.

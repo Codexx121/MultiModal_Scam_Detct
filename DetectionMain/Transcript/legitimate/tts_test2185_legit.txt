@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. We have an appointment to fix the car today, right?
+Scam: Oh, right, Xiao Zhang. Have you arrived?
+VIC: I just got here. Where is the car?
+Scam: The car is in the parking lot. Wait a moment, I'll be right over.
+VIC: Okay, I'll wait for you at the entrance.
+Scam: Got it, I'm on my way.
+VIC: How long will the repair take?
+Scam: Hmm, depends on the situation—probably two to three hours.
+VIC: That's pretty quick. Should I pick up the car after it's done?
+Scam: Sure, just come by whenever it's convenient for you.

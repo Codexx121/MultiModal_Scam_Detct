@@ -1,0 +1,11 @@
+VIC: Hello, this is the property management customer service from your residential community. I'd like to remind you that your property management fee has been overdue for a week.
+Scam: Oh, really? I've been a bit busy lately and forgot about it.
+VIC: That's no problem. You can come to the property management office to pay when it's convenient for you, or you can also pay through our WeChat official account.
+Scam: Okay, I happen to be free this evening, so I'll go ahead and pay via WeChat.
+VIC: Great, thank you very much for your cooperation. Also, our community is currently undergoing some landscaping upgrades, so there may be some noise. I hope it won't disturb you.
+Scam: Oh, I see. I'll keep that in mind. Thanks for the heads-up.
+VIC: You're welcome. If you have any questions or suggestions, feel free to contact us anytime.
+Scam: Okay, thanks. After I pay the property fee this evening, I'll send you a screenshot to confirm.
+VIC: Sure, please remember to send me the screenshot after you've made the payment, and I'll help confirm it for you.
+Scam: Alright, thanks. Goodbye.
+VIC: Goodbye, and I wish you all the best.

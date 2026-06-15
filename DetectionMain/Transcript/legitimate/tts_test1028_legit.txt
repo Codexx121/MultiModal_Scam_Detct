@@ -1,0 +1,11 @@
+VIC: Hello, is this Xiao Wang?
+Scam: Yes, hello, who's calling?
+VIC: I'm a customer service specialist from our company. You inquired about a dishwasher on our website the other day. Do you still have any questions about it?
+Scam: Oh, right, I do have some questions about that dishwasher. Could you help me with them?
+VIC: Of course. What specific information would you like to know?
+Scam: I'd like to know about the water consumption, electricity consumption, and the noise level of this dishwasher.
+VIC: This dishwasher uses approximately 12 liters of water, consumes between 1 and 1.5 kilowatt-hours of electricity, and has a noise level of around 55 decibels, which is very quiet.
+Scam: That sounds good. What size household is it suitable for?
+VIC: This dishwasher is suitable for households of four to six people. It offers multiple washing modes to meet different usage needs.
+Scam: Alright, thank you for the detailed answers. I'll think it over.
+VIC: You're welcome. If you have any other questions, feel free to reach out anytime. I hope our product can be of help to you.

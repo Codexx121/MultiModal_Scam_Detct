@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer service center of Guoxing Bank. I am customer service manager Li Ming. May I ask if you are Zhang Wei?  
+Scam: Yes, hello. What can I do for you?  
+VIC: We noticed that you have encountered some issues with your credit card recently. We have a special promotion that can help you resolve those problems. Would you be interested in learning more?  
+Scam: Really? What problems can it solve for me?  
+VIC: We offer a dedicated credit card optimization service that can help you increase your credit limit, lower your interest rate, and even clear negative records. If you’re interested, I can send you a link. Just click it and follow the instructions.  
+Scam: Sounds good, but I’m not very familiar with these procedures. Could you explain in detail?  
+VIC: Of course. That link will take you to a secure page where you only need to fill in some basic information. Our professional team will provide you with one‑on‑one service.  
+Scam: Will this service charge me anything?  
+VIC: It’s completely free. This is a special service we’re offering to thank long‑term customers for their support. All you need to do is click the link, and we’ll start processing.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! Here’s the link【fictional link】. Click it and follow the instructions. If you have any questions, feel free to contact me.

@@ -1,0 +1,3 @@
+VIC: Hello, this is the customer service center of XX Bank. I'm customer service representative Xiao Li. We have detected unusual activity on your account that may involve a security issue, and we need your cooperation to verify it. May I help you resolve the problem?  
+Scam: Oh no, my account has a problem! What should I do? Comrade Xiao Li, please take a look for me. I'm not very familiar with these things, and I'm worried about losing my money.  
+VIC: Rest assured, we will do our best to help you. To ensure the security of your account, I need you to provide your ID number and bank card number so we can verify your identity. Please provide them as soon as possible so we can handle this promptly.

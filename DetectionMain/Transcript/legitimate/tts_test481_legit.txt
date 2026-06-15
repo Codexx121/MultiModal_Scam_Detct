@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Wang, who previously inquired about your renovation services.  
+Scam: Hello, Mr. Wang. How can I help you?  
+VIC: I'd like to know, if my house is 80 square meters, roughly how much would the renovation cost?  
+Scam: Based on the size of your house, the estimated renovation cost is about 500 yuan per square meter.  
+VIC: Oh, I see. Does that include all material and labor costs?  
+Scam: Yes, that price includes all material and labor costs, but it does not cover any additional design fees.  
+VIC: Okay, so how much would the design fee be?  
+Scam: The design fee varies with the design plan, but it’s roughly 50 yuan per square meter.  
+VIC: Got it. If I decide to proceed now, how long would it take to complete?  
+Scam: Under normal progress, renovating an 80-square-meter house would take about two months.  
+VIC: Thank you for the information. I’ll think about it and get back to you.  
+Scam: You're welcome. If you have any questions, feel free to contact us anytime. Have a pleasant day.

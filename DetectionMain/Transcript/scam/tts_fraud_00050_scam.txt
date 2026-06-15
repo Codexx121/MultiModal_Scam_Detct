@@ -1,0 +1,4 @@
+VIC: Hello, I'm a customer service representative from the Bank of China. We have detected unusual activity on your account and need you to verify it immediately to prevent any loss of funds.  
+Scam: Oh really? I haven't used this account much lately. Could there be a problem? Can you check it for me?  
+VIC: Yes, we found a suspicious transaction attempting to transfer money out of your account. Please provide your ID number and bank account password; we need to freeze the account right away.  
+Scam: Okay, I understand. I'll give you my ID number first: my ID number is 123456789012345678. I'll get the bank account password in a moment; let me look for it.

@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Zhang, a client manager from China Merchants Bank.  
+Scam: Hi, what can I do for you?  
+VIC: We've noticed that your credit record is excellent, and we'd like to recommend a special loan product to you—no collateral, no guarantee, fast approval, low interest rate.  
+Scam: Oh, I'm not interested in a loan.  
+VIC: I understand. However, the terms for this product are very favorable. All we need is some basic information, and we can pre-approve a loan amount for you at no cost.  
+Scam: Really no cost at all?  
+VIC: Yes, completely free. If you're interested, you can download our app and submit your application there—very convenient.  
+Scam: Download an app? How do I know it's legitimate?  
+VIC: You can scan the QR code I send you; the link is official and very secure. If downloading isn’t convenient, you can also add me on WeChat and I’ll help you through the process.  
+Scam: Add WeChat? How do I know you’re not a scammer?  
+VIC: Rest assured, I’m a client manager at China Merchants Bank. You can add me on WeChat—my name is Xiao Zhang, WeChat ID is zhang123456. Once you add me, I can send you more product details.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, thank you for your trust. I’ll send you a WeChat message shortly. If you have any questions, feel free to contact me anytime. Have a pleasant day, goodbye!  
+Scam: Goodbye.

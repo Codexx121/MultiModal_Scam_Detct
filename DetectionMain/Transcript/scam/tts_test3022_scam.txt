@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank of China. Your loan application has been approved.  
+Scam: Really? That's great.  
+VIC: Yes, but to ensure security we need you to pay a deposit first, so we can release the funds.  
+Scam: A deposit? How much?  
+VIC: Only 3,000 yuan. It's a small fee, and we'll refund it to you as soon as the loan is disbursed.  
+Scam: How do I pay?  
+VIC: You can pay through our official website. I'll send you a link; just click it to make the payment.  
+Scam: Okay, I'll go pay in a moment.  
+VIC: After you pay, please send me a screenshot of the successful payment, and I'll handle the next steps.  
+Scam: Got it, thank you.

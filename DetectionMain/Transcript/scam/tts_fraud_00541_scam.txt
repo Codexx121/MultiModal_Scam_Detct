@@ -1,0 +1,7 @@
+VIC: Hello, I am a customer service representative from XX Bank, my surname is Zhang. We have recently detected some abnormal activity on your account and need you to verify it as soon as possible. For your safety, could you please provide your ID number?
+
+Scam: Oh, really? I haven't used my bank card much lately, so maybe something has gone wrong. Okay, my ID number is… wait, let me find my ID. Hold on a moment, it will be ready shortly.
+
+VIC: Thank you. To speed up the process, could you first tell me if there are any transactions in your recent activity that you do not recognize? That way we can preliminarily assess the severity of the issue.
+
+Scam: Hmm, I think I had an unfamiliar transaction about a week ago, around 2,000 yuan. I definitely didn't spend that money. Could this be a case of theft?

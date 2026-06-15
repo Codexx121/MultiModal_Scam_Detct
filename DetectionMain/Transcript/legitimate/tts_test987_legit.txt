@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: I'd like to ask, what time do you open here?
+Scam: We open at 9 a.m. and close at 9 p.m.
+VIC: Oh, would it be okay if I come around ten o'clock?
+Scam: Of course, ten o'clock is perfect.
+VIC: Great, do I need to make an appointment before I come?
+Scam: No appointment needed, just come straight over.
+VIC: That's wonderful, thank you for your help.
+Scam: You're welcome, feel free to contact me anytime if you have any questions.
+VIC: Okay, see you in a bit.
+Scam: Alright, see you soon.

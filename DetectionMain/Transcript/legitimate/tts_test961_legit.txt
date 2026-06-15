@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hi there, how can I help you?
+VIC: I'd like to ask if you have the latest iPhone.
+Scam: Yes, we have the newest iPhone models. Which one are you interested in?
+VIC: I'm looking for the iPhone 13. Do you still have any in stock?
+Scam: Let me check. Yes, we still have iPhone 13s in stock. Which color would you like?
+VIC: Blue. Do you have any blue ones left?
+Scam: We have blue as well. Do you want one or two?
+VIC: Just one. I plan to pick it up today—can I do that?
+Scam: Sure. Our store is open from 9 a.m. to 8 p.m., so you can come any time.
+VIC: Great, I'll be there around 3 p.m. See you then.
+Scam: See you at 3 p.m. Take care on your way.

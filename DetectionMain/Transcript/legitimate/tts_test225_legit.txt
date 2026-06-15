@@ -1,0 +1,10 @@
+VIC: Hey, hello, can you hear me?  
+Scam: Hey, hello, I can hear you. Who are you?  
+VIC: It's Xiao Ming. Didn't we agree to meet today to discuss the new project?  
+Scam: Oh, Xiao Ming, I just remembered. I do have something going on today. How about we reschedule for another day?  
+VIC: Okay, when would be convenient for you?  
+Scam: How about tomorrow at 3 p.m.?  
+VIC: Tomorrow at 3 p.m. works. Where should we meet?  
+Scam: Let's meet at Starbucks. The environment there is nice.  
+VIC: Alright, let's set it for Starbucks. See you tomorrow.  
+Scam: See you tomorrow, take care on the way.

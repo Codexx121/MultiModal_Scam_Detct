@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Agricultural Bank. We currently have a special loan promotion with very low interest rates and simple procedures. Are you interested in learning more?  
+Scam: Oh, a loan, actually I do have some funding needs right now. Could you tell me the details?  
+VIC: Of course. Our loan product not only has a low interest rate but also fast approval—apply and receive funds on the same day. You only need to provide an ID card and proof of income.  
+Scam: Sounds good, what do I need to do?  
+VIC: Just click this link, fill in some basic information, and our staff will get in touch with you as soon as possible.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, here’s the link [pretend link], click it and fill out the form. If you have any questions, feel free to contact me.  
+Scam: I’ve completed it, what’s next?  
+VIC: Excellent. After you submit, our system will automatically review it. Once approved, a dedicated representative will contact you to finalize the loan process.  
+Scam: Okay, thank you for your help.

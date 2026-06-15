@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'm looking to buy a new phone and was wondering if you have any suitable products to recommend.
+Scam: Hello, Xiao Ming, happy to help you. We just had a new phone hit the shelves recently. It has high-end specs and great value for money. Would you be interested?
+VIC: Hmm, sounds good. How much does this phone cost?
+Scam: The price is 3,500 yuan. If you buy now, you can also take advantage of a discount promotion, so it's a really great deal.
+VIC: Okay, do you have this phone in stock? I'm planning to come by tomorrow to buy it.
+Scam: Yes, we have plenty of stock in the store, so you can come with peace of mind. Our store opens at 9 a.m. What time would be convenient for you to come?
+VIC: Would 10 a.m. tomorrow work?
+Scam: Of course, 10 a.m. works perfectly. I'll be here waiting for you. If you have any questions, feel free to reach out anytime.
+VIC: Great, thanks for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a great day.

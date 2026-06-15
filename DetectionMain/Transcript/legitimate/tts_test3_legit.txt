@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hey, hi
+VIC: Hello, I saw that your store has a promotion, is that right?
+Scam: Yes, we’re running a buy‑two‑get‑one‑free deal right now.
+VIC: How does the promotion work exactly?
+Scam: If you buy two pieces of clothing, we’ll give you a third one of the same style for free.
+VIC: Does the promotion apply to all clothing?
+Scam: Yes, it applies to all clothing, though some clearance items are excluded.
+VIC: Okay, where is your store located?
+Scam: We’re on Happiness Street, near the big supermarket—easy to find if you’re coming over.
+VIC: What are your opening hours?
+Scam: We’re open from 10 a.m. to 9 p.m., every day.

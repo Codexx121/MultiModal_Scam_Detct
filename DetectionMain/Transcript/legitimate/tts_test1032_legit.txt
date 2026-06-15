@@ -1,0 +1,15 @@
+VIC: Hello, hi there.
+Scam: Hello, hi there.
+VIC: I'd like to inquire about your restaurant's vegetarian menu, if that's okay?
+Scam: Of course, we have many delicious vegetarian dishes here, such as stir-fried green beans, mushrooms with bok choy, and three-shredded vegetable stir-fry. Are you interested?
+VIC: Hmm, that sounds good. How much do these dishes cost approximately?
+Scam: Each dish is priced between thirty and fifty yuan. If you'd like, we can also recommend some specialty dishes.
+VIC: Great. I'd also like to ask, what are your restaurant's business hours?
+Scam: Our restaurant is open every day from 10 a.m. to 10 p.m., with no holidays off.
+VIC: That's wonderful. I'm planning to go this weekend. Do I need to make a reservation in advance?
+Scam: We recommend booking in advance, especially on weekends, as it tends to be quite busy. You can let me know the specific time, and I can help you make a reservation.
+VIC: Okay, I'd like to reserve a table for two this Saturday at 6 p.m.
+Scam: Alright, I've reserved a table for you this Saturday at 6 p.m. for two people. Please make sure to arrive on time. If there are any changes, feel free to contact us anytime.
+VIC: Okay, thank you for your help.
+Scam: You're welcome. We look forward to your visit. Goodbye!
+VIC: Goodbye!

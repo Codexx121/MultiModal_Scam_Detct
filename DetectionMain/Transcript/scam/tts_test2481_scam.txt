@@ -1,0 +1,13 @@
+VIC: Hello, this is the Credit Card Center of Everbright Bank, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, we noticed that your credit card has available credit, and we can offer you an unsecured loan with a very favorable interest rate.  
+Scam: Really? I actually do need some funds right now.  
+VIC: That's right, we can provide you with a loan of up to 300,000 yuan, as long as you follow our procedure.  
+Scam: What do I need to do?  
+VIC: First, you need to click the link we sent you and fill in some basic information.  
+Scam: Okay, I'll do it in a moment.  
+VIC: After clicking the link, you'll see an application page; follow the prompts to fill out the details, and we’ll review it within one business day.  
+Scam: What happens after the approval?  
+VIC: Once approved, we’ll send a verification code to your phone. Just enter that code into our app, and the loan will be deposited directly into your account.  
+Scam: Got it, thank you for your help.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. Have a great day!

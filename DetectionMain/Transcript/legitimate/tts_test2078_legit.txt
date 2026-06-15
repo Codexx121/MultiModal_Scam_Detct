@@ -1,0 +1,12 @@
+VIC: Hello, I’d like to order takeout. Do you deliver in this area?  
+Scam: Hello, of course we do. Which restaurant would you like to order from?  
+VIC: I’d like to order from a Sichuan restaurant. Do you have any recommendations?  
+Scam: Yes, we have a place called “Lao Wei Xuan.” It’s a Sichuan restaurant with excellent flavor, and many people recommend it.  
+VIC: Lao Wei Xuan? Sounds good. What are their signature dishes?  
+Scam: Their water‑boiled fish and kung‑pao chicken are very famous. You should try them.  
+VIC: Okay, I’d like one portion of water‑boiled fish, one portion of kung‑pao chicken, and a bowl of rice. When will it be delivered?  
+Scam: Your order should arrive in about forty minutes. Do you want to place the order now?  
+VIC: Yes, I’ll place it now. The address is Room 601, Unit 2, Building 3, Sunshine Community.  
+Scam: Your order has been recorded. It will be delivered to Room 601, Unit 2, Building 3, Sunshine Community in about forty minutes. Is there anything else you need help with?  
+VIC: No, thank you.  
+Scam: You’re welcome. Enjoy your meal. Goodbye!

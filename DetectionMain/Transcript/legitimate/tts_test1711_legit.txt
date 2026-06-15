@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the Rewards Mall. I noticed you have a lot of unused membership points in your account. Are you aware of the expiration policy for points?
+Scam: Points expire? I really don't know. Could you tell me exactly how it works?
+VIC: Of course. Points are accumulated based on your purchases and can be redeemed for items in our mall, such as electronics, daily necessities, and more. However, any unused points will be reset to zero if not used by midnight tonight.
+Scam: Oh, let me check how many points I have.
+VIC: You currently have over 260,000 points in your account, which can be redeemed for quite a few great items.
+Scam: That's a lot! I'd better take a look at what's available.
+VIC: Sure, let me recommend some popular items, such as a high-definition TV, a smartwatch, and a premium liquor gift set.
+Scam: Those all sound great. I'll think about it.
+VIC: No problem. If you decide to redeem, I can apply for a special privilege to preserve your unused points and also give you an after-sales gift package with free returns and exchanges.
+Scam: That's wonderful. I'll go pick something out in a bit. Thank you.

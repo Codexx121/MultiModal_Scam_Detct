@@ -1,0 +1,10 @@
+VIC: Hello, this is Zhang San. Two days ago we spoke on the phone about a new phone model at your store.  
+Scam: Hi, Zhang San. I’m Xiao Li. Yes, we do have a new phone model in our store.  
+VIC: I’d like to come by today to take a look. What time does your store open?  
+Scam: We open at 9 a.m. and close at 8 p.m. When would be convenient for you to come?  
+VIC: I’ll be there around 11 a.m. What colors are available for this phone?  
+Scam: The phone comes in black, white, and blue. You can choose based on your preference.  
+VIC: Is the blue one still in stock?  
+Scam: The blue is still available, but the stock is limited. You can see the actual product when you come.  
+VIC: Okay, I’ll come by soon. By the way, what’s the warranty policy for this phone?  
+Scam: We offer a one‑year nationwide joint warranty. If you have any issues, just contact our after‑sales service.

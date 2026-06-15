@@ -1,0 +1,10 @@
+VIC: Hey, how are you?  
+Scam: Hi, I'm doing well, how about you?  
+VIC: I'm fine too. How's everything lately?  
+Scam: I've been pretty busy lately, got some work stuff to handle. How about you?  
+VIC: I'm doing okay. I'm just getting ready to go out with friends this weekend. Are you free?  
+Scam: I do have a bit of time this weekend. Where are you planning to go?  
+VIC: We're planning to head to the mountains outside the city. I heard the scenery there is beautiful.  
+Scam: That sounds nice. I also enjoy natural scenery. What time are you leaving?  
+VIC: We're planning to meet at the subway station at nine in the morning and then head out together.  
+Scam: Okay, I'll be there on time. See you then.

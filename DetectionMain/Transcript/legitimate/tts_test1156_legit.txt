@@ -1,0 +1,13 @@
+VIC: Hello?
+Scam: Hello, hi there.
+VIC: Hey, how have you been lately?
+Scam: Hey, I'm doing pretty well, and you? What have you been up to recently?
+VIC: Me? I've been thinking about buying a new phone. What phones would you say are good these days?
+Scam: These days, brand-name phones are all pretty good. Do you mainly use your phone for watching videos or playing games?
+VIC: Mostly for playing games, and occasionally watching videos.
+Scam: Then you might want to consider one of the latest flagship models. They have better performance and run games smoothly.
+VIC: Hmm, flagship models sound great, but they must be pretty expensive, right?
+Scam: True, flagship models do cost more, but you could also check if there are any promotions going on — sometimes you can save quite a bit.
+VIC: Alright, thanks for the advice. I'll look into it online later.
+Scam: You're welcome. Feel free to reach out if you need anything. Hope you find the right phone.
+VIC: Sure thing, sure thing. Bye.

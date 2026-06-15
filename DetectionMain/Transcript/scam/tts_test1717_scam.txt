@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Li?
+Scam: Hey, yes, who are you?
+VIC: I’m a customer service representative from the Taobao platform. I noticed you recently purchased an item from us, but unfortunately the item was lost during shipping. To compensate you, we’re prepared to issue a double refund.
+Scam: Really? How do I go about that?
+VIC: First, you need to click the link we sent you and complete a quick identity verification so we can credit the refund to your account.
+Scam: Okay, but how do I know that link is safe?
+VIC: That link is our official link—absolutely safe. To make it easier for you, I can also send you a verification code that you can enter to complete the verification instantly.
+Scam: Alright, send it to me.
+VIC: Sure, just a moment. The verification code has been sent to your phone. Let me know when you receive it and I’ll guide you through the process.
+Scam: Got it. The code is 123456.
+VIC: Great. Now enter that code on the page linked, click confirm, and the refund will be credited to your account within a few minutes.

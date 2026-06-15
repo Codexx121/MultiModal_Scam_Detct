@@ -1,0 +1,13 @@
+VIC: Hello  
+Scam: Hello  
+VIC: I saw your job posting on 58.com. Are you still hiring?  
+Scam: Yes, we are still hiring. When would be convenient for you to come by?  
+VIC: I can come at 3 p.m. tomorrow. Is that okay?  
+Scam: That works. Just come to our office; the address is No. 99 Mingyang Road. Ask for Manager Li.  
+VIC: Got it, No. 99 Mingyang Road. I’ve noted it.  
+Scam: If you have trouble finding us, give me a call. My number is 050‑1234‑56.  
+VIC: Okay, thanks. One more question: what’s the salary range for the position?  
+Scam: It depends on the role and your experience, but it’s between 3,000 and 5,000 yuan. The trial period is one month, and there’s a bonus after you become permanent.  
+VIC: Sounds good. I’ll be there on time tomorrow.  
+Scam: Great, see you tomorrow. Take care on the way.  
+VIC: Thank you, goodbye.

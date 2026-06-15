@@ -1,0 +1,13 @@
+VIC: Hello, this is Tianan Financial Customer Service Center, I'm customer service representative Xiao Liu.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we noticed that your recent investment returns on our platform haven't been very good, and we wanted to see if you'd be interested in adjusting your portfolio.  
+Scam: Oh, I haven't been paying much attention lately, and I'm not really knowledgeable about investing.  
+VIC: No problem, we have a wealth management plan specifically for beginner investors. It offers a very high return rate with low risk, which is perfect for you.  
+Scam: That sounds nice, but I'm still a bit worried.  
+VIC: I understand your concerns. How about I send you a link? You can click it to see a detailed introduction to the plan, including the return rate and risk assessment.  
+Scam: Okay, I'll take a look.  
+VIC: Great, here's the link [fictional link]. Just click it and follow the instructions to learn more.  
+Scam: Thank you, I'll check it out right away.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Wish you successful investing and doubled returns!  
+Scam: Okay, thanks for your help, goodbye.  
+VIC: Goodbye, good luck.

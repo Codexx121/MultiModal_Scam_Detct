@@ -1,0 +1,10 @@
+VIC: Hello, this is Sunshine Bank. I saw that you previously had a loan record on our platform, and we now have a new loan product with a lower interest rate and faster disbursement. Are you interested in learning more?  
+Scam: Hmm, I'm a bit short on cash right now. Could you give me the details?  
+VIC: Of course. For this loan we only need some basic information from you, such as your ID number, mobile phone number, and bank statements. Once approved, the funds can be transferred as early as the same day.  
+Scam: Sounds good. What do I need to do?  
+VIC: Great, just download our bank’s official app, register, and fill in the required information. After you submit, a specialist will contact you for the next steps.  
+Scam: Download the app? I'm worried about security.  
+VIC: No need to worry at all. Our app is officially certified and very secure. You can download it directly from this link or scan the QR code I sent you—it's very simple.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent. If you have any issues after downloading, feel free to contact me anytime and I’ll help you out. By the way, to ensure your information’s safety and to complete the process quickly, we’ll close this link in half an hour.  
+Scam: Got it, I’ll act fast. Thanks for your help.

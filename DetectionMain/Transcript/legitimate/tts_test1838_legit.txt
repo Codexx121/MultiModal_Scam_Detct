@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm with Xiaodu Delivery. You just placed an order on our platform, but the address is a bit unclear. Could you confirm your location?
+Scam: Ah, sure. I'm at the entrance of XX Community, near XX Road. You can call me directly when you arrive.
+VIC: Got it. It should take about twenty minutes to deliver. Is that okay?
+Scam: That's fine. I'll be waiting at the community entrance.
+VIC: Great, please keep an eye out; our delivery person will contact you. Anything else I can help with?
+Scam: No, that's all. Thank you, you all work hard.
+VIC: You're welcome. If you have any issues, feel free to contact us. I'll hang up now, goodbye.
+Scam: Okay, goodbye.

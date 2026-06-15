@@ -1,0 +1,10 @@
+VIC: Hello, I'm a resident of the new apartment. It seems there's a water leak in my home. Could you take a look?
+Scam: Hello, I'm from management. Don't worry, I'll be there right away. Which building and unit are you in?
+VIC: I'm in Building 3, Unit 2, Room 102.
+Scam: Got it, I'll be there in about ten minutes. First, check if the faucet is fully turned off.
+VIC: I've already checked; the faucet is off, but I still hear water leaking.
+Scam: Understood, I'm on my way. Don't touch the pipes; I'll handle it when I arrive.
+VIC: Okay, thank you. I'll wait for you.
+Scam: You're welcome, that's our job. You have the management's contact number, right? Call anytime if you need anything.
+VIC: Yes, I have it saved on my phone.
+Scam: Great, we'll be there soon. Rest assured.

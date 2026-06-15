@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hi, you mentioned you wanted to buy a new phone, right?
+Scam: Yeah, yeah, I've been thinking about getting a new one recently
+VIC: When are you planning to come to the store to take a look?
+Scam: Is this weekend okay?
+VIC: Sure, what time works for you this weekend?
+Scam: How about around 3 p.m.?
+VIC: That works. Let's set it for 3 p.m. this Saturday—don't be late.
+Scam: Okay, thanks, see you this weekend.

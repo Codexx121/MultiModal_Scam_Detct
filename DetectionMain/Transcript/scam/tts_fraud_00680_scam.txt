@@ -1,0 +1,7 @@
+VIC: Hello, this is SF Express customer service. We have found that your package may contain prohibited items and we need your cooperation to resolve this. For your safety and rights, please provide your name and order number so we can verify the details.
+
+Scam: Oh, I see. I did receive a package recently, but I don't remember what's inside. Can you help me check? My name is Li Guoqing, and the order number is 123456789.
+
+VIC: Thank you for your cooperation. We will verify and handle this as soon as possible. If we need further information, we will contact you again. Goodbye.
+
+Scam: Okay, thank you. If there are any issues, I will wait for your call. Goodbye.

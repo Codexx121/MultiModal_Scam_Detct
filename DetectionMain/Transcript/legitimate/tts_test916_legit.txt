@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I booked a table at your restaurant for tonight at six o’clock.  
+Scam: Hello, Mr. Xiao Li. We have reserved a table for you under the name Xiao Li, correct?  
+VIC: Yes, that’s me.  
+Scam: Great. When you arrive, just check in at the front desk and we’ll escort you to your seat.  
+VIC: Okay, thank you. One more thing—my friend might be a bit late. Should I order ahead?  
+Scam: You can start with some appetizers, and then order the main course once your friend arrives. That way the food stays fresh.  
+VIC: I see. So I’ll order some cold dishes first.  
+Scam: That’s a good plan. If you need anything while you’re here, just let any of our waiters know.  
+VIC: Thanks for your help. See you tonight.  
+Scam: See you tonight. Have a pleasant dining experience. Goodbye.

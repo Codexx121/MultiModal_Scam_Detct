@@ -1,0 +1,13 @@
+VIC: Hello, this is Xiao Zhang. I'd like to inquire about your fitness classes.  
+Scam: Hello, Xiao Zhang. I'm glad to assist you. We offer a variety of fitness classes. Which one would you like to learn about?  
+VIC: I'd like to know about your yoga classes. I've heard they're great for the body.  
+Scam: Indeed, yoga is very popular. It helps relax the mind and body, and improves flexibility and balance. Our yoga classes meet three times a week—Monday, Wednesday, and Friday at 7 p.m.  
+VIC: Is this class suitable for beginners?  
+Scam: Absolutely. Our yoga instructors adjust the difficulty level based on each student's skill, ensuring everyone can practice safely and effectively.  
+VIC: Okay, I'd also like to know the cost.  
+Scam: The yoga class costs 200 yuan per month, covering all sessions that month. If you choose a quarterly or annual pass, we have even better discounts.  
+VIC: Do I need to book in advance?  
+Scam: We recommend booking ahead, especially the day before the class starts, to guarantee a spot. You can book directly on our website or by phone.  
+VIC: Thank you for the detailed information. I'll think about it.  
+Scam: You're welcome. If you have any other questions, feel free to ask anytime. We hope our classes help you reach your fitness goals. Have a great day, goodbye.  
+VIC: Goodbye.

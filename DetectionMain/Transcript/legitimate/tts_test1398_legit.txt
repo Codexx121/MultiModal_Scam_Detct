@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have portable chargers available for rent?
+Scam: Yes, we have different models of portable chargers for you to choose from.
+VIC: How is the rental fee calculated?
+Scam: The rental fee is ten yuan per day, and the deposit is one hundred yuan. The deposit will be fully refunded when you return the portable charger.
+VIC: What if I rent it for several days?
+Scam: If you rent it for multiple days, each additional day adds ten yuan, and the deposit remains the same.
+VIC: So if I rent it for three days, is the deposit still just one hundred yuan?
+Scam: Yes, the deposit is still just one hundred yuan. For three days, the total rental fee would be thirty yuan.
+VIC: Okay, how do I make the payment?
+Scam: You can pay the deposit and rental fee via WeChat or Alipay. When you return the portable charger, we will refund the deposit through the same method.
+VIC: Understood, thank you.
+Scam: You're welcome. If you have any other questions, feel free to ask me anytime.

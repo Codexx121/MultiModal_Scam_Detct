@@ -1,0 +1,12 @@
+VIC: Hello, this is Shenzhen Bank, I'm customer service manager Xiao Liu. We noticed you previously inquired about a loan with us, and we now have a low-interest loan product that would be perfect for you. Would you like to hear more?  
+Scam: Oh, Xiao Liu, I'm a bit busy right now, but go ahead and tell me—what kind of loan is it?  
+VIC: This loan is designed specifically for small and medium-sized enterprises, unsecured, fast disbursement, with interest as low as 3%. It's ideal for situations like yours that need short-term working capital.  
+Scam: Sounds good, but I'm a bit tight on cash right now—I'm not sure if I can get approved.  
+VIC: Don't worry, as long as you don't have any serious credit issues, you should be able to get approved. I can do a pre‑screen for you now, and once you're approved we'll send you a detailed application link via WeChat.  
+Scam: Via WeChat? Is that safe?  
+VIC: Completely safe. Our bank's official WeChat service account is verified, so you can use it with confidence. How about I add you on WeChat first and then send you the link, and you can complete it whenever you have time.  
+Scam: Alright, add me on WeChat. My number is 13800138000, but I'm swamped at the moment, so I might not be able to check it for a few days.  
+VIC: Got it, I'll add you right away. Rest assured, the link remains valid indefinitely and won't expire. If you have any questions, just contact me.  
+Scam: Thanks, I'll wait for your WeChat message.  
+VIC: Okay, talk to you soon. Thank you for your trust, and I wish you a pleasant life and thriving business.  
+Scam: All right, goodbye.

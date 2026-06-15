@@ -1,0 +1,11 @@
+VIC: Hello, this is the server from Happy Restaurant. You previously made a reservation at our restaurant. I was wondering if your reservation for this weekend is still valid?
+Scam: Yes, I remember. It's for this Saturday at 7 PM, right?
+VIC: That's correct. You reserved a window seat. Would you like us to keep it for you?
+Scam: Yes, yes, we're having a family gathering this weekend, and we'll be dining at your restaurant.
+VIC: Alright, let me confirm that for you. Mm, we've kept your reservation — Saturday at 7 PM, a window table, for four people.
+Scam: Great, thank you. By the way, we might have one or two extra people. Can we add seats?
+VIC: Of course. You can just come in that day, and we'll adjust the seating for you.
+Scam: Okay, so we can just show up directly then?
+VIC: Yes, you can just come directly. If there are any changes, you can also contact us in advance.
+Scam: Alright, thank you for your service. See you Saturday.
+VIC: See you Saturday. Have a wonderful day.

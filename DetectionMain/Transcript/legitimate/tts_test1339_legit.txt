@@ -1,0 +1,10 @@
+VIC: Hello, could you help me check the business hours of this store?
+Scam: Hello, of course. The store's business hours are from 9 AM to 9 PM, open all year round.
+VIC: That's great. I'd like to know if they offer delivery service?
+Scam: Yes, they do offer delivery service. You can place an order through their official website or food delivery platforms.
+VIC: Great. I also want to know if they have any signature dishes to recommend?
+Scam: Their signature dishes include Spicy Stir-Fry Pot, Boiled Fish in Chili Oil, and Kung Pao Chicken. These are all highly rated by customers.
+VIC: That sounds really good. I'm planning to order some tonight to try.
+Scam: That's wonderful. Enjoy your meal! If you have any questions, feel free to contact me anytime.
+VIC: Okay, thank you.
+Scam: You're welcome. Come find me anytime if you need anything. Goodbye!

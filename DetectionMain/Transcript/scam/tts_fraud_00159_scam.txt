@@ -1,0 +1,6 @@
+VIC: Hello, this is the customer service center of XX Bank, I'm Xiao Li. We have noticed that there may be abnormal transactions on your account. Have you recently used your bank card for any large purchases?  
+Scam: Oh, hello. I have used my bank card recently, but only for small purchases, nothing large. How did you come to think there's something abnormal with my account?  
+VIC: The system detected a suspicious expense of 50,000 yuan on your account last night, and we suspect your card information may have been compromised. To prevent further loss, we recommend you log into our security system immediately for identity verification. Are you able to do that now?  
+Scam: 50,000 yuan? That's impossible—I never made a purchase that big. Can you tell me exactly when the transaction occurred? I need to check.  
+VIC: Let me look up the details. The transaction was made at 10:37 p.m. yesterday at a large mall in XX City. To ensure the safety of your funds, we need you to log into the system and verify your identity as soon as possible. Could you now provide your ID number and the last four digits of your bank card?  
+Scam: I wasn’t out that late, and I don’t even go to that mall often. Are you sure it was my card? I need to confirm what’s going on first—can you give me more detailed information?

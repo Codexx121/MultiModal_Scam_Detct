@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang, customer service manager at Tian'an Bank.  
+Scam: Hello, Manager Zhang.  
+VIC: Our bank has recently launched a special credit loan service—no collateral, low interest rates, fast approval.  
+Scam: Oh, really? How does it work?  
+VIC: You just need to provide some basic personal information, and a specialist will handle it for you. To make it easier, you can download our bank’s official app, which contains the detailed application process.  
+Scam: Download the app? How do I know the app is genuine?  
+VIC: We’re a reputable bank; the app is available in all major app stores. Just search for Tian'an Bank and download it—it's safe and reliable.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great. If you encounter any issues after downloading, you can contact me directly. My WeChat is Tian'an Bank Manager Zhang; add me as a friend for any consultation.  
+Scam: Okay, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from Taobao Customer Service Center. We have identified a quality issue with a product you recently purchased on our platform, and we are ready to process a return and refund for you.  
+Scam: Oh, really? That's great—I was just about to get in touch with you.  
+VIC: Yes, to protect your rights we need you to provide the order number from your purchase.  
+Scam: Sure, the order number is 123456789.  
+VIC: Thank you. We have located your order information. To expedite the refund, please download our dedicated refund app by clicking this link.  
+Scam: Okay, I'll download it right away.  
+VIC: After downloading, register and log in, then select “Refund Service” on the home page, enter your order number and bank card number, and we will process it as soon as possible.  
+Scam: Got it.  
+VIC: If you have any questions, feel free to contact me. My WeChat ID is a123456 for further communication.  
+Scam: Thank you for your help.

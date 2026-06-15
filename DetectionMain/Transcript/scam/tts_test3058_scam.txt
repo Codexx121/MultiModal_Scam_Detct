@@ -1,0 +1,10 @@
+VIC: Hello, hello, is this Mr. Li?  
+Scam: Yes, who is this?  
+VIC: Good morning, Mr. Li. I’m Manager Zhang from Huaxia Bank. I’ve seen that your account activity with us has been excellent, so I’m calling to let you know that we have a very attractive loan program that can offer you a 300,000‑yuan unsecured loan.  
+Scam: Oh, what are the requirements for this loan?  
+VIC: The conditions are very simple. All you need to do is provide some basic personal information and your bank statements. Once approved, the funds can be disbursed on the same day. And because this loan is unsecured and requires no collateral, it’s perfect for a business owner like you.  
+Scam: Sounds good. What do I need to do next?  
+VIC: Just click the link I’ll send you, fill in the required information, and submit it. Our staff will review it as quickly as possible. To make it easier, I’ll send you a link right away; just click it.  
+Scam: Okay, I’ll wait and check it later.  
+VIC: Alright, Mr. Li, the link has been sent to the number you were just using. Please check it. If you have any questions, feel free to contact me. Wishing you great success in business!  
+Scam: Thank you, goodbye.

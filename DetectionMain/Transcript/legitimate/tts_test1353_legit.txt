@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from an e-commerce platform. I noticed that the points in your account are about to expire, so I wanted to remind you.
+Scam: Oh, are you talking about the points redemption thing?
+VIC: Yes, exactly the points redemption. You currently have 268,000 points in your account, which can be redeemed for goods worth over 3,900 yuan.
+Scam: Such a good deal — how come I never noticed this before?
+VIC: When you shop, the system automatically accumulates points for you. We're giving you a special reminder this time — these points will be cleared at midnight tonight.
+Scam: So how do I redeem them?
+VIC: It's very simple. Just click the link we sent you via SMS, choose the items you like, and you can directly use your points to offset the cost.
+Scam: Let me check my messages — I really did receive it. I see. Are there any recommended products?
+VIC: We have many products to choose from, such as tobacco, alcohol, groceries, mobile phones, digital products, and home appliances — all very practical items.
+Scam: Alright, I'll go take a look. Thanks for the reminder.
+VIC: You're welcome. Feel free to contact me anytime if you have any questions. I hope you find something you're happy with.

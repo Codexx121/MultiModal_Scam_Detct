@@ -1,0 +1,14 @@
+VIC: Hello, this is Alibaba Global AliExpress Customer Service. I'm customer service specialist Li Ming. Your operations manager has notified you that there is an important message that needs to be handled.  
+Scam: Oh, which operations manager?  
+VIC: It's your dedicated operations manager Zhang Hua. He said your store has some new orders that need to be processed promptly, and he even called me about it.  
+Scam: Okay, okay, I'll go check right away.  
+VIC: Also, Mr. Zhang mentioned that there are some high-quality buyer resources available recently and suggested you contact them as soon as possible to boost sales.  
+Scam: Oh, how do I get in touch with them?  
+VIC: Mr. Zhang sent you a link that contains buyer information and contact details. You can click the link to view it directly.  
+Scam: A link? I don’t see any.  
+VIC: It may have been blocked by your email filter. I can resend it to you—just give me your phone number and I’ll send it via SMS.  
+Scam: Sure, my phone number is 13600000000.  
+VIC: Got it, 13600000000. I’ll send it now. After you receive the text, please click the link; it contains a lot of premium buyer information that will be very helpful for your store.  
+Scam: Okay, thanks for your help. I’ll check it out in a moment.  
+VIC: You’re welcome. If you have any questions, feel free to contact us anytime. Wishing you prosperous business, goodbye.  
+Scam: Goodbye.

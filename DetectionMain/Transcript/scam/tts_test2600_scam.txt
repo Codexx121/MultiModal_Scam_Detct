@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from Quick Financial Services.  
+Scam: Hello, how can I help you?  
+VIC: The thing is, based on your credit history you qualify for our low‑interest loan program, and we can issue funds quickly without any collateral.  
+Scam: That sounds good, but I’m not planning to take out a loan right now.  
+VIC: I understand, but it’s a rare opportunity. If you’re interested, you can click the link I’ll send you and fill out the required information.  
+Scam: Send the link? How does it work?  
+VIC: Yes, you’ll receive a text message shortly with a link. Just click it and follow the prompts.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, and if you encounter any issues during the process, feel free to contact me at any time.  
+Scam: Thanks, I’ll keep that in mind.

@@ -1,0 +1,12 @@
+VIC: Hello, is this the customer service department?  
+Scam: Hello, I’m a customer service representative. How can I help you?  
+VIC: Oh, hi. I saw that you have a promotion for smart home products here, and I’d like to learn more about it.  
+Scam: Sure, we do have a promotion for smart home products. Which product are you interested in?  
+VIC: I’m interested in smart speakers and smart light bulbs. Can you tell me about their features and prices?  
+Scam: Of course. Our smart speaker supports voice control, can play music, set alarms, check the weather, etc., and the promotional price is 299 yuan. The smart light bulb can adjust color temperature and brightness, and can be controlled via a mobile app or the speaker; the promotional price is 99 yuan each.  
+VIC: Oh, I see. Are they difficult to use?  
+Scam: Not at all. The smart speaker just needs to be plugged in, and you follow the steps in the manual to connect to Wi‑Fi. The smart light bulb is the same: install it in the socket, connect it to the network via the app, and you’re good to go.  
+VIC: Okay, if I buy them and later find a problem, can I return or exchange them?  
+Scam: Yes, we offer a seven‑day no‑reason return policy. If you have any issues, you can also contact our customer service directly, and we’ll resolve it as soon as possible.  
+VIC: Thank you for the detailed answer. I’ll think about it.  
+Scam: You’re welcome. If you have any other questions, feel free to ask. We hope our products can bring you convenience.

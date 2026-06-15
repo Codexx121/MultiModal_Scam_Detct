@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm a loan officer from Hangzhou Bank. You previously filled out a loan application online, and after reviewing your information, we can extend you a credit line of 500,000 yuan.
+Scam: Really? I need a loan.
+VIC: Yes, but to ensure the safety of the funds, we need you to pay a deposit of 10,000 yuan first. This amount will be refunded to you once the loan is disbursed.
+Scam: I see, how should I make the payment?
+VIC: You can click this link and follow the instructions.
+Scam: Okay, I'll do it right away.
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me.
+Scam: Thanks, I'll hang up now.

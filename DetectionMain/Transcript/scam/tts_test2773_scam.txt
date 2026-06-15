@@ -1,0 +1,11 @@
+VIC: Hello, how are you?  
+Scam: Hello, who is this?  
+VIC: I'm Xiao Li, working at an investment consulting firm. We have a great investment opportunity here—would you like to hear about it?  
+Scam: An investment opportunity? Can you tell me more?  
+VIC: Of course. We're currently promoting a high-yield investment project that many people have already profited from. With a small amount of capital, you can earn substantial returns.  
+Scam: Sounds good. How do I get involved?  
+VIC: Great! Just click this link, register for an account on our platform, and follow the instructions to start investing.  
+Scam: The link? Could you send it to me?  
+VIC: Sure, just a moment—I’ll text it to you. Once you receive it, act quickly; spots are limited.  
+Scam: Okay, I'll wait for the text. Thanks.  
+VIC: You're welcome. If you have any questions, feel free to contact me directly. Good luck with your investment!

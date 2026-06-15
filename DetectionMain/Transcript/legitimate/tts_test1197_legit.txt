@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, where are you now?
+VIC: I'm at the subway station right now. How about you?
+Scam: I'm at the office. Have you come out yet?
+VIC: I'm out now. Can you tell me how to get there?
+Scam: When you come out of the subway station, turn left, walk straight for five hundred meters, and when you see the second traffic light, turn right.
+VIC: Okay, I got it. How long will it take to get there?
+Scam: About fifteen minutes or so. Be careful on the way.
+VIC: Okay, thank you.
+Scam: You're welcome. Stay safe on the road.

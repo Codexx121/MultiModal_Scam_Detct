@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to learn about your electric bikes. I'm planning to get a new one soon.  
+Scam: Hello, welcome to inquire. We have several electric bike models available. Are you leaning more towards strong range or good cost performance?  
+VIC: I care more about cost performance, but the range can't be too poor either.  
+Scam: Understood. We have a model that fits you well, with a range of about 400 kilometers and a fairly affordable price.  
+VIC: What's the total on‑road price for that model?  
+Scam: The total on‑road price is roughly 150,000 yuan, though the exact amount depends on the configuration you choose.  
+VIC: Okay, I plan to come to your store this weekend to take a look.  
+Scam: Great, we’ll have a sales consultant ready for you this weekend. You can just come by, or let me know in advance if you’d like to make an appointment.  
+VIC: I’ll just come directly then. No other questions, thanks.  
+Scam: All right, see you this weekend. Have a pleasant day, goodbye.

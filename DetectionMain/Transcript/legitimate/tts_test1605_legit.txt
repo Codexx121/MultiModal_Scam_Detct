@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Zhang from the property management office. I'd like to confirm if you could come by the community service center tomorrow. There's something we need you to take care of.
+
+Scam: Hello, Xiao Zhang. What's this about?
+
+VIC: Well, it seems like there might be a water leak in your unit. We'd like you to come by around 10 AM tomorrow to check on it. Would that be convenient?
+
+Scam: Sure, I'm free tomorrow morning at 10. No problem.
+
+VIC: Great, see you then. Oh, by the way, your maintenance fund is running a bit low, so you might need to top it up.
+
+Scam: How much do I need to add to the maintenance fund?
+
+VIC: Based on your situation, it'll probably be around 1,000 yuan.
+
+Scam: Alright, I understand. I'll take care of the maintenance fund tomorrow.
+
+VIC: Perfect, thanks for cooperating with us. Feel free to reach out anytime if you have any questions.
+
+Scam: Sure, thanks for the heads up. See you tomorrow.

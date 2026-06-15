@@ -1,0 +1,12 @@
+VIC: Hello, this is customer service from Happy Takeaway. There's an issue with your order.
+Scam: An issue? What kind of issue?
+VIC: Yes, some items in your order cannot be delivered because the merchant is temporarily out of stock.
+Scam: What should I do? I've been waiting for a long time.
+VIC: We can cancel those items for you, or you can choose other items instead. Would that be okay?
+Scam: Then I'll choose something else. Do you have any recommendations?
+VIC: We have a few new items, like the Spicy Chicken Burger and the Garden Vegetable Salad. They're both quite popular.
+Scam: Then I'll have the Spicy Chicken Burger, same as the original combo.
+VIC: Alright, we've updated your order. It should arrive in about 30 minutes. Could you please confirm your delivery address?
+Scam: Same address as last time, no changes needed.
+VIC: Great, everything is confirmed. We'll deliver as soon as possible. Feel free to contact us if you have any questions.
+Scam: Okay, thanks for your help.

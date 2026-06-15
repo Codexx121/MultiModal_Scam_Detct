@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the neighborhood entrance and can't find the security guard.
+Scam: Hey, hello, hold on a second, let me check.
+VIC: Okay, I'll wait for you at the entrance.
+Scam: Come on in, is the entrance gate open?
+VIC: It's open, I'm coming in.
+Scam: Once you're inside, head toward the stainless steel door at the very back.
+VIC: The door at the very back, right?
+Scam: Yes, the door at the very back. Once you're up there, take the stairs on your left.
+VIC: Okay, I got it, thanks.
+Scam: No problem, be careful, let me know when you reach the second floor.

@@ -1,0 +1,11 @@
+VIC: Hello, this is a server from XYZ Restaurant. You booked a table for 7 p.m. tonight, correct?  
+Scam: Yes, I remember booking a table for tonight.  
+VIC: Great, we’ve got your reservation recorded. How many people will be joining you?  
+Scam: We’re four.  
+VIC: Four people. Do you have any special seating preferences, like a window seat or a quiet corner?  
+Scam: A quiet corner would be even better.  
+VIC: Got it, we’ll do our best to accommodate that. By the way, we’re running a special seafood promotion tonight—would you be interested?  
+Scam: Sounds good, could you tell us more?  
+VIC: Of course. Tonight we have fresh lobsters and scallops, plus a signature seafood platter, all made to order and very fresh.  
+Scam: That sounds great; we’ll definitely consider ordering some. Thanks for the recommendation.  
+VIC: You’re welcome. I hope you have a wonderful dining experience tonight. If there’s anything else you need, just let me know.

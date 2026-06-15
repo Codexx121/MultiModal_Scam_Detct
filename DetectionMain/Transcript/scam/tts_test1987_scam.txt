@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a customer service representative from a certain financial platform. You previously browsed loan products on our platform, and we now have a special loan offer to recommend to you. No collateral required, fast approval—are you interested in learning more?  
+Scam: Hmm, I don’t need that right now, thank you.  
+VIC: No problem, there’s no harm in learning a little. You never know when you might need it in the future. May I add you on WeChat so you can consult anytime?  
+Scam: Alright, go ahead.  
+VIC: Great, I’ll add you now. My WeChat ID is Li Hua Financial Advisor. If you have any other questions or need assistance, feel free to contact me. Have a pleasant day.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Also, to make it easier for you to see the details, I’ll send you a link. Click it to view the full loan information and application process, and you can apply online—very convenient.  
+Scam: Sure, I’ll take a look.  
+VIC: Excellent. If you have any questions, just reach out. Thanks again for your cooperation, and I wish you all the best. Goodbye.  
+Scam: Goodbye.

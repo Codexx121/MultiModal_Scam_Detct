@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. A client just inquired about the BMW 3 Series, and I'm transferring the client to you now.  
+Scam: Okay, thank you. I'll wait for the client's call.  
+VIC: The client is a bit busy at the moment, so there may be a short wait. Are you available?  
+Scam: No problem, I'm free right now. I'll wait for the client’s call.  
+VIC: Alright, I'll hang up for now. I'll transfer the client to you as soon as they're available.  
+Scam: Okay, thanks.  
+VIC: By the way, the client asked about the maintenance policy for the BMW 3 Series. Please make sure you have the materials ready.  
+Scam: Got it, I'll prepare the relevant information. Thanks for the reminder.  
+VIC: Great, keep your phone reachable. I'll transfer the client as soon as they're free.  
+Scam: Okay, thank you, I appreciate it.

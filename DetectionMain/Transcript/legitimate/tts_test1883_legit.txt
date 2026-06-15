@@ -1,0 +1,11 @@
+VIC: Hello, how are you?  
+Scam: Hello, how are you?  
+VIC: Hi, I’m a server at Huahua Restaurant. You dined with us before—do you have any suggestions or feedback about our dishes or service?  
+Scam: Oh, hello. I think your food is very tasty and the service is very attentive. I don’t have any special suggestions.  
+VIC: That’s great, thank you so much for your affirmation! We’re always committed to providing the best dining experience for our customers.  
+Scam: Yeah, it’s really good.  
+VIC: By the way, we’ve recently launched a few new dishes. Would you be interested in trying them?  
+Scam: Sounds good. I’ll give them a try next time I come.  
+VIC: That’s wonderful. If you need anything, just let me know and I’ll make arrangements for you.  
+Scam: Okay, thanks for the invitation. I’ll consider it. Goodbye!  
+VIC: You’re welcome. Looking forward to your visit. Goodbye!

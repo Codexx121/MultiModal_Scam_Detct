@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’ve been thinking about buying a new phone lately, but I’m not sure if you have any recommendations.
+Scam: Absolutely. We have several new models that offer great value. What do you mainly use your phone for?
+VIC: Mostly watching videos, playing games, and occasionally handling some work stuff.
+Scam: In that case, I’d recommend our latest flagship. It has excellent battery life, a superb display, and fast performance—perfect for your needs.
+VIC: Sounds good. How much does it cost?
+Scam: The price is 3,800 yuan. If you buy now, we’re running a promotion that includes a free pair of Bluetooth headphones.
+VIC: That’s a good deal. I’ll think about it. Do you offer installment payments?
+Scam: Yes, we do. We have several installment plans so you can choose the one that best fits your needs.
+VIC: Okay, thanks for the recommendation. I’ll consider it.
+Scam: You’re welcome. If you have any questions, feel free to ask anytime. Have a great day.

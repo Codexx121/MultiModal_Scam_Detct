@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the points mall customer service. You have a large amount of points in your account, and they will be cleared at midnight tonight. Did you know that?
+Scam: Oh, really? I didn't receive any SMS notification.
+VIC: Yes, you may have missed it. These points can be redeemed for many items, such as electronics, household goods, and they can also be used to offset cash.
+Scam: I see, I do need to check that. But do you have proof of these points?
+VIC: Of course, you can view the point details through our app. You currently have a total of 256,000 points, which can be exchanged for goods worth over 4,000 yuan.
+Scam: Okay, I'll go check it right away. What if I still have points left after redeeming a product?
+VIC: If you have remaining points after redemption, we can keep them for you until midnight tonight and even give you some extra after‑sale gifts, such as free return and exchange service.
+Scam: That’s great, I’ll check it immediately. Thanks for the reminder.
+VIC: You're welcome. Feel free to contact me with any questions. I hope you can use these points and enjoy more benefits.
+Scam: Okay, thanks again.

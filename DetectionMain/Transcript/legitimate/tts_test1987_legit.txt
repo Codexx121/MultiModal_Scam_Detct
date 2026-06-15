@@ -1,0 +1,12 @@
+VIC: Hello, I bought a kettle from your store earlier, and now there's a problem. Can I return or exchange it?  
+Scam: Hi, could you tell me exactly what the issue is?  
+VIC: When it heats, it sometimes trips the breaker. I suspect there's a wiring problem.  
+Scam: I see. When did you purchase it, and do you still have the receipt?  
+VIC: I bought it last month, and I still have the receipt.  
+Scam: Okay, according to our return and exchange policy, if the item shows non‑human damage within a month, you can apply for a return or exchange. Just send the receipt and the defective item back to us, and we’ll handle it.  
+VIC: Who will cover the shipping cost for the return?  
+Scam: If it’s a quality issue, we’ll cover the shipping. You can send it back via courier and remember to choose insured shipping.  
+VIC: Alright, after I ship it, how long will it take for you to process it?  
+Scam: Typically, once we receive the item, we’ll complete inspection and processing within three business days, then notify you of the result by text or phone.  
+VIC: Thank you for your help. I’ll send it back as soon as possible.  
+Scam: You’re welcome. If you have any other questions, feel free to contact us. Have a great day.

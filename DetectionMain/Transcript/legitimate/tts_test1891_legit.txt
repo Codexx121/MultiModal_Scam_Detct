@@ -1,0 +1,12 @@
+VIC: Hello, I'm a server at this restaurant. You booked a table for 6:30 tonight, right?  
+Scam: Yeah, that's right, I made the reservation.  
+VIC: Great. How many people will be dining with you?  
+Scam: We’re about five.  
+VIC: Five people—I'll reserve a window seat for you. It's a quieter spot.  
+Scam: Fantastic, thanks for arranging that.  
+VIC: No problem. Do you have any particular dishes in mind? Let me know ahead of time and I can help prepare.  
+Scam: Yes, I'd like to order your signature dish and the Sichuan pepper chicken.  
+VIC: Sure thing—I’ll have the chef ready it fresh. If you have any special requests, like taste preferences, just let me know.  
+Scam: Okay, one of our friends can’t eat spicy food, so please keep that in mind.  
+VIC: No worries, we’ll take care of it. See you at 6:30 tonight—hope you have a pleasant dining experience.  
+Scam: Thanks, see you tonight.

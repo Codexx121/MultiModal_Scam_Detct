@@ -1,0 +1,15 @@
+VIC: Hello, how are you?  
+Scam: Oh, hi.  
+VIC: I'm a Meituan customer service representative. I noticed you’ve been looking for a job on our platform recently, and I’d like to check in on your current situation.  
+Scam: Oh, hi. I’m still looking for work.  
+VIC: We have a delivery driver position available. Are you interested?  
+Scam: A delivery driver? What does that involve?  
+VIC: It’s basically delivering food to customers. You need to be able to ride a bike and use a navigation app.  
+Scam: I’ve never done that before. Will there be training?  
+VIC: No special training is required. We’ll give you some basic guidance, mainly to get familiar with the routes.  
+Scam: What’s the pay like?  
+VIC: We operate on a piece‑rate system—more work means more pay. On average, you can earn around six to seven thousand per month.  
+Scam: That sounds reasonable. I’ll think about it.  
+VIC: Great. If you’re interested, feel free to contact me anytime. My number is 555‑666‑777.  
+Scam: Okay, thanks. I’ll consider it. Goodbye.  
+VIC: You’re welcome. Wishing you all the best. Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Zhou. I'm looking to move recently, and I heard you have some properties available?
+Scam: Hello, Xiao Zhou. I'm the landlord, Old Li. Yes, we do have a few apartments available for rent. Would you like to learn more?
+VIC: Yes, I'd like to know about the rent and the details of the apartment.
+Scam: Sure. Our apartment is located in the southern part of the city with convenient transportation. There's a supermarket and a hospital nearby. The rent is 1,500 yuan per month, with one month's deposit and three months' rent paid upfront.
+VIC: That sounds good. How big is the apartment?
+Scam: The apartment is about 60 square meters, one bedroom and one living room, with a kitchen and a bathroom. It's fully furnished — you can move right in.
+VIC: Can I come take a look?
+Scam: Of course. When are you available? I'll arrange a time to show you around.
+VIC: I'm free this Saturday afternoon. Would that work?
+Scam: Saturday afternoon works. Let's set it for 3 PM. I'll wait for you at the entrance of the residential complex.
+VIC: Great, Saturday at 3 PM. I'll be there on time. Thank you!
+Scam: You're welcome. See you then.

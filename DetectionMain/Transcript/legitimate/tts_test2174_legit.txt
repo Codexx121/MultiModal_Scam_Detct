@@ -1,0 +1,11 @@
+VIC: Hello, I'm a server at the restaurant. You have a reservation for dinner today, at 4 p.m., right?
+Scam: Yes, that's correct, I have a 4 p.m. reservation.
+VIC: Okay, our restaurant is on the third floor of Guangming Plaza in the city center. You can come straight up when you arrive.
+Scam: Got it, I know the place. About how long will it take to get to the restaurant?
+VIC: If you leave now, it should take about twenty minutes.
+Scam: Then I'll leave around 3:30 p.m., and I should arrive on time.
+VIC: Great, we'll be waiting for you at the restaurant. Also, do you have any food allergies?
+Scam: I'm not allergic to any foods, but I prefer vegetarian dishes.
+VIC: Understood, we'll prepare some vegetarian options for you. If you have any other special requests, just let me know.
+Scam: Okay, thanks for the heads‑up. See you then.
+VIC: You're welcome. See you then. Have a smooth trip.

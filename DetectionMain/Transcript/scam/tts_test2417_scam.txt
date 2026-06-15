@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Agricultural Bank. We have a special promotion that can help you increase your credit card limit. Would you like to learn more?  
+Scam: Hi, increasing the limit sounds good. What exactly is it about?  
+VIC: We recently launched a new policy at our bank. If you click the link we provide and fill out the required information, we can quickly review and raise your credit card limit.  
+Scam: A link? How can I be sure that link is safe?  
+VIC: Rest assured, the link is our official one and is completely secure. If it’s inconvenient for you to click, you can also download our new app, which is easier to use and offers even more benefits.  
+Scam: Alright, I’ll give it a try. What’s the name of the app?  
+VIC: The app is called “Agricultural Bank Upgrade Assistant.” You can search for and download it from the app store. After downloading, enter your phone number and we’ll send you a verification code. Once verified, you can proceed.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great! If you encounter any problems during the process, feel free to contact our customer service. Enjoy using the app!  
+Scam: Thank you.

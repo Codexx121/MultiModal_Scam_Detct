@@ -1,0 +1,10 @@
+VIC: Hello, is your restaurant still open?  
+Scam: Hello, our restaurant is still open; it will close in forty minutes.  
+VIC: Okay, I'll be there in about twenty minutes. Do you still have any seats?  
+Scam: Yes, how many people are you? Do you need a reservation?  
+VIC: We are four people. Please reserve a window seat for us.  
+Scam: Sure, we’ve reserved a four‑person window seat for you. Just come in when you arrive.  
+VIC: That’s great, thank you very much.  
+Scam: You're welcome. We look forward to your visit.  
+VIC: By the way, I heard you have special dishes. Could you recommend something?  
+Scam: Our signature dishes are braised pork and steamed fish, both very popular. You might want to try them.

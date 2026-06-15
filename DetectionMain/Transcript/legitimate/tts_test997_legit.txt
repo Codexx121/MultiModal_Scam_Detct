@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'm at the train station. Can you come pick me up?
+Scam: Hi, Xiao Li. I'm at home right now. Take a taxi over and I'll send you the address.
+VIC: Okay, just send me the location and I'll hail a cab right away.
+Scam: Sure, I've already sent you a WeChat message. Take a look.
+VIC: Got it. How long will it take to get there by taxi?
+Scam: Depending on traffic, it should be about thirty minutes.
+VIC: Alright, I'm leaving now. I'll keep in touch on the way.
+Scam: Okay, drive safely. Call me when you arrive.
+VIC: Will do. Bye.
+Scam: Bye, stay safe on the road.

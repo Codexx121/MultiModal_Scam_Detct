@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, yes it is. Who am I speaking with?  
+VIC: I'm a client manager from Huitong Bank, surname Zhang. Our bank has just launched a very favorable loan service—wondering if you'd be interested in learning more?  
+Scam: A loan? I don't need one right now, thanks.  
+VIC: Oh, I see. But think about it—interest rates are extremely low right now, approval is fast, no collateral required, perfect for short‑term cash flow.  
+Scam: Hmm, sounds good, but I really don't have that need at the moment.  
+VIC: Understood. If you ever need it in the future, feel free to contact me. By the way, may I add you on WeChat? It’ll be more convenient.  
+Scam: Adding on WeChat is fine, but I'm not sure I'll need it right now.  
+VIC: No problem, just keep my WeChat and reach out when you need it. My WeChat ID is my phone number, 13700000000—please add me.  
+Scam: Okay, I'll add you.

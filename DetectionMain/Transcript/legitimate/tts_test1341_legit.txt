@@ -1,0 +1,8 @@
+VIC: Hey, are you here yet?
+Scam: Not yet. I just left home. I'm at the subway station right now.
+VIC: Oh, then hurry up and get here. I'll be waiting for you at the entrance of the library.
+Scam: Okay, I should be there in about ten minutes.
+VIC: Alright, call me when you arrive. I'll be waiting here.
+Scam: Okay, see you in a bit.
+VIC: See you soon. Be careful on the way.
+Scam: Got it. Stay safe on the road.

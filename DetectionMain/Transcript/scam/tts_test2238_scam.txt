@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming, a customer service manager from Guangfa Bank. Your information shows up here—do you have any recent cash flow needs?  
+Scam: Ah, not at the moment, thank you.  
+VIC: Let me tell you about a special opportunity we have: very low interest, only 8%, with fast approval and quick disbursement.  
+Scam: Sounds good, but I'm not sure if I need it.  
+VIC: You can take a look first; we also offer a free credit assessment so you can see your credit standing.  
+Scam: How do I apply for that assessment?  
+VIC: Just click the link I sent you and fill in some basic information; we'll provide you with a detailed credit report.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, the link has been sent to your phone—please check it. If you have any questions, feel free to contact me.  
+Scam: Alright, thanks.

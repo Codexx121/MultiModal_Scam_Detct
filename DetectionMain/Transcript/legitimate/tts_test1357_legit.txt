@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your haircut services.
+Scam: Hello, I'm a staff member at the barbershop. How can I help you?
+VIC: I'd like to make an appointment for a haircut. Do you have any openings today?
+Scam: Sure, we still have a few openings this afternoon. What time works best for you?
+VIC: I'm free around 3:30 PM. Would that work?
+Scam: 3:30 works fine. However, we'd suggest arriving about ten minutes early so we can prepare for you.
+VIC: Alright, I'll be there on time. By the way, do you have any barbers you'd especially recommend?
+Scam: We have a senior barber named Xiao Zhang here. He's very skilled and comes highly recommended by many customers. Would you like to book an appointment with him?
+VIC: Then I'll book with Master Xiao Zhang. Hearing that makes me feel much more at ease.
+Scam: Great, your appointment is all set. 3:30 PM with Master Xiao Zhang. Please make sure to arrive on time.

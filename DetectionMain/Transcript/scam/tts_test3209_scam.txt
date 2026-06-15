@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: I'm Xiao Li, working at China CITIC Bank. I have a loan product that would be perfect for you and I'd like to introduce it. Are you interested in learning more?  
+Scam: A loan? I have enough funds right now, so I don't need one.  
+VIC: I see. But our product isn’t just about cash flow; we also offer investment and wealth‑management services that can help you grow your assets.  
+Scam: Investment and wealth management sound good. What exactly do you offer?  
+VIC: We have a very safe investment platform with high returns and very low risk. All you need to do is download our app, register, and you can start investing right away.  
+Scam: Download the app? How do I do that?  
+VIC: It’s very simple. I can send you a link; just click it and you’ll be able to download directly.  
+Scam: Okay, I’ll give it a try.

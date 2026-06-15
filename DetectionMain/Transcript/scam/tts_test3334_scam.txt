@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who am I speaking with?  
+VIC: I'm a customer service representative from SpeedLoan Finance. We noticed your credit record has been excellent lately, so we'd like to recommend our unsecured loan service to you.  
+Scam: Oh, really?  
+VIC: Yes, our loan rates are very favorable. Just fill out a simple application form and we can approve it quickly.  
+Scam: How do I fill out the application form?  
+VIC: You can click our link or download our app and enter the required information; we'll process it as soon as possible.  
+Scam: Are the link and app safe?  
+VIC: Absolutely. Our platform has undergone strict certification, so you can use it with confidence.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, feel free to contact me if you have any questions. Wish you a smooth application!

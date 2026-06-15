@@ -1,0 +1,2 @@
+VIC: Hello, this is the bank's customer service center. We have detected suspicious transactions on your account. Have you made any international transfers recently?
+Scam: Oh really? I haven't done any international transfers lately. Could someone have used my card? What should I do?

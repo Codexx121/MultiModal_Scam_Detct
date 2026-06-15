@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Have you arrived at the location?
+Scam: I just got here. Is this ZTO Express?
+VIC: Yes, this whole row is ZTO.
+Scam: I'm outside. Do you see my car?
+VIC: I see it. Your car is parked at the entrance.
+Scam: Okay, I'll be right over.
+VIC: Be careful, the road here is a bit narrow.
+Scam: Got it, thanks.

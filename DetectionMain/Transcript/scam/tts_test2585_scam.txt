@@ -1,0 +1,10 @@
+VIC: Hello, hello, this is Zhang Wei, a client manager from the Tianhe branch of the Agricultural Bank of China. Are you Li Hua?  
+Scam: Yes, hello. How can you help me?  
+VIC: We recently launched a special loan program, mainly for customers who own property. If you’re interested, you can learn more first.  
+Scam: A loan program? I do have some funding needs lately. Could you explain in detail?  
+VIC: Of course. This program is called “Owner Loan.” It can grant up to 500,000 yuan, with simple procedures and fast approval.  
+Scam: Sounds good. What do I need to do?  
+VIC: All you need to do is provide a copy of your property certificate and other relevant documents, then fill out an application form. To make it easier for you, I can send you a link; just click it and you can apply online directly.  
+Scam: That’s convenient. I’ll give it a try. Send me the link.  
+VIC: Sure, I’ll send it to you right away. Also, to protect your interests, we recommend that you download our official app to complete the process, which can avoid unnecessary trouble.  
+Scam: Okay, I’ll download it later. Thank you for your help.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Huahua Home Appliances customer service. Is there a problem with the air purifier you purchased earlier? We received your feedback that the machine is noisy, and we’d like to understand the specifics.  
+Scam: Uh, yes, the machine is indeed noisy. I’m not sure if that’s normal.  
+VIC: We’ve had similar reports from other users. Most of the time it’s due to a clogged filter or loose internal parts. You could first check whether the filter is clean; if the noise persists, we can arrange a technician to visit.  
+Scam: Okay, I’ll check the filter myself first. If it still doesn’t work, I’ll contact you again.  
+VIC: Sure. If you need help, feel free to reach out. Also, we have a customer care promotion: users who purchase can receive a free professional cleaning service. Are you interested?  
+Scam: That sounds good. Can I participate?  
+VIC: Of course. Just book an appointment through our app, and we’ll schedule a visit.  
+Scam: Alright, I’ll book it on the app later. Thanks for your help.  
+VIC: You’re welcome. If you have any questions, feel free to ask. Have a great day, goodbye.  
+Scam: Goodbye.

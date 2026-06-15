@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang, a client manager at Guangzhou Bank. Our bank has recently launched a preferential loan policy for small and micro enterprises. I wonder if you're interested in learning more about it?  
+Scam: Hello, I'm a bit short on cash right now and could use some financing. Could you tell me the details?  
+VIC: Of course. This loan product has low interest, simple procedures, and fast disbursement, making it ideal for situations like yours where you need funds urgently. If you're interested, you can click the link I sent you to apply online directly.  
+Scam: How can I know that the link is safe?  
+VIC: Rest assured, all our bank's links are securely encrypted, so there’s no problem. To make it easier for you, I've also prepared a QR code; just scan it to go straight to the application page. It's very simple to use.  
+Scam: Alright, I'll give it a try.  
+VIC: Great. After you scan the code, if you have any questions, feel free to contact me. Also, to thank you for using our service, once your application is successful you'll receive a small gift—we hope you’ll like it.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Wish you a smooth application, and contact me anytime if you need anything. Goodbye!  
+Scam: Goodbye, thank you.

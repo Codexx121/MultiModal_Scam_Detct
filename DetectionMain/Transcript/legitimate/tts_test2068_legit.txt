@@ -1,0 +1,8 @@
+VIC: Hello, this is Xiao Zhang. My friend said you do computer repairs here?  
+Scam: Yes, I'm the computer repair technician here. What seems to be the problem?  
+VIC: My computer won't start; the screen stays black. Can you take a look?  
+Scam: Sure, bring the computer over and I'll check it.  
+VIC: Okay, I'll be there in about half an hour—at the place on Guangming Road, right?  
+Scam: That's right, No. 23 Guangming Road. If you can't find it, just give me a call.  
+VIC: Got it, I'll contact you then. Thanks.  
+Scam: You're welcome. Come by whenever you're ready and I'll take care of it.

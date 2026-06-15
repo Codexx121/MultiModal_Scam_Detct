@@ -1,0 +1,10 @@
+VIC: Hello, this is Shenzhen Bank. I'm client manager Li Ming.  
+Scam: Hello, what's going on?  
+VIC: Based on the information you provided, we think you might need some working capital. We have a new product with very favorable rates.  
+Scam: Oh, really? I do need some funds recently.  
+VIC: Great! I can recommend a link for you. Just click it, fill in your personal information, and you can apply quickly.  
+Scam: I see. How do I know that link is safe?  
+VIC: We are a legitimate financial institution, and the link is absolutely secure. If you have any questions after clicking, you can contact me at any time.  
+Scam: Okay, I'll give it a try.  
+VIC: Alright, just hold on a moment. I'll send it to you right away.  
+Scam: Thank you.

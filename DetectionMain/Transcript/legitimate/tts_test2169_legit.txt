@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: Hello, can you hear me? What's up?  
+VIC: I'm a customer service representative from Some Delivery Service. I noticed that you've been ordering a lot from our platform lately, and I'd like to hear any suggestions or feedback you might have about our service.  
+Scam: Oh, I see. I think your service is pretty good—delivery is fast, and I don't have any major complaints.  
+VIC: Thank you for the positive feedback; we'll keep working hard. By the way, have you recently had a delivery person you were especially satisfied or dissatisfied with?  
+Scam: I haven't had any major complaints, but there was one delivery person who was very friendly and delivered the food very quickly.  
+VIC: That's great to hear. Do you know his name or employee number? We can give him a shout‑out.  
+Scam: Let me check—his name is Li Shifu, and his employee number is 12345.  
+VIC: Got it, we'll note that and forward it to the relevant department. Is there anything else I can help you with?  
+Scam: Not at the moment, thanks for your service.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the bank's customer service center. I'm the service manager. We have a special promotion right now that you might be interested in.  
+Scam: What promotion?  
+VIC: We have an unsecured loan program. If you meet the criteria, you can apply for a 500,000 backup fund with a very low interest rate.  
+Scam: Really? How do I apply?  
+VIC: It's very simple. Just download our official app, fill in some basic information, and a dedicated representative will contact you.  
+Scam: Download the app? Is it safe?  
+VIC: Of course, it's safe. Our app is officially certified, so you have nothing to worry about.  
+Scam: What documents do I need to provide?  
+VIC: You only need to provide your ID and bank statements. Our system will automatically review them. Once approved, we’ll disburse the funds within 24 hours.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, if you have any questions after downloading the app, you can contact me. My phone number is 12345678901.

@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: I'm Manager Zhang from the Credit Department of Shanghai Bank. For our premium customers, we have a special backup loan product with an annual interest rate of only 3%. Would you be interested in learning more?  
+Scam: I actually need some cash flow right now. Could you give me the details?  
+VIC: Certainly. This backup loan is perfect for short‑term funding needs, with interest paid first and principal later—very flexible. All you need to do is download our bank’s official app, register, and you can apply.  
+Scam: Download the app? I'm worried about security.  
+VIC: Rest assured, we’re a legitimate bank and the app is from the official channel, completely safe. If you can’t download it, I can send you a link—you just click it to reach our application page.  
+Scam: Alright, then send me the link.  
+VIC: Sure, I’ll send it right away. Please open it on a secure network to avoid any personal data leakage.  
+Scam: Okay, thanks.

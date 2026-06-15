@@ -1,0 +1,10 @@
+VIC: Hello, is this Zhang Wei?  
+Scam: Yes, who is this?  
+VIC: I'm Xiao Li, a customer service representative from Industrial and Commercial Bank of China. We’ve noticed some unusual activity on your account and need you to verify it.  
+Scam: What kind of unusual activity?  
+VIC: Your account appears to have been compromised. To protect your funds, we need your ID number and bank card number for verification.  
+Scam: Really? What should I do?  
+VIC: Yes, it’s very important. Please click the link I sent you and fill in the required information; we’ll handle it immediately.  
+Scam: Okay, I’ll do it right now.  
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact me.  
+Scam: Alright, thanks.

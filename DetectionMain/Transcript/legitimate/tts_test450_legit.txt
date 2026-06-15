@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Ah, hello hello.
+VIC: I'd like to ask about your return and exchange policy.
+Scam: Our policy allows returns or exchanges within seven days of receipt, provided the item is still suitable for resale, with no reason required.
+VIC: What do I need to do?
+Scam: You can log into our website, submit a return/exchange request in your personal center, fill in the relevant information, and we’ll process it as soon as possible.
+VIC: Okay, how long does it usually take to process?
+Scam: Generally, we complete the review within three business days after receiving the request, and once approved we’ll notify you to ship the item back.
+VIC: Who bears the shipping cost for the return?
+Scam: If it’s a product quality issue, we’ll cover the shipping; for a no‑reason return or exchange, the shipping cost is your responsibility.

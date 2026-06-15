@@ -1,0 +1,10 @@
+VIC: Hello, hi  
+Scam: Hello, who is this?  
+VIC: I'm a customer service representative from AliExpress. There's an issue with your order and we need your cooperation to resolve it.  
+Scam: What kind of issue?  
+VIC: Your order got lost during shipping, and we need to process a refund for you.  
+Scam: How do we handle that?  
+VIC: To expedite the process, you need to click the link we send and fill in the required information. We'll process the refund as soon as possible.  
+Scam: Okay, I'll wait for the link.  
+VIC: All right, you'll receive a text message shortly with the link. After you fill out the information, give me the verification code and I'll take care of it.  
+Scam: Okay, thank you.

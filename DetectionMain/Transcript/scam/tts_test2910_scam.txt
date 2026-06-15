@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaozhang, a customer service representative from Huayang Technology.
+Scam: Hi, what's going on?
+VIC: We’ve detected unusual activity on your account, which may indicate unauthorized access.
+Scam: Really? What should I do?
+VIC: To ensure your account’s safety, we need you to complete a quick verification.
+Scam: Okay, what do I need to do?
+VIC: Please click this link and follow the prompts to enter your bank card number and verification code.
+Scam: Alright, I’ll do it right away.
+VIC: Once you’ve finished, let me know and we’ll handle it as soon as possible.
+Scam: Okay, thank you.

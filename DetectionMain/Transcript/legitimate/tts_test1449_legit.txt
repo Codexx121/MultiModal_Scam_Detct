@@ -1,0 +1,10 @@
+VIC: Hello, your takeout is here. I'm waiting for you at the factory gate.
+Scam: Hold on, I'll be right down.
+VIC: Sure, no rush, I'll wait for you here.
+Scam: Could you leave the takeout on the table by the door? I'm in the middle of something.
+VIC: Sure, I'll leave it there. Come get it as soon as you can.
+Scam: Okay, thanks.
+VIC: No problem. Just be careful not to forget to pick it up.
+Scam: Got it, thanks for the reminder.
+VIC: Hurry up and get it, the food won't taste good if it gets cold.
+Scam: Okay, okay, I'm heading there now.

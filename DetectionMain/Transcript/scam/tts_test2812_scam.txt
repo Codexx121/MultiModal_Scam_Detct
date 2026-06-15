@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Jiang?
+Scam: Yes, who are you?
+VIC: I’m a customer service representative from Suning.com. We’ve noticed a small issue with the air conditioner you recently purchased and need to address it for you.
+Scam: Oh, what’s the problem?
+VIC: Your air conditioner may have a minor fault. For your safety, we need to process a return and refund for you.
+Scam: Okay, what do I need to do?
+VIC: Please click on this link and fill out the refund information; we’ll process it as soon as possible.
+Scam: Alright, I’ll fill it out right away.
+VIC: Also, please provide your bank card number so we can return the funds to your account.
+Scam: Sure, my card number is 6222 0800 1234 5678.
+VIC: Thank you. We’ll process it promptly, and you’ll receive the refund shortly. If you have any other questions, feel free to contact us.

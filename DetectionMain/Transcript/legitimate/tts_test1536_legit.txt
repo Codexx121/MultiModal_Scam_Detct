@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, I'm at the Sigongli bus stop. Are you here yet?
+VIC: I just got here. Are you waiting at the platform?
+Scam: Yes, I'm at the platform. Can you see me?
+VIC: I see you. I'm wearing a blue top. What about you?
+Scam: I'm wearing a black jacket, standing next to the billboard.
+VIC: Okay, I'll be right there.
+Scam: Okay, be careful when you come over. There's a lot of traffic on the road.
+VIC: Got it. You stay safe too.
+Scam: Thanks. See you in a bit.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'd like to know more about the phone you mentioned last time.
+Scam: Hello, Xiao Li, I'm customer service Xiao Wang. What specific aspects of the phone would you like to know about?
+VIC: Mainly its battery life and the camera's image quality.
+Scam: This phone comes with a large-capacity battery. Under normal use, it can last two days on a single charge. The camera is a quad-lens rear setup with very high resolution, producing very clear photos.
+VIC: That sounds good. What's the price?
+Scam: The current price is two thousand nine hundred and ninety-nine yuan. There's also a promotional offer right now — you can get an extended one-year warranty with your purchase.
+VIC: Wow, that's quite an attractive offer. But I'm a bit short on cash lately. Can I pay in installments?
+Scam: Of course. We support multiple installment payment options. You can choose a payment plan that suits you.
+VIC: That's great. I'd like to know more about the specific installment plans.
+Scam: Sure. You can select an installment plan through our online platform. We offer installment options ranging from three to twelve months, with very low processing fees.

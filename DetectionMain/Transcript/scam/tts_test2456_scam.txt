@@ -1,0 +1,10 @@
+VIC: Hello, is this Miss Zhang?
+Scam: Hello, this is Miss Zhang. May I ask who you are?
+VIC: I’m a customer service representative from Industrial and Commercial Bank. You have an opportunity to apply for a fund. Would you like to learn more?
+Scam: Sure, what kind of fund is it?
+VIC: It’s a low‑interest loan program that doesn’t require collateral and has a fast approval process. Do you need any funds in the near future?
+Scam: I do have a bit of a need right now. Could you give me more details?
+VIC: Of course. To make it easier for you, you can download our app, where you can apply directly—very convenient.
+Scam: Download an app? Is it safe?
+VIC: Absolutely safe. We’re a legitimate bank, so you can use it with confidence. After downloading, enter the invitation code 168 to enjoy additional benefits.
+Scam: Okay, I’ll give it a try. Thank you.

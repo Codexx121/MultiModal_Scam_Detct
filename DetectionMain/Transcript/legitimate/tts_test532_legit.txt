@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if your restaurant has any vegetarian dishes.  
+Scam: Hello, we have a variety of vegetarian options, including stir-fried seasonal vegetables, a vegetarian salad, and vegetarian spring rolls. Are you interested in any of these?  
+VIC: Hmm, I'm interested in the stir-fried seasonal vegetables. Could you tell me the price?  
+Scam: The stir-fried seasonal vegetables are 35 yuan. If you’d like, I can make a reservation for you.  
+VIC: Okay, I'd like to reserve a table for about two people. Is tomorrow night at 7 p.m. available?  
+Scam: Yes, we have a table reserved for you at 7 p.m. tomorrow. May I have the name for the reservation?  
+VIC: The reservation name is Li Wenboyuan.  
+Scam: All right, Mr. Li Wenboyuan, we’ll have a table ready for you tomorrow at 7 p.m. Is there anything else you’d like to ask?  
+VIC: No, that's all, thank you.  
+Scam: You're welcome. We look forward to your visit. Goodbye.

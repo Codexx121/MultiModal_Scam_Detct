@@ -1,0 +1,13 @@
+VIC: Hello, this is the customer service center of XX Bank. I'm customer service representative Xiao Li. We have found that your account may have a security risk, and to ensure the safety of your funds we need to place a temporary protection on your account. Could you please provide your ID number so we can verify your identity?
+
+Scam: Hello, Xiao Li. This is Boss Zhang. Your bank suddenly called me saying there’s a security risk with my account—what’s going on? I’ve never heard of this before. How did you discover it?
+
+VIC: Mr. Zhang, our system detected abnormal transaction activity on your account this morning. Although the transaction was blocked by our risk control system, we need to conduct further security verification immediately to protect your funds. Have you performed any unusual actions recently?
+
+Scam: Oh, I see. I did make an online banking transfer recently, but nothing else. What exactly was the abnormal transaction you’re referring to? What do you need me to do?
+
+VIC: Understood, Mr. Zhang. We have recorded the information you provided. To ensure your account’s safety, we need you to give us your ID number for identity verification. In addition, if possible, please provide the details of your most recent transaction so we can verify the situation more quickly.
+
+Scam: I get it. But I’ve never encountered this before. Do you have any other way to confirm my identity? Providing my ID number and transaction details feels a bit unsafe. Is there another method for verification?
+
+VIC: Mr. Zhang, I understand your concerns. To simplify the process, we can use an alternative method. Please provide the mobile phone number you have on file with our bank, and we will send you a verification code. Once you receive the code, tell me what it is, and we can confirm your identity. Does that work for you?

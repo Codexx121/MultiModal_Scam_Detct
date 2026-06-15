@@ -1,0 +1,13 @@
+VIC: Hello?
+Scam: Oh, hello.
+VIC: May I ask if I'm speaking to Mr. Li?
+Scam: Yes, that's me.
+VIC: I'm a customer service representative from Lvyuan Appliances. I saw you inquired about air purifiers on our website. Is now a good time to go over the details?
+Scam: Hmm, I'm okay now, go ahead.
+VIC: Our latest air purifier uses HEPA high‑efficiency filtration, which can effectively remove bacteria, viruses, and PM2.5 particles from the air—perfect for home use.
+Scam: Sounds good. What’s the price?
+VIC: It’s priced at 2,800 yuan, and we’re currently running a promotion with a 10% discount.
+Scam: A 10% discount? If I order now, can it be shipped right away?
+VIC: Yes, we offer next‑day delivery nationwide. Once you place the order, we’ll arrange shipment as soon as possible.
+Scam: Great, I’ll place an order and give it a try. Thanks for the detailed introduction.
+VIC: You’re welcome. If you have any other questions, feel free to reach out. Have a great day, goodbye!

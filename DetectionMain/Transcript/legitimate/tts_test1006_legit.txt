@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: I can hear you. Hello, what's up?
+VIC: It's Xiao Ming, an old friend of yours. How have you been lately?
+Scam: I'm doing okay, just pretty busy with work. How about you?
+VIC: Same here. I've been preparing for a new project recently. By the way, are you free this weekend? Want to hang out?
+Scam: I do have some time on the weekend. What's the plan?
+VIC: How about that new BBQ place that just opened? I heard the food is really good.
+Scam: Sounds great. What time should we go?
+VIC: Let's set it at 5 PM then. I'll make a reservation.
+Scam: Alright, see you at five. I'll get in touch with you then.

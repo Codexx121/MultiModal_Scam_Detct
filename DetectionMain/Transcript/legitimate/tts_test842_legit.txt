@@ -1,0 +1,10 @@
+VIC: Hey, hi, I'm Xiao Zhang. The weather is nice today, want to go out?
+Scam: Hi, Xiao Zhang, I'm about to head out. Any good places you recommend?
+VIC: We could go to the park; the flowers over there are blooming, very pretty.
+Scam: Good idea. Are there any food stalls in the park? I haven't had lunch yet.
+VIC: Yes, there are a few snack stalls right next to the park. We can try them.
+Scam: That's great, I'm starving. What time should we meet at the park entrance?
+VIC: Let's meet at the park entrance at 1:30. Don't forget to bring water.
+Scam: Okay, I'll be there on time. You should get there early too.
+VIC: Alright, see you later.
+Scam: See you soon, be careful on the way.

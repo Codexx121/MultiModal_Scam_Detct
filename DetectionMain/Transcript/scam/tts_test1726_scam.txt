@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, this is a customer service representative from SF Express. It looks like one of your packages may have been lost, and we need to verify some information with you.  
+Scam: Oh, really?  
+VIC: Yes. To ensure the package can be delivered safely, we need you to provide the recipient’s name and contact details.  
+Scam: My name is Li Hua, and the phone number is 13800000000.  
+VIC: Thank you, Mr. Li. We’ve recorded that. Also, for your convenience, you can download our official app to check the status of your shipment in detail.  
+Scam: Okay, I’ll download it.  
+VIC: After you download it, register and enter the verification code 13800000000, and you’ll be able to check the status directly.  
+Scam: Got it, thanks.

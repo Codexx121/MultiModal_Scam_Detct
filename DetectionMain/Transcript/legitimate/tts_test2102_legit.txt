@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hey, hello.
+VIC: Are you at home?
+Scam: Yeah, just got home. Anything up to you?
+VIC: I wanted to ask if there are any problems with the drainage system in your house?
+Scam: Drainage? Hmm, no issues. Everything's fine.
+VIC: That's great. I've been looking for a place to rent, and I heard you have something available here.
+Scam: Yes, we have a one‑bedroom apartment for rent, and the conditions are pretty good.
+VIC: Could I take a look?
+Scam: Of course. When would be convenient for you?
+VIC: Is 3 p.m. tomorrow afternoon okay?
+Scam: 3 p.m. tomorrow works. The address is 23 Happiness Road. When you come, remember to bring your ID.
+VIC: Okay, thanks. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

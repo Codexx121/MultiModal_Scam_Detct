@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to ask if you sell iPhones here.  
+Scam: Yes, we have the latest iPhones. Which model are you interested in?  
+VIC: I'd like to see the iPhone 12. What colors are available?  
+Scam: The iPhone 12 comes in black, white, red, and blue. Which one do you prefer?  
+VIC: Blue sounds good. How much does it cost?  
+Scam: The blue iPhone 12 is priced at 6,800 yuan, and you can also take advantage of our installment plan.  
+VIC: Are there any requirements for the installment plan?  
+Scam: You need to provide a valid ID and have a good credit history. If you meet the criteria, we can process it right away.

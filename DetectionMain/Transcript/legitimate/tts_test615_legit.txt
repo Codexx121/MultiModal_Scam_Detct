@@ -1,0 +1,14 @@
+VIC: Hello, I’d like to ask if your restaurant has a kids’ menu.  
+Scam: Hello, we do have a kids’ menu. All the dishes that children love are included. Which ones would you like to know about?  
+VIC: I’m asking whether the menu has specific pictures and descriptions.  
+Scam: Yes, the menu includes detailed pictures and descriptions. Every kids’ dish has an explanation and nutritional information. You can look at the menu first, and I’ll be happy to answer any questions.  
+VIC: How can I get your menu?  
+Scam: You can download the electronic menu from our official website or mobile app, or you can come to the restaurant and our staff will give you a detailed introduction.  
+VIC: What are your current opening hours?  
+Scam: We’re open from 10 a.m. to 10 p.m. on weekdays, and on weekends we stay open until 11 p.m.  
+VIC: Okay, I’ll probably come tomorrow afternoon. Do you have private rooms?  
+Scam: Yes, we have private rooms of various sizes. You can book in advance, and then you can use it immediately upon arrival.  
+VIC: I’d like to book a small room for four people at 3 p.m. tomorrow. Is that possible?  
+Scam: Sure, I’ll book it for you right now. Please remember to bring the phone number you used for the reservation so we can verify it.  
+VIC: Thank you for your help.  
+Scam: You’re welcome. We look forward to your visit. Have a wonderful day, goodbye.

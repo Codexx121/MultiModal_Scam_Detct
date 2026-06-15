@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your housekeeping services—what exactly do you offer?
+Scam: We provide daily cleaning, appliance cleaning, moving services, and more. Which one are you interested in?
+VIC: I'm planning a big clean‑up this weekend. Can you come to my place?
+Scam: Of course. We offer on‑site service. You can choose a one‑time service or a regular schedule.
+VIC: How far in advance do I need to book a one‑time service?
+Scam: Usually booking a day ahead is fine. But weekends are our peak time, so we recommend booking two days in advance to secure a slot.
+VIC: Okay, can I book Saturday morning at 10 a.m.?
+Scam: Yes, that time works. We'll dispatch a staff member to your home on time.

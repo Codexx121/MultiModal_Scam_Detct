@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. Our air conditioner is broken and I'd like to inquire about repair services.  
+Scam: Hello, Xiao Ming, I'm Xiao Wang from the service center. Could you tell me exactly what's wrong?  
+VIC: The AC turns on but doesn't cool, and there's no airflow.  
+Scam: I see. That could be low refrigerant or a fan issue, so we’ll need to come out and check it.  
+VIC: Okay, when can you come the soonest?  
+Scam: We can schedule a visit between 2 p.m. and 4 p.m. today. Does that work for you?  
+VIC: That works. Someone will be home, so please bring your tools when you arrive.  
+Scam: No worries, we’ll have all the necessary tools ready and will call you before we get there.  
+VIC: Great, thank you. My address is 100 Happy Road.  
+Scam: Got it—100 Happy Road. See you this afternoon.

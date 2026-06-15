@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming. I bought a coffee machine from your store yesterday and it seems to have an issue. I'd like to inquire about it.  
+Scam: Hello, Li Ming, this is customer service representative Xiao Wang. Could you tell me what the specific problem is?  
+VIC: When I turn on the coffee machine, the water in the tank isn't heating up, and coffee can't be brewed.  
+Scam: This might be due to the water tank not being installed correctly or a fault with the heating element. Could you check if the water tank is properly installed?  
+VIC: I've already checked, and the water tank is installed correctly.  
+Scam: Then it's likely an issue with the heating element. For your safety, I recommend bringing the coffee machine back to our store for inspection.  
+VIC: Okay, when can I come by?  
+Scam: Are you available this afternoon? We can reserve a service appointment for you.  
+VIC: Would 4 PM work?  
+Scam: 4 PM is fine. Just come directly to our store then. The address is 100 Happiness Road.

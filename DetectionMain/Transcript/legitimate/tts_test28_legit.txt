@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'd like to ask about the computer configurations and prices you offer.  
+Scam: Hi, Xiao Li. I'm customer service rep Xiao Zhang. We have a variety of computer configurations. Could you tell me roughly what kind of specs you need?  
+VIC: I mainly use it for graphic design, so I’d like a higher-end configuration.  
+Scam: Understood. We have a model equipped with the latest processor and a professional graphics card—perfect for graphic design—and it’s priced at about 12,000 yuan.  
+VIC: That price sounds good. What’s your warranty policy?  
+Scam: We offer a two‑year nationwide service plan. If you encounter any issues during use, you can contact us for free repairs.  
+VIC: Great. I’d like to come by this weekend to take a closer look. Are you open on Saturdays and Sundays?  
+Scam: Of course. We’re open on both Saturdays and Sundays. You can pick a convenient time to visit.  
+VIC: I’ll come Saturday afternoon at 3 p.m. See you then.  
+Scam: Okay, we’ll see you Saturday at 3 p.m. at the store. Goodbye!

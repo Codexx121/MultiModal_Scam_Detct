@@ -1,0 +1,9 @@
+VIC: Hello, I'm Xiao Wang. It's the weekend, and I'd like to take you to a newly opened restaurant. I wonder if you're free?  
+Scam: Hi Xiao Wang, I'm free today. I've heard the food at that restaurant is good, and I'd like to try it.  
+VIC: Great, the restaurant is called Taste Exploration, located in the food plaza downtown. Do you know how to get there?  
+Scam: I have a rough idea of the location, but you should lead the way. I'm not familiar with new places.  
+VIC: Okay, let's meet at the entrance of the food plaza at 2 p.m. this afternoon. How does that sound?  
+Scam: Sounds good, see you at 2. If you arrive a bit early, you could check if there's a line.  
+VIC: No problem, I'll be there fifteen minutes early. If I see you arrive first, I'll give you a call.  
+Scam: Alright, see you then. Looking forward to this food adventure.  
+VIC: Me too. See you then.

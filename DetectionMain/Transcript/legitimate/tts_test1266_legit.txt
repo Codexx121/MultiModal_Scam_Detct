@@ -1,0 +1,10 @@
+VIC: Hello, I'm at your front door. Would it be convenient for you to open it?
+Scam: Hello, I'll be right down. Did you come in a white car?
+VIC: Yes, a small white sedan, parked by the roadside.
+Scam: I see it. Wait for me two minutes, I'll be right there.
+VIC: Alright, thank you.
+Scam: You're welcome, just wait a moment.
+VIC: Mm, when you come down, remember to press the doorbell. The building entrance is locked.
+Scam: Got it, I'll press the bell for unit 204.
+VIC: Yes, unit 204. Give me a call when you arrive.
+Scam: Alright, I'll contact you when I get there.

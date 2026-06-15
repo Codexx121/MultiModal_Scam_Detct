@@ -1,0 +1,12 @@
+VIC: Hello, I saw a washing machine on your store's website and I'd like to know more about it.
+Scam: Hello, thank you for reaching out. Which washing machine are you interested in?
+VIC: It's the latest energy-saving model. The page mentions it has a smart wash feature.
+Scam: That's right. The one you're referring to is one of our bestsellers. It does indeed have a smart wash function that automatically adjusts water volume and wash time based on the weight and dirt level of the laundry.
+VIC: What's the price of this washing machine?
+Scam: This washing machine is priced at three thousand five hundred yuan, and if you purchase now, you can also enjoy a one-hundred-yuan discount coupon.
+VIC: Hmm, that sounds good. Do you offer home delivery and installation?
+Scam: Of course. We provide free delivery and installation to your home. You just need to let us know a time that works for you.
+VIC: I'll be home tomorrow at 4 PM. Would that work?
+Scam: No problem. We'll arrive right at 4 PM tomorrow. Just have your delivery address and contact information ready.
+VIC: Alright, thank you. I'll see you tomorrow then.
+Scam: You're welcome. Have a great day, and see you tomorrow.

@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if your restaurant serves roast duck?
+Scam: Hello, we do have roast duck here. It's one of our signature dishes.
+VIC: What's the price?
+Scam: The roast duck is 108 yuan per serving, and the portion is quite generous.
+VIC: Great, I'd like to make a reservation for tonight. Is that possible?
+Scam: Of course. How many people would you like to reserve for?
+VIC: Two people.
+Scam: Alright, a table for two has been reserved for you. What time will you be arriving this evening?
+VIC: Around 7 PM.
+Scam: Perfect, 7 PM. We'll have everything ready for you. Is there anything else you'd like us to prepare in advance?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. We look forward to seeing you!

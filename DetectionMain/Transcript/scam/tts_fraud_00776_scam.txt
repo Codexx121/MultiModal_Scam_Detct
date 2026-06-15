@@ -1,0 +1,7 @@
+VIC: Hello, this is the customer service center of XX Bank, and I am Xiao Li. We have detected abnormal activity on your account and need your cooperation for identity verification to ensure the safety of your funds. Could you please provide your name and ID number?
+
+Scam: Sure, thank you for the reminder. My name is Zhang Li, and my ID number is 110101196501012345. Is there any other information you need from me?
+
+VIC: Thank you for your cooperation, Ms. Zhang. We will address your account security issue immediately. If we need anything further, we will contact you again. Have a pleasant day!
+
+Scam: Thank you, Xiao Li. Your bank’s service is truly thorough; I feel at ease now. Goodbye.

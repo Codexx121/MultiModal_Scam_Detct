@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hmm, yes, this is me. Hello.  
+VIC: Mr. Li, I’m Zhang Wei, a loan manager at the Rural Commercial Bank. We’ve just launched a very favorable loan program and I wanted to see if you have any funding needs.  
+Scam: Oh, a loan—actually I do have a bit of cash flow need right now.  
+VIC: That’s great! Our loan program is perfect for you: low interest, fast approval, and no collateral required. All you need to do is download our app, fill in some basic information, and you can apply for the loan quickly.  
+Scam: Download an app? How do I know this app is safe?  
+VIC: Rest assured, our app is officially certified and absolutely secure. You can download it from this link: (simulated call scenario, no actual link provided). I guarantee that if you follow the steps, you’ll get the loan in no time.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent! If you have any questions after downloading, feel free to contact me. Here’s my WeChat: (simulated call scenario, no actual WeChat provided). I’ll help you with everything.  
+Scam: Thank you. I’ll download it right away.

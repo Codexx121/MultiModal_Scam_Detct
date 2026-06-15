@@ -1,0 +1,10 @@
+VIC: Hello, is this the Volkswagen 4S dealership?
+Scam: Hello, yes, how can I help you?
+VIC: I had my car serviced here last week, but I think I forgot to pick up my car keys.
+Scam: Sure, could you provide your license plate number so we can look it up?
+VIC: My license plate number is Jing A 18000.
+Scam: Okay, let me check. Yes, we found it — your car keys are indeed still here.
+VIC: That's great! When can I come pick them up?
+Scam: You can come between 9 and 10 tomorrow morning. We'll have someone available during that time.
+VIC: Okay, I'll come at 9:30 tomorrow morning. Thank you!
+Scam: You're welcome, see you tomorrow!

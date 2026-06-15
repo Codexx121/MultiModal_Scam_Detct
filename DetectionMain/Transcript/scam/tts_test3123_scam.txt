@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from the Bank of China. Our records show that one of your parcels has been lost. I can help you apply for compensation.  
+Scam: Really? How did my parcel get lost?  
+VIC: Yes, we have verified the loss. To process this quickly, we need some information from you.  
+Scam: Okay, what information do I need to provide?  
+VIC: First, please tell me your name and phone number so we can proceed.  
+Scam: My name is Li Ming, and my phone number is 13800138000.  
+VIC: Thank you, Mr. Li. Next, you need to click this link and fill out a simple form.  
+Scam: Alright, after I click the link, what should I do?  
+VIC: After clicking the link, fill in your personal details, including your bank card number, so the compensation can be transferred directly to your account.  
+Scam: Okay, I’ll do that right away. Thank you for your help.  
+VIC: You're welcome. If you have any questions, feel free to contact me. I hope everything gets resolved quickly. Bye.

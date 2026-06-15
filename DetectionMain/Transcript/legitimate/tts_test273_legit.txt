@@ -1,0 +1,14 @@
+VIC: Hello, I bought a microwave at your store a few days ago and I'm having some issues. Can you help me look into it?  
+Scam: Hi, what seems to be the problem? Could you describe it in detail?  
+VIC: When it heats, it sometimes makes a strange noise, and the turntable sometimes doesn't spin.  
+Scam: I see. Did you purchase it in September?  
+VIC: Yes, I bought it on September 20th.  
+Scam: Okay, let me check the records. Are you looking to return it or exchange it for a new unit?  
+VIC: I would like to exchange it for a new one, if possible.  
+Scam: Sure thing. I’ve checked, and your microwave is still under warranty, so we can send you a replacement.  
+VIC: Great! When can I expect to receive the new unit?  
+Scam: We’ll ship it within one to two business days, so you should receive it by the end of this week.  
+VIC: Thanks for your help. What should I do with the old microwave?  
+Scam: Once you receive the new unit, you can ship the old one back to us. We’ll process it once we confirm receipt.  
+VIC: Got it, thank you for your patience.  
+Scam: You’re welcome. If you have any more questions, feel free to contact us. Have a great day.

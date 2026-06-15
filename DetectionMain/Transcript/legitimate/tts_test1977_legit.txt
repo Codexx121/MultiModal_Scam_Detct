@@ -1,0 +1,10 @@
+VIC: Hey, hello! How have you been lately?  
+Scam: Hi, I'm doing well. How about you?  
+VIC: I'm fine too. Work has been pretty busy lately. How's the weather over there?  
+Scam: The weather here is nice, just a bit hot. How about over there?  
+VIC: I also feel a bit hot, but it's manageable. Are you free this weekend? How about we go hiking together?  
+Scam: I’m free this weekend. Going hiking sounds good; it’s a nice way to get some exercise.  
+VIC: Great! Let’s head out at 8 a.m. on Saturday. I’ll pick you up.  
+Scam: Sounds good. See you at 8 a.m. Saturday. Be careful on the way, and call me when you arrive.  
+VIC: Will do. See you Saturday. Bye.  
+Scam: See you Saturday. Bye.

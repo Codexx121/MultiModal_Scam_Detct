@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the Food Plaza. I see you have made a purchase with us before, and today I’d like to learn about your satisfaction with our service.  
+Scam: Oh, hi. You’re from the Food Plaza, right? What’s up?  
+VIC: We’re conducting a customer satisfaction survey and would love to hear any feedback or suggestions you might have.  
+Scam: Alright, I have a few questions. Are your dish prices a bit high?  
+VIC: Thank you for your feedback. We do adjust prices regularly, but we also take into account the cost of ingredients and the quality of the dishes.  
+Scam: Do you have any promotions?  
+VIC: Yes, we launched a Member Day event this month. On Wednesdays, members get a 20% discount, and there are also points that can be redeemed for gifts.  
+Scam: Sounds good. How can I become a member?  
+VIC: It’s very simple. Download our official app, register an account, and you’ll automatically become a member. New users also receive a 50‑yuan coupon upon registration.  
+Scam: Okay, I’ll give it a try. Thanks for the information.

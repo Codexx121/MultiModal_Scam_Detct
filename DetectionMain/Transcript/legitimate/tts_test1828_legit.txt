@@ -1,0 +1,15 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if your restaurant has any tables available; I'm planning to take my family out for dinner tonight.
+Scam: Yes, we have a few tables free. What time are you thinking of coming?
+VIC: Around 6:30 pm. Is that okay?
+Scam: That's fine, 6:30 works. How many seats should we reserve for you?
+VIC: Reserve a table for four, please.
+Scam: Got it, a four‑person table is set aside for you. Is this your first time at our restaurant?
+VIC: Yes, it's my first time.
+Scam: Then you could arrive about ten minutes early and I'll show you around.
+VIC: Sure, thank you. By the way, do you have any dish recommendations?
+Scam: Our signature dishes are the spicy hot pot and steamed sea bass, both very popular.
+VIC: Sounds good, we'll order those.
+Scam: Great, I'll have them ready for you. See you tonight.
+VIC: Okay, see you tonight. Thanks.

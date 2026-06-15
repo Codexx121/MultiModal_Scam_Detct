@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming from Construction Bank. May I ask if you are Wang Qiang?  
+Scam: Hello, I am. What can I help you with?  
+VIC: The thing is, our bank has just launched a new financial product with a very attractive interest rate, and I'd like to know if you have any funding needs.  
+Scam: I'm quite interested in that. Could you tell me more?  
+VIC: Of course. It's a loan product specially designed for premium customers—no collateral, no guarantee, high limits, fast approval. You just need to provide some personal information, and we can process it quickly for you.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just add me on WeChat. I'll send you a link, and you can fill out the information according to the instructions.  
+Scam: Okay, I'll add you on WeChat.  
+VIC: Great, here's my WeChat ID. Once you pass the verification, I'll send you the link right away.  
+Scam: Alright, I'll wait for your message.

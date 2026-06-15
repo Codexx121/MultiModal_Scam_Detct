@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?
+Scam: Yeah, I can hear you. What's up?
+VIC: Hi, this is customer service from the food court. I wanted to ask if you were satisfied with the meal you ordered from us last time.
+Scam: Oh, it was pretty good, just the delivery took a bit long.
+VIC: Thank you so much for your feedback. We'll work on improving our delivery times as soon as possible. By the way, we have a special promotion going on right now — would you like to hear about it?
+Scam: Sure, go ahead.
+VIC: We're running a spring special. As long as your order is over 100 yuan, you can enjoy a 20% discount, plus you'll have a chance to get a membership card for our restaurant, which comes with even more perks.
+Scam: Sounds great. How do I participate?
+VIC: It's simple. Just place your order through our official mini-program and choose to use the coupon, and the discount will be applied automatically.
+Scam: Alright, I'll give it a try tonight. Thanks!
+VIC: You're welcome. Feel free to reach out anytime if you have any questions. Enjoy your meal!

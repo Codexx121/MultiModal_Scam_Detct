@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Zhang. I'm looking to buy a new phone recently. Could you give me some recommendations?
+Scam: Hello, Xiao Zhang. I'm happy to help you. We have many different brands and models of phones here. What aspects of performance are most important to you? For example, battery life, camera quality, or processor speed?
+VIC: I mainly want to use it for watching videos and playing games, so battery life and processor speed are more important to me.
+Scam: Alright, based on your needs, I'd recommend you consider our latest model. It has a very powerful processor and a large battery capacity, making it perfect for extended use.
+VIC: What's the price of this phone?
+Scam: The price of this phone is three thousand eight hundred yuan. We're currently running a promotion, so you can enjoy a five percent discount if you purchase this phone.
+VIC: That sounds good. Do you have this phone in stock?
+Scam: Yes, we currently have this phone in stock. You can come to the store anytime to check it out, or you can place an order online. We offer home delivery service.
+VIC: Great, I'm planning to come by tomorrow. What's the address?
+Scam: Our store is located at the Technology Plaza in the city center. The specific address is Number One, Technology Plaza. You can take Metro Line 2 to the Technology Plaza station. After exiting the station, walk straight for five hundred meters and you'll find our store.

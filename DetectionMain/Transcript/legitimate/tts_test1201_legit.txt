@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: Have you arrived at the station?
+Scam: Yeah, I just got out of the station. Where should I meet you?
+VIC: I'm waiting for you at the coffee shop entrance on the left side of the exit. Hurry up and come over.
+Scam: Okay, I'll be right there.
+VIC: Do you see it? There's a big signboard here with the name of the coffee shop on it.
+Scam: I see it. I'm heading that way now. I'll be there in a few minutes.
+VIC: Alright, be careful on your way. I'll wait for you here.
+Scam: Okay, see you in a bit.

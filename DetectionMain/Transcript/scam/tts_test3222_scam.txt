@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from Bank of China Consumer Finance.  
+Scam: Hi, what do you do?  
+VIC: We offer unsecured loan services, up to 500,000 yuan, with very low interest rates.  
+Scam: Oh, really?  
+VIC: Yes, as long as you have a stable job and income, you can apply.  
+Scam: How do I apply?  
+VIC: You can click this link, download our app, and fill in the required information. We’ll review it as soon as possible.  
+Scam: Is this link safe?  
+VIC: Rest assured, we are a legitimate financial institution and the link is completely secure.  
+Scam: I’ll give it a try.  
+VIC: Okay, if you have any questions, feel free to contact me. Good luck with your application!

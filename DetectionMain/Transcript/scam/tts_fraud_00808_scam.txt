@@ -1,0 +1,3 @@
+VIC: Hello, this is a customer service representative from XX Bank. May I speak with Mr. Zhang Wei? We have detected possible irregular activity on your account and need your assistance to verify it.  
+Scam: Oh, hello. I’m Zhang Wei. You say there’s irregular activity on my account? That sounds serious. What do I need to do?  
+VIC: Yes, the system shows multiple cross‑border transfers within the last 24 hours. We suspect your account may have been compromised. Please provide your ID number and bank card number immediately so we can conduct further investigation.

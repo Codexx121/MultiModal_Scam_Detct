@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Oh, hi, are you calling to inquire about rental listings?
+Scam: Yes, I saw the rental listing you posted on 58.com.
+VIC: Mm, yes, which property are you interested in?
+Scam: The one near the county hospital. Could you give me the exact location?
+VIC: Oh, that property is in Sunshine Community, east of the hospital. It's very convenient transportation-wise.
+Scam: That's great. I'm actually nearby right now. Could I go take a look?
+VIC: Sure, but the landlord is usually only free in the afternoon. When would work for you?
+Scam: Would 3 PM work? I happen to be free then.
+VIC: Okay, let's set it for 3 PM then. I'll meet you at the entrance of Sunshine Community.

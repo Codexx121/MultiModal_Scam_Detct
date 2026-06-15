@@ -1,0 +1,10 @@
+VIC: Hello, I'm a customer service manager from China Construction Bank. I'm calling to ask if you have any recent cash flow needs.  
+Scam: Hello, cash flow? I've been a bit tight lately, can you tell me more?  
+VIC: Sure, we have a special loan offer with a very low interest rate—just 0.2%—and simple procedures with fast approval.  
+Scam: Sounds good, what do I need to do to apply?  
+VIC: Just download our bank's app, fill in some basic information, upload your ID, and submit the application. Once approved, the funds will be transferred directly to you.  
+Scam: Download the app? How do I know it's really your bank's app?  
+VIC: You can scan the QR code I’m sending you; it links directly to the official download page for our bank’s app and is completely safe.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, I’ll send it now. Please scan and download as soon as you receive it, and contact me if you have any questions.  
+Scam: Alright, thank you.

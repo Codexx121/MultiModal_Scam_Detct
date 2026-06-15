@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from an e-commerce platform. You have a large amount of points in your account that are about to expire, and I'd like to confirm this with you.
+Scam: Hello, yes, I received your message. How can I use the points?
+VIC: You can redeem the points for items such as phones or electronics, or use them as a direct cash deduction. The points you've accumulated can be worth quite a bit of money.
+Scam: How can I check which items are available for redemption?
+VIC: You can log into our platform and go to the points mall to check. There's a detailed list of items and redemption rules there.
+Scam: Okay, I'll log in and take a look right now.
+VIC: Great, if you run into any issues while using it, feel free to contact our customer service anytime.
+Scam: When will the points expire?
+VIC: The points will be reset at midnight tonight, so we recommend using them as soon as possible.
+Scam: Understood, thanks for the reminder.
+VIC: You're welcome. If you have any other questions, feel free to reach out anytime. Happy shopping!

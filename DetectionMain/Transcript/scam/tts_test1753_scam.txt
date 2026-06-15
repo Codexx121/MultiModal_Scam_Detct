@@ -1,0 +1,12 @@
+VIC: Hello, are you Mr. Li?  
+Scam: Hello, I am.  
+VIC: Mr. Li, I'm Manager Zheng from Industrial and Commercial Bank. We have a low‑interest loan product that's perfect for you. Do you have any funding needs at the moment?  
+Scam: Actually, I do need some money recently.  
+VIC: Great, this product is designed for premium customers—no collateral required and fast disbursement.  
+Scam: Sounds good, but I've been rejected every time I applied for a loan before. I wonder if there will be any issues this time.  
+VIC: Don't worry, we have a special green channel. If you provide some basic information, we can do a preliminary assessment for you.  
+Scam: What information do I need to provide?  
+VIC: Just your ID number and mobile phone number. We'll send you a link; just click it and fill in the details.  
+Scam: Okay, I'll wait for your link.  
+VIC: Sure, I'll send it right away. Once you receive it, please fill it out as soon as possible, and we'll process it promptly.  
+Scam: Thank you, I'll keep an eye out.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from ZTE Customer Service. Your recently purchased smartphone has a quality issue, and we need to initiate a recall.  
+Scam: Really? What should I do?  
+VIC: Don’t worry. We’ve already prepared a brand-new phone for you. To make it convenient, you can click the link below, fill in the required information, and we’ll arrange for a courier to pick up the old phone and deliver the new one as soon as possible.  
+Scam: Okay, what do I need to do?  
+VIC: Just click this link and follow the prompts. Here’s the link: [Click here].  
+Scam: Alright, I’ll do it right away.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me at 13712345678.  
+Scam: Thank you.  
+VIC: You’re welcome. Wishing you all the best. Goodbye.  
+Scam: Goodbye.

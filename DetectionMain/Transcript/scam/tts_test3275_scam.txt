@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang from the Credit Center at Huaxia Bank. We’ve noticed that you’ve recently had a need for cash flow. We can offer you an unsecured loan with a very low interest rate and fast approval. Would you be interested in learning more?  
+Scam: Oh, really? I do need some money right now. Can you give me more details?  
+VIC: Of course. This loan product is a great fit for you, but first you need to download our official app. Through the app you’ll fill out the application, and then we can evaluate your loan amount.  
+Scam: Download the app? Is that safe?  
+VIC: Absolutely safe. Our app is officially certified, so you can download it with confidence. Just scan the QR code with your phone, or search for “Huaxia Credit” in the app store and install it.  
+Scam: Okay, I’ll download it right away.  
+VIC: Great! If you have any questions after downloading, feel free to contact me. My phone number is 13712345678, and I’m Manager Zhang.  
+Scam: Thank you, Manager Zhang. I’ll handle it as soon as possible.  
+VIC: You’re welcome. Good luck with your application, and contact me anytime if you have questions. Goodbye!  
+Scam: Goodbye.

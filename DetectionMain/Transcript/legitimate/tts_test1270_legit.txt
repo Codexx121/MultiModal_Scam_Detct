@@ -1,0 +1,12 @@
+VIC: Hello, this is Happy Restaurant. I heard your company wants to place a catering order?
+Scam: Yes, that's right. Our company would like to order lunch from you this week. Do you have any recommended dishes?
+VIC: Of course we do. Our specials this week include garlic broccoli, braised pork belly, and steamed sea bass. They're all very popular. Would these work for you?
+Scam: They all sound great. We'll take ten portions of the braised pork belly, ten portions of the steamed sea bass, and fifteen portions of the broccoli.
+VIC: Sure, no problem. What time would you like them delivered?
+Scam: Preferably before noon. Our lunch break starts at twelve.
+VIC: No problem at all, we'll deliver on time. Would you like any drinks or side dishes as well?
+Scam: For drinks, one bottle of mineral water per person. And for sides, add some spicy and sour cabbage.
+VIC: Got it. So that's ten portions of braised pork belly, ten portions of steamed sea bass, fifteen portions of garlic broccoli, one bottle of mineral water per person, and fifteen portions of spicy and sour cabbage. Is that correct?
+Scam: That's right. That's everything. Thank you.
+VIC: You're welcome. We'll prepare everything according to your request. If you need anything else, feel free to contact me anytime.
+Scam: Great, thanks. See you then.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service manager from SpeedLoan Finance. We have a special loan opportunity right now—no collateral needed and the interest rate is very low. Are you interested in learning more?  
+Scam: Oh, a loan? I don’t really need one right now, thanks.  
+VIC: Oh, don’t be so quick to turn it down. This opportunity is really rare. If you just provide some basic information, we can apply for a loan for you—very convenient and fast.  
+Scam: I see, then I’ll at least learn more about it.  
+VIC: Sure, I’ll send you a link. Just click it and you’ll see the application process, which is extremely simple.  
+Scam: Okay, I’ll take a look in a moment.  
+VIC: Great, the link contains detailed application steps. Just follow the prompts. If you have any questions, feel free to contact me anytime.  
+Scam: Alright, I’ll check it out first.  
+VIC: No worries, we’re a legitimate financial institution, completely safe. After you click the link, remember to enter the verification code so we can confirm your identity.  
+Scam: Got it, thank you.

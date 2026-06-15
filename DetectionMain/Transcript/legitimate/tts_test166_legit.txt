@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's menu and prices, as well as your business hours.
+Scam: Sure, we have many signature dishes, such as Kung Pao Chicken and Boiled Fish, with prices ranging from thirty to sixty yuan. Our business hours are from 11 a.m. to 9 p.m.
+VIC: That sounds great. Do you have private rooms?
+Scam: Yes, we have two private rooms. One can accommodate six people, and the other can accommodate ten people.
+VIC: Then I'd like to book a six-person private room for Saturday. Is that possible?
+Scam: Of course. For Saturday, you need to make a reservation in advance. I can help you book it. I'll need your contact information.
+VIC: Sure, my phone number is 186-1369-123.
+Scam: Alright, we've noted it down. See you on Saturday!

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang.
+Scam: Hello, Xiao Zhang, what can I do for you?
+VIC: Well, I booked a room at your place, but I might need to change the date.
+Scam: Sure, no problem. Could you tell me the original booking date and the new date you'd like?
+VIC: The original booking was for this Friday, and I'd like to change it to next Tuesday.
+Scam: Alright, let me check for you. I'll see if there are any other bookings for that Friday, and if it's available, we'll move it directly to Tuesday.
+VIC: Okay, thank you for your help.
+Scam: I've checked, and there are no other bookings for that Friday. The room for Tuesday is also still available, so I can change it for you right away.
+VIC: That's great, thank you so much.
+Scam: You're welcome, it's my job. After the change is made, I'll send you a confirmation text message, so please keep an eye out for it.

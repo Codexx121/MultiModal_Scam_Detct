@@ -1,0 +1,10 @@
+VIC: Hello, this is Dongguan Bank. I'm Loan Manager Xiao Wang. We have a special low-interest credit loan for local residents. Would you like to learn more?  
+Scam: Hmm, I do have a bit of cash flow needs lately. Can you tell me more about the loan terms?  
+VIC: Of course. For this loan, you only need to provide ID proof and income proof—no collateral required. The interest can be as low as 0.02%, and approval is fast; you could receive the funds as soon as the same day.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click the link (mentioned during the call) and fill in some basic information. Someone will contact you to guide you through the next steps.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! After you click the link, remember to save the verification code shown on the page. That code is important—you’ll need it to activate your loan application.  
+Scam: Got it. How do I use that verification code?  
+VIC: Simply enter the code on the page we provide, then follow the instructions to complete the application. If you have any questions, feel free to contact me. My phone number is (phone number mentioned during the call).  
+Scam: Okay, thanks. I'll go ahead and do it right away.

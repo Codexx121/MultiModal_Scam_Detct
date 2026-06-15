@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Ali Finance. We recently launched a special loan promotion—would you like to learn more?  
+Scam: Oh, a loan promotion?  
+VIC: Yes, this time we’re offering an exceptionally low interest rate of just 0.25%, with a maximum loan amount of one million. It’s perfect for friends who need money urgently.  
+Scam: Sounds good. How do I apply?  
+VIC: It’s very simple—you just need to download our app, fill in some basic information, and once you’re approved, the funds can be disbursed quickly.  
+Scam: Download the app? How do I do that?  
+VIC: You can click the link I’ll send you to download our official app directly.  
+Scam: Okay, I’ll try it.  
+VIC: Great! If you have any questions after downloading, feel free to contact me anytime. My WeChat ID is 165788905.  
+Scam: Okay, thank you.

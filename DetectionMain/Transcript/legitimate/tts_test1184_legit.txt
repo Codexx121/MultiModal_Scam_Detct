@@ -1,0 +1,10 @@
+VIC: Hello, this is Haitian Restaurant. You previously booked a private room for tomorrow at noon. I'm calling to confirm whether you still need it.
+Scam: Yes, yes, I still need it. But I might arrive a little late — probably around 1:30 PM.
+VIC: Sure, no problem. We'll hold the room for you until 2 PM. When you arrive, just check in at the front desk and they'll take you to the private room.
+Scam: Okay, thank you.
+VIC: You're welcome. Is there anything else I can help with? For example, would you like us to prepare some appetizers or drinks in advance?
+Scam: Could you prepare some cold dishes and a few bottles of mineral water? Thank you.
+VIC: Sure, I've noted everything down. Do you have any dietary restrictions? For example, seafood, spicy food, or vegetarian-only?
+Scam: I don't eat seafood, but everything else is fine.
+VIC: Understood. We'll prepare suitable dishes for you. If there are any last-minute changes, feel free to contact us anytime.
+Scam: Okay, thanks. See you tomorrow.

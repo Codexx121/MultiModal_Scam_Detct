@@ -1,0 +1,11 @@
+VIC: Hello, is this Li Hua's phone?
+Scam: Hello, who is this?
+VIC: Hi, I'm Manager Zhang from Tianan Investment. We have a special investment project with very high returns. Would you like to learn more?
+Scam: Investment? Sounds good. Can you give me more details?
+VIC: Of course. This project is specifically for high-net-worth clients, with an annualized return of over 15% and very stable. You can first register our app, which contains a lot of detailed information.
+Scam: Register an app? How do I do that?
+VIC: Just click this link, download our app, and after registering you'll be able to see the detailed investment plan.
+Scam: A link? Is it safe?
+VIC: Absolutely safe. We're a legitimate investment firm, so don't worry. If you're not comfortable with the link, you can just add my WeChat and I'll send you the QR code.
+Scam: WeChat? Okay, I'll add you.
+VIC: Great, my WeChat ID is tiananinvest. Add me and I'll send you the QR code. If you have any questions, feel free to contact me directly.

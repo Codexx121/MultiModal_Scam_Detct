@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I saw your rental listing on 58.com. Is that apartment still available?
+Scam: Yes, it is still for rent.
+VIC: How much is the rent?
+Scam: The rent is 1,500 yuan per month, with a one‑month deposit paid in advance.
+VIC: Can I rent it for half a year? I’ll be working here for six months.
+Scam: You can rent for six months, but you’ll need to pay one month’s rent upfront as a security deposit.
+VIC: Okay, can I come by on the weekend to take a look?
+Scam: Sure, you can come between 10 a.m. and 4 p.m. on weekends.
+VIC: Thanks. My name is Zhang Ming; I’ll contact you then.
+Scam: Alright, Zhang Ming. I’ll be waiting for your call.

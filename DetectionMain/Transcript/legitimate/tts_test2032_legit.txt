@@ -1,0 +1,12 @@
+VIC: Hey, hello, are you Li Ming?  
+Scam: Yes, who are you?  
+VIC: It's your old classmate Zhang Hua. Long time no see, how have you been lately?  
+Scam: Oh, Zhang Hua, it's been ages. I've been doing pretty well, how about you?  
+VIC: I'm good too, work's been busy. I heard you recently moved into a new place, is that true?  
+Scam: Yeah, I just moved in a short while ago. The environment's nice, you should come check it out.  
+VIC: Sure, is this weekend convenient? I plan to swing by.  
+Scam: This weekend works for me, I'm free. What time should I come over?  
+VIC: I'll be there around 3 p.m. How does that sound?  
+Scam: 3 p.m. works. I'll be home waiting for you—don't forget to bring something good.  
+VIC: Haha, don't worry, I won't come empty-handed. See you weekend!  
+Scam: See you weekend, drive safe.

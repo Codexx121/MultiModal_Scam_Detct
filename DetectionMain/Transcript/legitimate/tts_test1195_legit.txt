@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Zhang. I'd like to inquire about your fitness classes.
+Scam: Hello, Xiao Zhang. I'm a customer service representative here. How can I help you?
+VIC: I'd like to know what fitness classes you offer and what the prices are.
+Scam: We offer basic fitness classes, yoga classes, and personal training sessions. The basic fitness class is three hundred yuan per month, the yoga class is four hundred yuan per month, and personal training is five hundred yuan per session.
+VIC: What does the personal training session involve?
+Scam: Personal training sessions are customized based on your physical condition and fitness goals, including strength training, cardio exercises, stretching, and cool-down routines.
+VIC: That sounds great. Do I need to make an appointment for personal training?
+Scam: Yes, personal training sessions require advance booking. You can choose a time that works for you, and we'll arrange a suitable coach for you.
+VIC: Okay, I'm available tomorrow at 3 PM. Can I book a session then?
+Scam: Tomorrow at 3 PM works. I've booked the session for you. Please arrive at the gym ten minutes early. Feel free to contact me if you have any other questions.
+VIC: Okay, thank you. Goodbye.
+Scam: You're welcome. We look forward to seeing you. Goodbye.

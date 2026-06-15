@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager from the Tianhe branch of the Agricultural Bank of China.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve just launched a special loan product with a very low interest rate and a very simple application process.  
+Scam: I don’t really need a loan, thank you.  
+VIC: If you don’t need one right now, you can still learn about it. If you ever need it in the future, just contact me directly.  
+Scam: Okay, go ahead.  
+VIC: This loan product is very convenient—you just need to download our app, fill in some basic information, and you’ll get a quick approval.  
+Scam: Download an app? Is that safe?  
+VIC: Of course it’s safe. Our app has gone through strict reviews. Just scan this QR code to download it.  
+Scam: Alright, I’ll give it a try.

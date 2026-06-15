@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hi, what can I do for you?
+VIC: I'm Xiaoming. I saw the new phones at your store recently and wanted to learn more about them.
+Scam: Oh, Xiaoming! We just put the new phones on the shelves. Which model are you interested in?
+VIC: The blue one — it looks really nice.
+Scam: The blue version is our flagship color this time and it's very popular. It comes with an octa-core processor, and there are two storage options: 6+128GB and 8+256GB. Which configuration would you like?
+VIC: I'd like to check out the 8+256GB version. How much is it?
+Scam: The 8+256GB version is 3,500 yuan. If you buy now, you'll also have a chance to get a free Bluetooth earphone.
+VIC: That sounds great. Does your store support installment payments?
+Scam: Yes, we do. We offer installment plans from 3 to 24 months with no handling fees. You can choose whichever option suits your situation.

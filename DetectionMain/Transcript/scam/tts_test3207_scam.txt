@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express. We’ve found that a package of yours was unfortunately lost during transit.  
+Scam: Really? What should I do?  
+VIC: Don’t worry, we have a solution. To compensate for your loss, we can process a refund and provide additional compensation.  
+Scam: That’s great, what do I need to do?  
+VIC: First, please give us your name and contact number so we can verify your information.  
+Scam: Sure, I’m Li Ming, phone number 13512345678.  
+VIC: Mr. Li Ming, I’ve recorded your details. Next, for security, we’ll send you a link via SMS. Click the link and follow the instructions to complete the refund and compensation.  
+Scam: Okay, I’ll wait for the text.  
+VIC: The SMS will be sent to your phone shortly; please keep an eye out. If you have any questions, feel free to contact me.  
+Scam: Alright, thank you.

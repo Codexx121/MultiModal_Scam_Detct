@@ -1,0 +1,10 @@
+VIC: Hello, I'm here to deliver your order. Is your address Building 39?
+Scam: Yes, but I'm actually at Building 41. It's a bit confusing here.
+VIC: Building 41? I'm at Building 39. Did you get the wrong place?
+Scam: Hmm, just keep walking along this road. The building with the elevator is the one.
+VIC: Okay, I found the elevator. Which floor are you on?
+Scam: I'm on the fifth floor, room 501.
+VIC: Got it, I'll come up right away. Wait for me at the door.
+Scam: Sure, I'll go down and wait for you.
+VIC: I see you. Are you waiting at the door?
+Scam: Yes, I'm here. Come over.

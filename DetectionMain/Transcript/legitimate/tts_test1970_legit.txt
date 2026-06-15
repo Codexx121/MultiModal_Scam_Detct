@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the delivery company. You have a package that needs to be signed for, but we haven't been able to reach you after multiple attempts.  
+Scam: Oh, really? Maybe my phone was dead. Where is the package now?  
+VIC: The package is still at our distribution center, and we’ll try to deliver it again today. Would it be convenient for you to sign for it?  
+Scam: I might not be home today. Is there a way to arrange delivery for another day?  
+VIC: Of course, you can choose a convenient time and we’ll reschedule the delivery. How about tomorrow afternoon?  
+Scam: Tomorrow afternoon works. Around what time will it arrive?  
+VIC: We expect to deliver between 3 p.m. and 5 p.m. tomorrow. Does that time slot work for you?  
+Scam: That’s fine, thank you for your help.  
+VIC: You’re welcome. If you have any other questions, feel free to contact us. Have a great day!  
+Scam: Okay, thanks, goodbye.

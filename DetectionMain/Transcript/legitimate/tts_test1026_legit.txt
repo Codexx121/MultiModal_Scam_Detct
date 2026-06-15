@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Is your barbershop still hiring apprentices?
+Scam: Yes, we are still hiring. Are you interested in applying?
+VIC: Yes, I haven't done hairdressing before, but I'm very interested and willing to learn.
+Scam: Great, we can provide apprentice training here. When would you be free to come in for an interview?
+VIC: I'm free tomorrow afternoon. Can I come by then?
+Scam: Sure, come by at 2 PM tomorrow. We'll talk more then.
+VIC: Great, thank you.
+Scam: You're welcome. See you tomorrow.

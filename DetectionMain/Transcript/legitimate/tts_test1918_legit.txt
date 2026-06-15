@@ -1,0 +1,10 @@
+VIC: Hello, have you arrived?  
+Scam: Not yet, just got off the plane. I'll grab a taxi right away.  
+VIC: Okay, I'll wait for you at the rideshare pickup point.  
+Scam: Got it, I'll call you when I get there.  
+VIC: Make sure you stay safe, and let me know when you arrive.  
+Scam: Sure, sure, don't worry.  
+VIC: By the way, remember to bring an umbrella; it might rain today.  
+Scam: Got it, I have one. Is it raining on your side?  
+VIC: Not yet, but the forecast says rain for today.  
+Scam: Then I'll hurry so you don't have to wait too long.

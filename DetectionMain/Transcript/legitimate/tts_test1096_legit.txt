@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about short-term rental apartments suitable for two people.
+Scam: Yes, we have one-bedroom apartments available for short-term rent, perfect for two people.
+VIC: What's the monthly rent?
+Scam: The monthly rent is 3,000 yuan, including utilities and internet.
+VIC: Can I bring my friend to take a look?
+Scam: Of course, when would it be convenient for you to come by?
+VIC: We can come by around 2 PM tomorrow.
+Scam: Great, I'll meet you at the apartment at 2 PM tomorrow.

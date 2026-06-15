@@ -1,0 +1,16 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Are you from that housekeeping service company?  
+Scam: Yes, that's me. What can I help you with?  
+VIC: I'd like to learn about your cleaning services, especially the deep cleaning for homes.  
+Scam: Of course. Our deep cleaning includes a thorough clean of the kitchen and bathroom, plus waxing and maintenance of furniture surfaces.  
+VIC: How is the cost calculated?  
+Scam: We price based on the size of the house and the specific cleaning needs. There’s usually a base fee plus additional service charges.  
+VIC: My house is about 120 square meters. Can you give me an approximate quote?  
+Scam: Sure. For 120 square meters, the basic cleaning would be around 300 yuan. If you need deep cleaning, it would add another 100 to 200 yuan.  
+VIC: That sounds reasonable. What time do you usually work?  
+Scam: We typically work from 9 a.m. to 5 p.m., but we can adjust the schedule to fit your availability.  
+VIC: I’m free this weekend. Can you come over?  
+Scam: Yes, would you like to book Saturday or Sunday?  
+VIC: Is 10 a.m. on Sunday morning okay?  
+Scam: That works. We'll set it for Sunday at 10 a.m. See you then.

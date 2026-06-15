@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: I’d like to view a house tomorrow. Are you available?
+Scam: Sure, how about we schedule it for 10:30 a.m. tomorrow?
+VIC: Works for me. I’ll just come over then.
+Scam: Okay, remember to bring your ID for registration.
+VIC: Yeah, no problem.
+Scam: Also, you’d better double‑check the exact address; I’ll text it to you.
+VIC: Got it, thanks for the heads‑up.
+Scam: You’re welcome, see you tomorrow.

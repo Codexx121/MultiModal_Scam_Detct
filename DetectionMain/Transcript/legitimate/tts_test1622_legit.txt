@@ -1,0 +1,10 @@
+VIC: Hello, this is your delivery guy. Your food has arrived, and I'm at the north gate of your neighborhood.
+Scam: Okay, the north gate, right? I'll be right down.
+VIC: Yeah, just outside the north gate. There's a small booth by the entrance—you'll see me when you spot it.
+Scam: Got it, I'll be down in just a few minutes.
+VIC: Alright, take your time. I'll wait for you here.
+Scam: Oh, by the way, could you keep an eye on the package at the gate? I just saw someone deliver it.
+VIC: Sure, sure. Hurry down, and I'll watch it for you.
+Scam: Thanks, really appreciate the trouble.
+VIC: No problem, it's my job. Just come down quickly.
+Scam: Okay, I'll be right there.

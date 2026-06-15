@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XX Bank, I'm Xiao Li. We have detected some abnormal transactions on your account and need you to confirm them immediately. For the security of your account, please provide your ID number so we can verify your identity.  
+Scam: Hello, Xiao Li. This is Teacher Zhang. Indeed, there have been some irregularities with my account recently, but I'm not in a position to provide my ID number right now. Could you first tell me the specific details of the abnormalities?

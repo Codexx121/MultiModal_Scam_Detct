@@ -1,0 +1,14 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to book a single room for the day after tomorrow, is that possible?  
+Scam: Yes, we still have vacancies. May I ask how many nights you’ll be staying?  
+VIC: Planning to stay three nights. What’s your rate?  
+Scam: The single room is 300 yuan per night, including breakfast. If you book for three nights, we can give you a discount—totaling 850 yuan.  
+VIC: Sounds good. Do I need to pay in advance?  
+Scam: Yes, we recommend paying half of the room fee as a deposit, with the remaining balance due at check‑in.  
+VIC: Okay, how do I pay the deposit?  
+Scam: You can pay the deposit through our website or WeChat Pay, or you can call me directly and I’ll handle it for you.  
+VIC: I’ll just use WeChat Pay. After paying, should I send you the payment proof?  
+Scam: Yes, please screenshot the payment receipt and send it to us; we’ll confirm it for you.  
+VIC: Got it, I’ll pay now and send the receipt shortly. Thank you.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. Have a great day!

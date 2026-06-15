@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Lin. I've been looking for new job opportunities and saw your recruitment ad.
+Scam: Hello, Xiao Lin. I'm Wang, a recruitment specialist. I'm glad to receive your call. Which position are you interested in?
+VIC: I'm quite interested in your administrative assistant position.
+Scam: Great. This position is mainly responsible for daily document management, meeting scheduling, and some administrative support work. Do you have any relevant work experience?
+VIC: I worked in administration at my previous company for two years, so I'm quite familiar with this area.
+Scam: That's very good. We usually assess candidates' skills in these areas during the interview. When would you be available to come in for an interview?
+VIC: I'm free every afternoon this week. Which day works best for you?
+Scam: How about this Friday at 3 PM? The interview will be at our office, located in the Sunshine Tower in the central business district.
+VIC: Sure, that time works for me. I know the Sunshine Tower — it's right next to the subway station, isn't it?
+Scam: That's right. It's about 200 meters north from the subway exit. When you arrive, just go up to the 12th floor and the receptionist will direct you.
+VIC: Got it. Friday at 3 PM, 12th floor of the Sunshine Tower. Thank you, Xiao Wang.
+Scam: You're welcome. We look forward to seeing you. If you have any other questions, feel free to contact me. Have a great day. Goodbye.

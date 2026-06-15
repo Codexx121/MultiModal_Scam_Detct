@@ -1,0 +1,11 @@
+VIC: Hello, I am a customer service representative from AliExpress. Your order has encountered some issues, and we need your cooperation to resolve them.  
+Scam: Oh, really? What’s the problem?  
+VIC: It seems there was a technical glitch during payment, but don’t worry—we have a solution.  
+Scam: That’s great. What do I need to do?  
+VIC: To ensure your order can be completed smoothly, we need you to click a link that will take you to a secure page where you can follow the instructions.  
+Scam: Okay, how do I get that link?  
+VIC: You can follow our official WeChat account. Send your order number via WeChat, and we’ll send you the link.  
+Scam: Alright, how do I follow the account?  
+VIC: Search for “AliExpress Customer Service Center” on WeChat, follow it, and then reply with your order number.  
+Scam: Got it. I’ll do that right away. Thank you for your help.  
+VIC: You’re welcome. If you encounter any problems during the process, feel free to contact us at any time. Have a pleasant shopping experience. Goodbye.

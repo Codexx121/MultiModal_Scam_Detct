@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, is there something I can help you with?
+VIC: Yes, I saw that you posted a message looking for a tutor. I'd like to learn more about the details.
+Scam: Oh, I see. Could you tell me more about your specific needs?
+VIC: Of course. Our child is in third grade this year, and their math and English grades aren't very good. We'd like to find an experienced tutor to help with some tutoring.
+Scam: Great. We have several teachers here who specialize in elementary school tutoring, all with many years of teaching experience.
+VIC: That's wonderful. What are your rates?
+Scam: Our rates vary depending on the teacher's qualifications and experience, generally ranging from one hundred to one hundred and fifty yuan per hour.
+VIC: That price is acceptable. When can we start the lessons?
+Scam: We usually arrange a trial lesson first to see how well the child and the teacher get along. We can schedule the trial lesson at a time that's convenient for you.
+VIC: Would this weekend work?
+Scam: This weekend works. What time would be convenient for you?
+VIC: Any time between 2 PM and 4 PM would be fine.
+Scam: Alright, let me note that down—2 PM to 4 PM. I'll have a teacher contact you to confirm the exact time.

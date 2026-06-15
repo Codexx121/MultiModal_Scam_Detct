@@ -1,0 +1,11 @@
+VIC: Hello, how are you?  
+Scam: Hello.  
+VIC: Hi, I’m Manager Zhang from the Industrial and Commercial Bank of China Credit Center. We currently have a low‑interest credit loan product that can provide financial support to customers in need. Do you have any recent funding needs?  
+Scam: Oh, I do need a bit of funding. Could you tell me more?  
+VIC: Of course. Our loan product requires no collateral, with an interest rate as low as 0.5%, and the process is simple. As long as you provide some basic personal information, we can approve it quickly.  
+Scam: Sounds good. What do I need to do?  
+VIC: First, you need to download our bank’s official app, then register and fill out the loan application form. If you have any questions, you can contact me directly and I’ll guide you through the entire process.  
+Scam: Okay, I’ll download it right away. What do I do after downloading?  
+VIC: After installing, open the app, select the “Loan” option, click “Apply for Credit Loan,” and follow the prompts to fill in the relevant information. If you have any issues, feel free to contact me on WeChat. My WeChat ID is gongshangdaike.  
+Scam: Alright, I’ll give it a try. Thanks.  
+VIC: You’re welcome. If you encounter any problems, just let me know. Good luck with your application, goodbye.

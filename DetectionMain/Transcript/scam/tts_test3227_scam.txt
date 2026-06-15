@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Chen?
+Scam: Hmm, yes, who are you?
+VIC: I’m a client manager at one of the four major banks. We’ve just launched a new loan product with a very low interest rate and fast approval. Would you like to learn more?
+Scam: Oh, a loan. I do have a bit of cash flow trouble lately.
+VIC: That’s great—this product is perfect for you. You can first download our app; after registering you’ll be able to see all the details.
+Scam: Download the app? Is that safe?
+VIC: Absolutely safe. Our app is released through official channels, so you can trust it. After registering you can also apply for a free small‑loan trial.
+Scam: Alright, I’ll give it a try.
+VIC: Great. If you run into any problems after downloading, feel free to contact me. My number is 400‑865‑4321.
+Scam: Okay, thanks.

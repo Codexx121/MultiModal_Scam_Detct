@@ -1,0 +1,8 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. We have detected abnormal transactions on your account. For the safety of your funds, we need you to cooperate with us for verification. May I ask if it is convenient for you right now?  
+Scam: Oh, hello! I’m a bit busy over here, but account security is important. Go ahead, what do you need me to do?  
+VIC: Thank you very much for your cooperation! First, may I ask if you have authorized any third‑party payments or linked a new payment method? We need to confirm this.  
+Scam: Authorized third‑party payments? I haven’t done that recently. Is someone using my account? What should I do?  
+VIC: I understand your concern. To ensure security, we need you to provide your ID card number and the phone number you registered when opening the account, so we can verify your identity. Once verified, we will immediately address the issue.  
+Scam: Ah? You need my ID number and phone number… (hesitates) Alright, I haven’t received any suspicious texts lately, so it should be fine. My ID is 34012319970520XXXX, and my phone number is 138XXXX8888.  
+VIC: Thank you very much for your cooperation. We have recorded your information and will immediately handle this abnormal situation. If there are any issues, we will contact you through the phone number you provided. Please keep your phone line open. Your account security is very important to us, and we will resolve this as soon as possible. Thank you for your understanding and support. Goodbye.  
+Scam: Okay, thank you for your help! Please make sure to sort this out. I’m really worried about my account security. Thanks again, goodbye!

@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Ming. I booked a private room at your restaurant for tomorrow and want to confirm the time.  
+Scam: Hello, Xiao Ming, what time did you book the private room for?  
+VIC: It's for 5:30 PM tomorrow afternoon.  
+Scam: Okay, let me check. Yes, the private room for 5:30 PM tomorrow is already reserved for you.  
+VIC: Great, thank you. By the way, we have ten people—should we arrange enough utensils and chairs?  
+Scam: No problem, we'll prepare the utensils and chairs according to your headcount. Anything else you need special arrangements for?  
+VIC: No, that's all, thanks. One more question: we'd like to order some specialty dishes—could you recommend a few?  
+Scam: Of course. Our specialties include steamed sea bass, braised lion's head meatballs, and garlic vermicelli steamed scallops, all highly praised by guests.  
+VIC: Then we'll try the steamed sea bass and the braised lion's head. We'll decide on the other dishes later.  
+Scam: Got it. See you at 5:30 PM tomorrow. Have a pleasant meal.  
+VIC: Thank you, goodbye.

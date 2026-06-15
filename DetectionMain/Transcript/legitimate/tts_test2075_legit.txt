@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, hi.
+VIC: I’d like to ask if you can take a delivery order for tomorrow.
+Scam: Yes, we can. What time would you like the meal delivered?
+VIC: At noon. I’d like to order a serving of Kung Pao chicken and a serving of rice.
+Scam: Sure, Kung Pao chicken with rice, no problem. May I have your address?
+VIC: The address is 12 Xingfu Road, Dongcheng District.
+Scam: Got it, 12 Xingfu Road, Dongcheng District. We’ll deliver on time. Do you need any other services?
+VIC: No, thanks. By the way, is your delivery packaging eco‑friendly?
+Scam: We use biodegradable packaging, which is very environmentally friendly.
+VIC: That’s great, thank you.
+Scam: You’re welcome. Enjoy your meal. If you have any questions, feel free to contact us.

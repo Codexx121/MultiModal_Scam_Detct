@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I'm Xiaomei from Food Online customer service. I saw that you booked a Sunday dinner on our website, but it hasn't been confirmed yet.  
+Scam: Oh, really? I did place an order, but I haven't decided which restaurant to go to yet.  
+VIC: I see. We have a few recommendations, such as the Blue Rhythm Restaurant near downtown—it's elegant and the dishes are distinctive.  
+Scam: Sounds good, but I'm not familiar with their menu.  
+VIC: No problem. Blue Rhythm’s signature dishes include steak, seafood platter, and a special vegetable salad—all taste great. They also offer vegetarian options.  
+Scam: That’s great—I’m interested in all of those. Are there any seats available this weekend?  
+VIC: Let me check for you. Yes, there’s a table for four at 7 p.m. on Sunday.  
+Scam: Let’s book that time.  
+VIC: Done. Your reservation is confirmed. Please arrive at the restaurant fifteen minutes early.  
+Scam: Thank you for your help.

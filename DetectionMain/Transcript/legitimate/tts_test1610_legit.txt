@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: This is Xiao Wang. You previously booked a haircut appointment at our store at 3 PM tomorrow. Remember to come.
+Scam: Okay, I've got it. I'll be there on time tomorrow.
+VIC: Great, see you tomorrow. If you have any special requests, let me know in advance.
+Scam: I'd like a short hairstyle, nothing too complicated, just something clean and simple.
+VIC: Understood. We'll be ready for you. See you tomorrow.
+Scam: Thanks, see you tomorrow.
+VIC: You're welcome. Serving every customer well is our responsibility. Have a great day.
+Scam: You too, goodbye.

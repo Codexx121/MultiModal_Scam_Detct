@@ -1,0 +1,14 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to ask if you have any recent discount promotions.  
+Scam: Yes, we have many items on sale right now. Which category are you interested in?  
+VIC: I'd like to see electronics, like phones and tablets.  
+Scam: Sure, our electronics this season have good discounts. For example, the latest smartphone was 4,500, now only 3,900. Tablets are also discounted—originally 3,000, now 2,700.  
+VIC: Sounds good. Can I see the actual products?  
+Scam: Of course, you can visit our physical store. It's on the third floor of Electronic City in the city center, and we have a dedicated display area.  
+VIC: Okay, when would be a suitable time to go?  
+Scam: We're open from 10 a.m. to 9 p.m.; come whenever it's convenient for you.  
+VIC: How about around 3 p.m. this afternoon?  
+Scam: That works. I'll be there waiting for you. If you have any questions, feel free to contact me.  
+VIC: Great, thanks for your help. See you this afternoon.  
+Scam: You're welcome. See you later. Goodbye.

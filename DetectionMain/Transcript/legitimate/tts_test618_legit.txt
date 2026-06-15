@@ -1,0 +1,10 @@
+VIC: Hello, I'm near Xinjiekou and would like to hail a car.  
+Scam: Hello, I've dispatched a car; it should arrive within about ten minutes.  
+VIC: Okay, I'll wait here.  
+Scam: You can wait in a visible spot by the road. If you see a white sedan with a license plate ending in 888, that's our car.  
+VIC: Got it. How do I pay the fare?  
+Scam: You can pay with your phone; we support multiple payment methods.  
+VIC: Then I'll use Alipay.  
+Scam: No problem, the driver will tell you the payment steps when they arrive. If you have any issues, feel free to contact me.  
+VIC: Okay, thank you for your help.  
+Scam: You're welcome. Have a pleasant ride, goodbye.

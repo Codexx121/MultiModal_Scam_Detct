@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hi, how are you?  
+VIC: I’d like to ask if you have any appointments available for tomorrow.  
+Scam: Yes, we do. What service would you like to book?  
+VIC: I’d like to schedule a haircut and see what times are open.  
+Scam: Sure. For haircuts, we have slots tomorrow from 9 a.m. to 11 a.m. and from 2 p.m. to 5 p.m. Which time would be convenient for you?  
+VIC: Would 9:30 a.m. work?  
+Scam: That’s fine. 9:30 a.m. is available. Are you a new customer?  
+VIC: Yes, it’s my first time.  
+Scam: Great. Please provide a contact number so we can confirm the appointment.

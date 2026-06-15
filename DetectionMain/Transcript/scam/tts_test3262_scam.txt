@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from a wealth management company. We noticed you’ve been looking at some investment information recently. Would you like to learn more about high‑yield investment options?  
+Scam: Hmm, I’m a bit interested. Do you have any good projects?  
+VIC: Absolutely. We have a specially recommended program with very high returns and low risk. To make it easy for you to see the details, you can click the link I’ll send you to download our app, where a professional investment advisor will assist you.  
+Scam: Is that link safe? I’ve heard a lot of fake apps are scams lately.  
+VIC: Rest assured, we’re a legitimate company and the link is completely safe. To give you extra confidence, I can also send you a verification code—just enter the code to download the app, which makes it even more secure.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, I’ll send you the link and the verification code right away. If you have any questions after downloading, feel free to contact me and I’ll respond immediately.  
+Scam: Alright, thank you.  
+VIC: You’re welcome. I hope our cooperation brings you satisfactory returns. Contact me anytime if you have questions, and I wish you smooth investing.  
+Scam: Thanks, goodbye.

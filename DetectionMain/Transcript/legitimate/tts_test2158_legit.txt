@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: I saw online that you have a coffee machine in your store, and I'd like to ask about it.
+Scam: Sure, may I ask which coffee machine you're interested in?
+VIC: The De'Longhi one, black, model EC685.
+Scam: Oh, that model is a best‑seller in our store. Would you like to know about its features or its price?
+VIC: Mainly the price, and whether it's in stock now.
+Scam: The price is 3,288 yuan. We have it in stock, and you can pick it up anytime, or we can arrange home delivery.
+VIC: Okay, I'm free this afternoon. Could I come around 3 p.m. to pick it up?
+Scam: Absolutely, come at 3 p.m. and we'll have it ready for you.
+VIC: Great, thank you. See you this afternoon.
+Scam: See you then. Please travel safely.

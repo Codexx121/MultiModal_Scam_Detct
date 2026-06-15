@@ -1,0 +1,11 @@
+VIC: Hello, this is the Zhongtian Bank Customer Service Center, I'm Manager Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we've noticed some unusual activity on your account recently, possibly due to a system upgrade. For the safety of your account, we need you to help verify some information.  
+Scam: Oh, what do I need to do?  
+VIC: Could you provide your ID number and the last four digits of your bank card? That will allow us to verify quickly.  
+Scam: Sure, my ID number is 123456789012345678, and the last four digits of my bank card are 1234.  
+VIC: Thank you for your cooperation. Also, we have a special promotion: if you download our new app, you’ll receive a 100‑yuan red envelope.  
+Scam: Download the app and get a red envelope? How do I download it?  
+VIC: You can click this link to download the app: http://example.com/download. After downloading, register and link your bank card, and the red envelope will be automatically credited to your account.  
+Scam: Okay, I’ll download it right away.  
+VIC: Thank you very much for your support. If you encounter any issues while using the service, feel free to contact us at any time. Have a great day!

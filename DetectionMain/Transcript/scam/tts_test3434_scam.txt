@@ -1,0 +1,12 @@
+VIC: Hello, this is the Shanghai Bank Loan Service Center, I'm Manager Zhang. We have recently launched a low‑interest loan product—would you be interested in learning more?  
+Scam: Hello, I do need some cash flow right now. What are the terms of your loan?  
+VIC: Great, our loan service is very flexible—no collateral, no guarantee. As long as you provide some basic information, we can disburse the funds quickly.  
+Scam: What documents do I need to prepare?  
+VIC: You only need to provide photos of the front and back of your ID, your bank card details, and your personal credit report. To speed up the review, you can first download our bank’s app and fill in the required information.  
+Scam: Download the app? Is that safe?  
+VIC: Completely safe. Our app is officially certified; you can search for our bank’s name in the app store and download it. After installing, you can submit the materials directly through the app, and once approved, the funds will be transferred within twenty‑four hours.  
+Scam: Okay, I’ll give it a try. One more question—are there any fees during the review process?  
+VIC: There are no fees for the review itself, but to secure your credit we require a deposit, which will be fully refunded after approval.  
+Scam: I see, how much is the deposit?  
+VIC: The deposit is five thousand yuan. You can transfer it to our customer service representative via WeChat or Alipay. After transferring, please keep the receipt; we will refund it immediately once the review is approved.  
+Scam: Got it, I’ll handle it as soon as possible. Thank you.

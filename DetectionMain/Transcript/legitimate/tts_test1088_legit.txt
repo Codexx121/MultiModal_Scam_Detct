@@ -1,0 +1,10 @@
+VIC: Hello, I saw your shop rental listing and would like to learn more about the details.
+Scam: Hello, we do have a shop for rent. What specific requirements do you have?
+VIC: I'm looking for a place suitable for a small restaurant, around fifty square meters, preferably near a commercial area.
+Scam: We have several locations that would be quite suitable for a restaurant, and the foot traffic is decent as well.
+VIC: What is the rent roughly?
+Scam: Depending on the location, the rent ranges from five thousand to eight thousand per month.
+VIC: Can I take a look at the shop first?
+Scam: Of course. When would it be convenient for you to come by?
+VIC: Would tomorrow at 3 PM work?
+Scam: Sure, let's meet at the shop tomorrow at 3:30 PM.

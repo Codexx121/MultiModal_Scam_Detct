@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua. Your package has encountered an issue and we need your cooperation to resolve it.  
+Scam: What issue?  
+VIC: Your package was lost during transit. To compensate you, we need your bank card information so we can issue a refund.  
+Scam: Really? How can I be sure you’re actually an employee of the delivery company?  
+VIC: You can check my employee ID on my badge. I’m a customer service representative for the delivery company. You can also call our official customer service number to verify.  
+Scam: Okay, how do I provide my bank card information?  
+VIC: Just click the link we send you and follow the prompts.  
+Scam: How will you send me the link?  
+VIC: I’ll send the link via text message to the phone number you registered with. Please keep an eye out for it.  
+Scam: Alright, I’ll wait for the text.

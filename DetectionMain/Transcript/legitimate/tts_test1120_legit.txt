@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, your food delivery has arrived.
+VIC: Where are you? Are you at the door?
+Scam: I'm here, but the elevator is broken. Could you come down and get it?
+VIC: The elevator's broken? I'll come down right away. The stairs are across from the trash can on the left, there's a big ramp. Do you see it?
+Scam: I see it. I'll wait for you over here.
+VIC: Okay, wait a moment, I'm coming down quickly.
+Scam: Sure, take your time, no rush.
+VIC: Is it cold over there? I'll bring a jacket down in a bit.
+Scam: I'm fine, I'm wearing a down jacket. Hurry down, I'll wait for you here.

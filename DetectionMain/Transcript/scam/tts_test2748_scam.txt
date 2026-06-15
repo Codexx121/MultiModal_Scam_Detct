@@ -1,0 +1,12 @@
+VIC: Hello, this is Li Ming, a customer service representative from Jinlong Bank.  
+Scam: Hello, how can you help me?  
+VIC: We’ve noticed that your credit record is excellent, and we’d like to invite you to join our credit loan program.  
+Scam: Oh, really? What are the requirements for the loan?  
+VIC: It’s very simple—just provide some basic information and pass our online assessment.  
+Scam: So what do I need to do?  
+VIC: You can click the link I sent you and fill in the relevant details.  
+Scam: Okay, but how do I know the link is safe?  
+VIC: We’re a reputable bank, the link is absolutely safe. And if you have any questions, you can contact me directly; my phone number is 010-1234-56.  
+Scam: I’m still a bit worried—what if something goes wrong?  
+VIC: Don’t worry, we have a professional customer service team ready to assist you. Plus, there’s a special promotion for this loan: the first hundred applicants will enjoy a lower interest rate.  
+Scam: Alright, I’ll give it a try.

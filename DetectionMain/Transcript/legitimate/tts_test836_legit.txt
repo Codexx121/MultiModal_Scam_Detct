@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management of the community. We've recorded the issue you just reported.  
+Scam: Okay, thank you.  
+VIC: May I ask the exact location of your home—building and unit number?  
+Scam: It's Building 3, Unit 2.  
+VIC: Got it, Building 3, Unit 2. We'll arrange for a maintenance worker to come and inspect as soon as possible.  
+Scam: Alright, when roughly will they arrive?  
+VIC: Around 3 p.m. in the afternoon. Does that time work for you?  
+Scam: Yes, 3 p.m. is fine.  
+VIC: Great, if anything changes we'll contact you in advance.  
+Scam: Okay, thank you.

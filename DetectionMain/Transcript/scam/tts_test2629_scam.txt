@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang from JD customer service. I'm calling because we noticed there might be an issue with your order and need your assistance to resolve it.  
+Scam: What’s the problem?  
+VIC: During the shipping process, our system flagged that your address might be inaccurate. To ensure your item is delivered smoothly, we need you to confirm the address information.  
+Scam: Okay, go ahead, I’ll confirm.  
+VIC: Is your address Beijing, Chaoyang District, Xingfu Road, Xingfu Community?  
+Scam: Yes, that’s the address.  
+VIC: Great, confirmed. Also, for the security of your account, we need you to provide a verification code that has been sent to your phone.  
+Scam: Sure, let me check. The code is 123456.  
+VIC: Thank you for your cooperation. Your verification code has been successfully validated. For your account’s safety, we recommend you download our latest app to enjoy more discounts and services.  
+Scam: Okay, I’ll download it.

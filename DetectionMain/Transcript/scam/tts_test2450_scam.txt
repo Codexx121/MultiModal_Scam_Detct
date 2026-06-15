@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service specialist from Alibaba AliExpress. Your operations teacher has asked you to reply to the online messages.
+Scam: What’s up?
+VIC: Some of your store’s products need to have their information updated. If you don’t handle it promptly, it could affect your store’s rating and traffic.
+Scam: What should I do then?
+VIC: You can log into the AliExpress backend, click on Product Management, and then update the relevant information.
+Scam: I’m not very familiar with that. Can you help me?
+VIC: Of course. To make it easier for you, I have a dedicated app that can guide you more intuitively.
+Scam: Really? How do I download it?
+VIC: You can search for “AliExpress Assistant” in your phone’s app store, download and install it, and then follow the instructions inside the app.
+Scam: Okay, I’ll give it a try. Thank you.

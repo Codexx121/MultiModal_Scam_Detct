@@ -1,0 +1,11 @@
+VIC: Hello, is this Boss Zhang?  
+Scam: Hmm, who am I speaking with?  
+VIC: I'm a client manager from Dongguan Bank. I saw your business license, and we can offer you a startup loan of 350,000 yuan. Do you have any funding needs right now?  
+Scam: A loan? I don't need that much money at the moment.  
+VIC: Boss Zhang, this loan has a very low interest rate and simple procedures. You can apply anytime and repay anytime—very flexible. All you need to do is download our app and fill in some basic information to apply.  
+Scam: Oh, download the app? Is the app safe?  
+VIC: Absolutely safe. Our app is officially certified. After you download it, you can register an account, and we'll provide you with a detailed loan plan.  
+Scam: What documents do I need to provide?  
+VIC: You only need to provide photos of your ID card and business license. Once we approve the review, the funds will be disbursed immediately.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, Boss Zhang, here's our app download link. Just click it to download. Feel free to contact me if you have any questions.

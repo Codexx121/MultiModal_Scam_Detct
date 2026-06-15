@@ -1,0 +1,10 @@
+VIC: Hello, this is the property management for the complex. What can I help you with?  
+Scam: Hi, I'm a new tenant and I'd like to ask about the property management fee and parking fee.  
+VIC: The property fee is 100 yuan per month, and the parking fee is 200 yuan per month.  
+Scam: Oh, so is the property fee paid monthly or how?  
+VIC: We collect the property fee quarterly, once every three months.  
+Scam: Got it. Is the parking fee also paid quarterly?  
+VIC: Yes, the parking fee is also paid every three months for easier management.  
+Scam: Okay, when can I come to pay these fees?  
+VIC: Our office is open daily from 9 a.m. to 5 p.m.; you can come any time during those hours.  
+Scam: Thanks, I'll find time to stop by.

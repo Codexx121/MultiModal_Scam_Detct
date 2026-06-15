@@ -1,0 +1,3 @@
+VIC: Hello, I am a customer service representative from SF Express. This is the customer service hotline 400-123-4567. We have discovered an issue with one of your packages during transit and need your assistance to resolve it. Please provide your name and phone number so we can verify the situation.
+
+Scam: Hello, my name is Zhang Wei, and my phone number is 13512345678. Is there a problem with my package? What do you need me to do?

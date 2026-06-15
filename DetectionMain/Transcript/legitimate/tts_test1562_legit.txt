@@ -1,0 +1,12 @@
+VIC: Hello, I'm Xiao Zhang. I just saw an electric rice cooker on your store's website and would like to inquire about the details.
+Scam: Hello, Xiao Zhang. I'm customer service representative Xiao Li. How can I help you?
+VIC: Well, I saw a multi-functional rice cooker on your website. It says it can cook rice, stew meat, and steam vegetables. Is that right?
+Scam: Yes, this rice cooker is very fully featured. It can not only cook rice but also stew meat and steam vegetables. It's perfect for home use.
+VIC: Does it have a scheduling function? Sometimes I get off work late, and I'd like to set it up in advance so I can come home to a hot meal.
+Scam: Yes, this rice cooker comes with a scheduling function. You can set it for up to 24 hours in advance, which is very convenient.
+VIC: That sounds great. So how much does this rice cooker cost?
+Scam: The original price of this rice cooker is 599 yuan, but we happen to have a promotion right now. The promotional price is 499 yuan.
+VIC: The promotional price sounds like a good deal. If I place an order now, can it be delivered the same day?
+Scam: If you place an order now, we'll process it as soon as possible. Under normal circumstances, local delivery can arrive by the next day.
+VIC: Alright, then I'll go ahead and place my order. Thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to reach out anytime. Happy shopping!

@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who am I speaking with?  
+VIC: Hello, Mr. Li, I'm Xiao Zhang, a client manager at Sunshine Bank. We noticed you recently opened an electronics store in Nancheng District, and our bank has a startup loan program for small and micro‑business owners—high limits, low rates, fast approval.  
+Scam: Oh, how do I apply for this loan? What are the requirements?  
+VIC: The requirements are very simple: just a business license, good operating conditions, and no negative credit record. If you're interested, you can click this link and fill in some basic information; our specialist will get in touch with you as soon as possible.  
+Scam: A link? How do I know the link is safe?  
+VIC: Mr. Li, the link goes directly to our bank’s official website, so it’s completely secure. You can use it with confidence. Also, if you prefer not to click the link, you can download our mobile banking app for a more convenient process.  
+Scam: Download the app? How can I be sure the app is genuine?  
+VIC: Our bank’s app is available in all major app stores. Just search for “Sunshine Bank” to download it and ensure it’s safe. After you’ve installed it, feel free to contact me with any questions; my phone number is 1‑2‑3‑4‑5‑6‑7‑8‑9‑0.  
+Scam: Okay, I’ll give it a try. Thank you.  
+VIC: You’re welcome, Mr. Li. If you have any questions, just reach out. Wishing your business great success. Goodbye.

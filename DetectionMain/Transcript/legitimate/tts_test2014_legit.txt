@@ -1,0 +1,10 @@
+VIC: Hello, this is the Happy Delivery platform customer service. I’d like to confirm your takeaway order for today—did you receive it?  
+Scam: Oh, yes, I received it. Thank you.  
+VIC: Great. What time was your order scheduled for?  
+Scam: It should be at 12:30.  
+VIC: 12:30, got it. And your address is Unit 1, Building 3, Xìngfú Community, correct?  
+Scam: Yes, that’s right.  
+VIC: Okay, your meal should arrive around 12:20. If anything changes, we’ll contact you in advance.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any questions, feel free to reach out anytime. Enjoy your meal. Goodbye.  
+Scam: Goodbye.

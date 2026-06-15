@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Hello, this is him. What can I do for you?
+VIC: I'm Xiao Zhang, a client manager at Huachen Bank. We noticed that you recently applied for a business license with us, and I wanted to ask if you have any funding needs?
+Scam: Oh, not at the moment. What are your loan rates like?
+VIC: We have a special low‑interest loan designed for entrepreneurs—monthly interest as low as 0.5%, with a term of up to three years. It’s a great fit for a startup like yours.
+Scam: Sounds good, but I need to think it over.
+VIC: Of course, taking the time to consider is important. By the way, I also have a special recommendation: our bank’s new startup investment program. It offers not only loans but also a team of professional investment advisors to help you plan your business growth. Would you be interested in learning more?
+Scam: Hmm, that does sound quite appealing. How can I find out more?
+VIC: Great! To make it easier for you, just click the link I’ll send you and download our official app. Inside, you’ll find detailed information and an online chat support team ready to answer any questions.
+Scam: Okay, I’ll download it and take a look. Thanks for the recommendation.

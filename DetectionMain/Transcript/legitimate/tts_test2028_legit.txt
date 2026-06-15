@@ -1,0 +1,10 @@
+VIC: Hello, I booked a room at your hotel and would like to confirm the details.  
+Scam: Hello, I’m a customer service representative from the hotel. I can help you confirm your reservation. May I have the name under which the booking was made?  
+VIC: My name is Li Hua.  
+Scam: Thank you, Mr. Li. I’ve found your reservation. You have booked a standard room, with check‑in tomorrow and check‑out the day after tomorrow.  
+VIC: Right. I’d like to ask about the breakfast arrangement.  
+Scam: We offer complimentary breakfast from 7:00 a.m. to 9:30 a.m. in the restaurant on the first floor.  
+VIC: Okay. I’ll probably arrive around 2:00 p.m. tomorrow. Does the hotel provide airport pickup?  
+Scam: We do offer airport pickup, but it must be scheduled in advance. If you can let us know your exact arrival time, we can arrange it for you.  
+VIC: I’ll be there around 2:00 p.m. Could you set up the pickup for me?  
+Scam: Certainly. I’ll arrange the pickup for you. The vehicle will be waiting at the airport on time. If anything changes, please contact us promptly.

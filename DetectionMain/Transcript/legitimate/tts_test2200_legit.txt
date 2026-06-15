@@ -1,0 +1,10 @@
+VIC: Hello, are you at home?  
+Scam: Yes, I'm home. How about you?  
+VIC: I'm out, planning to buy some fruit. Want to come over and pick some together?  
+Scam: Sure, I'm bored at home. Where should I meet you?  
+VIC: I'm at the supermarket entrance. Hurry over.  
+Scam: Okay, I'm leaving right now. Could you check if there are fresh apples for me?  
+VIC: Got it, I'll look. By the way, what do you want for dinner?  
+Scam: Anything, you decide. I'll tell you when I arrive.  
+VIC: Alright, I'll see what's good. Come quickly.  
+Scam: Will do, see you in a bit.

@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: I was wondering if you have any new spring clothing in stock?
+Scam: Yes, we just got a new shipment of spring clothing. There are many styles available. Would you like to learn more about the specific options?
+VIC: Yes, I'd like to see if you have any casual wear suitable for my husband. He usually likes to wear dark colors.
+Scam: Sure, we have quite a few dark-colored casual outfits, including black, navy blue, and more. If it's convenient for you, you can come to the store to try them on, or I can recommend a few styles and you can look at the pictures online?
+VIC: I'll look at the pictures first, and if they look good, I'll decide whether to come to the store.
+Scam: Alright, I'll send you a few recommended pictures right away. You can take a look first.
+VIC: Okay, thank you.
+Scam: You're welcome. If you have any questions, feel free to contact me anytime. I hope you find something you're happy with.

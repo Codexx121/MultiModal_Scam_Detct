@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from Agricultural Bank.  
+Scam: Hello, Mr. Xiao.  
+VIC: Your credit card points can be redeemed for an exquisite gift; you only need to pay a small tax fee.  
+Scam: Really? Why haven't I received any notice?  
+VIC: Your email might have been marked as spam. This promotion is extremely popular; if you’d like, I can help you process it quickly.  
+Scam: Alright, I’m quite interested.  
+VIC: Great, I’ll need your ID number and the last four digits of your credit card to verify your information.  
+Scam: Sure, my ID number is 123456789012345678 and the last four digits of my card are 1234.  
+VIC: Okay, once I verify the details, I’ll send a link to your phone. Just click the link and complete the payment to redeem the gift.  
+Scam: Fine, I’ll act as soon as I receive the link.

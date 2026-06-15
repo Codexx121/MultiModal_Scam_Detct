@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Hello, this is Mr. Zhang.  
+VIC: I'm Xiao Li, a customer service representative from Speedy Delivery. We've noticed that one of your packages may have encountered an issue.  
+Scam: Oh, really? What happened?  
+VIC: Your package may have been lost during transit, but don't worry—we have a compensation policy in place.  
+Scam: That's great, how does the compensation work?  
+VIC: To make it easier to resolve this, we need you to click a link and fill out some information so we can process the compensation.  
+Scam: Okay, send me the link.  
+VIC: Sure, just a moment—I’ll send it to you. To ensure the information stays secure, you'll need to add me on WeChat first, and I'll send the link that way.  
+Scam: Alright, add you on WeChat.

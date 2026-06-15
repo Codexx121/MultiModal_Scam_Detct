@@ -1,0 +1,25 @@
+VIC: Hello, this is Xiao Zhang. I called yesterday to schedule a repair for my air conditioner today. Are you the Lantian Appliance Repair Center?
+
+Scam: Hello, Xiao Zhang. This is Lantian Appliance Repair Center. What time did you book?
+
+VIC: I booked for 2 p.m., but I have something at home right now and might be about half an hour late. Is that okay?
+
+Scam: Sure, we can adjust the time. Is your address Unit 1, Building 16, Xìngfú Community?
+
+VIC: Yes, that’s the address. Thank you for adjusting the time.
+
+Scam: No problem. We’ll arrive between 2:30 p.m. and 3:30 p.m. Please have the air conditioner ready for repair. Let me know if you have any other questions.
+
+VIC: Okay, I understand. How long will the repair take?
+
+Scam: It depends on the issue. If it’s a minor fault, it’ll take about one to two hours. If it’s a major problem, it may take longer or require parts replacement.
+
+VIC: Got it. How is the fee calculated?
+
+Scam: We charge per item. Minor repairs are usually 200 yuan. If parts need to be replaced, the part cost will be added separately. The technician will explain everything to you on site.
+
+VIC: Okay, thank you for the explanation. I’ll wait for you to arrive.
+
+Scam: You’re welcome. We’ll arrive on time. If you have any questions, feel free to contact me. Goodbye!
+
+VIC: Okay, goodbye!

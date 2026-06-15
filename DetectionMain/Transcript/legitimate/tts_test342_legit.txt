@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I booked a haircut with you for 10 a.m. tomorrow morning and want to confirm it.  
+Scam: Sure, could you give me the phone number used for the reservation so I can check?  
+VIC: The number is 138‑001‑3800.  
+Scam: Got it, I’ve found it—your 10 a.m. appointment for tomorrow is confirmed.  
+VIC: Great, so I can just show up tomorrow?  
+Scam: Yes, just come by. If anything changes, we’ll let you know in advance.  
+VIC: Okay, thanks. I’ll be there tomorrow.  
+Scam: You’re welcome, see you tomorrow.

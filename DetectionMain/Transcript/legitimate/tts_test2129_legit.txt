@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang. How have you been lately?  
+Scam: Hi Xiao Zhang, I'm doing well. How about you? What have you been busy with recently?  
+VIC: I've been preparing a project, so it's pretty busy. How about you? Anything new?  
+Scam: I recently changed jobs and I'm still getting used to it. It's quite challenging.  
+VIC: Wow, a new job! How's it going? Are you adjusting?  
+Scam: It's okay. The colleagues are friendly, and the work is interesting, but I'm a bit flustered at the start.  
+VIC: That's good. Take your time, you'll get used to it. By the way, are you free this weekend? Want to hang out?  
+Scam: Sure, I'm free this weekend. Where should we meet?  
+VIC: There's a newly opened restaurant that's pretty good. How about we try it?  
+Scam: Sounds nice, let's go there. What time?  
+VIC: How about meeting around 5 p.m.?  
+Scam: Okay, see you at five. See you this weekend.

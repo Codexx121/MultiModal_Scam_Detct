@@ -1,0 +1,13 @@
+VIC: Hello  
+Scam: Hello, who is this?  
+VIC: Hi, I'm Xiao Liu from the customer service of Huaxia Bank. We have a special loan promotion right now—do you have any financing needs lately?  
+Scam: A loan? I actually need some working capital. What kind of promotion do you have?  
+VIC: We’ve launched a special loan program for small‑business owners, with a very low interest rate and fast approval—apply today and get the funds the same day.  
+Scam: Really? What documents do I need to prepare?  
+VIC: Just provide your business license, ID proof, and bank statements. We’ll review them promptly. Also, to ensure security, we need you to download our official app to complete identity verification.  
+Scam: Download an app? Is it safe?  
+VIC: Completely safe. It’s our official channel, and all operations are under the bank’s supervision. You can use it with confidence.  
+Scam: Alright, I’ll give it a try. How do I download it?  
+VIC: Search for “Huaxia Bank Loan” in your phone’s app store, download our official app, register, and fill in the required information. We’ll process it as soon as possible.  
+Scam: Okay, I’ll download it right away. Thanks.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. My phone number is 138‑1234‑5678. Wish you all the best.

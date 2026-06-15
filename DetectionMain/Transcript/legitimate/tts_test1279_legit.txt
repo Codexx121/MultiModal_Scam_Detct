@@ -1,0 +1,10 @@
+VIC: Hey, are you here yet?
+Scam: Not yet, I'm at the subway station. It'll probably take about ten more minutes.
+VIC: Alright, be careful on the way, don't rush.
+Scam: Yeah, I know. Go ahead first, and send me a message when you get there.
+VIC: Sure, stay safe on the way, and give me a call when you arrive.
+Scam: Alright, you too, don't worry.
+VIC: By the way, do you know how to get to that café?
+Scam: Sure, turn right when you exit the subway station, and after two traffic lights you'll be there.
+VIC: Great, thanks.
+Scam: No problem, see you in a bit.

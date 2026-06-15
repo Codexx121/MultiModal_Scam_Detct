@@ -1,0 +1,10 @@
+VIC: Hello, how are you?
+Scam: Hi, I'm doing well, and you?
+VIC: I'm doing okay too. The weather has been getting cooler lately. How's the weather over there?
+Scam: It's starting to get a bit cold here. How about where you are?
+VIC: Same here. I have to wear a jacket when I go out in the morning. Do you have any plans recently?
+Scam: I'm planning to check out a newly opened park this weekend. I heard the scenery is quite nice.
+VIC: That sounds great. I'd like to go too. Do you know how to get there?
+Scam: Sure, take Bus No. 3 from here, and get off at the Park stop. That's it.
+VIC: Okay, thanks. How about we go together this weekend?
+Scam: Sure, see you this weekend.

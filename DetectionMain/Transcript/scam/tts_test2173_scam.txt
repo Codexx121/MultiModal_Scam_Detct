@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hello, I'm a client manager from Ping An Bank. We have a low-interest loan product with a monthly rate of only 0.2%, no collateral required, and fast approval. Would you like to learn more?
+Scam: Sure, I'd like to hear about it.
+VIC: Great, this product is perfect for you. To process it faster, you can add me on WeChat and I'll send you the details.
+Scam: Okay, I can add you on WeChat.
+VIC: Great, my WeChat ID is 13600000000. Once you add me, I'll send the information right away.
+Scam: Okay, I'll add you.
+VIC: Good. After you add me, let me know and I'll send the details immediately.
+Scam: Got it.

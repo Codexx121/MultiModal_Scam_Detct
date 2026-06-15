@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service of Rapid Express. Your package was returned because the address was incomplete, and we need you to provide a detailed address for reshipment.  
+Scam: Oh, I see. My address is...  
+VIC: Got it, I've recorded your address. However, to ensure the safety of the package, we need you to provide your ID number for identity verification.  
+Scam: ID number? Is that standard procedure?  
+VIC: Yes, that's our standard process to make sure your package is delivered accurately. Could you please provide it?  
+Scam: Fine then, my ID number is...  
+VIC: Okay, I've noted it down. Also, to make it easier for us to contact you, could you give a mobile phone number?  
+Scam: Sure, my mobile number is...  
+VIC: Thank you for your cooperation. We will rearrange the shipment within 24 hours. To confirm your identity, we will send a verification code to your phone shortly; please watch for it and reply.  
+Scam: Alright, I understand. Thank you.

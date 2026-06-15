@@ -1,0 +1,12 @@
+VIC: Hello, this is the property management of the community. I'd like to confirm your water and electricity maintenance appointment.  
+Scam: Ah, okay, go ahead. When is the appointment?  
+VIC: Here's the situation: you previously scheduled it for tomorrow from 9 to 10 a.m., and we've already arranged a technician.  
+Scam: Right, I remember. But I have a meeting tomorrow and might not be home.  
+VIC: No problem, we can adjust the time. Let me know what works for you.  
+Scam: How about 2 p.m.? I should be back by then.  
+VIC: 2 p.m. works. I’ll change the appointment for you. Please make sure someone is home at that time.  
+Scam: Okay, no problem, thank you for the reminder.  
+VIC: You're welcome. Anything else I can help with?  
+Scam: Nothing for now. If anything comes up, I'll contact you.  
+VIC: Alright, be sure to answer the phone when the technician calls ahead. Goodbye.  
+Scam: Okay, goodbye.

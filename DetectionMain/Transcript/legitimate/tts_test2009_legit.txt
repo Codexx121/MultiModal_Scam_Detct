@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: I just got to the main gate, come out for a sec.
+VIC: Which main gate? There are several doors here.
+Scam: The one right opposite, I can see you when you come out.
+VIC: Alright, I'm on my way.
+Scam: Okay, I'll wait for you.
+VIC: Hold on a moment, let me look around.
+Scam: Sure, hurry up.
+VIC: I found you, it's right at this door.
+Scam: Yeah, that's it, come out.

@@ -1,0 +1,11 @@
+VIC: Hello, this is a server from Huahua Restaurant. I need to confirm the time for the dinner reservation you made yesterday.
+Scam: Oh, okay. Is it the reservation for seven o'clock?
+VIC: That's right, seven o'clock. Could you also confirm the number of guests? Last time you reserved a table for four.
+Scam: Hmm, the number hasn't changed, still four people.
+VIC: Great, I'll confirm it on our end then. Also, do you have any special requests regarding our dishes?
+Scam: Yes, I'd like to order your signature dishes, and please make them as light as possible.
+VIC: Noted, signature dishes and a light flavor profile. Also, our restaurant currently offers complimentary parking. If you need it, please let me know in advance.
+Scam: That's great. We're driving over. Can we park at your place?
+VIC: Of course. When you arrive, just park your car directly in the lot in front of the restaurant.
+Scam: Okay, thank you for your help. See you then.
+VIC: You're welcome. See you at the restaurant. Have a wonderful day!

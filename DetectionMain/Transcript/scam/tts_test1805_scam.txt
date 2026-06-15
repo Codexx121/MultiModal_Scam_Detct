@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm Li Ming, a credit manager at Hangzhou Bank. Our bank has just launched a new loan product with a very low interest rate and no collateral required. Do you have any recent financing needs?
+Scam: Oh, I haven't thought about taking a loan.
+VIC: I see. If you ever need one, you can consider it. By the way, do you shop online often?
+Scam: Yeah, pretty much, I shop online frequently.
+VIC: Great, we also have a special promotion for online shoppers. You can get more benefits by downloading our app. Are you interested in learning more?
+Scam: Sure, how do I download it?
+VIC: Okay, I'll send a link to your phone. Just click the link to download it directly.
+Scam: Okay, thanks.
+VIC: You're welcome. If you have any questions, feel free to contact me. Have a nice day, goodbye.

@@ -1,0 +1,13 @@
+VIC: Hello, this is customer service at the food court. I saw that you called earlier this morning. Is there something I can help you with?
+Scam: Hello, well, it's like this. I ordered a beef fried rice yesterday, but the taste was a bit off. I wanted to ask how to handle this.
+VIC: Oh, I'm very sorry for the unpleasant experience. Could you tell me your order number? We'll verify it on our end.
+Scam: Sure, my order number is 1234512.
+VIC: Alright, I've pulled up your order here, and it does exist. We take issues with our dishes very seriously. Would you like us to remake the dish and send it to you, or would you prefer a refund?
+Scam: I'll go with the refund then. I've already finished eating it, but the taste really wasn't that great.
+VIC: Alright, we'll process the refund within one business day. At the same time, to thank you for your support, we'll give you a 10-yuan coupon that you can use on your next order.
+Scam: Okay, thank you. One more question — do you have any vegetarian fried rice here?
+VIC: Yes, we have several kinds of vegetarian fried rice, such as mixed vegetable fried rice, green pepper fried rice, and more. You can choose based on your preference.
+Scam: Then I'll try the mixed vegetable fried rice. I'll just note that when I place my order next time.
+VIC: Alright, we'll pay special attention to the note. If you have any questions, feel free to contact us anytime.
+Scam: Okay, thank you. I'll hang up now.
+VIC: Alright, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food chain. Your points on our platform are about to expire, so you need to use them as soon as possible.  
+Scam: Oh, the points are expiring? I didn't notice.  
+VIC: Yes, your points will expire at the end of this month. They can be redeemed for coupons or products.  
+Scam: How can I use these points?  
+VIC: You can log in to our app, check your points in the personal center, and select the items you want to redeem.  
+Scam: Okay, I'll check right away. Anything else I should be aware of?  
+VIC: Yes, if you don't use them, they will be automatically cleared after expiration, so we recommend you act quickly.  
+Scam: Got it, thanks for the reminder.  
+VIC: You're welcome. If you have any other questions, feel free to contact us. Have a great day.  
+Scam: Okay, thanks, goodbye.

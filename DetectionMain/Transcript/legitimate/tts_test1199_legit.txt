@@ -1,0 +1,14 @@
+VIC: Hello, I'd like to inquire about your housekeeping services.
+Scam: Hello, I'm a customer service specialist. How can I help you with housekeeping services?
+VIC: I'd like to know more about your cleaning services. What exactly do they include?
+Scam: We offer comprehensive cleaning services, including regular cleaning, deep cleaning, window cleaning, and more. You can choose the services based on your needs.
+VIC: How is the pricing calculated?
+Scam: The price is calculated based on the type of service and the area size. We usually schedule an appointment first, then provide a specific quote after an on-site assessment.
+VIC: That sounds good. Is there a charge for the assessment appointment?
+Scam: The initial assessment is free. You only incur costs after you confirm that you'd like to use our services.
+VIC: Great. When can I schedule an assessment?
+Scam: You can choose a time that's convenient for us, and we'll arrange a visit as soon as possible. You can book through our phone line or our online platform.
+VIC: I'll book by phone then. What's your phone number?
+Scam: Our customer service number is 400-8866. Just call this number to reach us.
+VIC: Alright, thank you for your help. I'll be in touch.
+Scam: You're welcome. If you have any other questions, feel free to ask. Have a great day, goodbye!

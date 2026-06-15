@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. Your place is Xiaoming Barber Shop, right?  
+Scam: Hi, I'm a customer service representative from Xiaoming Barber Shop. How can I help you?  
+VIC: Well, I want to change my hairstyle. When do you have an opening?  
+Scam: Sure. Which day would you like to come? I can check the schedule for you.  
+VIC: How about this weekend?  
+Scam: On the weekend, we have openings at 11 a.m. and 3 p.m. on Saturday, and at 9:30 a.m. on Sunday.  
+VIC: I'll take Saturday at 3 p.m.  
+Scam: Okay, I've booked you for Saturday at 3 p.m. Please arrive ten minutes early.  
+VIC: Thanks.  
+Scam: You're welcome. Looking forward to seeing you. Goodbye.

@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Hello, I'm from the Personal Loans Department of Industrial and Commercial Bank of China. Are you Mr. Li?
+Scam: Yes, what's this about?
+VIC: We've recently launched a special loan product that can help you with cash flow. Would you like to learn more?
+Scam: A loan? I've been a bit short on cash lately. How does it work?
+VIC: Great, you just need to download our official app, register, and fill in some basic information. We'll have a dedicated reviewer and can disburse the funds quickly.
+Scam: Download the app? Is it safe?
+VIC: Very safe. Our app is officially certified—you can search for Industrial and Commercial Bank of China in the app store and download the official version.
+Scam: Okay, I'll give it a try. What documents do I need to provide?
+VIC: Just a photo of the front and back of your ID card and your bank transaction records. Once approved, we'll contact you to sign the contract.
+Scam: Got it, I'll download it right away. Anything else I should watch out for?
+VIC: Make sure you download from the official channel, not via text messages or links, to avoid scams.
+Scam: Okay, thanks for the reminder.

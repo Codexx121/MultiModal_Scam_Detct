@@ -1,0 +1,12 @@
+VIC: Hello, is your store still open?  
+Scam: Hello, we are still open. How can I help you?  
+VIC: I'd like to know if you have any vegetarian dishes.  
+Scam: Yes, we have a variety of vegetarian options, such as stir‑fried seasonal vegetables and dry‑fried green beans. You can check the menu.  
+VIC: Do you offer delivery service?  
+Scam: Yes, you can place an order through a delivery platform or call us, and our staff will deliver the food.  
+VIC: If I place an order now, how long will it take to arrive?  
+Scam: It depends on your location, but generally it takes about 30 minutes to an hour.  
+VIC: Okay, I'm placing an order. What's your phone number?  
+Scam: Our ordering phone number is 135‑246‑0822; you can call that directly.  
+VIC: Great, thanks. I'll order shortly.  
+Scam: You're welcome. We look forward to your order. If you have any questions, feel free to contact us.

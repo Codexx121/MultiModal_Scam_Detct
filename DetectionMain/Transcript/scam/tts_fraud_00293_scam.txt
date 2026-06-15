@@ -1,0 +1,4 @@
+VIC: Hello, this is the Social Security Center. We have noticed abnormal activity on your social security account and need to verify your identity immediately to protect your rights. May I have your name and ID number, please?  
+Scam: Ah, okay, okay, my name is Li Ming, and my ID number is 123456789012345678.  
+VIC: Thank you, we have recorded your information. Someone will contact you shortly to handle the matter. We appreciate your cooperation and wish you a pleasant day.  
+Scam: Okay, thank you for your help. I’ll wait for your call.

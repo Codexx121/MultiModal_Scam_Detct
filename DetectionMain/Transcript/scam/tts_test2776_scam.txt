@@ -1,0 +1,10 @@
+VIC: Hello, this is the Happiness Finance Customer Service Center. I'm Customer Service Manager Xiao Zhang. We noticed you've been looking for loan information recently, and we wanted to see if you have any financing needs.  
+Scam: Yes, I do need some help. Could you tell me more?  
+VIC: Certainly. We have a low‑interest loan product that's perfect for you, with a maximum limit of 300,000 yuan. The process is very simple—just provide some basic information and we can get you set up quickly.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click the link to download our official app, fill in the required details, and we'll assign a dedicated representative to assist you.  
+Scam: Okay, how do you send me the link?  
+VIC: I can send you the link via SMS, or I can give it to you directly. Which method is more convenient for you?  
+Scam: Send it by SMS. I want to check out the app first.  
+VIC: Sure, just a moment—I’ll text it to you right away. Also, to ensure your information is secure, we’ll need a verification code, which will be sent by SMS. You’ll just enter it when you register in the app.  
+Scam: Got it, thank you.

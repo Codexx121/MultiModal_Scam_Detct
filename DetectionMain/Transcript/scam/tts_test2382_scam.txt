@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Who are you?  
+VIC: I'm Manager Wang from Dongzhou District Rural Commercial Bank. We’ve just launched a special loan product with a great discount. I was wondering if you’d be interested in learning more about it.  
+Scam: A loan? I don’t need one right now.  
+VIC: I see, that’s fine. But this product is really a good deal—low interest rates and a simple process. If you ever need it in the future, feel free to contact me.  
+Scam: Alright, tell me how it works.  
+VIC: Sure. First, you just need to download our app, register an account, and fill in some basic information. Then one of our specialists will contact you for the subsequent review and disbursement process.  
+Scam: Download the app? How do I know your app is legitimate?  
+VIC: We’re a reputable bank, and the app is listed on all major app stores. You can search for our bank’s name in the store and download the official app.  
+Scam: I’ll give it a try.  
+VIC: Great, I’ll send you a link. You can click it to download our app directly. If you have any questions, just let me know.  
+Scam: Okay, thank you.

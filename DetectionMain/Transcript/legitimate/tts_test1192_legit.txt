@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaoxiang, customer service from the Rewards Mall.
+Scam: Hello, how can I help you?
+VIC: I noticed that you have a lot of points in your account that haven't been used yet. If you don't use them before midnight tonight, they'll expire and be reset to zero.
+Scam: Really? Why didn't I receive any notification?
+VIC: It might be because your phone has SMS filtering enabled, or the email was mistakenly marked as spam.
+Scam: So how many points do I have in my account right now?
+VIC: You currently have 1.2 million points in your account, which can be redeemed for many products.
+Scam: Really? What can I redeem them for?
+VIC: For example, you can redeem them for liquor gift sets, four-piece bedding sets from well-known brands, and even electronics like HD TVs and smartwatches.
+Scam: That sounds great. Are there any other offers?
+VIC: Yes, if you redeem now, I can apply for a special privilege for you. Your remaining points will be preserved, and you'll also receive an after-sales gift package that includes free returns and exchanges.

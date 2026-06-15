@@ -1,0 +1,9 @@
+VIC: Hello, I'm waiting for you at the mall exit.
+Scam: Hey, hello, I'm in the parking lot. Which floor exactly are you on?
+VIC: I'm on the B1 level, there's a big sign right next to the exit.
+Scam: Okay, I'm on my way. Wait for me, I'll be there in a few minutes.
+VIC: Sure, no rush, be careful on the way.
+Scam: Thanks, I'll head over right away. See you in a bit.
+VIC: Okay, see you soon, stay safe on the road.
+Scam: Okay, bye.
+VIC: Bye.

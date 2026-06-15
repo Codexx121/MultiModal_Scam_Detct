@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello, how can I help you?  
+VIC: I'd like to inquire about your delivery service.  
+Scam: Of course! We offer a variety of meal packages, and you can choose the dishes you like.  
+VIC: How long does delivery take?  
+Scam: Typically, from placing an order to delivery takes about thirty minutes. The exact time may vary depending on order volume and weather conditions.  
+VIC: If I order right now, how long until it arrives?  
+Scam: If you place an order now, we’ll prepare it as soon as we receive it, and it should arrive in about forty minutes.  
+VIC: Okay, I’ve placed the order. My address is Room 402, Unit 3, Building 2, Mingzhu Community.  
+Scam: Got it—Room 402, Unit 3, Building 2, Mingzhu Community. We’ve recorded that and will contact you shortly to confirm the order details.

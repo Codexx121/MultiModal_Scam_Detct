@@ -1,0 +1,10 @@
+VIC: Hello, is this a good time to talk?
+Scam: Hello, sure, what's up?
+VIC: I just saw your message saying you're coming to my place to pick something up?
+Scam: Yes, I have some things that I left at your place, and I'd like to come by today to get them.
+VIC: Sure, I've been home recently, so feel free to come by anytime.
+Scam: That's great, I'll be there in about half an hour, is that okay?
+VIC: That's fine, no problem. The door won't be locked when you come, just walk right in.
+Scam: Okay, I'll give you a call when I arrive, keep an eye out for me.
+VIC: Sure, drive safe.
+Scam: Thanks, see you in a bit.

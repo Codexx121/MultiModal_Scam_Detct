@@ -1,0 +1,14 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I saw your housekeeping services online and would like to learn more.
+Scam: Sure, we offer cleaning, moving, nanny services, etc. Which one are you interested in specifically?
+VIC: I want to find a housekeeper who can come once a week to help with chores.
+Scam: We can do that. We have professional housekeepers who can provide regular in‑home service. Could you tell me exactly what tasks you need covered?
+VIC: Mainly cleaning, laundry, and cooking.
+Scam: Got it—those services are all included. You can choose an hourly rate or a monthly package. Which option works better for you?
+VIC: Could you give me the price for the monthly package?
+Scam: Of course. The monthly price depends on your exact needs and the hours required. If you need the housekeeper for five hours each week, the cost is about 200 yuan per month.
+VIC: Sounds good. Do I need to book in advance?
+Scam: Yes, to ensure the housekeeper can arrive on time we recommend booking a week ahead. You can do so through our website or by phone.
+VIC: Okay, I’ll think about it. Thanks for your help.
+Scam: You’re welcome. If you have any questions, feel free to contact us anytime. We hope our service will bring you convenience.

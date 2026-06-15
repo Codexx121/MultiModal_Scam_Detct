@@ -1,0 +1,12 @@
+VIC: Hello, I saw a dishwasher on your website that I'm interested in. I'd like to learn more about it.
+Scam: Hello, welcome to inquire about our products. I'm customer service representative Xiao Zhang. What information would you like to know about the dishwasher?
+VIC: I'd like to know the capacity and power consumption of this dishwasher, and what the price is.
+Scam: This dishwasher has a capacity of twelve place settings, with a power consumption of approximately one kilowatt-hour, making it very suitable for household use. As for the price, the current listed price is three thousand five hundred yuan.
+VIC: How many color options are available for this dishwasher?
+Scam: We offer two colors: white and silver. You can choose according to your preference.
+VIC: Is the white one currently in stock?
+Scam: The white model is currently in stock, so you can place your order with confidence.
+VIC: Great. If I purchase it, approximately how long will delivery take?
+Scam: Once you place your order, we will arrange shipment within twenty-four hours. Generally, it will arrive within three to five days.
+VIC: Alright, thank you for the detailed answers. I'll think it over.
+Scam: You're welcome. If you have any other questions, please feel free to reach out anytime. Have a wonderful day. Goodbye.

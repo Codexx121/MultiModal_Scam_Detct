@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, are you looking for Meituan customer service?
+VIC: Yes, I’d like to ask, the food delivery order I just placed hasn’t moved at all.
+Scam: Could you give me your order number? I’ll check it for you.
+VIC: Sure, my order number is 1234567890.
+Scam: Okay, I’ve found it. Your order is still being prepared by the restaurant. Since it’s peak meal time, it might be a bit delayed.
+VIC: How much longer until it can be delivered?
+Scam: Based on the current situation, it should take about another thirty minutes. We’ll get it to you as soon as possible.
+VIC: Alright, could you please urge the restaurant to speed up?
+Scam: Sure, I’ll contact the restaurant right away and ask them to expedite the preparation.
+VIC: Thank you, I hope it won’t take too long.
+Scam: You’re welcome. We’ll handle it promptly. If you have any other questions, feel free to contact customer service.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Industrial and Commercial Bank. Your loan application with us has been approved, and we need to proceed with the next steps.  
+Scam: Oh, really? That's great, I do need some funds for a short-term cash flow.  
+VIC: Yes, to speed up the disbursement, you need to first download our official app, enter the verification code, and then follow the prompts to complete the process quickly.  
+Scam: Okay, I'll download it right away.  
+VIC: Hold on. To ensure your information is secure, you need to click this link to verify your identity first.  
+Scam: Sure, I'll do that immediately.  
+VIC: Once the verification is successful, remember to return to the app to complete the final steps. If you have any questions, feel free to contact me.  
+Scam: Thank you, Xiao Zhang. I'll get started now.  
+VIC: You're welcome. Good luck with the process.  
+Scam: Okay, goodbye.

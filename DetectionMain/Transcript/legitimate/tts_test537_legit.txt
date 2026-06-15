@@ -1,0 +1,11 @@
+VIC: Hello, I’d like to book a table for tomorrow at noon, is that possible?  
+Scam: Hello, yes it is. How many people will be dining?  
+VIC: Two, my friend and I.  
+Scam: Alright, a table for two has been reserved for you. May I have your name and phone number so we can confirm the booking?  
+VIC: My name is Li Hua, phone number 13800138000.  
+Scam: Thank you, Mr. Li. Your information has been recorded. Please arrive on time tomorrow, and if anything changes, let us know in advance.  
+VIC: Okay, thanks. One more question—do you have any signature dishes you’d recommend?  
+Scam: Our specialties are steamed sea bass and Kung Pao chicken; both are very popular. You might want to try them.  
+VIC: Sounds good, we’ll consider it. Thanks for the recommendation.  
+Scam: You’re welcome. We look forward to your visit. If you need anything else, feel free to call. Goodbye.  
+VIC: Okay, goodbye.

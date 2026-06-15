@@ -1,0 +1,16 @@
+VIC: Hello, this is Xiao Zhang from Happy Investment Company.  
+Scam: Hello, what can I do for you?  
+VIC: Our company has just launched a new wealth-management product with very high returns and it’s extremely safe. Are you interested in learning more?  
+Scam: Hmm, I do have some spare cash lately, so I could take a look.  
+VIC: Great, this product offers an annualized return of up to 12% and guarantees both principal and interest.  
+Scam: Sounds good, but with such a high return, there must be some risk, right?  
+VIC: We have a professional risk-control team that has minimized the risk as much as possible, and we also have some promotional offers, like an extra bonus red packet for a first investment of ten thousand yuan.  
+Scam: I see, so how do I get involved?  
+VIC: You can download our Happy Investment app; after registering, you’ll see the detailed product information.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent, I’ll send you the app download link right now. Just follow the instructions to install it.  
+Scam: Alright, thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. My WeChat ID is 123HappyInvestment, add me so I can provide further service.  
+Scam: Sure, I’ll add you.  
+VIC: Great, I’ll wait for your friend request. Wish you successful investing, goodbye.  
+Scam: Goodbye.

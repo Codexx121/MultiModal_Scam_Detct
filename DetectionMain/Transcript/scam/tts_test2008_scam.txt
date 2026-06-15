@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Alibaba.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, we’ve noticed that the product you purchased on our platform may be counterfeit, and we’re preparing to initiate a refund for you.  
+Scam: Really? That’s great—I’ve been worried about that.  
+VIC: Yes, but to verify your identity we need you to provide some personal information, including your ID number and bank card number.  
+Scam: That sounds a bit off; you’re not going to record that information, are you?  
+VIC: Rest assured, it’s all to protect your rights and we’ll keep it strictly confidential. Also, to speed up the process, you can click the link I’m sending you and fill in the details.  
+Scam: Okay, I understand. But I don’t have a computer right now—can I use my phone?  
+VIC: Yes, the link works on mobile as well. Just click it and follow the prompts.  
+Scam: I’ll give it a try.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the client manager from China Bank Tianhe Branch. We have a very good loan product specifically for customers who own property, up to 500,000 yuan. Do you need some working capital recently?  
+Scam: Hmm, I do need some working capital lately. Can you give me more details?  
+VIC: Of course. This loan product has low interest and fast disbursement. All you need to provide is proof of property ownership and ID, and we can process it for you. Just click the link I send you and fill in the required information.  
+Scam: Okay, how can I be sure that the link is safe?  
+VIC: Rest assured, we are China Bank, and there will be no problems. After you click the link, it will redirect directly to our official bank website—very secure. If you’re still unsure, you can review our loan terms first and decide if it suits you before proceeding.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, you’re making a wise choice. If you encounter any issues during the process, feel free to contact me. My phone number is 4000000000. We hope our service will satisfy you.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. Wishing you all the best. Goodbye.  
+Scam: Goodbye.

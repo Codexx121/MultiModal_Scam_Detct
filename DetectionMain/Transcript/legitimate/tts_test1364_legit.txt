@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Zhang. I'd like to inquire about your restaurant's vegetarian dishes.
+Scam: Hello, Xiao Zhang. I'm Xiao Li, a server at our restaurant. We have many vegetarian dishes, such as stir-fried seasonal vegetables, steamed tofu, and dry-fried green beans.
+VIC: What are the prices of these dishes?
+Scam: Stir-fried seasonal vegetables are 30 yuan, steamed tofu is 35 yuan, and dry-fried green beans are 40 yuan.
+VIC: That sounds good. What are your restaurant's business hours?
+Scam: Our restaurant is open from 10 a.m. to 10 p.m., and on weekends we extend until 11 p.m.
+VIC: Great. I'd like to make a reservation for tomorrow evening at 7 p.m. Is that possible?
+Scam: Of course. A table for tomorrow evening at 7 p.m. has been reserved for you. Please come directly at that time.
+VIC: Thank you. Can I order these vegetarian dishes directly when I arrive?
+Scam: Yes, you can order these dishes directly when you arrive. If needed, we can also recommend other vegetarian options for you.
+VIC: Great, thank you for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and enjoy your meal.

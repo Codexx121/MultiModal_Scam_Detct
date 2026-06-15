@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the entrance of Baitangtang.
+Scam: Oh, which Baitangtang are you talking about?
+VIC: The one near Sunshine Square, the one with a big billboard.
+Scam: Oh, I know it. I'm at Sunshine Square, but there's a bit of traffic here. Can you come a little closer?
+VIC: Sure, I'm heading over now. Which side of the square are you on?
+Scam: I'm on the north side of the square, near the children's play area.
+VIC: Alright, I'll be there soon. I'm the one wearing a blue top.
+Scam: Okay, I'm also wearing a blue top, so we'll be easy to spot.
+VIC: Haha, what a coincidence. See you in a bit.
+Scam: See you soon. Be careful on your way.

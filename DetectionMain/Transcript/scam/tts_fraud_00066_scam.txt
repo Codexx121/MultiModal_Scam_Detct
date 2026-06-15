@@ -1,0 +1,3 @@
+VIC: Hello, is this Mr. Zhang? I'm a colleague of your friend Xiao Li. Xiao Li has run into a problem and needs your help.  
+Scam: Oh, what's wrong with Xiao Li? What happened to him? Go ahead and explain.  
+VIC: It's an emergency! Xiao Li was just taken away by someone from our company because he is suspected of leaking trade secrets, and he's now being detained. We need a bail of 50,000 yuan, otherwise he might be sent to the police station.

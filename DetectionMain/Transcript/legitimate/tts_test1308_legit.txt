@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. We were supposed to go see a movie together this afternoon, remember?
+Scam: Oh, Xiao Wang! I almost forgot. Thanks for the reminder.
+VIC: Haha, so what movie should we watch today? I checked and there are a few new releases with pretty good reviews.
+Scam: Sure, you pick one. I'm not too picky about movies — I'll like whatever you choose.
+VIC: Let's go watch *Interstellar* then. I heard the visual effects are amazing.
+Scam: Sounds good, I'm in. What time should we head out?
+VIC: Let's leave at five. That way we can get to the cinema by around six and still have time to grab a bite to eat.
+Scam: Alright, see you at five. Where should we meet?
+VIC: I'll wait for you at the subway station exit. It's easy to find.
+Scam: Great, see you at the subway station. Text me when you're there.

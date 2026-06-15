@@ -1,0 +1,13 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: This is Xiao Wang from Deyou Real Estate. Wasn't there a client yesterday who was quite interested in your house?
+Scam: Oh, yes. What did the client say?
+VIC: He asked about the price. I told him 2.6 million, and he said it seemed a bit high.
+Scam: Well, that price is indeed a bit high. How's the market been lately?
+VIC: A few ground-floor units have sold recently, all around 2.4 million or so. Your price is indeed on the high side.
+Scam: Alright then, if the price can come down to 2.45 million, I'd consider it.
+VIC: Okay, I'll communicate with the client and see what he thinks.
+Scam: Alright, let him know and see what he says.
+VIC: Okay, I'll relay the message to the client. I'll get back to you once I have news.
+Scam: Okay, thanks for understanding. Goodbye.
+VIC: Goodbye.

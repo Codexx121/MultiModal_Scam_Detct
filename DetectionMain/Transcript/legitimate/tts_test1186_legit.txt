@@ -1,0 +1,18 @@
+VIC: Hello.
+Scam: Hello.
+VIC: Have you seen our company's job posting recently?
+Scam: Yes, I saw it. Is it for the sales consultant position?
+VIC: Yes, that's the one. Are you interested?
+Scam: I'm somewhat interested, but I'm not very clear on the specific job requirements yet.
+VIC: Sure, I can give you a detailed introduction. This position is mainly responsible for maintaining client relationships and developing new clients.
+Scam: That sounds good. What are the working hours?
+VIC: We work from 9 to 6, with weekends off.
+Scam: Then I can consider it.
+VIC: Alright, take your time to think it over. If you decide to come for an interview, feel free to contact me.
+Scam: Sure, I'll add your WeChat for easier communication.
+VIC: Sure, my WeChat is 136-1270-1168.
+Scam: Alright, I've added you.
+VIC: Great. Once you've added me, if it's convenient, you can send a message to confirm.
+Scam: Okay, I will. Thank you.
+VIC: You're welcome. If you have any other questions, feel free to contact me anytime. Goodbye.
+Scam: Goodbye.

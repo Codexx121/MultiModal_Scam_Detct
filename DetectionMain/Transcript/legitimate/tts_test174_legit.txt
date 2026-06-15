@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I saw a rice cooker at your store online yesterday and wanted to inquire about it.
+Scam: Hello, Xiao Zhang. I'm customer service representative Xiao Li. What information would you like to know about the rice cooker?
+VIC: I'd like to know the capacity of this rice cooker and its features.
+Scam: This rice cooker has a capacity of five liters, suitable for a family of three to five people. It has multiple cooking modes, including rice cooking, porridge, steaming, and more, as well as a timer and keep-warm function.
+VIC: That sounds good. What's the price of this rice cooker?
+Scam: The price of this rice cooker is four hundred and ninety-nine yuan. We also have a promotion right now — spend five hundred, get fifty off.
+VIC: If I place an order now, how long will it take to be delivered?
+Scam: If you place an order now, we'll ship it within twenty-four hours. Generally, it will arrive within two to three days.
+VIC: Great, I'll place my order today. Thank you for your help.
+Scam: You're welcome. If you have any other questions, feel free to ask. Happy shopping!

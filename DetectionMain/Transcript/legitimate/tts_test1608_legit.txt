@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, do you have any good barbers here?
+Scam: Hello, yes, we have several experienced barbers. Which one would you like to make an appointment with?
+VIC: I had a haircut here once before and it was pretty good, but I can't remember the name.
+Scam: Could you tell me when you last came in? I'll check who served you.
+VIC: It was probably around the end of last month. I got a short haircut.
+Scam: Okay, let me check... Found it. The barber who gave you the short haircut is Master Li.
+VIC: Then I'd like to book Master Li. When is he available?
+Scam: Master Li has availability tomorrow afternoon between 2 and 4 PM. Which time works for you?
+VIC: Would 3 PM tomorrow afternoon work?
+Scam: Sure, I'll book you in for 3 PM tomorrow afternoon. Remember to come ten minutes early.

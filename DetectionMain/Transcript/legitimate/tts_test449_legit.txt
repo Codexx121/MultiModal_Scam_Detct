@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to order takeout. What time do you start delivering?  
+Scam: Hello, we start deliveries at 11 a.m. If you place your order now, it should arrive in about half an hour.  
+VIC: Okay, I'd like to order your beef fried rice and a hot and sour soup. How much is that?  
+Scam: The beef fried rice is 20 yuan, the hot and sour soup is 12 yuan, total 32 yuan.  
+VIC: Sounds good, I'll place the order in a moment. By the way, are your food containers eco‑friendly?  
+Scam: Yes, we use biodegradable, environmentally friendly containers, so you can rest assured.  
+VIC: That's great, everyone's advocating for sustainability these days. One more question: I live in Lantian Community—can you deliver there?  
+Scam: Yes, Lantian Community is within our delivery area, so feel free to order.  
+VIC: All right, I've placed the order. Please try to have it delivered before noon; I have a meeting to get to.  
+Scam: No problem, we'll do our best to be on time. If anything changes, our delivery person will contact you in advance.

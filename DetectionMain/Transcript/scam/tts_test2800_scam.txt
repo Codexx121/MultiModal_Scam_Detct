@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Jiangnan Technology Company.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed some abnormal login activity on your account on our platform, which may indicate that your account has been compromised.  
+Scam: Really? What should I do?  
+VIC: Don't worry. To protect your account, we need you to cooperate with a simple identity verification.  
+Scam: Okay, what do I need to do?  
+VIC: First, click the link in the text message we sent you and download our latest security software to ensure your account's safety.  
+Scam: Alright, I'll download it right away.  
+VIC: After downloading, follow the prompts to complete registration, then give me the verification code and I'll help you finish the identity verification.  
+Scam: Got it, I'm doing it now.  
+VIC: Great, I'll wait for your response. If you have any questions, feel free to contact me.

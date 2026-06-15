@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hi, are you coming to our restaurant?  
+VIC: Yes, I saw your good reviews online and wanted to try it.  
+Scam: Thank you for the compliment. We do have many signature dishes. Is there anything in particular you’d like to try?  
+VIC: I saw that your braised pork and steamed fish get high praise, so I’d like to try those.  
+Scam: Those are indeed our specialties. You can feel confident ordering them.  
+VIC: Do you have a table available now?  
+Scam: Yes, when would you like to come?  
+VIC: Around 5:30 p.m. in the afternoon.  
+Scam: Okay, 5:30. I’ll reserve a table for you. Please give me a call to confirm when you arrive.  
+VIC: Sure, thank you. I’ll contact you then.  
+Scam: You’re welcome. We look forward to your visit.

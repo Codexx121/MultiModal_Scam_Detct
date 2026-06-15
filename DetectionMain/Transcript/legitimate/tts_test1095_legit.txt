@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, does your restaurant have any vegetarian meal sets?
+Scam: Hello, we have a variety of vegetarian meal sets here. Which one would you like to know about?
+VIC: Just the most common one. How much does it cost approximately?
+Scam: Our most affordable vegetarian meal set is thirty-eight yuan, which includes four dishes and one soup, with unlimited rice refills.
+VIC: That sounds good. What are your restaurant's opening hours?
+Scam: Our restaurant is open every day from 10 AM to 10 PM. You can come by anytime to dine.
+VIC: Great, I'll probably come around 6 PM. Do I need to make a reservation?
+Scam: No reservation is needed, but if you'd like a window seat, you can let us know in advance and we'll hold one for you.
+VIC: Then I won't make a reservation. I'll just come directly.
+Scam: Alright, we'll be here waiting for you. Enjoy your meal.

@@ -1,0 +1,10 @@
+VIC: Hello, are you free this afternoon?
+Scam: Hello, I'm pretty much free this afternoon. What's up?
+VIC: Well, I was thinking of meeting you to go to the library. I've been looking for a book for a long time and haven't found it. I heard the library just got a new batch of books.
+Scam: Sure, I was actually planning to go check it out too. What time?
+VIC: How about three o'clock?
+Scam: Three o'clock works. But I have a meeting at two. I'll head over right after the meeting ends, so I should get there around two-thirty.
+VIC: Sounds good. I'll head over around two forty-five. Shall we meet at the library entrance?
+Scam: Great, two forty-five at the library entrance. Oh, remember to bring your student ID—some books require a student ID to borrow.
+VIC: Oh, I almost forgot. I'll bring my student ID. See you then.
+Scam: See you then. Be careful on the way.

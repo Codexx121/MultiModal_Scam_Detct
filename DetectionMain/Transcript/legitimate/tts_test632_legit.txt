@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Is there any problem with your air conditioner lately?  
+Scam: Hi, Xiao Li. The air conditioner is fine right now; I haven't noticed any issues.  
+VIC: That's great. I'm the maintenance staff for your community. With the recent weather changes, I'm coming by to check it out and help prevent any potential problems.  
+Scam: I see. That sounds good, but I'm not at home right now; I can only come back in the evening.  
+VIC: No problem. I'll come around six o’clock tonight. Does that work for you?  
+Scam: Around six should be fine. Come by.  
+VIC: Okay, I'll be there at six sharp. Just remember to open the door for me.  
+Scam: Got it, thanks.  
+VIC: You're welcome—it's part of my job. If anything comes up, just let me know.  
+Scam: Will do. See you tonight.

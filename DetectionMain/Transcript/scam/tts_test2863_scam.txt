@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yeah, it's me. Who's this?
+VIC: Hi, I'm a customer service representative from China Merchants Bank. I see you applied for a loan with us before. Do you still have any funding needs?
+Scam: Oh, I do need some cash flow right now. Do you have any special offers?
+VIC: We actually have a special loan program with very favorable rates and fast approval—funds can be disbursed the same day. But you need to apply through our internal app.
+Scam: How do I download your app?
+VIC: You can scan the QR code I’ll send you or click the link I’ll send to download it. Once downloaded, just fill in the required information to apply.
+Scam: Okay, I'll give it a try.
+VIC: Great! If you run into any problems during download or application, feel free to contact me. To make future communication easier, could you add me on WeChat?
+Scam: Sure, send me your WeChat.

@@ -1,0 +1,12 @@
+VIC: Hello, is this Happy Restaurant?
+Scam: Hello, this is Happy Restaurant. How can I help you?
+VIC: I was wondering if you have any specials today?
+Scam: Today's specials are braised lion's head meatballs and steamed sea bass. Both are excellent choices.
+VIC: That sounds great. I'd like to make a reservation for two people at 7 PM.
+Scam: Sure, 7 PM for two people, no problem. Would you like a window seat?
+VIC: If possible, I'd prefer a window seat so I can enjoy the night view.
+Scam: Alright, I'll arrange a window seat for you. When you arrive, just give your name at the front desk and we'll have everything ready.
+VIC: Great, thanks. So I can just show up then?
+Scam: Yes, just come directly. If there are any changes, feel free to contact us in advance.
+VIC: Okay, thank you. See you then.
+Scam: You're welcome. See you then. Have a wonderful day.

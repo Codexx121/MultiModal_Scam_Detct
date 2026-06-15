@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Ming. Are you there?
+Scam: Hello, Xiao Ming, I'm here. What's up?
+VIC: Well, the weather has been changing quite a lot lately. Have you been keeping warm?
+Scam: Yeah, I've noticed. The temperature has really dropped quite a bit, but it's okay — I've been wearing extra layers.
+VIC: That's good. By the way, there's a class reunion this weekend. Are you free?
+Scam: I should be free on the weekend. What time does it start?
+VIC: It starts at 3 PM, at the restaurant we usually go to. Do you remember it?
+Scam: Of course I remember — the one by the river with the nice atmosphere.
+VIC: That's the one. See you this weekend, then. Be safe on the way.
+Scam: Sure, see you this weekend. You take care too. Goodbye.
+VIC: Goodbye.

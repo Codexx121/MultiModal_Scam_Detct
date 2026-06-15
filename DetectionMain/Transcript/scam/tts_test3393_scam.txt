@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Li?
+Scam: Yes, who are you?
+VIC: I’m a customer service representative from JD Finance. You recently had an issue with an order on our platform that needs to be resolved.
+Scam: What’s the problem?
+VIC: Your order was mistakenly set up as a installment payment. We need your bank card information to process a refund.
+Scam: Is that really true?
+VIC: Yes, it’s real. You can log in to your JD account to view the order details. To expedite the process, we’ll need your card number and verification code.
+Scam: How can I be sure you’re a legitimate agent?
+VIC: You can call JD’s official customer service line to confirm, but to avoid delays we can proceed right away, which will be faster.
+Scam: Okay, so how do I give you my card details?
+VIC: Click this link, follow the prompts, enter your card number and verification code, and we’ll handle it immediately.
+Scam: Alright, I’ll give it a try.

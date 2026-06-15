@@ -1,0 +1,7 @@
+VIC: Hello, I am a customer service representative from the courier company. I have an important notice regarding your recent package. Some prohibited items were found in the package, and you need to pay a fine in order to continue delivery. Please contact me as soon as possible to resolve this, otherwise your package will be returned or destroyed.
+
+Scam: Hello, I am Engineer Xiao Zhang. Could you tell me exactly what the prohibited items are? I haven’t sent any suspicious items recently, and I usually pay close attention to the contents of my shipments. This sounds a bit odd; I need to confirm it.
+
+VIC: Hello, Mr. Zhang. I understand your concerns. The package contains some undeclared electronic devices, which are considered prohibited items under the regulations. To ensure your package can be delivered smoothly, we need you to pay a fine of 500 yuan. Please provide your name and phone number so we can verify the information and process it.
+
+Scam: That doesn’t seem reasonable. First, I haven’t sent any electronic devices. Second, if it is a prohibited item, the relevant authorities should handle it, not have the customer pay the fine directly. I suggest you provide more evidence, such as detailed package information and relevant enforcement documents. Otherwise, I will consider reporting this scam to the authorities.

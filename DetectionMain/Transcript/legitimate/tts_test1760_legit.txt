@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. A friend recommended your restaurant, and I'd like to ask about your specialty dishes and prices.
+Scam: Hello, I'm Xiao Wang, a server here. Our specialties are sweet and sour pork ribs and Kung Pao chicken, priced at 38 and 42 yuan respectively. They are both very popular.
+VIC: Sounds good. What are your operating hours?
+Scam: We are open from 11:00 AM to 9:00 PM, and we extend until 10:00 PM on weekends.
+VIC: Okay, I'm planning to come around 7:00 PM tomorrow. Do I need to make a reservation in advance?
+Scam: It might be quite crowded tomorrow at 7:00 PM, so I suggest booking a table in advance. I can help you with that.
+VIC: Thanks, I'd appreciate it. A table for two, please. By the way, do you have private rooms?
+Scam: Yes, we have several private rooms suitable for small gatherings. Would you like the reservation to be for a private room or a regular table?
+VIC: A private room would be better; I think it'll be quieter.
+Scam: All right, I'll reserve a private room for you. Just give the name Xiao Li when you arrive, and I'll have everything ready for you.

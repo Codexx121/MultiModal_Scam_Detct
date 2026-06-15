@@ -1,0 +1,11 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'd like to know about your restaurant's signature dishes. Could you tell me about them?  
+Scam: Of course. Our signature dishes are Kung Pao chicken, boiled fish in spicy broth, and spicy hot pot—all very popular.  
+VIC: What kind of fish is used for the boiled fish? Can the spiciness be adjusted?  
+Scam: The boiled fish is usually made with grass carp, and the spiciness can be adjusted to your taste.  
+VIC: Great, I'm planning to come on Saturday evening. Do I need to make a reservation?  
+Scam: We recommend booking in advance; weekends are busy, and a reservation guarantees a seat.  
+VIC: Okay, I'd like to reserve a table for four, preferably by the window.  
+Scam: Done. I've booked a window seat for four at 6 p.m. on Saturday. See you then!  
+VIC: Thank you so much, see you then!

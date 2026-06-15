@@ -1,0 +1,11 @@
+VIC: Hello, hi there.
+Scam: Hi, are you the food delivery service?
+VIC: Yes, this is the food delivery customer service. How can I help you?
+Scam: I ordered fast food yesterday, and it still hasn't been delivered today. What's going on?
+VIC: I'm very sorry for the inconvenience. Could you tell me your order number? Let me look it up.
+Scam: The order number is 1234567.
+VIC: Alright, let me check. Please hold on for a moment.
+Scam: Sure, I'll wait.
+VIC: I found it. Your order was mistakenly delivered to the wrong address by the delivery driver. We've arranged a new driver to redeliver it to you. It should arrive in about thirty minutes.
+Scam: That's really troublesome. Thanks for your help. I hope it goes smoothly this time.
+VIC: Absolutely, absolutely. Once again, I apologize for the inconvenience. If you have any other questions, feel free to contact us anytime.

@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, your food order has arrived and is now in the delivery locker downstairs from your building.
+VIC: Okay, I'll come down to pick it up right away.
+Scam: Alright, your food is in the delivery locker to the right of the main entrance of this building. There's a display screen on the locker — just enter your pickup code to retrieve it.
+VIC: What's the pickup code?
+Scam: Your pickup code is a six-digit number. It has already been sent to you via text message. Please check your phone.
+VIC: Okay, let me check. Found it, thank you.
+Scam: You're welcome. If you have any other questions, feel free to contact me anytime.
+VIC: Alright, thanks again. Goodbye.
+Scam: Goodbye, enjoy your meal.

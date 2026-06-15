@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hello, what can I help you with?
+VIC: I'm a customer service representative from Meimei Hair Salon. I saw that you booked a haircut for next Friday at 10 a.m., and I wanted to confirm whether that works for you.
+Scam: Next Friday at 10 a.m.? That's fine, no problem.
+VIC: Great, we'll hold that slot for you. Would you like any additional services, like coloring or styling?
+Scam: Not right now, just a short haircut.
+VIC: Got it, we'll prepare that for you. Is this your first time at our salon?
+Scam: Yes, it's my first time.
+VIC: Welcome! First‑time customers get a 10% discount.
+Scam: That's great, thank you.
+VIC: You're welcome. If you have any questions, feel free to contact us. See you then!
+Scam: Okay, see you then. Thanks!

@@ -1,0 +1,10 @@
+VIC: Hello, may I speak with Li Hua?  
+Scam: Yes, who is this?  
+VIC: I'm Xiao Zhang, a customer service representative from Tmall. There's an issue with one of your orders that requires your cooperation.  
+Scam: Oh, what's the problem?  
+VIC: Your order was lost in transit by the courier, and we need to process a refund for you.  
+Scam: How should I proceed?  
+VIC: Please click the link we’ve provided and fill in the required information; we’ll process the refund as soon as possible.  
+Scam: Okay, I’ll do it right away.  
+VIC: Thank you. If you encounter any issues, feel free to contact me.  
+Scam: Thanks, I’ll keep that in mind.

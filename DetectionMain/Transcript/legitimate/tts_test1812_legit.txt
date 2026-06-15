@@ -1,0 +1,12 @@
+VIC: Hey, hi  
+Scam: Oh, which one?  
+VIC: I am Little Li, I booked today's housekeeping service  
+Scam: You're welcome, Little Li, we've recorded your booking at ten AM  
+VIC: Yes, but I have some matters, maybe half an hour delay, can I adjust?  
+Scam: Fine, we'll reschedule, contact you upon arrival  
+VIC: Okay, thank you. Another question, I have a cat at home—what should I watch out for?  
+Scam: A pet care professional who won't disturb your cat, do you need cat food and water?  
+VIC: That's sufficient, I'll prepare them, thank you for your consideration.  
+Scam: No objection, this is appropriate. Contact me if needed.  
+VIC: Appreciate it, goodbye.  
+Scam: See you later.

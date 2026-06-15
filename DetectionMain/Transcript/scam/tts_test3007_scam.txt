@@ -1,0 +1,11 @@
+VIC: Hello, this is Li Ming, a client manager at Rural Commercial Bank. You previously inquired about our loan services, right?
+Scam: Oh, yes, I did inquire before. What's the status now?
+VIC: We've reviewed your documents and can offer you an unsecured loan of 200,000 yuan. You only need to provide some basic personal information, and we can disburse the funds quickly.
+Scam: Really? That's great; I need cash flow right now.
+VIC: Yes, but to ensure your creditworthiness, we need you to pay a security deposit first. This guarantees the safety of your loan.
+Scam: A security deposit? How much?
+VIC: Only 3,000 yuan. It's a small fee, and we will refund the full amount after the loan is disbursed.
+Scam: Okay, how do I pay?
+VIC: You can click the link I sent you and complete the payment through our online payment platform—very convenient and fast.
+Scam: Alright, I'll take care of it right away. Thank you for your help.
+VIC: You're welcome. If you have any questions, feel free to contact me. Wish you smooth business, goodbye.

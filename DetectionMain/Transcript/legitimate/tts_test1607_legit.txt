@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I've been thinking about switching to a new phone recently. Could you recommend one for me?
+Scam: Of course. What do you mainly use your phone for? For example, taking photos, playing games, watching videos, and so on.
+VIC: Mainly for gaming, and occasionally taking photos.
+Scam: Then I'd recommend a phone with strong performance. It has a powerful processor, runs games very smoothly, and has a great camera. Do you have any budget requirements?
+VIC: Not too expensive, around three thousand or so.
+Scam: Alright, this phone fits your needs perfectly, and you can get it for around three thousand. There's also a small promotion going on right now—would you like to hear about it?
+VIC: Of course, promotions are always great. Could you give me the details?
+Scam: We currently have a promotion where if you buy this phone, you'll get a free protective case and screen protector, plus a chance to enter a raffle for gaming peripherals. What do you think?
+VIC: That sounds good. I'll think about it. Thanks for the recommendation.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. I hope you find a phone that satisfies you.

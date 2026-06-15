@@ -1,0 +1,10 @@
+VIC: Hey, hi, I'm Xiaoming. How have you been lately?  
+Scam: Hi, Xiaoming, I'm doing well. Work's been a bit busy recently. How about you?  
+VIC: Same here. I just finished an overtime shift until 8 p.m. Speaking of which, are you free this weekend? How about we go hiking together?  
+Scam: I do have some time this weekend, but the weather forecast says it might rain that day.  
+VIC: Oh, I see. Let's check the forecast first; if it really rains, we can switch to another activity.  
+Scam: Good idea. Where should we meet for coffee?  
+VIC: I know a nice place right in the city center with a great atmosphere. Let's go there.  
+Scam: Okay, how do I get to that café? I'm not very familiar with the city center.  
+VIC: Take Line 2 of the subway, get off at City Center Station, and walk straight out for about 500 meters.  
+Scam: Got it. See you on the weekend.

@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello, hi
+VIC: Yes, I'm a customer service representative from the supermarket. The hamster bedding you purchased a few days ago is out of stock on our side.
+Scam: Do you have any alternatives now?
+VIC: We can offer wood shavings as a substitute, but you'll need to cover the price difference.
+Scam: Okay, how much do I need to pay extra for the wood shavings?
+VIC: Wood shavings are 19 yuan per bag. Does that work for you?
+Scam: That works. Do I need to place a new order?
+VIC: If it's convenient for you, placing a new order would be easier, or you can come to the store to pay the difference and exchange.
+Scam: Okay, also I'd like to ask, do you have hamster blankets?
+VIC: We do sell hamster blankets here, priced at 8 yuan. You can order them together.

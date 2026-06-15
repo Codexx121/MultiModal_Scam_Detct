@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from Guangxin Bank. Do you currently have any cash flow needs?  
+Scam: Hello, I don't have any needs at the moment, thank you.  
+VIC: Okay, but we’ve just launched an unsecured credit loan with low interest and fast approval. If you’re interested, you can learn more about it.  
+Scam: I see, I’ll think about it.  
+VIC: Great. If you’re interested, you can scan the QR code I sent you to download our bank’s app, where you can get detailed information about this loan product.  
+Scam: Sure, I’ll take a look.  
+VIC: Also, if you find it inconvenient to download the app, you can click the link I sent and fill in some basic information; our staff will contact you as soon as possible.  
+Scam: Alright, I’ll give it a try.  
+VIC: No problem. Rest assured, our loan product is very safe and the approval process is simple. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you for the recommendation.

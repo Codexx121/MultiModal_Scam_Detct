@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming, a customer service representative from Jin Yi Bao. We noticed you have recent purchase records on our platform and wanted to check if you have any issues.  
+Scam: Oh, really? I haven't noticed any problems. Which company are you from?  
+VIC: We are Jin Yi Bao, a professional online shopping platform. If you're dissatisfied with any recent purchases, we can process a return and refund for you—very convenient.  
+Scam: Alright, how do you handle it?  
+VIC: To expedite your return request, you can click this link and fill in the required information. We'll process it as soon as possible.  
+Scam: A link? How do I know it's safe?  
+VIC: Rest assured, our link is completely safe, and you only need to provide some basic details to complete the return and refund process—very simple.  
+Scam: Okay, I'll give it a try.  
+VIC: Great, feel free to contact us anytime if you have any questions. Have a wonderful day.  
+Scam: Thank you, goodbye.

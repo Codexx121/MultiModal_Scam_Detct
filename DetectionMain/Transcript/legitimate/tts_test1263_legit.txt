@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's menu. Do you have any dishes suitable for friends who don't eat spicy food?
+Scam: Of course we do. We have a wide variety of dishes to choose from, such as steamed fish, garlic broccoli, and poached chicken. They're all very delicious.
+VIC: What are the prices for these dishes?
+Scam: The steamed fish is fifty-eight yuan, the garlic broccoli is eighteen yuan, and the poached chicken is forty-five yuan.
+VIC: Okay, and what are your business hours?
+Scam: We're open from eleven in the morning to ten in the evening, with no holidays off.
+VIC: I'll probably come by around seven in the evening. Can I reserve a window seat?
+Scam: Certainly. I'll reserve a window seat for you. Please arrive ten minutes early so we can have everything ready for you.
+VIC: Great, thank you for your help. See you then.
+Scam: You're welcome. See you then, and I wish you a wonderful dining experience.

@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to book a table for tomorrow night at 6:00, is that possible?  
+Scam: Hello, yes it is. How many people will be in your party?  
+VIC: We are four.  
+Scam: Okay, a table for four has been reserved for you. May I have your name and phone number so we can confirm?  
+VIC: My name is Li Wen, and my phone number is 1381236789.  
+Scam: Mr. Li Wen, your details have been recorded. Tomorrow at 6:00, a table for four. Do you have any special requests, such as a smoking area or a window seat?  
+VIC: A window seat would be best if possible.  
+Scam: Alright, we’ll do our best to arrange that. Just check in with your name when you arrive and we’ll have everything ready.  
+VIC: Thank you. Also, do you have vegetarian dishes?  
+Scam: Yes, we offer a variety of vegetarian options. You can look at the menu when you come, or let me know in advance and I’ll recommend some.

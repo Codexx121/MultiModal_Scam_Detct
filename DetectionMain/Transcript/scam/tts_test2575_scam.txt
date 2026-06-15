@@ -1,0 +1,12 @@
+VIC: Hello, this is the Bank of China customer service center, I'm customer service representative Xiao Li.  
+Scam: Hello.  
+VIC: We noticed some irregularities in your recent transaction records on our platform, which may indicate an issue.  
+Scam: Irregular transaction records? Why didn't I receive any notice?  
+VIC: To ensure the security of your account, we recommend you contact us as soon as possible to resolve it.  
+Scam: What should I do?  
+VIC: You can click the link we sent, install our official app, and verify your identity through the app.  
+Scam: Install the app? Is it safe?  
+VIC: Absolutely, it's our official channel and will keep your information secure.  
+Scam: Alright, I'll give it a try.  
+VIC: Great, after you download and install it, enter the verification code 123456, and we'll handle it immediately on our end.  
+Scam: Got it, thank you.

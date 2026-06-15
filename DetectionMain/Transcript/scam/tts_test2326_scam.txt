@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, you’re Mr. Li, right?  
+Scam: Yes, that’s me.  
+VIC: I’m a senior investment advisor at Excellence Financial Services. We’ve noticed you might be interested in investment opportunities lately, and we have a high‑yield product that’s perfect for you. Would you like to learn more?  
+Scam: Oh, really? I do have some spare money right now and am looking for a good investment.  
+VIC: Great! This product offers an annual return of up to 15% with very low risk. I have a special link for you—just click it to see all the details, and there’s a limited‑time offer you can take advantage of.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you for your trust. I’ve sent the link to your phone. If you have any questions, feel free to contact me anytime; I’m here to help.  
+Scam: Thanks.

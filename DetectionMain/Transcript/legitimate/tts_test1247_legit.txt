@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have any computers suitable for students. I saw online that your store was recommended.
+Scam: Yes, we have several models suitable for students. Which brand or model would you like to know about?
+VIC: I'm looking for something cost-effective, with a budget of around five thousand. I mainly need it for online classes and working on documents.
+Scam: I see. With that budget, you could consider this XX brand laptop. The configuration fully meets your needs, and there's currently a student discount available.
+VIC: How's the battery life on this laptop? I sometimes need to bring it to the library.
+Scam: This laptop has excellent battery life, lasting around ten hours of continuous use, making it very convenient for carrying around.
+VIC: That's great. I'm planning to come to your store this weekend to take a look. Can I try it out?
+Scam: Of course. The store will be open as usual on the weekend, and you can come by to try it out directly. If it's convenient, you can give me a call in advance and I'll reserve one for you.
+VIC: Alright, I've got your number. I'll contact you in advance over the weekend. Thanks for your help!
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. See you on the weekend!

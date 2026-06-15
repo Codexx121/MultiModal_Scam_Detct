@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a customer service manager from Industrial and Commercial Bank. Have you been thinking about wealth management investments lately?  
+Scam: Wealth management investment? I’m not very familiar with it. Could you explain in more detail?  
+VIC: Of course. We have a newly launched high‑yield wealth product that carries low risk and offers stable returns—perfect for novice investors. Would you like to learn more?  
+Scam: Sounds good, but I don’t really understand all this. Could you give me a detailed introduction?  
+VIC: Absolutely. To make it easier for you, I have a link here. Just click it and you’ll see a full description and the expected returns. Is that convenient for you?  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! The link is http://example.com/investment. Click it, then register an account, and I’ll be waiting for you here.  
+Scam: Alright, I’ll register right away.  
+VIC: Excellent. Once you’ve completed registration, you can view all the product details on the platform. If you have any questions, feel free to contact me at any time.  
+Scam: Thank you for your help.

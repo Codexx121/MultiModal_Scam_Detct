@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from the Credit Department of the Bank of China. Our bank has recently launched a very favorable credit loan product, and I'd like to know if you have any financing needs.  
+Scam: Hello, what are the benefits?  
+VIC: The loan interest rate is extremely low—only 0.3%—and no collateral is required, which is very convenient. You just need to provide some basic personal information, and the approval will be fast.  
+Scam: Sounds good, what do I need to do?  
+VIC: Just download our bank's official app, fill in some simple information, and submit the application. If you can't download it, I have a link you can click to apply online directly.  
+Scam: Okay, what information do I need to provide?  
+VIC: You only need to give your ID number, mobile phone number, and income proof, etc. Our bank will review it, and once approved, the funds will be disbursed quickly.  
+Scam: That sounds convenient. Do I need to apply right away?  
+VIC: Yes, if you have a need, the sooner you apply, the better, so we can resolve your financing issue quickly. If it's inconvenient to handle over the phone, may I add you on WeChat? It will make further communication easier.  
+Scam: Sure, you can add me on WeChat.  
+VIC: Great, my surname is Li. Please add me on WeChat, and we can discuss the details later. Thank you for your time, goodbye.

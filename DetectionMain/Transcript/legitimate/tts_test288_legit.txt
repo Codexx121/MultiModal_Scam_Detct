@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: Hi, I’d like to ask what your store’s business hours are.  
+Scam: We’re open from 9 a.m. to 9 p.m., every day of the year.  
+VIC: So I can come by at 7 p.m. tonight?  
+Scam: Absolutely, 7 p.m. is still early. It’s a great time to stroll around after dinner.  
+VIC: Okay, I’ll probably buy some everyday items. Do you have any imported shampoo?  
+Scam: Yes, we carry a variety of imported shampoo brands and sizes. You can come in to look, or tell me the exact brand you want and I can have it ready for you.  
+VIC: That’s great. I’d like a 500‑ml bottle of Pantene, if you have it, so I won’t have to make another trip.  
+Scam: We do have 500‑ml Pantene. Feel free to come by; I’ll set it aside for you.  
+VIC: Thanks. I’ll be there around 7 p.m. See you.  
+Scam: Alright, see you at 7. Goodbye.

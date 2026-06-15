@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Ming, a client manager at the Tianhe branch of Agricultural Bank of China.  
+Scam: Hello, Manager Li, how can I help you?  
+VIC: We recently launched a mortgage loan for customers who own a house. The maximum amount can reach 500,000 yuan, and the interest rate is very favorable.  
+Scam: Really? I’m in need of some funds right now.  
+VIC: Exactly, this product is perfect for you. To make it easier for you to understand the details, you can click the link I sent you; it contains a detailed introduction and the application process.  
+Scam: Okay, I’ll check it out right away.  
+VIC: One more suggestion: you can download our exclusive app during the application process. It will make the operation more convenient and you can enjoy even more benefits.  
+Scam: Download the app, okay, I’ll give it a try.  
+VIC: Great. If you have any questions, feel free to contact me. My phone number is 13800138000.  
+Scam: Thank you, Manager Li. I’ll consider it.

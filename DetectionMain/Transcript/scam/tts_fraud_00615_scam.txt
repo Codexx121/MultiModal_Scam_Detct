@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XX Bank. I'm customer service representative Xiao Li. We have detected suspicious activity on your account and need you to verify your identity immediately to ensure your account's safety. Are you available now?  
+Scam: Oh, I see... I have indeed received a few messages recently saying there's a problem with my account. Sure, what information do you need from me?

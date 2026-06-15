@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+Scam: Hello, I'd like to ask how I can book a haircut appointment at your place.
+Scam: Oh, you'd like to book a haircut appointment. You can book through our WeChat official account, or you can call us directly to make an appointment.
+Scam: Then I'll just call to book. What are your business hours?
+Scam: We're open from 9 AM to 8 PM, and we're open on weekends too.
+Scam: Great, I'd like to book an appointment for tomorrow at 3 PM. Is that okay?
+Scam: Sure, we have an opening tomorrow at 3 PM. I'll book it for you.
+Scam: Perfect, so I just need to come in tomorrow, right?
+Scam: That's right, just come in tomorrow. Don't forget to bring your ID card — we need to verify your identity when you check in for your appointment.
+Scam: Okay, I'll remember. Thanks for your help.
+Scam: You're welcome. Feel free to contact me if you have any questions. See you tomorrow.

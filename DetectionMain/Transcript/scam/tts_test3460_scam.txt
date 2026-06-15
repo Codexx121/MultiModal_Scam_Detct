@@ -1,0 +1,11 @@
+VIC: Hello, this is Manager Li from CITIC Bank. You previously consulted with us about a loan. Is now a good time to talk?  
+Scam: Oh, hello, now is fine. What can I help you with?  
+VIC: We have a new loan product specifically for premium customers—low interest, fast approval. Would you be interested in learning more?  
+Scam: That sounds good. What’s it about?  
+VIC: This loan is designed for our bank’s top‑tier clients, with high limits and simple procedures. You only need to provide some basic personal information, and we can approve it quickly.  
+Scam: What do I need to do? Do I have to go to your branch?  
+VIC: No need. To make it convenient, we’ve developed an app you can use to complete the entire process. I’ll send you a download link; just install it and follow the prompts.  
+Scam: Okay, what information do I need to provide?  
+VIC: Just your ID number, mobile phone number, and bank card details. We’ll verify your identity and run a credit assessment—it's very straightforward.  
+Scam: How can I be sure this is legitimate?  
+VIC: We’re a reputable bank, and all operations are conducted within our secure system. If you have any doubts, you can call our customer service hotline at any time.

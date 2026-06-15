@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, how are you? The weather's nice today, isn't it?
+VIC: Yeah, it is. The weather's great. How about where you are?
+Scam: It's the same here—sunny and bright. I'm thinking of going out for a walk. Are you free?
+VIC: I'm free. I was planning to go out too. Where should we go?
+Scam: I think we could go to the park; the flowers are in bloom. Or we could stroll by the river, that's nice too.
+VIC: The park sounds good. The air there is fresh, and a walk would be relaxing.
+Scam: Yeah, we can find a quiet spot in the park to chat. How does that sound?
+VIC: Good idea. What time should we meet at the park entrance?
+Scam: How about 2 p.m.? It won't be too hot then, perfect for a walk.

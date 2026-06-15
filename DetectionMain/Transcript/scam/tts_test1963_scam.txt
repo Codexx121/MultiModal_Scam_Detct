@@ -1,0 +1,10 @@
+VIC: Hello, this is the Beijing Mobile Customer Service Center. We noticed that your phone number may be up for renewal. Have you considered renewing recently?  
+Scam: Renewal? I haven't thought about it.  
+VIC: Well, we currently have a special promotion. If you renew, you can enjoy more data and talk time, plus receive additional gifts.  
+Scam: Oh, that sounds good.  
+VIC: Yes, to give you a better understanding of the offer, I can send you a link. Just click it to see the detailed activity information and gift list.  
+Scam: Okay, please send it to me.  
+VIC: Sure, just a moment—I'll send it right away. Also, to ensure you can receive the gifts smoothly, I need you to provide a verification code. I will send it to you via SMS.  
+Scam: Alright, I'll wait.  
+VIC: Once you receive the code, please reply as soon as possible so we can activate your service and prepare the gifts.  
+Scam: Okay, thank you.

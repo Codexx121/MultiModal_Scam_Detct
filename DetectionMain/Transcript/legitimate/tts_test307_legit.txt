@@ -1,0 +1,10 @@
+VIC: Hey, are you at home?  
+Scam: Yeah, I'm home. Where are you?  
+VIC: I just got to the entrance of the complex. Come down.  
+Scam: Okay, I'll be down in a moment.  
+VIC: Did you bring an umbrella? The weather forecast says it might rain today.  
+Scam: I didn't bring one. Do you have an umbrella?  
+VIC: I have one. I'll hand it to you in a bit.  
+Scam: Great, thanks!  
+VIC: No problem. We'll head home together soon.  
+Scam: Okay, I'll be down right away.

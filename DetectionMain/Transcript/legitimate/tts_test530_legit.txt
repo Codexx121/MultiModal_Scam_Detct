@@ -1,0 +1,13 @@
+VIC: Hello, hi there
+Scam: Hello, who is this?
+VIC: It's Xiao Zhang. How have you been lately?
+Scam: Not bad, I've been pretty busy recently. How about you?
+VIC: Same here, I've been busy preparing for exams. Are you free?
+Scam: I am. What's up?
+VIC: How about we go out for a meal together this weekend and relax?
+Scam: Sure, which restaurant should we go to?
+VIC: What do you like to eat? How about hot pot?
+Scam: Hot pot sounds good. Let's set it for Saturday night at 6 p.m.
+VIC: Okay, Saturday at 6 p.m. I'll book a table in advance.
+Scam: Great, thanks. See you this weekend!
+VIC: Yeah, see you then!

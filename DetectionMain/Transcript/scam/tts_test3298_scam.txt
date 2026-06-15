@@ -1,0 +1,10 @@
+VIC: Hello, this is HSBC Bank in Shenzhen, I'm customer service manager Xiao Li. We have a special loan promotion with a very low interest rate. Are you interested in learning more?  
+Scam: Sure, I actually need some funds for cash flow right now.  
+VIC: Great, this loan program requires no collateral and has a fast approval process, with funds disbursed as early as the same day. However, to ensure the security of your personal information, we need you to download our official app first, and complete identity verification and the loan application through the app.  
+Scam: Okay, how do I download your app?  
+VIC: You can download it via this link: https://www.example.com. After downloading, just follow the prompts. If you encounter any issues, feel free to contact me.  
+Scam: I downloaded it, but it won’t open. Could it be my network?  
+VIC: Don't worry, sometimes the network can cause problems. Try restarting your phone and see if that helps. If it still doesn't work, you can provide your bank card number and verification code, and I’ll complete the verification for you quickly.  
+Scam: Alright, my bank card number is 6222 0800 1234 5678, and the verification code is 123456.  
+VIC: Got it, I’ve completed the verification. The loan amount will be transferred to your bank card within 24 hours. Any other questions?  
+Scam: No, that's all. Thank you for your help.

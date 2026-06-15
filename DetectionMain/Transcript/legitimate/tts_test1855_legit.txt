@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the entrance of your store, but I can't find a parking spot.  
+Scam: Hello, please check the sign at the entrance; the parking is in the underground lot on the left.  
+VIC: Oh, I see it. Do I need to make a reservation in advance?  
+Scam: No, just drive in directly; the parking is free.  
+VIC: Okay, after I park, should I go straight into the store?  
+Scam: Yes, just go in after parking; we’ll have everything ready for you.  
+VIC: It will take me about ten minutes. Are you open now?  
+Scam: We’re open 24 hours, you can come anytime.  
+VIC: Great, I’ll come over as soon as I park. Thanks.  
+Scam: You’re welcome, we’ll be waiting inside. Drive safely.

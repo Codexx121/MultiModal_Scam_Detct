@@ -1,0 +1,12 @@
+VIC: Hello, may I ask if you are Xiao Li?  
+Scam: Yes, who am I speaking with?  
+VIC: I'm Xiao Wang. We met at the basketball court last week, remember?  
+Scam: Oh, I remember now. Your shots were spot‑on that day. How have you been?  
+VIC: Not bad, work's been pretty busy lately. How about you?  
+Scam: Same here, just a bit of overtime. By the way, didn't you say you were moving last weekend? How did it go?  
+VIC: It's all done, thanks for asking. Speaking of which, do you have any good movie recommendations lately?  
+Scam: Yeah, I recently watched *The Missing Her*, it's pretty good—suspenseful with a touch of romance.  
+VIC: Sounds nice, I'll check it out when I have free time this weekend. Do you have any plans?  
+Scam: I'm planning to go to the library this weekend to review for an exam, but if the weather's nice I might take a walk in the park. What about you?  
+VIC: I’ll probably stay home and rest. Work's been stressful, I need to relax.  
+Scam: I get it, you need a break after all that work. Get in touch when you’re free, and we can hang out.

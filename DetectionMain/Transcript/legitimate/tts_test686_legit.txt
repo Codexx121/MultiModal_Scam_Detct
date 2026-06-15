@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I'd like to book a haircut appointment with you.  
+Scam: Hello, Mr. Wang. I'm a customer service representative from the barber shop. I'm happy to assist you. What time would you like to book?  
+VIC: I'd like to book for this weekend. Is 3 p.m. on Saturday possible?  
+Scam: Let me check. 3 p.m. on Saturday is available, so I can book that for you.  
+VIC: Great, I'll take that time. By the way, my hair is quite long and I need it cut short. Do you have a stylist who specializes in that?  
+Scam: We have a senior stylist, Master Li, who is very experienced with cutting long hair into shorter styles. I can book him for you.  
+VIC: Excellent, book Master Li then. Also, how much does a haircut cost?  
+Scam: For a short haircut, the fee is about 200 yuan. If you need additional styling services, there may be extra charges.  
+VIC: Okay, I understand. See you on Saturday.  
+Scam: See you at 3 p.m. on Saturday. Have a pleasant day, goodbye!

@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have any recommendations for weekend getaway destinations?
+Scam: Of course we do. Do you prefer natural scenery or historical and cultural sites?
+VIC: Ideally somewhere that combines both natural scenery and historical culture.
+Scam: Then I'd recommend you visit the ancient town. Not only is the scenery beautiful, but there are also many historic buildings and cultural activities there.
+VIC: That sounds great. How do I get to the ancient town?
+Scam: You can take Bus Route 101 from here, get off at Ancient Town Station, and there will be signs directing you straight to the ancient town once you get off.
+VIC: Great, thanks for the suggestion.
+Scam: You're welcome. Have a wonderful trip, and if you have any other questions, feel free to ask anytime.

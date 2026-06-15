@@ -1,0 +1,15 @@
+VIC: Hello, may I speak to Mr. Li?  
+Scam: Yes, who is this?  
+VIC: I'm a customer service representative from Zhongcheng Finance. We noticed you’ve been looking for loan services recently, so I’m reaching out to offer assistance.  
+Scam: Oh, I see. But I don’t have any loan needs right now.  
+VIC: That’s great, but if you ever do need one, we have a special unsecured loan product that’s perfect for small‑ and medium‑sized business owners—fast approval and low rates.  
+Scam: I see. What’s your loan interest rate?  
+VIC: Our annual loan rate can be as low as 5%, and the approval process is very quick—usually we can disburse funds the same day.  
+Scam: Sounds good, but I’d like to know the exact application procedure.  
+VIC: Of course. Just click the link we provide, fill in the required information, and submit the application. Our specialists will review it as soon as possible.  
+Scam: Is that link safe?  
+VIC: Absolutely. We’re a legitimate financial institution, and all information is kept strictly confidential. To make it easier for you, I can send the link directly via WeChat.  
+Scam: Alright, can you add me on WeChat?  
+VIC: Sure, I’ll add you. My WeChat ID is: ZhongchengFinanceCustomerService. Once you accept, I’ll send you the link.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. Have a great day, goodbye.

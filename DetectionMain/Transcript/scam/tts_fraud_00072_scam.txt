@@ -1,0 +1,3 @@
+VIC: Hello, this is the customer service center of XX Bank. I'm customer service representative Xiao Zhang. We have detected a potential security risk with your account, and for the safety of your funds, please cooperate with us for identity verification. First, could you provide your name and ID number?  
+Scam: Ah, okay. My name is Li Ming, and my ID number is 123456789012345678. What do I need to do?  
+VIC: Thank you for your cooperation, Mr. Li. We have recorded your information and will process it accordingly. If there are any further issues, we will contact you promptly. Have a nice day, goodbye.

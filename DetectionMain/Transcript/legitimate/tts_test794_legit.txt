@@ -1,0 +1,12 @@
+VIC: Hello, I found a washing machine on your website that I'm interested in.  
+Scam: Hello, happy to assist you. Which washing machine are you interested in?  
+VIC: The fully automatic one that's advertised as energy‑saving and quiet.  
+Scam: Ah, you mean our energy‑saving quiet series. That line is indeed very popular.  
+VIC: What is the capacity of this model? How many people’s household is it suitable for?  
+Scam: This washing machine has an eight‑kilogram capacity, suitable for a family of three to four.  
+VIC: How much does it cost?  
+Scam: The original price is 3,000 yuan, but there's a promotion right now with a 10% discount.  
+VIC: Oh, that's a good deal. Are there any extra charges for delivery and installation?  
+Scam: Delivery and installation are both free; we provide a one‑stop service.  
+VIC: Great, I'll place the order then. When can it be delivered?  
+Scam: Usually, delivery is within three to five days after ordering, with the exact time depending on your address.

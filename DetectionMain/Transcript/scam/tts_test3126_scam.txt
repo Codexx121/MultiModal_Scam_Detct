@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Li from the bank, in charge of loan services. I was wondering if you have any need for cash flow recently.  
+Scam: Hello, I don't have that need at the moment.  
+VIC: Oh, I see. But if you ever do, we can offer unsecured, fast‑approval loans.  
+Scam: What is your loan interest rate?  
+VIC: The rate is very favorable; you can check the details on our app. You have a smartphone, right? Just download our app and you'll see the exact rates and application process.  
+Scam: I don't have your app on my phone.  
+VIC: No problem, I can send you a download link. Just click it and the app will install directly.  
+Scam: Okay, send it to me.  
+VIC: Sure, give me a moment. I'll send it right away. After you receive the text, click the link to download the app, register an account, and you can start the application.  
+Scam: Alright, thank you.

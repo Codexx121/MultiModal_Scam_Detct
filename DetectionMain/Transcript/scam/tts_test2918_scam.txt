@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Zhang from the customer service center of a certain online marketplace. We found that the item you purchased a few days ago was lost in transit. To compensate you, we’re prepared to issue a refund. Could you take a call?
+
+Scam: Sure, go ahead. What do I need to do?
+
+VIC: To ensure the refund reaches your account smoothly, we need you to provide your bank card number and verification code. We’ll process it immediately.
+
+Scam: I see. How can I know you’re really customer service?
+
+VIC: You can call our customer service hotline to verify it; the number is 400-1515-15. But to save time, you can also provide the information now, and we’ll handle it right away. The refund will be credited quickly.
+
+Scam: Alright, my bank card number is 6222080015833, and the verification code is 8639.
+
+VIC: Thank you for your cooperation. We’ll process it immediately, and the refund should arrive in your account within fifteen minutes. If you have any issues, feel free to contact me.
+
+Scam: Okay, thank you.
+
+VIC: You’re welcome. If you need any further assistance, just let me know. Have a great day, goodbye.
+
+Scam: Goodbye.

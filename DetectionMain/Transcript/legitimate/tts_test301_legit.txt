@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, have you arrived?  
+VIC: I'm almost there. I just got off the subway, and I'll be there in a few minutes.  
+Scam: Okay, I'll be waiting for you at the main gate.  
+VIC: How's the weather over there?  
+Scam: It's pretty good today—sunny, just a bit windy.  
+VIC: That's great. It's a bit overcast here.  
+Scam: Really? Then dress warmly so you don't catch a chill.  
+VIC: Okay, thanks. By the way, what about the restaurant you recommended?  
+Scam: Turn right at the second intersection ahead; the one with the red sign is the place.  
+VIC: Got it, see you soon.  
+Scam: See you soon, drive safely.

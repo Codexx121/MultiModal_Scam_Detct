@@ -1,0 +1,2 @@
+VIC: Hello, I am your bank customer service representative. We have detected unusual activity on your account and need to take immediate action. Could you please provide your full name and account number?  
+Scam: I'm sorry, but I need to verify your identity first. Could you provide your employee ID and the most recent transaction record from my account? As a doctor, I am particularly sensitive to personal information security.

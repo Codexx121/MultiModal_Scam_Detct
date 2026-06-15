@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to ask if you have a private room suitable for two people.  
+Scam: Hello, yes we do. We have rooms of various sizes to meet different needs.  
+VIC: Great! I’d like to book a room for Saturday evening at 7 p.m., is that possible?  
+Scam: Yes, a room for Saturday at 7 p.m. is available. How many people will be in the party?  
+VIC: Two people.  
+Scam: Okay, a room for two has been reserved for you. Do you need to pay a deposit in advance?  
+VIC: Do I?  
+Scam: To secure your reservation, we recommend a deposit of 50 yuan, which will hold the room for you.  
+VIC: Alright, I’ll come by later to pay the deposit.  
+Scam: Sure, we’ll be here waiting for you. If anything changes, feel free to contact us. We hope you have an enjoyable dining experience.

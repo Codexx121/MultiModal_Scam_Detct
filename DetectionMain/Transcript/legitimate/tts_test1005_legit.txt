@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hi, is this Xiao Zhang?
+VIC: Yes, that's me. Have you arrived?
+Scam: I just got here. I'm at the subway station exit. Where are you?
+VIC: I'm at the bookstore entrance. When you come out, turn left, and at the first traffic light, turn right. Go straight and you'll see me.
+Scam: Okay, got it. How long will it take?
+VIC: About five minutes. Hurry up, I'll wait for you.
+Scam: Okay, I'm on my way.
+VIC: Be careful on the road, don't rush.
+Scam: Thanks, see you in a bit.

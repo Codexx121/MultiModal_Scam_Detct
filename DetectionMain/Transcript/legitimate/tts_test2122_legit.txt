@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if your restaurant has private rooms.  
+Scam: Hello, we do. We have private rooms of various sizes. Would you like to make a reservation now?  
+VIC: Yes, I'm planning to take my family out for dinner this weekend and need to book a room that can accommodate about ten people.  
+Scam: Okay, we have a room suitable for ten people. Weekend reservations are in high demand—what specific date are you thinking of?  
+VIC: I'd like to book this Saturday at 6 p.m.; is that possible?  
+Scam: Saturday at 6 p.m. is available, but we require a deposit in advance. Would that be convenient for you?  
+VIC: How much is the deposit?  
+Scam: The deposit is 200 yuan, which will be deducted from the total bill after the meal.  
+VIC: Alright, I'll pay the deposit tomorrow. What time do you open?  
+Scam: We open at 10 a.m. daily. If it's convenient for you, you can come by tomorrow to pay the deposit.  
+VIC: Great, thank you. I'll be there at 11 a.m. tomorrow.  
+Scam: Sounds good, see you then.

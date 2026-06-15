@@ -1,0 +1,16 @@
+VIC: Hey, can you hear me?  
+Scam: Hello, hello, I can hear you. Who are you?  
+VIC: Hi, I'm the customer service rep from the home‑care platform you consulted with before. Do you remember?  
+Scam: Oh, right, right. What's up?  
+VIC: Well, we’re running a promotion on home‑care services right now, and I wanted to see if you’d be interested.  
+Scam: Home‑care services, huh? What exactly do you offer?  
+VIC: We cover daily cleaning, laundry and ironing, cooking, and more. This promotion gives you a 20% discount—pretty good deal.  
+Scam: Sounds good. Do I need to book in advance?  
+VIC: Yes, you need to book ahead. You can pick a time that’s convenient for you, and we’ll arrange a professional home‑care staff to come to your place.  
+Scam: How do I make a reservation?  
+VIC: You can book directly through our platform online, or just give me your contact details and a customer‑service agent will call you to confirm the specifics.  
+Scam: Okay, what are your service hours?  
+VIC: We offer 24/7 booking for seven days a week. The staff will come at the time you schedule.  
+Scam: Then I’ll book for next Saturday at 9 a.m.  
+VIC: Alright, your reservation is confirmed for next Saturday at 9 a.m. The staff will call you to confirm the address and your exact needs—make sure you answer the phone.  
+Scam: Thanks for your help.

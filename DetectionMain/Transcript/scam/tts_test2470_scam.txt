@@ -1,0 +1,10 @@
+VIC: Hello, this is the Credit Card Center of Ping An Bank, I'm Xiao Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed you haven't been using your credit card much lately and wanted to see if you need a credit limit increase.  
+Scam: A limit increase? I do have a funding need right now—how does it work?  
+VIC: Great, we can offer you a fast application channel. Just click this link and fill in the required information.  
+Scam: A link? Is it safe?  
+VIC: Absolutely, it's our official link and completely secure. Clicking it will take you straight to the application page.  
+Scam: Alright, I'll give it a try.  
+VIC: Okay, the link has been sent to your phone. If you have any questions, feel free to contact me.  
+Scam: Got it, thank you.

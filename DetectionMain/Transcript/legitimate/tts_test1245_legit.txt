@@ -1,0 +1,10 @@
+VIC: Hello, this is Starlight Hair Salon.
+Scam: Hi, do you have any availability right now?
+VIC: Yes, we do. What time would be convenient for you to come in?
+Scam: Would around 4 PM work?
+VIC: 4 o'clock works, though you might need to wait about ten minutes, as the previous customer has an appointment for a haircut and styling.
+Scam: No problem then. I'll arrive around 4:15.
+VIC: Alright, no problem at all. Just come straight in when you arrive.
+Scam: Okay, thank you.
+VIC: You're welcome. We look forward to serving you.
+Scam: Mm, goodbye.

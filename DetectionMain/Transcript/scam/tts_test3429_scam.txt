@@ -1,0 +1,10 @@
+VIC: Hello, this is the Alibaba Customer Service Center. There's an issue with a recent order you placed on our platform that needs to be addressed.  
+Scam: Oh, really? What’s the problem?  
+VIC: One of your packages was lost in transit, and to compensate you we need to process a refund.  
+Scam: Okay, what do I need to do?  
+VIC: First, you need to click the link I’m sending you and follow the instructions so we can process your refund.  
+Scam: Alright, I’ll do that right away.  
+VIC: Wait, to make the process easier, we also need your bank card number so we can transfer the refund directly to your account.  
+Scam: Fine, my bank card number is 622848004400160001.  
+VIC: Got it, I’ve noted it down. There’s one more step: you need to provide the verification code you received so we can confirm your identity.  
+Scam: Sure, I’ve received the code: 369258.

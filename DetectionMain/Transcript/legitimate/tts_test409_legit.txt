@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Yes  
+VIC: Hello, I'm Xiao Li from the points mall customer service. We noticed you still have a large amount of points in your account that haven't been redeemed, and they will be cleared at midnight tonight. Did you know?  
+Scam: Really? I hadn't noticed.  
+VIC: Yes, your points can be used to offset cash for items like premium liquor gift boxes, smart watches, and more. Would you like to take a look?  
+Scam: Oh, is it still possible for me to redeem them now?  
+VIC: It's still possible, but you need to act quickly. I can apply a special privilege for you—if you have leftover points after redemption, I can hold them for you until next month, and I'll also give you an extra after‑sales gift pack with free return and exchange service.  
+Scam: That sounds great, I'll check it out right away.  
+VIC: Okay, just open the SMS link we sent you, and you'll go straight to the points mall to choose the products you like.  
+Scam: Got it, thanks for the heads‑up.

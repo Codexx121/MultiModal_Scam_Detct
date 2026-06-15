@@ -1,0 +1,3 @@
+VIC: Dear valued customer, hello. I am a staff member from the bank's customer service center. We have detected abnormal transactions on your account and need to verify your identity immediately to ensure the safety of your account. May I ask if you are available to cooperate with us now?
+
+Scam: Hello, thank you for the reminder. I did notice a few recent transactions that I don't recall. However, for the safety of my account, I need to confirm your identity. Could you tell me your employee number and name? That way I can verify.

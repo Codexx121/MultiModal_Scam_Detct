@@ -1,0 +1,11 @@
+VIC: Hello, this is Li Hua. Do you still offer housekeeping services?  
+Scam: Hello, Li Hua. Of course we provide housekeeping services. Are you looking to schedule a cleaning or some other service?  
+VIC: I need to book a cleaning, about three hours.  
+Scam: Okay, we have different packages. A three‑hour service is about 150 yuan. Does that work for you?  
+VIC: That price is acceptable. Can I schedule it for 3 p.m. tomorrow afternoon?  
+Scam: 3 p.m. tomorrow works, but we recommend arriving half an hour early to ensure the service starts on time.  
+VIC: Got it, I’ll be ready by 2:30. Will you call me in advance to confirm?  
+Scam: Yes, we’ll call you about an hour before the service to confirm the address and time. Is that okay?  
+VIC: That’s perfect. My address is Unit 402, Building 2, Block 3, Xingfu Community.  
+Scam: Got it—Unit 402, Building 2, Block 3, Xingfu Community. See you tomorrow.  
+VIC: Okay, see you tomorrow. Thank you.

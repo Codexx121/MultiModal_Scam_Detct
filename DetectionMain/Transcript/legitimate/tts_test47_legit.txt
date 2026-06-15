@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, I'm Xiao Li from the points mall customer service. We noticed that the points in your account have never been used, and all of them will expire and be reset tonight. Were you unaware of this?  
+Scam: Oh, I received a text message about it. Got it, thank you.  
+VIC: These points were earned through mobile payments. You currently have over 150,000 points in your account, which can be exchanged for items like a liquor gift set, a well-known brand four-piece bedding set, or even high‑definition TVs, smartwatches, and other electronics. Would you like to consider it?  
+Scam: Sure, let me see what’s available.  
+VIC: Alright, I’ll set up a special privilege for you. Once you choose the items to redeem, I’ll keep the remaining points and add an extra after‑sales gift pack, so you’ll enjoy free return and exchange service.  
+Scam: Got it, thank you.  
+VIC: You're welcome. If you have any questions, feel free to contact me anytime.  
+Scam: Okay, thanks for your help.

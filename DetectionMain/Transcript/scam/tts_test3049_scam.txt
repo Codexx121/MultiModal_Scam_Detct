@@ -1,0 +1,10 @@
+VIC: Hello, I'm a client manager at Dongdong City Rural Commercial Bank. My name is Li Hua. Your company, Tech Co., Ltd., can apply for a high‑amount unsecured loan with us—preferential rates and fast disbursement. Are you interested?  
+Scam: Oh, really? That sounds good. I actually need some cash flow right now.  
+VIC: Great, glad to hear that. To speed up the approval process, I suggest you download our bank’s official app and submit the loan application through it. It’s more convenient and quicker.  
+Scam: Okay, I’ll download it right away.  
+VIC: Excellent. After downloading, please register and log in, then find the loan application entry on the home page and follow the prompts. If you encounter any issues, you can contact me at any time.  
+Scam: Sure, thank you for your help.  
+VIC: You’re welcome. One more thing: to ensure smooth approval, you’ll need to provide some personal information, such as your ID number and bank statements, which can be uploaded in the app.  
+Scam: Understood, I’ll prepare those documents as soon as possible.  
+VIC: Perfect. If you have any questions during the process or need further assistance, you can call me directly at 12345678901.  
+Scam: Okay, I’ll keep that in mind. Thanks again.

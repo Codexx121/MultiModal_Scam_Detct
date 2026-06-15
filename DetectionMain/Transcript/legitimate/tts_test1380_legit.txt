@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'm here to pick up the cake I ordered.
+Scam: Hello, Xiao Li. What time did you place your order? Let me check.
+VIC: I ordered it at 3:30 yesterday afternoon, and was told to pick it up today.
+Scam: Alright, let me look it up. Found it — you ordered a birthday cake, correct?
+VIC: Yes, the chocolate-flavored one.
+Scam: That cake is ready. Just come to the front counter to pick it up.
+VIC: Great, I'll be right over. Also, do you have parking available?
+Scam: Yes, we have a small parking lot in the back. You can drive right in.
+VIC: That's wonderful, thank you for your help.
+Scam: You're welcome. Have a safe trip.

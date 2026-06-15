@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'd like to inquire about whether you have any suitable part-time positions available.
+Scam: Yes, we do. What type of position are you interested in?
+VIC: I noticed you're hiring for a clerical role. Could you tell me more about the responsibilities of this position?
+Scam: Of course. The clerical role mainly involves document organization, answering phone calls, and taking meeting minutes. It requires some computer skills and good communication abilities.
+VIC: That sounds like a good fit for me. What about the working hours?
+Scam: The working hours are generally from 9 a.m. to 6 p.m., with weekends off, but we can make some adjustments based on actual circumstances.
+VIC: What about the salary?
+Scam: For compensation, we offer a base salary plus performance bonuses. The specific amount can be discussed further during the interview.
+VIC: Great. What materials do I need to prepare for the application?
+Scam: You'll need to prepare a resume. If you have any relevant certificates or work experience documentation, you can bring those along as well.
+VIC: Understood. Thank you for the detailed information. I'll prepare the materials as soon as possible.
+Scam: You're welcome. If you have any other questions, feel free to contact me anytime. I wish you all the best.

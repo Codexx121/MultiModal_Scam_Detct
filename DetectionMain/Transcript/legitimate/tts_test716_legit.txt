@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: Yes, I can hear you. What's up?  
+VIC: I'm from the property management. I wanted to let you know that the water supply in the complex will be under maintenance tomorrow, from 9 a.m. to 4 p.m., so it will be shut off.  
+Scam: Oh, I see. Then I’ll need to stock up on water in advance for tomorrow.  
+VIC: Right, we recommend you store some water ahead of time, just in case.  
+Scam: Okay, thanks for the heads‑up.  
+VIC: You're welcome. Anything else?  
+Scam: No, that's all.  
+VIC: Alright, I'll hang up now. Make sure to store water.  
+Scam: Got it, thanks, goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Happy Express, I'm customer service agent Xiao Wang.  
+Scam: Hello, what's going on?  
+VIC: We’ve found that one of your packages was lost during transit. To compensate you, we need your bank card number so we can transfer the reimbursement to you.  
+Scam: Really? What should I do? I actually need money right now.  
+VIC: Rest assured, our company will handle it quickly. But to ensure security, we need you to click this link and fill out some information first.  
+Scam: Okay, but how do I know the link is safe?  
+VIC: We’re a legitimate courier company, so you can trust us. After clicking the link, you’ll see our official website with detailed instructions.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, you’re a good person. After clicking the link, if you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

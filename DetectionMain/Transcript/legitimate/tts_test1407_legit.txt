@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Yeah.
+VIC: Hi, I'm Xiao Wang from the neighborhood property management. I noticed your water bill has been overdue for two months. Were you aware of that?
+Scam: What? How come I didn't know?
+VIC: You might have missed the bill notice. Anyway, we have records here showing your water bill has been overdue for two months.
+Scam: Oh, then I need to pay it right away. But I'm not home right now. What should I do?
+VIC: You can pay through our online platform, or I can pay it on your behalf, and you can transfer the money back to me when you return.
+Scam: How does the online platform work? I'm not very tech-savvy.
+VIC: No problem, I can guide you remotely, or I can just handle it directly for you. Just give me your payment password.
+Scam: Okay, thanks. I trust you, so go ahead and take care of it for me.
+VIC: Alright, don't worry, I'll get it sorted out for you as soon as possible.

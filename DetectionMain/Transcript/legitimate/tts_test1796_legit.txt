@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'd like to book a haircut appointment for tomorrow. What time do you open?
+Scam: Hello, our shop opens at 9 AM. Which time slot would you like to book?
+VIC: I'd like to book the 10 o'clock slot, is that okay?
+Scam: 10 o'clock works. What kind of hairstyle are you looking for? It helps us prepare in advance.
+VIC: I'd like a short, clean-cut style, something suitable for summer.
+Scam: Great, we've noted your preferences. A professional stylist will take care of you.
+VIC: That's wonderful. I also wanted to ask, do you provide shampoo and conditioner?
+Scam: Yes, we offer a variety of high-quality shampoos and conditioners. You can choose according to your needs.
+VIC: That's great, thank you for your help.
+Scam: You're welcome. If you have any other requests, feel free to contact us anytime. See you tomorrow!

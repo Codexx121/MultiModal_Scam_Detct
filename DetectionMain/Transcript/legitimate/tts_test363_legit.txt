@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Zhang from the online food ordering platform. You’ve ordered from us before, and we have a new promotion—would you like to hear about it?  
+Scam: Hello, sure, what’s the new promotion?  
+VIC: We have a “spend 100, get 30 off” deal, plus a extra 20 off the first order for new users. It’s a pretty big discount.  
+Scam: Sounds good. When does the promotion end?  
+VIC: It runs until the end of this month. If you’re interested, you can place an order soon.  
+Scam: Okay, I’ll see if I have time to go out with friends tonight; if not, I’ll order through your platform.  
+VIC: Great, you can browse the restaurants on our platform—there are many cuisines to choose from. Once you decide, just place the order, and feel free to contact me if you have any questions.  
+Scam: I’ll take a look first, thanks for the recommendation.  
+VIC: You’re welcome. I hope you have a pleasant dining experience with us. If you have any other questions, just let me know.  
+Scam: Okay, thanks, goodbye.  
+VIC: Goodbye, have a great day.

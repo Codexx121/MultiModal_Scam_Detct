@@ -1,0 +1,10 @@
+VIC: Hello, I saw a sofa set at your store and would like to learn more about it.
+Scam: Hello, I'm a customer service representative at the store. What information would you like to know about the sofa?
+VIC: I'd like to know the material and price of this sofa.
+Scam: This sofa is made of high-quality leather material, very durable, and the price is six thousand eight hundred yuan.
+VIC: Okay, is this sofa currently in stock?
+Scam: We currently have it in stock, so you can come by anytime to try it out or make a direct purchase.
+VIC: I'm free tomorrow morning and can come take a look.
+Scam: We have a special promotion at the store from ten to eleven tomorrow morning, so that would be a perfect time for you to come.
+VIC: That's great, I'll probably arrive around ten-thirty.
+Scam: Great, I'll be waiting for you at the store then. Feel free to contact me anytime if you have any other questions.

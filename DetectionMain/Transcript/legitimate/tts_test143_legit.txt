@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to make a reservation for tomorrow evening at 6 o'clock.
+Scam: Hello, which restaurant would you like to make the reservation for?
+VIC: The newly opened Blues Western Restaurant.
+Scam: Alright, Blues Western Restaurant, tomorrow evening at 6 o'clock. How many people will be dining?
+VIC: Two people.
+Scam: Alright, two people. Do you have any special requests, such as a window seat?
+VIC: A window seat would be great if available.
+Scam: Alright, I'll do my best to arrange a window seat for you. Could you please provide your name and contact number?
+VIC: My name is Li Ming, and my phone number is 130-1234-5678.
+Scam: Alright, Mr. Li Ming, your reservation is complete. Tomorrow evening at 6 o'clock, Blues Western Restaurant, two people, window seat. If there are any changes, we'll contact you in advance. Enjoy your meal!

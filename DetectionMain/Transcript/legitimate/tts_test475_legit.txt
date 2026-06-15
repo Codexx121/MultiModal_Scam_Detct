@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua. We scheduled to meet at the library tomorrow afternoon at 2 p.m., right?  
+Scam: Yes, yes, Li Hua, tomorrow at 2 p.m. I’ll be waiting for you at the library.  
+VIC: Okay, will you be waiting at the library entrance then?  
+Scam: Yeah, I’ll be right at the main entrance of the library; it’s easier to find.  
+VIC: Got it, I’ll try to arrive ten minutes early to avoid wasting time looking for the place.  
+Scam: Good idea, arriving early is fine; we can also get familiar with the library’s layout first.  
+VIC: By the way, did you bring a laptop? I have some materials I need to check on a computer.  
+Scam: I did, I’ve brought it today, don’t worry.  
+VIC: Great, see you tomorrow then.  
+Scam: See you tomorrow, take care on the way.

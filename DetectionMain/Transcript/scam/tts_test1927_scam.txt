@@ -1,0 +1,10 @@
+VIC: Hello, this is JD.com Customer Service Center. I'm customer service representative Li Hua. The phone you recently purchased on our platform has a quality issue, and we plan to process a refund for you.  
+Scam: Really? That's great, I've been worried about this problem.  
+VIC: Yes, to protect your rights we need you to provide the order number from your purchase and the phone number you are currently using, so we can verify the information.  
+Scam: Sure, my order number is 20230401123456 and my phone number is 13812345678.  
+VIC: Got it, we've recorded your information. Please click this link and fill out the refund application form; we will process it as soon as possible.  
+Scam: Okay, I'll do it right away.  
+VIC: Thank you for your cooperation. If you have any questions, you can contact me directly at 4001234567.  
+Scam: Alright, thank you.  
+VIC: You're welcome. Have a great day, goodbye.  
+Scam: Goodbye.

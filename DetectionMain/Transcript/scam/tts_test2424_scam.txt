@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from XX Express. We’ve found that one of your packages was unfortunately lost in transit.  
+Scam: Really? What should I do?  
+VIC: Don’t worry, we have a dedicated claims process. To help you get compensated quickly, you can click the link we provide and fill in the required information.  
+Scam: Okay, how do I click the link?  
+VIC: You can find our link in the text message, or I can send one to you directly. Once you receive it, just click it.  
+Scam: Sure, send it to me.  
+VIC: Alright, just a moment. You’ll receive a text from our company with a link. Click it and follow the prompts.  
+Scam: Okay, I’ll wait.  
+VIC: Also, to ensure the claim goes smoothly, you may need to provide some personal details such as your name, phone number, ID number, etc. We’ll keep everything strictly confidential.  
+Scam: Got it. Thanks for your help.

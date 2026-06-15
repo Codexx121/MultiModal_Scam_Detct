@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I booked a repair service on your platform and wanted to confirm if the technician can come on time tomorrow.
+Scam: Hello, Xiao Li. I'm customer service representative Xiao Zhang. We will arrange for the technician to come on time for your repair service. The specific time is 10 AM tomorrow. Is that okay?
+VIC: Sure, 10 AM works, but I have some things to do in the morning and probably won't be home until around 11:30. Can the time be adjusted?
+Scam: No problem. The technician can arrive a little later. I'll adjust the time in the system to make sure the technician arrives at a time that's convenient for you.
+VIC: That's great, thank you. Also, do I need to prepare any tools or materials when the technician arrives?
+Scam: The technician will bring all the necessary tools and materials. You don't need to prepare anything. Just wait at home for the technician to arrive.
+VIC: That's wonderful. What should I do if I need to change the time due to something unexpected?
+Scam: You can contact our customer service in advance, and we'll reschedule the technician's visit based on your new time, trying our best to accommodate your needs.
+VIC: Okay, I feel reassured now. Thank you for your help. See you tomorrow.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Have a great day. See you tomorrow.

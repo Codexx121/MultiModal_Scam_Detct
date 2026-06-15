@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?
+Scam: Hello, yes I can hear you. Hi.
+VIC: Hi, I'm a customer service representative from QuickSend Food Delivery. You've ordered from our platform before, and I'd like to ask if you have any suggestions or feedback about our service.
+Scam: Oh, your service is pretty good, it's just that sometimes the delivery time is a bit long.
+VIC: Thank you very much for your feedback. We will pass your comments on to the relevant department and work hard to improve delivery times.
+Scam: Alright, I hope you can do better.
+VIC: We definitely will. Also, we recently launched a new user promotion. Even though you're no longer a new user, to thank you for your support, I can give you a discount code here that you can use on your next order.
+Scam: That's great, your service is really thoughtful.
+VIC: Thank you for your understanding and support. If you have any questions, please feel free to contact us anytime.
+Scam: Alright, thank you. Goodbye.
+VIC: Goodbye, enjoy your meal.

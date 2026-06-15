@@ -1,0 +1,13 @@
+VIC: Hey, hello  
+Scam: Hello, hello, who is this?  
+VIC: Hello, I'm Xiao Zhang, a customer service representative from Zhongtian Technology. We noticed you recently purchased a smart watch on our platform and may have encountered an issue, so we wanted to confirm with you.  
+Scam: Oh, really? I did have some problems—the smart watch is showing the wrong time.  
+VIC: We’re very sorry for the inconvenience. We’ll resolve this for you. Could you please provide the order number from your purchase?  
+Scam: Sure, the order number is 20230401.  
+VIC: Got it, I’ve found your order. To resolve this quickly, we need you to download our official app; you can handle the order issue through the app.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app is available in all major app stores, so you can download it with confidence. Once it’s installed, I’ll guide you through the steps in the app to fix the problem.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great! After you’ve downloaded it, open the app, tap “Customer Service” on the home page, then select “Issue Feedback” and follow the prompts.  
+Scam: Okay, I understand. Thanks for your help.  
+VIC: You’re welcome. If you run into any issues during the process, feel free to contact me. My number is 0760‑2302. Wish you all the best, goodbye.

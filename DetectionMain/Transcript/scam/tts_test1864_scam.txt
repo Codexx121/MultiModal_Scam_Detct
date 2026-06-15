@@ -1,0 +1,10 @@
+VIC: Hello, this is HSBC Customer Service Center. I'm customer service manager Li Hua. We recently launched a special loan product with an annual interest rate of just 4.5%, no collateral, and fast approval. I wonder if you're interested in learning more?  
+Scam: I don't need a loan right now, thank you.  
+VIC: Oh, I see. But if you ever need cash flow, this product is really suitable, and there's an extra promotion right now—just scan my QR code to apply online, very convenient.  
+Scam: I'm still not very interested, thanks for the recommendation.  
+VIC: That's a shame. However, if you change your mind, you can contact me anytime. Here's my contact information; keep it handy.  
+Scam: Okay, got it, thank you.  
+VIC: Also, we have a membership program. By registering as a member, you can enjoy more discounts on financial products. Just click this link to register—it's very simple.  
+Scam: I'll think about it.  
+VIC: Sure, the sooner you consider it, the more benefits you can enjoy. If you have any questions, feel free to reach out. I hope our services can help you.  
+Scam: Okay, thanks for the introduction, I'll consider it.

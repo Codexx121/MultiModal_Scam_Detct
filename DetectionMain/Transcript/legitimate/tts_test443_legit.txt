@@ -1,0 +1,10 @@
+VIC: Hello, I placed an order at your store and would like to confirm the status.  
+Scam: Hello, this is customer service Xiao Li. May I have your order number?  
+VIC: My order number is one two three four five six seven.  
+Scam: Okay, let me check. Hmm, your order has been confirmed and is expected to be delivered in thirty minutes.  
+VIC: Thank you. One more question—do you have a vegetarian platter?  
+Scam: Yes, we have several types of vegetarian platters. Which flavor would you like?  
+VIC: I'd like to try the Sichuan style; I heard it's very spicy.  
+Scam: The Sichuan vegetarian platter is indeed quite spicy, suitable for those who enjoy heat. Would you like to place the order now?  
+VIC: Yes, I'll order it now.  
+Scam: Alright, your Sichuan vegetarian platter has been successfully ordered. We will deliver it to you as soon as it is ready.

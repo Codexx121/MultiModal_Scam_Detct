@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask when I can schedule a repair service.
+Scam: Hello, I'm a customer service specialist. We offer repair service appointments around the clock. What time would you like to schedule?
+VIC: Would tomorrow at around 3 PM work?
+Scam: Sure, tomorrow at 3 PM works perfectly on our end. What type of repair do you need to schedule?
+VIC: There seems to be something wrong with my washing machine. I'm not sure if the motor is broken. I'd like to have a technician come take a look.
+Scam: Alright, we have specialized technicians for washing machine repairs. They'll arrive on time tomorrow at 3 PM. Could you provide a contact address and phone number so the technician can reach you?
+VIC: Sure. My address is Room 602, Unit 2, Building 3, Xinqiao Garden. My phone number is 6554321.
+Scam: Got it — Room 602, Unit 2, Building 3, Xinqiao Garden, phone number 6554321. It's all recorded. Our technician will contact you tomorrow at 3 PM.
+VIC: Great, thank you. Please let me know if anything changes.
+Scam: Of course. We'll notify you immediately if there are any changes. Please keep your phone accessible. Have a great day. Goodbye.

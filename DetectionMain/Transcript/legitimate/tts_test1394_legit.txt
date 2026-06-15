@@ -1,0 +1,10 @@
+VIC: Hello, I placed a food delivery order at your store. Why hasn't it been delivered yet?
+Scam: Hello, let me check your order. May I have your order number, please?
+VIC: My order number is 12354321.
+Scam: Alright, I found your order. It's currently out for delivery and should arrive in about fifteen minutes.
+VIC: Oh, thanks for checking. I'm in a bit of a hurry — could it be sped up a little?
+Scam: I'll contact the delivery driver to try to speed things up, but safety on the road is important too. Would that be alright with you?
+VIC: Sure, thanks for understanding. I appreciate the hard work.
+Scam: You're welcome. If you have any other questions, feel free to contact me anytime.
+VIC: Alright, I'll wait then. Thanks!
+Scam: Sure, enjoy your meal. Goodbye.

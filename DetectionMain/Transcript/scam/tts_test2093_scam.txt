@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from the bank. You recently had a lost parcel, and we can process a refund for you.  
+Scam: Really? I didn't know about that.  
+VIC: It's true. There may have been an issue with the courier during transit, but don't worry—we can handle it. I just need you to provide the order number.  
+Scam: Sure, my order number is 123456.  
+VIC: Got it. I've recorded the order number. To ensure the refund is processed smoothly, we need you to provide a bank account number.  
+Scam: My bank card number is 6222081234567890. Is that okay?  
+VIC: Okay, we've noted it down. For security, you also need to provide a verification code, which will be sent to your phone. Let me know once you receive it.  
+Scam: Got it, the verification code is 123456.  
+VIC: Great, we've confirmed your information. The refund will be credited within 24 hours—please keep an eye out. Also, to protect your information, I recommend you download our bank's official app; it's more secure.  
+Scam: Sure, I'll download it right away.

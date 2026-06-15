@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Li, a client manager from China Construction Bank.  
+Scam: Hello, from China Construction Bank?  
+VIC: Yes, we have a loan product that's perfect for you—high limit, low interest, fast approval. Do you have any funding needs right now?  
+Scam: A loan, I'm still thinking about it.  
+VIC: That's great. There's an extra promotion if you apply now. You can just fill out a simple application form to learn more.  
+Scam: How do I apply?  
+VIC: Click this link; we have a dedicated application page that's very convenient and easy to use.  
+Scam: Okay, I'll give it a try.  
+VIC: Excellent. After you submit the form, our staff will contact you as soon as possible. By the way, have you had any issues with lost packages or problematic goods lately?  
+Scam: My package got lost—what should I do?  
+VIC: Oh no, that's unfortunate. I can help you resolve it. Just provide your order number and contact phone, and a dedicated customer service representative will process your refund.  
+Scam: Okay, how do I provide that information?  
+VIC: You can fill it in directly through this link, and we'll handle it promptly.  
+Scam: Alright, thank you.

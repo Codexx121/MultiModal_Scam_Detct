@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if you are Mr. Zhang?  
+Scam: Hmm, who are you?  
+VIC: I'm a customer service representative from JD Finance. We noticed that the product you purchased on JD has a quality issue, and we can arrange a return and refund for you.  
+Scam: Oh, really? I did buy some items recently.  
+VIC: Yes, to make the process easier, you can click the link we sent you and fill in the required information; we’ll handle it as soon as possible.  
+Scam: Okay, how do I know this link is safe?  
+VIC: Rest assured, this is our official link and absolutely safe. After clicking, you’ll see detailed step‑by‑step instructions.  
+Scam: Then I’ll give it a try.  
+VIC: Great, you’ll receive a text message shortly. Click the link and follow the prompts. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you.

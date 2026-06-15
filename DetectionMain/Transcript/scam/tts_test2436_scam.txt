@@ -1,0 +1,10 @@
+VIC: Hello, this is a loan officer from the Bank of China. We have the latest unsecured credit loan with very low interest rates. Would you like to learn more?
+Scam: Hmm, sure, tell me more.
+VIC: Our loan product is ideal for individuals and small businesses, with rates as low as 1.5%. The application process is also very simple.
+Scam: How do I apply?
+VIC: You can first download our bank’s official app, then click the loan option on the home page and fill in the required information. We’ll review it as soon as possible.
+Scam: I don’t know how to download the app. Can I apply by phone?
+VIC: Of course you can, but for faster and safer service I recommend downloading the app so you can track your application in real time. If that’s inconvenient, you can add my WeChat and I’ll guide you through it.
+Scam: Okay, add WeChat then.
+VIC: Great! My WeChat ID is zhongguoyinhang123. Let me know once you’ve added me and I’ll help you proceed.
+Scam: Okay, I’ll add it right away.

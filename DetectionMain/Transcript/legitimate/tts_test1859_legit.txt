@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from the food court. May I ask if you’re interested in our new dishes?  
+Scam: Hi, new dishes? What exactly are they?  
+VIC: We’ve recently launched a few new flavors of fried rice and a special hot pot. Do you usually enjoy spicy food?  
+Scam: I can handle it; I’ll have a bit of spice occasionally.  
+VIC: That’s great! Our spicy fried rice and hot pot are very popular—you should give them a try.  
+Scam: Sounds good. I can come by. What are your opening hours?  
+VIC: We’re open every day from 11 a.m. to 10 p.m. When would be convenient for you?  
+Scam: I finish work late, so I’ll probably be free around 7 p.m.  
+VIC: 7 p.m. is perfect—there’ll be fewer people and no line.  
+Scam: Okay, I’ll swing by around 7 p.m. Thanks for the recommendation.  
+VIC: You’re welcome. Looking forward to seeing you tonight.

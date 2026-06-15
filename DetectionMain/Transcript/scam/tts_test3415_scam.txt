@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Some Delivery Service. Your package was unfortunately lost during transit, and we sincerely apologize for this.
+Scam: Oh, is this real? I just received a notification that the package had already been shipped.
+VIC: Yes, we have encountered some issues, but to compensate you, we can apply for a compensation payment on your behalf.
+Scam: Compensation? How do I go about that?
+VIC: It’s very simple. Just click the link we provide, fill in some personal information, and the application will be completed.
+Scam: Can you guarantee that the link is safe?
+VIC: Of course. The link is provided by our official channel and is absolutely secure and reliable. If you’re concerned, you can also confirm directly with our customer service by phone.
+Scam: Alright, I’ll give it a try.
+VIC: Great! Here’s the link. Click it and follow the instructions. If you have any questions, feel free to contact me at any time.
+Scam: Okay, thank you.

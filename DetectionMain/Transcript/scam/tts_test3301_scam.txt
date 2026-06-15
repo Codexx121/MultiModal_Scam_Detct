@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from the Agricultural Bank.  
+Scam: Hi, what's going on?  
+VIC: We’ve just launched a special loan product with a very low interest rate and fast approval. I was wondering if you’d be interested in learning more?  
+Scam: I’m a bit tight on cash right now, so I do need some working capital.  
+VIC: That’s great—this loan is perfect for you. If you’re interested, just click the link I’ll send you and apply online.  
+Scam: Okay, send it over and I’ll take a look.  
+VIC: Hold on a moment, I’ll send it right away. By the way, to speed up the approval, you’ll need to provide some personal information, like your ID number and bank account details.  
+Scam: I see. What do I need to do?  
+VIC: After you click the link, follow the prompts to fill in the information. Once you submit, a dedicated officer will review it. For security, it’s best to add me on WeChat so we can communicate easily afterward.  
+Scam: Okay, I’ll add you on WeChat right now.

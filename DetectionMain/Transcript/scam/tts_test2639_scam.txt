@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Speedy Express. One of your packages is showing as lost; may I handle it for you?  
+Scam: Really? I actually haven't received a package recently.  
+VIC: Yes, we’ve verified the information and it is indeed your package. To compensate you, we’re prepared to issue a refund; you just need to provide your bank card details.  
+Scam: Okay, how should I provide them?  
+VIC: Please click the link we sent you, then follow the instructions there to complete the refund.  
+Scam: Alright, I’ll check my phone to see if I got a text from you.  
+VIC: Sure, the text should arrive shortly. If you don’t receive it, you can contact our customer service hotline.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. If you have any other questions, feel free to ask me.  
+Scam: I’ve received it, I’ll go ahead and process it now.

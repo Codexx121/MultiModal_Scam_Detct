@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Industrial and Commercial Bank of China.  
+Scam: Hi, what's going on?  
+VIC: We noticed an unusual transaction in your recent account activity that may indicate unauthorized use of your account.  
+Scam: Really? What should I do?  
+VIC: Don’t worry. To protect your funds, we recommend that you log in to our bank’s official website for a security check.  
+Scam: Okay, how do I log in?  
+VIC: You can click this link; it’s the official website of our bank and is very secure.  
+Scam: Alright, I’ll go right away.  
+VIC: Once you’re logged in, follow the prompts on the page. If you encounter any problems, feel free to contact me.  
+Scam: Thank you, I’ll be careful.

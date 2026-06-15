@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu from the food delivery platform's customer service. Your points on our platform are about to expire, and if you don't redeem them before midnight tonight, they'll be cleared.
+Scam: Really? How did I not know?
+VIC: Yes, we've already sent you a reminder text. These points can be exchanged for many coupons, such as discount vouchers, delivery fee vouchers, etc.
+Scam: Oh, I see. How can I check my points?
+VIC: You can open our app, tap “Me” at the bottom right, then select “Points Center,” and you’ll see your points details.
+Scam: Okay, I’ll give it a try.
+VIC: By the way, you currently have 50,000 points, which can be redeemed for a 50‑yuan discount voucher, or you can choose other offers.
+Scam: How do I redeem them?
+VIC: In the Points Center, select the coupon you want, click “Redeem Now,” and follow the prompts.
+Scam: Got it, thanks for the reminder.

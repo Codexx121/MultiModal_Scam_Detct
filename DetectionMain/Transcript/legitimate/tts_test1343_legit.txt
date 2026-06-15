@@ -1,0 +1,15 @@
+VIC: Hello.
+Scam: Hi, did you just call?
+VIC: Yes, that was me. Do you have a moment to talk?
+Scam: Sure, go ahead. What can I help you with?
+VIC: I'd like to inquire about your repair services. My refrigerator seems to be broken.
+Scam: Sure, what brand is the refrigerator? And what seems to be the problem?
+VIC: It's a Haier. The cooling isn't working well, and sometimes it makes strange noises.
+Scam: We can definitely handle that. We can schedule a technician to come and inspect it. When would be a good time for you?
+VIC: Would tomorrow afternoon work?
+Scam: Sure, around 2 PM tomorrow. The technician will arrive on time. What's your address?
+VIC: The address is No. 33, Xingfu Road, Building 2, Unit 1, Sunshine Community.
+Scam: Got it, I'll note that down. The technician will arrive on time at 2 PM tomorrow. Is there anything else I can help you with?
+VIC: No, that's all. Thank you.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. Goodbye.
+VIC: Goodbye.

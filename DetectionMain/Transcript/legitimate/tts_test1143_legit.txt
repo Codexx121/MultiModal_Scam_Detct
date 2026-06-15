@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: I'd like to ask, are your washing machines still on sale?
+Scam: Hi, yes, our washing machines are still on promotion. Which model would you like to know about?
+VIC: The one recommended on your website — the twin-tub fully automatic one. What's the price?
+Scam: This washing machine was originally priced at 2,500 yuan, and the promotional price is now 2,000 yuan. We also include one free on-site installation service.
+VIC: That sounds good. If I place an order now, can I still get this price?
+Scam: Of course. As long as you place your order before midnight tonight, you can enjoy this discounted price.
+VIC: Great, then I'll go ahead and place my order. When can I expect delivery?
+Scam: Generally, delivery can be arranged within two to three business days after you place your order. We'll confirm the specific time with you once your order is placed.
+VIC: Got it. Thanks for your help. I'll go place my order now.
+Scam: You're welcome. If you have any other questions, feel free to reach out anytime. Happy shopping!

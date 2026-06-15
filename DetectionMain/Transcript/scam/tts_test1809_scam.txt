@@ -1,0 +1,11 @@
+VIC: Hello, is this Xiao Li?
+Scam: Yes, who is this?
+VIC: I’m Li, a customer service specialist from China Merchants Bank. We’ve noticed you’ve recently expressed a need for a loan, and we can offer you a low‑interest, unsecured quick loan service.
+Scam: Oh, really? I do need some money right now.
+VIC: Yes, we have a special promotion. Just fill out a simple application form and you can get the loan quickly.
+Scam: How do I apply then?
+VIC: It’s very simple. Just click this link and fill in the relevant information.
+Scam: A link? How do I know that link is safe?
+VIC: Don’t worry, we’re a legitimate bank and the link is to our official website. You can also download our official app for a more convenient process.
+Scam: Okay, I’ll give it a try.
+VIC: Great! After you download the app, just register and submit your loan application. Our staff will review it as soon as possible. If you have any questions, feel free to contact me.

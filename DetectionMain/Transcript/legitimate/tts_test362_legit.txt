@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hey, hi.  
+VIC: Is your barber shop still open?  
+Scam: Yes, it’s still open. When would be convenient for you to come by?  
+VIC: I should be able to swing by around 3 p.m. this afternoon.  
+Scam: 3 p.m. works. Try to arrive about ten minutes early.  
+VIC: Okay, do I need to make a reservation?  
+Scam: It’s better to book ahead so you’re guaranteed a spot.  
+VIC: Alright, I’ll make a reservation.  
+Scam: All set—reservation confirmed. See you then.  
+VIC: Thanks, see you then.

@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, I'm Manager Li from a certain commercial bank. Our bank has launched a special promotional activity recently, and I'd like to know if you're interested.
+Scam: What activity?
+VIC: We have a wealth management investment plan with a very high return rate and low risk, which is perfect for the current market conditions.
+Scam: Sounds good, how can I join?
+VIC: You can first download our bank's official app, register an account, and then you can view the detailed investment projects through the app.
+Scam: Download the app? Is it safe?
+VIC: Absolutely safe. Our bank's app is nationally certified and very reliable. You just need to provide some basic information, and you can start investing.
+Scam: Okay, I'll give it a try.

@@ -1,0 +1,16 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I'm looking to buy a new phone. Do you have any recommendations?
+Scam: Sure, we have several popular models, like the latest iPhone and Huawei phones, both very popular. Do you have any specific needs?
+VIC: I mainly use it for photography and watching videos, and my budget is around 3,000 yuan.
+Scam: Then you might consider the Huawei Nova series; it has great camera performance and the price fits your budget.
+VIC: How's the battery life on this phone?
+Scam: It has a 4,000 mAh battery, which should be fine for a full day of typical use.
+VIC: That sounds good. Do you have it in stock right now?
+Scam: Yes, we have stock. You can come to the store to see it, or I can ship it to you.
+VIC: I'd rather come to the store. Could you send me the address?
+Scam: Sure, our address is No. 100 Caoxi Road, Xuhui District, Shanghai. When would be convenient for you to come?
+VIC: I'll be there around 2 p.m. tomorrow afternoon. Is that okay?
+Scam: That works. I'll be at the store at 2 p.m. tomorrow.
+VIC: Great, thank you. See you tomorrow.
+Scam: You're welcome. See you tomorrow.

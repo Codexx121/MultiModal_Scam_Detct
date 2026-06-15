@@ -1,0 +1,10 @@
+VIC: Hello, how can I help you?  
+Scam: Hello, what can I help you with?  
+VIC: I'd like to ask if you have any recommendations for cool outdoor activities for the summer.  
+Scam: Of course! Now is the perfect time to escape the heat by going up the mountain. You could visit Qingyun Mountain nearby; it has cool streams and beautiful scenery.  
+VIC: That sounds good. Do I need to book in advance?  
+Scam: No need to book, but if you plan to go, it's best to leave early because weekends are pretty busy over there.  
+VIC: What time would be best to leave?  
+Scam: Leaving around eight a.m. is ideal. It helps you avoid the rush and lets you enjoy the morning chill.  
+VIC: Okay, thanks for the advice. I'll consider going at that time.  
+Scam: You're welcome! Have a great weekend. If you have any other questions, feel free to ask anytime.

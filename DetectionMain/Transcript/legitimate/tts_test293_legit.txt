@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food delivery platform. Your order is ready and should arrive in about ten minutes.  
+Scam: Okay, thank you.  
+VIC: You're welcome. You're at Happy Community, right?  
+Scam: Yes, I'm waiting at the entrance of Happy Community.  
+VIC: All right, the delivery person will contact you directly, so please answer the call.  
+Scam: Got it, I understand.  
+VIC: Do you need any other assistance?  
+Scam: No, that's all, thank you.  
+VIC: Great, enjoy your meal. Goodbye.  
+Scam: Goodbye.

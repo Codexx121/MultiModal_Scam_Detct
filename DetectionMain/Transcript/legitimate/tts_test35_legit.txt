@@ -1,0 +1,10 @@
+VIC: Hello, how have you been lately?  
+Scam: Hi, I've been good recently, how about you? What have you been busy with?  
+VIC: I've been preparing a project, so it's been pretty busy. By the way, are you free this weekend?  
+Scam: I should be free on the weekend. Do you have any plans?  
+VIC: Want to go hiking together? The forecast says the weather will be nice.  
+Scam: Sure, haven't been in a while, it'd be a good workout. What time should we leave?  
+VIC: Let's meet at the foot of the mountain at 8 a.m., a bit early so the road won't be congested.  
+Scam: Okay, I'll get ready in advance. By the way, are you bringing water and food?  
+VIC: Yeah, I'll bring some water and trail rations. You should bring some too, just in case.  
+Scam: Got it, it's settled then. See you this weekend!

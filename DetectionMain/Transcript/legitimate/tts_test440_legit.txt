@@ -1,0 +1,10 @@
+VIC: Hello, this is the food court. How can I help you?
+Scam: Hello, I'd like to know your restaurant's opening hours.
+VIC: Our restaurant is open from 11 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.
+Scam: Okay, I'd like to book a table for two at 7 p.m.
+VIC: Sure, a 7 p.m. table for two. May I have your name and contact information?
+Scam: My name is Li Ming, and my phone number is 13812345678.
+VIC: Thank you, Mr. Li. We've reserved a table for you at 7 p.m.; please arrive ten minutes early.
+Scam: All right, thanks. One more thing—could you tell me what signature dishes you recommend?
+VIC: Our signature dishes are braised pork, steamed fish, and Kung Pao chicken. They're all very popular.
+Scam: Great, thanks for the recommendations. I'll order those when I come.

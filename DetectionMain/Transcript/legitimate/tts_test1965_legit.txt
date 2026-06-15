@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the subway station. Can you come pick me up?  
+Scam: Sure, I'll wait for you at the subway exit. Hurry out.  
+VIC: Okay, I'll be there shortly. It's crowded inside the station, so it might take a bit to find you.  
+Scam: No problem. I'll be at the most visible spot by the exit. Just wave when you see me.  
+VIC: Are you the one in the black jacket?  
+Scam: Yes, that's me. Call me when you arrive.  
+VIC: Okay, thanks. It should take about ten minutes.  
+Scam: You're welcome. Drive safely.  
+VIC: I'm here, I see you.  
+Scam: Great, let's head to the parking lot and drive the car away.

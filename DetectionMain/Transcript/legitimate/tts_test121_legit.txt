@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li's Hair Salon. You booked a haircut appointment for tomorrow at 2 PM. I'm calling to confirm if that time still works for you.
+Scam: Hello, let me check my schedule. That should be fine.
+VIC: Great. When you come tomorrow, please bring your reservation code so we can save some time.
+Scam: Reservation code? I didn't receive one.
+VIC: Oh, that might be a system issue. Just let me know when you arrive tomorrow and I'll sort it out for you.
+Scam: Alright, I'll just head over tomorrow then.
+VIC: Sounds good, see you tomorrow. Also, is this your first time visiting us?
+Scam: Yes, it's my first time.
+VIC: Then you'll be eligible for our new customer discount when you come in. Plus, our environment and service are really great — I think you'll like it.
+Scam: That sounds nice. Thanks for the info. See you tomorrow.
+VIC: You're welcome. See you tomorrow.

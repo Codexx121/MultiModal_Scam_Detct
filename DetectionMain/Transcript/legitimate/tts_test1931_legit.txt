@@ -1,0 +1,10 @@
+VIC: Hello, this is a waiter from a certain restaurant. You previously booked dinner with us. I’d like to confirm whether you’re still coming.  
+Scam: Hi, I’m the one who booked. I should be able to come tonight.  
+VIC: Our restaurant opens at 6:30 pm. What time do you expect to arrive?  
+Scam: I should be there around 7 pm.  
+VIC: Alright, we’ll hold a table for you until 7. Just come by when you’re ready.  
+Scam: Got it, thank you for the reminder.  
+VIC: You’re welcome. Is there anything else I can help with? For example, dish recommendations or special requests?  
+Scam: Do you have any recommended dishes?  
+VIC: Our signature dishes are braised pork, steamed fish, and handmade noodles—all very popular. You might want to try them.  
+Scam: I’ll go with the braised pork and steamed fish. Thanks for the suggestion.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: I’m a customer service representative from China Construction Bank. We’ve recently launched a very favorable credit loan product. I’d like to know if you have any financing needs.
+Scam: I do need some cash flow right now. Could you give me more details?
+VIC: Of course. This credit loan has a very low interest rate, requires no collateral, and the approval process is extremely fast. If you’re interested, you can click the link I’ll send you, fill in the required information, and our staff will contact you as soon as possible.
+Scam: Okay, could you send me the link?
+VIC: Sure, I’ll send it right away. By the way, to ensure the security of your information, you’ll need to provide a verification code that will be sent to your phone. Once you receive it, let me know and I’ll send you the link.
+Scam: Alright, I’ll wait for the verification code.
+VIC: The verification code has been sent; please check your phone.
+Scam: I’ve received it, the code is 1 2 3 6 5 4.
+VIC: Got it, the code is correct. I’ve sent you the link; please check. Click the link and follow the on‑screen instructions.
+Scam: Okay, thank you.

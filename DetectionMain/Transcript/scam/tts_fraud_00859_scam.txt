@@ -1,0 +1,3 @@
+VIC: Hello, this is the bank customer service center. We have detected abnormal transactions on your account and need you to verify your identity to ensure the safety of your funds. May I speak with you now?
+
+Scam: Huh? My account has abnormal transactions? This… this seems unlikely. I haven’t used my bank card much lately. Which bank are you from? How do I know you’re real customer service?

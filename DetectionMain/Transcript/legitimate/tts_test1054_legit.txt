@@ -1,0 +1,12 @@
+VIC: Hello, I'd like to ask if your restaurant has private rooms.
+Scam: Hello, yes, we do have private rooms. How many people will there be approximately?
+VIC: There will be about ten people. Can you arrange that?
+Scam: Sure, our private rooms can accommodate ten to fifteen people. When are you planning to come?
+VIC: We're planning to come this weekend, around 6 PM on Saturday evening.
+Scam: Alright, Saturday at 6 PM. I'll reserve a private room with a ten-person table for you. Do you have any special requirements? For example, any food preferences or dietary restrictions?
+VIC: A few of my friends love Sichuan cuisine. Do you have any good recommendations?
+Scam: We have several signature Sichuan dishes, such as boiled fish in chili oil, Kung Pao chicken, and mapo tofu. They're all very popular. You might want to consider those.
+VIC: That sounds great. I'll go with those dishes then. Also, we might arrive a little later, around 6:30 PM.
+Scam: No problem, 6:30 works fine. I'll notify the kitchen in advance to prepare the dishes you've ordered. Please enjoy your meal when you arrive. Is there anything else I can help you with?
+VIC: If there's nothing else, that's all. Thank you for your service.
+Scam: You're very welcome. We look forward to your visit. Have a wonderful weekend.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the Bank of China Quick Loan Center, I'm Manager Li.  
+Scam: Hello, Manager Li, what can I do for you?  
+VIC: The thing is, we have a low‑interest loan product custom‑made for customers, only 0.2% per month, with fast approval. Are you interested in learning more?  
+Scam: Oh, that sounds good. I'm a business owner and actually need some working capital right now.  
+VIC: Great, you're exactly our target customer. To ensure the information is accurate, I need you to provide some basic details, such as your ID number and bank account, so we can proceed.  
+Scam: Okay, what should I do?  
+VIC: You can download our official Bank of China Quick Loan app, register, and fill in the required information. If it's inconvenient now, you can click the link I’ll send you and fill it out online.  
+Scam: I see, I’ll check it later.  
+VIC: All right, so as not to waste your time, I’ll send you a link via SMS. Just click the link and follow the prompts to complete the application.  
+Scam: Sure, I’ll take a look in a moment. Thank you, Manager Li.

@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Hello, what can I do for you?
+VIC: I'm customer service from an e-commerce platform. You have points in your account that are about to expire. Did you know that?
+Scam: Oh, really? How come I didn't notice?
+VIC: Yes, your points will be reset to zero at midnight tonight. You haven't used them yet, but you can redeem them for a lot of products.
+Scam: Then how do I check these points?
+VIC: I've already sent you a text message with a redemption link. Click on it and take a look. There are products like tobacco, alcohol, daily goods, mobile phones, electronics, and more.
+Scam: Okay, I'll go check it out right away.
+VIC: These points were accumulated from your everyday shopping. It would be a shame not to use them.
+Scam: Thanks for the reminder. I'll redeem them as soon as possible.

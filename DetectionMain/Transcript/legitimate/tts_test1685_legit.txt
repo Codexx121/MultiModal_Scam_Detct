@@ -1,0 +1,14 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your food delivery service. How does it work?
+Scam: We offer food delivery for a wide variety of cuisines. You can place an order through our app or by phone, and we'll deliver within one hour.
+VIC: If I want to order, how far in advance do I need to do so?
+Scam: We recommend placing your order half an hour to an hour in advance to ensure the best taste and temperature of your food.
+VIC: Okay, I'd like to have hot pot tonight. Do you offer hot pot delivery?
+Scam: Yes, we do offer hot pot delivery, including the soup base, ingredients, and utensils. You can choose according to your needs.
+VIC: What about the pricing?
+Scam: The price of hot pot delivery varies depending on the ingredients you choose, generally ranging from 100 to 200 yuan. You can take a look at our menu and select the ingredients you like.
+VIC: Okay, I'll take a look. What payment methods do you accept?
+Scam: We accept WeChat Pay, Alipay, and bank card payments. You can choose your preferred payment method when placing your order.
+VIC: Great, thank you for your help. I'll go ahead and place my order now.
+Scam: You're welcome. Enjoy your meal, and feel free to contact us if you have any questions.

@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask, is your new washing machine on sale right now?
+Scam: Hello, yes, our new washing machine is currently on promotion.
+VIC: How much cheaper is it?
+Scam: The original price was 3,500 yuan, and now it's 20% off, so that's 2,800 yuan.
+VIC: Hmm, that price is worth considering. Are there any other promotional offers?
+Scam: Yes, if you place an order now, we'll also give you a set of washing machine cleaning supplies for free.
+VIC: Alright, I'm planning to buy one. When can it be delivered?
+Scam: Generally, we can deliver it to your door within two to three days after you place the order.
+VIC: Okay, I'll place my order now. Thank you for your service.
+Scam: You're welcome, thank you for your purchase, and I wish you a pleasant life. Goodbye!

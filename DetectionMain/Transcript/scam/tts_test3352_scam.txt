@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank of China's Tianhe branch. We’ve recently launched a new wealth management product with very attractive returns. Would you like to learn more about it?  
+Scam: Hello, I don’t have any need for wealth management at the moment.  
+VIC: Oh, I see. But this product is really good. If you’re interested, I can send you a link so you can take a look. No problem if you decide not to purchase.  
+Scam: Hmm, I’ll take a look.  
+VIC: Sure, I’ll send you the link right away. Open it and have a look; feel free to contact me anytime if you have questions.  
+Scam: Okay, thank you.  
+VIC: You’re welcome. By the way, have you encountered any cash‑flow issues lately? We have a loan program with high limits and fast approval, perfect for temporary funding needs.  
+Scam: Not at the moment, but I’ll consider it if I ever need it.  
+VIC: Alright, just let me know whenever you need it. Also, I’d like to remind you that there are many scam calls impersonating bank customer service these days. Please stay vigilant and keep your funds safe.  
+Scam: Got it, I’ll be careful. Thanks for the reminder.

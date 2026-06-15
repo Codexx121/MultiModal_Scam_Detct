@@ -1,0 +1,10 @@
+VIC: Hello, I'm at Tiananmen Square right now and I'm not sure how to get to the National Museum. Could you give me directions?
+Scam: Hello. Head east from Tiananmen Square and you'll see a wide street. Follow that street all the way and you'll see the entrance to the National Museum.
+VIC: Oh, how far is it? How long will it take?
+Scam: It's about a ten-minute walk. It's not far, so walking is a great option.
+VIC: Are there traffic lights along the way?
+Scam: Yes, there are. After you pass the first set of traffic lights, just keep going a bit further and you'll be there.
+VIC: Got it, thanks for your help. I'll head out now.
+Scam: You're welcome. Stay safe along the way. If you have any more questions when you reach the museum entrance, feel free to ask.
+VIC: Okay, thanks again. Goodbye!
+Scam: Goodbye, and enjoy your visit!

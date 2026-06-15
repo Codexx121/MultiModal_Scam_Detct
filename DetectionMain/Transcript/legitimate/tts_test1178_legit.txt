@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?
+Scam: Yes, I can hear you. Hello, how can I help you?
+VIC: I was wondering if you could recommend a restaurant suitable for two people?
+Scam: Of course. When are you planning to go?
+VIC: This weekend. Preferably somewhere quiet, good for conversation.
+Scam: Sure, I'd recommend a restaurant called Elegant Pavilion. The atmosphere is lovely, perfect for couples.
+VIC: That sounds nice. Do I need to make a reservation in advance?
+Scam: I'd recommend booking ahead — weekends tend to be busy. I can help you with the reservation.
+VIC: Could you please book a table for two, Saturday evening at 7 o'clock?
+Scam: All set. Your reservation is confirmed — Saturday at 7 PM, Elegant Pavilion, for two people. Is there anything else I can help you with?

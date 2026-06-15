@@ -1,0 +1,12 @@
+VIC: Hello, hello, how are you?  
+Scam: Hello, how are you?  
+VIC: I’m a client manager at Zhongtian Bank. We’ve just launched a special investment product with a higher return than anything else on the market. Are you interested?  
+Scam: Oh, I’m a bit tight on cash right now, so investing isn’t convenient for me.  
+VIC: I see. No problem—just wanted to give you a chance to learn about it. Also, we have a promotion: if you add our official customer‑service WeChat, you can receive a free insurance policy. Would you be interested?  
+Scam: Free insurance? That sounds good. How do I get it?  
+VIC: Great! Just scan this QR code, follow our official account, and then follow the prompts.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you very much. If you have any questions, feel free to contact me. The QR code is… (simulated description of the QR code)… you just look at the pattern on the screen.  
+Scam: Okay, I understand. Thank you.  
+VIC: You’re welcome. I hope our service helps you. If you need anything else later, just let me know. Goodbye.  
+Scam: Okay, goodbye.

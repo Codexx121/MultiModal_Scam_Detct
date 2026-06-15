@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I booked a haircut for tomorrow online and would like to confirm the time.  
+Scam: Hello, Xiao Zhang. I’m a customer service representative from the barber shop. Did you book for the morning or the afternoon?  
+VIC: I booked for 3 p.m. in the afternoon.  
+Scam: Got it—3 p.m. is noted in our system. Would you like a reminder?  
+VIC: It would be even better if you could remind me half an hour in advance.  
+Scam: Sure, we’ll send you a text reminder 30 minutes before. Anything else I can help with?  
+VIC: No, that’s all. Thank you.  
+Scam: You’re welcome. See you tomorrow. Have a great day.  
+VIC: Same to you. Goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I’m looking to buy a new phone. Can you help me find a good recommendation?  
+Scam: Hi, Xiao Wang, of course. What do you mainly use your phone for?  
+VIC: Mostly browsing the internet, watching movies, and occasionally playing big games.  
+Scam: Got it. Based on your needs, I recommend you check out this latest flagship phone. It has strong performance and a long-lasting battery.  
+VIC: Sounds good. What’s the price?  
+Scam: The phone is currently priced at 3,999 yuan. We’re running a promotion where the first 100 buyers get a 200‑yuan discount.  
+VIC: If I buy it, when will it be delivered?  
+Scam: If you place the order now, we can ship it tomorrow. Usually it arrives within two to three days.  
+VIC: Okay, I’ll give it a try. Thanks, Xiao Li.  
+Scam: You’re welcome. If you have any questions, feel free to contact me. Happy shopping!

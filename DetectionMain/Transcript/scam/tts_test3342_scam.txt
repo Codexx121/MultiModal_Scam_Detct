@@ -1,0 +1,10 @@
+VIC: Hello, this is SF Express customer service. Your package was unfortunately lost during transit, and we sincerely apologize.  
+Scam: Oh, how could this happen? What should I do?  
+VIC: Don’t worry. We have a dedicated claims process that can help you apply for compensation, but we’ll need some personal information from you.  
+Scam: What information do I need to provide?  
+VIC: We need your name, phone number, ID card number, and bank card number so we can transfer the compensation directly to your account.  
+Scam: I see. How can I be sure you’re really an SF Express agent?  
+VIC: You can log in to our official customer service website and check my employee ID, which is 12367. To avoid delaying the claim, we recommend you provide the information as soon as possible.  
+Scam: Alright, how do I submit this information?  
+VIC: You can click this link and follow the prompts to fill out the form, or download our official app and submit it directly there.  
+Scam: Okay, I’ll download the app right away.

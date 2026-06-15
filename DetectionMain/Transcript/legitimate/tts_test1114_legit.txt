@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I'd like to inquire about your restaurant's signature dishes.
+Scam: Hello, I'm Xiao Zhang. It's my pleasure to serve you. Our signature dishes include braised pork belly, steamed fish, and kung pao chicken. Which dish are you interested in?
+VIC: I'd like to know more about the braised pork belly. What does it taste like?
+Scam: The braised pork belly is our restaurant's signature dish. We select premium pork belly and use a unique cooking technique. The meat is tender and flavorful without being greasy, with a perfect balance of sweet and savory. It's very popular.
+VIC: That sounds great. How much does this dish cost?
+Scam: The braised pork belly is forty-eight yuan per serving. If you'd like to make a reservation, please let me know your preferred time.
+VIC: Great. I'd like to reserve a table for four at six thirty tomorrow evening.
+Scam: Sure, a table for four at six thirty tomorrow evening has been reserved for you. Please arrive ten minutes early so we can prepare for your visit.
+VIC: Alright, thank you for your help. See you then.
+Scam: You're welcome. We look forward to your visit. Goodbye.

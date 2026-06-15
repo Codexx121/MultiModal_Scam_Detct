@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I'd like to ask about the dishes at your restaurant.  
+Scam: Hello, Xiao Ming, I'm a server here. How can I help you?  
+VIC: Hmm, I'd like to know what your signature dishes are.  
+Scam: Our signature dishes are braised pork, steamed fish, and Kung Pao chicken, all very popular.  
+VIC: Sounds good. What are your opening hours?  
+Scam: We're open from 10 a.m. to 10 p.m., and on weekends we stay open until 11 p.m.  
+VIC: Okay, I plan to come Saturday at 7 p.m. Do I need a reservation?  
+Scam: If possible, we recommend booking in advance so we can guarantee a table for you.  
+VIC: Then I'd like to reserve a table for two on Saturday at 7 p.m.; is that okay?  
+Scam: Absolutely, it's booked. See you then!

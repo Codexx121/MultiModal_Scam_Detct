@@ -1,0 +1,13 @@
+VIC: Hello, this is the BaiXin Bank Loan Service Center. I'm Manager Zhang.  
+Scam: Hi, how can you help me?  
+VIC: We noticed that you have a recent need for cash flow. Our bank offers a low‑interest credit loan, no collateral, fast disbursement—perfect for you.  
+Scam: Really? What’s the interest rate?  
+VIC: The monthly interest is only two cents—very favorable. You just need to download our official app, fill in some basic information, and once approved, the loan will be disbursed quickly.  
+Scam: Download the app? Is it safe?  
+VIC: Absolutely safe. Our app has passed national information security testing. You can click this link to download: [link].  
+Scam: Okay, I’ll give it a try.  
+VIC: Great. If you have any questions after downloading, feel free to contact me. Also, to speed up the approval, you need to pay a 200‑yuan processing fee first.  
+Scam: Processing fee? How do I pay?  
+VIC: You can pay directly through the link; it’s very simple. Once payment is successful, we’ll complete the review within an hour.  
+Scam: Okay, I’ll pay right away.  
+VIC: Wonderful. If you have any questions, just let me know. Have a pleasant day, goodbye!

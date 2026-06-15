@@ -1,0 +1,10 @@
+VIC: Hello, this is a server from Gourmet Restaurant. How was your dining experience with us last time?
+Scam: Oh, it was pretty good. Thank you for your service.
+VIC: That's great! We've recently launched several new dishes. Would you like to hear about them?
+Scam: Sure, what new dishes do you have?
+VIC: Our new offerings include Sichuan pepper chicken, dry pot bullfrog, and garlic roasted oysters. Each one has been very popular.
+Scam: They sound good. I'm quite fond of bullfrog.
+VIC: You should try them next time you come in. We also have coupons we can give you.
+Scam: Alright, thanks for the recommendation. I'll consider it.
+VIC: You're welcome. If you have any questions or need to make a reservation, feel free to contact us anytime.
+Scam: Okay, I'll keep that in mind. Thank you.

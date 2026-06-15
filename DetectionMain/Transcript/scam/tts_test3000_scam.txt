@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Zhang, a client manager from the Agricultural Bank. I have a special loan offer I'd like to recommend to you.  
+Scam: Hi, I'm not really interested.  
+VIC: Just hear me out—we now have an unsecured loan with a very low monthly interest rate and fast approval. No need to visit a bank; you can apply entirely online.  
+Scam: I see. How do I apply?  
+VIC: It's very simple. Just click the link I send you and fill out the required information.  
+Scam: Okay, send me the link.  
+VIC: Sure, just a moment—I'll send it right away. By the way, to ensure security, you'll need to enter a verification code when you fill out the form; the code will be sent to your phone.  
+Scam: I received the verification code and have filled everything out.  
+VIC: Great, now just enter your bank card number so we can review your application as quickly as possible.  
+Scam: Okay, I've entered it.  
+VIC: Thank you for your cooperation. We'll process your application promptly. If you have any questions, feel free to add me on WeChat and contact me anytime.

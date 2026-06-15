@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Zhang. I'd like to inquire about your air conditioning repair service.
+Scam: Hello, this is Blue Sky Appliance Repair Center. How can I help you?
+VIC: My air conditioner hasn't been cooling lately. I was wondering if you could send someone to take a look?
+Scam: Of course, we offer on-site service. Just let me know a time that works for you, and we'll arrange for a technician to come by.
+VIC: That's great. I'm free tomorrow at 3 PM. Can you come then?
+Scam: Sure, tomorrow at 3 PM, we'll be there on time. Could you please provide your specific address and contact number?
+VIC: Okay, I live at Room 402, Unit 3, Building 20, Xingfu Residential Community. My phone number is 138-0013-8000.
+Scam: Alright, I've noted it down. We'll arrive on time tomorrow at 3 PM. Before the repair, we'll first inspect the issue and then give you a quote. We'll proceed with the repair only after you agree to it.
+VIC: Okay, thank you. See you tomorrow then.
+Scam: You're welcome. See you tomorrow. Have a great day.

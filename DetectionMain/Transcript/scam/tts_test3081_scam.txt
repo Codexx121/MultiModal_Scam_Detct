@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from Huatai Bank. We’ve recently launched a special loan product for our premium customers.  
+Scam: Loans? I’m not really interested.  
+VIC: Oh, don’t rush to decline. This product has a very low interest rate, simple paperwork, no collateral required—perfect for short‑term cash flow.  
+Scam: How do you know I’m a premium customer?  
+VIC: We use big‑data analysis and found that you have frequent activity in your account and a good credit history, so we thought you’d be a good fit.  
+Scam: I see. If I want to learn more, what should I do?  
+VIC: Great! I can send you a link that details the product. Just click it and you’ll see all the information.  
+Scam: Okay, I’ll give it a try.  
+VIC: The link has already been sent to your phone. Open it, and if you have any questions, feel free to contact me anytime.  
+Scam: Thanks, I’ll take a look.

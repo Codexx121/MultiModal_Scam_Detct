@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. I recently bought a smart band from your store, but the charger seems to be defective. Could you help me replace it with a new one?  
+Scam: Hello, Xiao Wang, sure we can. Could you tell me the exact purchase date and order number? That way I can process it for you.  
+VIC: Sure, I bought it on March 3rd, and the order number is 1234567.  
+Scam: Got it, I’ve found your order information. Would you prefer us to ship a new charger directly to you, or would you like to pick it up at the store?  
+VIC: It’s not convenient for me to go out, so if possible, just ship it to me.  
+Scam: No problem, I’ll arrange to send you a new charger. Is your address still the one you used for the last purchase?  
+VIC: Yes, it’s the same address.  
+Scam: Okay, I’ll take care of it. You should receive the new charger within three to five business days. If any issues arise, we’ll contact you promptly.  
+VIC: Alright, thank you for your help.  
+Scam: You’re welcome. If you have any other questions, feel free to reach out. Have a great day, goodbye.

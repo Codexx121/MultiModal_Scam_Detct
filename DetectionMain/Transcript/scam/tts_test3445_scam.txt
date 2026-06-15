@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu from a certain bank's loan service center.  
+Scam: Hello, what can I do for you?  
+VIC: I wanted to see if you currently need any cash flow assistance. We have low‑interest loan products that would be perfect for you.  
+Scam: Oh, I don’t have that need right now.  
+VIC: That’s a shame, but if you ever do need one, feel free to contact me. To make it easier, may I add you on WeChat?  
+Scam: No need to add WeChat; I’ll think about it on my own.  
+VIC: Understood, I get your hesitation. To help you learn more about our products, I can send you a link you can check out when you have time.  
+Scam: I’d rather not click any links, so let’s skip that.  
+VIC: That’s unfortunate, but if you change your mind, you can call this number to reach us. Here’s my business card with my contact details.  
+Scam: Okay, thank you. I’ll consider it.

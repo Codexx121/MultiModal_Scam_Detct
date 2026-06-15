@@ -1,0 +1,10 @@
+VIC: Hello, I'm waiting for you at the subway station.  
+Scam: Hey, I just came out of the subway exit. Which exit are you waiting at?  
+VIC: I'm at Exit 3. There's a big billboard here—did you see it?  
+Scam: I see it, I see it. I'll be there right away.  
+VIC: Okay, hurry up, I'm a bit cold here.  
+Scam: It's pretty crowded on my side, might have to squeeze through. Wait for me two minutes.  
+VIC: Sure, be careful not to get lost in the crowd.  
+Scam: Haha, don't worry, I'm not that easy to lose.  
+VIC: Good, I'm waiting for you. Hurry up.  
+Scam: I'm coming, see you in a bit.

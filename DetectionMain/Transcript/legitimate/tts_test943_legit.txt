@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I'm thinking of getting a new phone and wanted to ask if you have any recommendations.  
+Scam: Of course, what will you mainly use the phone for? For example, gaming, watching videos, or just everyday use?  
+VIC: Mostly everyday use, occasional video watching, not demanding.  
+Scam: In that case, we have a very cost‑effective model with strong battery life and a smooth system, perfect for daily use.  
+VIC: How much does that phone cost?  
+Scam: It's currently on promotion for 1,999 yuan, and it comes with a one‑year warranty.  
+VIC: Sounds good. When can I come to the store to see it?  
+Scam: We're open from 9 a.m. to 9 p.m. every day; you can pick a convenient time to drop by.  
+VIC: Is tomorrow at 3 p.m. okay?  
+Scam: Absolutely, I'll be waiting for you in the store then.

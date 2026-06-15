@@ -1,0 +1,10 @@
+VIC: Hello, this is the China Bank Financial Services Center. I'm customer service specialist Xiao Li.  
+Scam: Hello.  
+VIC: We noticed that you recently have some cash flow needs. We have a low‑interest loan product that would be perfect for you.  
+Scam: Oh, I don't need that right now.  
+VIC: That's fine, but if you ever do, you can add me on WeChat and I'll be available to provide you with advice and service at any time.  
+Scam: I can, but it's not convenient for me to add WeChat right now.  
+VIC: In that case, I'll send you a link where you can view the details. If you have any questions, you can leave a message directly on the link.  
+Scam: Okay, I'll take a look.  
+VIC: Thank you very much. The link has been sent to your phone—please check it.  
+Scam: Okay, thanks.

@@ -1,0 +1,15 @@
+VIC: Hello, this is a customer service representative from the Agricultural Bank. I have a special loan offer I'd like to introduce to you.  
+Scam: Hi, a loan? I don't need it right now, thank you.  
+VIC: No problem. This is a rare opportunity—monthly interest as low as 0.02%, and no collateral required. We just need some basic information from you.  
+Scam: Really no need, thanks.  
+VIC: Okay, have you recently encountered any cash flow issues? For example, investments, shopping, or household expenses?  
+Scam: Not at the moment, thanks for asking.  
+VIC: Understood. I also have a good investment and wealth‑management opportunity—high returns with low risk. Would you be interested in learning more?  
+Scam: Investment and wealth management? I'm not really interested in that right now.  
+VIC: I see. How about a part‑time opportunity that can earn you extra income? What do you think?  
+Scam: Part‑time? How would I do that?  
+VIC: It's very simple. You just need to complete some small “刷单” tasks through our app, and you’ll earn commissions.  
+Scam: Sounds good. How do I download the app?  
+VIC: You can download it from this link: https://example.com/刷单APP. After downloading, register an account, and I’ll help you connect to the tasks.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! If you have any questions, feel free to contact me. My WeChat is: 13812345678. Wishing you all the best!

@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you, hello.  
+VIC: Hey, are you Li Ming?  
+Scam: Yes, who is this?  
+VIC: Oh, I'm Xiao Wang from Tianguang Bookstore. You left a message with us before saying you wanted to buy "A Brief History of Time."  
+Scam: Right, I remember now. Do you still have that book in stock?  
+VIC: Yes, we have five copies left. Can you come pick it up now?  
+Scam: I'm free this afternoon, I can be there around four o'clock.  
+VIC: Great, just come to the store then and I'll have the book ready for you.  
+Scam: Okay, thanks, see you then.  
+VIC: You're welcome, see you then.

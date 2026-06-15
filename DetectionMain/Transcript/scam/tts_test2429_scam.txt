@@ -1,0 +1,11 @@
+VIC: Hello, is this Li Ming?
+Scam: Yes, who are you?
+VIC: Hi, I’m a customer service representative from JD Finance. We noticed that your recent loan application on our platform was not approved, and I’d like to understand the specifics.
+Scam: Oh, really? I did apply, but it wasn’t approved.
+VIC: Yes, your application was rejected due to incomplete documentation. However, we have a special channel that can help you obtain a loan quickly.
+Scam: Really? What do I need to do then?
+VIC: You need to download our dedicated app, submit more detailed information through it, and we’ll prioritize your application.
+Scam: Okay, how do I download this app?
+VIC: You can search for “Jisu Dài” in your phone’s app store, download our official app, register and log in, then follow the prompts.
+Scam: Got it, thanks for your help.
+VIC: You’re welcome. If you have any questions, feel free to contact our customer service. Good luck with your loan!

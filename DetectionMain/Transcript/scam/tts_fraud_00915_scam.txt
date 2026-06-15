@@ -1,0 +1,11 @@
+VIC: Hello, I’m Manager Zhang from the Express Treasure customer service. We have an urgent matter that requires your cooperation. We discovered that your package contains undeclared cash, and you need to pay a certain tax fee before delivery can proceed. To avoid delays, please provide your contact details and bank card information so we can process this for you.
+
+Scam: Oh, really? I did send a package recently, but there was no cash inside. This sounds a bit odd. How did you find cash in it?
+
+VIC: Good afternoon, sir. Our scanning system shows that there is indeed cash in the package, amounting to 5,000 yuan. Because it involves cross‑border transport, you are required to pay a 5% customs duty. I can provide you with the detailed scan records, but first we need to confirm your identity to ensure the package can be safely delivered.
+
+Scam: That’s quite a surprise. I need to confirm whether you really are Express Treasure’s customer service. I’ve used your service before, but the package I sent this time definitely had no cash. How can I be sure this isn’t a scam?
+
+VIC: Rest assured, we are indeed the official customer service of Express Treasure. To prove our identity, I can give you the employee number 0317 for verification. However, because it involves sensitive information, we recommend that you provide your ID number and the last four digits of your bank card, so we can immediately process the customs duty exemption and avoid extra charges. Time is tight; the customs office has already issued a reminder notice.
+
+Scam: Alright, I understand this is important, but I’m still a bit worried. Can I first call the official Express Treasure customer service to verify the situation? That would make me feel more at ease.

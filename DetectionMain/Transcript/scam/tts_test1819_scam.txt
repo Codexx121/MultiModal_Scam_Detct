@@ -1,0 +1,12 @@
+VIC: Hello, this is Manager Li from the Agricultural Bank's contract center.  
+Scam: Hello, Manager Li, what can I help you with?  
+VIC: The thing is, we noticed you recently inquired about loan information on our bank's activity page. We now have a very good low‑interest loan program—only 0.2% per month, which is perfect for you.  
+Scam: Oh, that sounds nice, but I'm not very familiar with loans. Could you explain the details?  
+VIC: Of course. This loan program is aimed at customers with stable income, such as those who pay social security. We can start with a preliminary eligibility check; if you qualify, we’ll send a link to your phone where you can review the loan terms in detail.  
+Scam: Okay, what information do you need from me?  
+VIC: We need your name, ID number, and mobile phone number so we can create a temporary account in our system for you to view the information later.  
+Scam: Is it safe? I'm worried about my personal data being leaked.  
+VIC: No need to worry at all. Our bank has very strict information security measures, and your data will be properly protected. Moreover, the link is generated specifically for you and is very secure.  
+Scam: Alright, I trust you. My name is Zhang Ming, ID number is 123456789012345678, and my mobile number is 13800138000.  
+VIC: Got it, Zhang Ming. We have recorded your information. You’ll receive a text message shortly containing a link and a verification code. Please follow the link to view the details and enter the code to complete verification. If you have any questions, feel free to contact me.  
+Scam: Okay, thank you, Manager Li. I’ll keep an eye out for the message.

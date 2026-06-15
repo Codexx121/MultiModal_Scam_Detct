@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Happy Loan Financial Co., Ltd., my surname is Zhang, you can call me Xiao Zhang.  
+Scam: Hello, Xiao Zhang, how can you help me?  
+VIC: The thing is, our company has recently launched a low‑interest loan service for small and micro enterprises. I wonder if you have a need for that?  
+Scam: I run a small factory and we do need cash flow right now. What are your loan terms?  
+VIC: Our loan service is very flexible, no collateral required, the interest rate is much lower than other products on the market, and approval is fast—sometimes we can disburse the funds on the same day.  
+Scam: Sounds good, but I'm a bit uneasy about online loans.  
+VIC: I completely understand. To put your mind at ease, I suggest you add me on work WeChat; I can send you the relevant materials, and you can contact me anytime if you have questions after reviewing them.  
+Scam: Alright, I'll add you on WeChat to see the information.  
+VIC: Great, my WeChat is XiaoZhang_HappyLoan. Once you add me, I'll send the materials right away. Also, if you decide to apply for a loan, remember to tell me the referral code: HappyTransferLoan, so you can enjoy an even lower interest rate.  
+Scam: Got it, thank you, Xiao Zhang.

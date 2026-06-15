@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I just placed a delivery order at your store. Could you check where it’s been delivered?
+Scam: Hello, Xiao Wang, I’m Xiao Zhang from delivery customer service. I can help you look it up. Please provide the order number or the delivery address, and I’ll check.
+VIC: Sure, my order number is 12345432, to be delivered to Building 3, Happy Community, Room 202.
+Scam: Okay, let me check… Your order has been handed to the delivery person, Xiao Li. He’s on the way and is expected to arrive in about fifteen minutes.
+VIC: Alright, could you confirm that if it doesn’t arrive within fifteen minutes, you’ll contact me? My phone number is 13578901.
+Scam: Yes, if Xiao Li doesn’t deliver within the estimated time, we’ll reach out to you. Rest assured, Xiao Li is usually very punctual.
+VIC: Thank you for your help. I’ll wait for his call.
+Scam: You’re welcome. If you have any other questions, feel free to contact us. Enjoy your meal.
+VIC: Okay, thank you.
+Scam: Goodbye, and let us know if you need anything else.

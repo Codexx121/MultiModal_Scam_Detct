@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, that's me. Hello.  
+VIC: Hello, I'm Li Hua, a client manager from Bank of China Investment. I saw that you have previous investment records, so I’m calling to introduce a new steady‑growth financial product we’ve launched. It offers an annualized return of up to ten percent with very low risk.  
+Scam: Oh, that sounds nice, but I haven’t been thinking about investing lately.  
+VIC: The thing is, Mr. Zhang, this product is very popular and the quota is tight—it might run out soon. If you’re interested, I can send you a link; just click it to see the details and purchase.  
+Scam: Alright, you can send me a link and I’ll take a look.  
+VIC: Sure, Mr. Zhang, I’ll send it right away. Please wait a moment. The link has been sent; could you click it to view?  
+Scam: Okay, I’ll check.  
+VIC: Mr. Zhang, the link is completely safe—it’s our official website. Just follow the instructions after you click it.  
+Scam: Got it, thank you.  
+VIC: You’re welcome, Mr. Zhang. If you have any questions, feel free to contact me. I hope our product can help you. Goodbye.  
+Scam: Thank you, goodbye.

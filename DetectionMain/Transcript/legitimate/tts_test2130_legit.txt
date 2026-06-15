@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, where are you now?  
+VIC: I just arrived at the entrance of the community. Where are you waiting for me?  
+Scam: I'm waiting at the north gate of the community. Just look for the big stone.  
+VIC: Okay, I see the big stone. What are you wearing so I can recognize you?  
+Scam: I'm wearing a blue jacket and a red hat.  
+VIC: Oh, I see it. Is there a black sedan parked next to you?  
+Scam: Yes, that's my car. Come over.  
+VIC: Alright, I'll be right there. Wait for me.  
+Scam: Okay, I'll be here waiting for you.

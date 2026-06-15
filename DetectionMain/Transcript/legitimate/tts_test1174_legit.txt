@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Li. I saw that your store has a blue laptop. I'd like to find out more about it. Do you still have it in stock?
+Scam: Hello, Mr. Xiao Li. We do have the blue laptop here, but our stock is running low. Would it be convenient for you to come to the store and take a look?
+VIC: Sure, I'm free this afternoon. I can probably get there around three o'clock. Is that okay?
+Scam: That works. We'll be here at three. When you come, please remember to bring your ID card. Purchasing electronics requires real-name registration.
+VIC: Okay, I understand. By the way, can the configuration of this laptop be upgraded?
+Scam: Yes, we offer upgrade services here. You can come to the store to take a closer look, and we have professional technicians who can assist you.
+VIC: That's great. I was worried it might not be powerful enough after I buy it. Also, do you support installment payments?
+Scam: We do support installment payments. You can choose credit card installments through a bank or use a third-party payment platform. We can go over the details when you come to the store.
+VIC: Alright, I'll be there at three o'clock sharp. Thank you for your help. Goodbye.
+Scam: You're welcome. We look forward to seeing you. Goodbye.

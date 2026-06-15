@@ -1,0 +1,11 @@
+VIC: Hello, I'm Xiao Li. I'd like to inquire about your yoga classes.
+Scam: Hello, I'm Xiao Zhang, customer service at the yoga studio. It's my pleasure to assist you. How may I help you?
+VIC: I'd like to learn about your beginner yoga classes, including the schedule, pricing, and instructor information.
+Scam: Our beginner yoga classes are held every Monday, Wednesday, and Friday starting at 7 PM, with each session lasting an hour and a half. The price is 100 yuan per class, and if you sign up for a membership card, you'll get even more discounts. The instructor is Xiao Liu, who has five years of teaching experience and is very well-suited for beginners.
+VIC: That sounds good. I've been quite busy with work lately, so I'm not sure if I can make it to every class on time. Do you have a makeup class policy?
+Scam: If you miss a class for personal reasons, you can let us know one day in advance, and we'll arrange a makeup class for you, but it's limited to one makeup class per month.
+VIC: Okay, so when can I start attending classes?
+Scam: You can start next Monday. I'll reserve a spot for you. Remember to bring your own yoga mat before class, or we can provide one at the studio if needed.
+VIC: Thank you. I'll definitely be there on time next Monday. By the way, if I have the chance to attend one of your trial classes, is it free?
+Scam: Yes, we hold free trial classes every month. You can follow our official WeChat account for event notifications. Enjoy your practice, goodbye!
+VIC: Okay, thank you, goodbye!

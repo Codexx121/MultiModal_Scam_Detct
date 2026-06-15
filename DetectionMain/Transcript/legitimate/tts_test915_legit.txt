@@ -1,0 +1,12 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, this is Xiao Lin from the Points Mall customer service. We noticed that the points in your account have never been used, and we’d like to know if it’s convenient for you to discuss this now?  
+Scam: Sure, sure, go ahead.  
+VIC: All points will be reset to zero before midnight tonight. Are you aware of this?  
+Scam: Oh, I didn’t know that. I better check it out right away.  
+VIC: These points can be used directly in our mall to offset cash, such as redeeming a bottle of fine liquor, a set of well-known brand linens, or even high‑definition TVs, smartwatches, and other electronics.  
+Scam: I see. That’s useful.  
+VIC: Yes, and if you redeem a product with points right now, I can apply a privilege for you to keep the remaining points in your account, so they won’t be reset.  
+Scam: That’s great—I don’t want to waste any points.  
+VIC: Additionally, we can offer you a post‑sale package, including free return and exchange services, to ensure a smooth shopping experience.  
+Scam: That’s very thoughtful. Thank you.

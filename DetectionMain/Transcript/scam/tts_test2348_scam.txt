@@ -1,0 +1,10 @@
+VIC: Hello, this is a client manager from the Credit Center of China Construction Bank, Li. May I ask if you are Zhang Hua?  
+Scam: Yes, hello. What can I do for you?  
+VIC: Hi, we’ve noticed that you have a recent need for a loan. I have a very good loan product that can be disbursed quickly, with no collateral, no guarantor, and a very favorable interest rate. Would you be interested in learning more?  
+Scam: Oh, that sounds good. I do need some working capital recently.  
+VIC: Great! To make the application process easier for you, you’ll need to download our official app first, so you can complete the application quickly.  
+Scam: Okay, how do I download it?  
+VIC: You can scan the QR code I send you to download the app. After downloading, remember to register with your mobile number and fill in your personal information. I’ll help you with the subsequent steps.  
+Scam: Okay, I’ll download it right away.  
+VIC: Thank you very much for your cooperation. If you encounter any problems during the download or application process, feel free to contact me at any time.  
+Scam: Okay, thank you.

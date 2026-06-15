@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, are you here to deliver food?
+VIC: Yes, I'm with Meituan Delivery. I've arrived at the gate of your community.
+Scam: Got it, I see the gate. Please wait a moment, I'll come down right away.
+VIC: Okay, I'll wait here.
+Scam: I might need a few minutes. Could you wait a bit longer?
+VIC: Sure, take your time, no rush.
+Scam: Thanks, I'll get down as soon as possible.
+VIC: When you get out, give me a call so I know you've arrived.
+Scam: Will do, thank you.

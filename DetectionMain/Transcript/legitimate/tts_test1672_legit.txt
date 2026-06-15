@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello?
+VIC: Hi, I'm Xiao Ming, customer service representative from the e-commerce platform. I noticed you still have quite a few points in your account. Why haven't you redeemed them?
+Scam: Oh, really?
+VIC: Yes, your points are going to expire at midnight tonight. Did you know that?
+Scam: Really? What can I use the points for?
+VIC: The points can be used to directly offset cash. You can redeem them for many products, such as electronics, home goods, and various gifts.
+Scam: Then why haven't I seen this information before?
+VIC: We've already sent you a text message reminder — you might have missed it. Right now, as long as you redeem with your points, we can also help you keep the remaining points.
+Scam: So how do I redeem them?
+VIC: You can find the points mall in our app, choose the products you like, and redeem them directly with your points.
+Scam: Okay, I'll give it a try.
+VIC: Great, if you have any questions, feel free to contact me anytime. I hope you can redeem your points for something you're happy with.
+Scam: Thanks, I'll take care of it as soon as possible.

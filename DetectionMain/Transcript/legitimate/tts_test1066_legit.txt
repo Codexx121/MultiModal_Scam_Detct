@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you today?
+VIC: I'd like to know if you have any apartments suitable for two people?
+Scam: Yes, we have several different options available. Are you looking for a long-term rental?
+VIC: Yes, probably around a year or so. Do you have any vacancies?
+Scam: Yes, we have one-bedroom apartments that come fully furnished, very convenient.
+VIC: What's the rent?
+Scam: The monthly rent is 2,500 yuan, and the deposit is one month's rent.
+VIC: Could you send me some photos or a video?
+Scam: Of course, I'll send them to you right away. Just a moment please.
+VIC: Okay, thank you.
+Scam: You're welcome. If you're interested, we can arrange a time for a viewing.

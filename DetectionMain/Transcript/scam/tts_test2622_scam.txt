@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from Huayang Investment Company. We have a very good investment opportunity and wanted to see if you're interested.  
+Scam: Investment? What kind of investment is it?  
+VIC: Here's the deal—we have an internally recommended high‑yield project with an annual return of up to 15%, and the risk is very low, making it ideal for conservative investors.  
+Scam: Sounds nice, but when the risk is low, the return usually isn’t that high. How do I know this isn’t a scam?  
+VIC: Rest assured, our company is properly registered; you can verify it on our official website. To put your mind at ease, I can send you a link with detailed project information and our company credentials.  
+Scam: Alright, send me the link so I can take a look.  
+VIC: Sure, I’ll send it right away. Please make sure you click the link in a secure network environment. If you have any questions, feel free to contact me at any time.  
+Scam: Okay, I’ll check it out in a moment.  
+VIC: Also, to help you understand the project faster, we have a dedicated app that contains many investment cases and success stories. Would you be able to download it?  
+Scam: Yes, I’ll download it and take a look.

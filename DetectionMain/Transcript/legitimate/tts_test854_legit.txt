@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from the community property management. Did you report a leak in your kitchen water pipe?
+Scam: Yes, I reported it last night. What's going on?
+VIC: Okay, we have logged your repair request. A technician will be scheduled to visit this morning.
+Scam: When will they arrive?
+VIC: The technician is expected to arrive around 10 a.m. Will you be able to stay at home then?
+Scam: Sure, I'll be home.
+VIC: Great. The technician will contact you in advance to confirm. Also, if parts need to be replaced, you may have to pay some additional fees.
+Scam: How much would that be?
+VIC: The exact cost depends on the parts that need replacing, but it generally won't exceed two hundred yuan.
+Scam: Okay, I understand. Thank you.
+VIC: You're welcome. If you have any other questions, feel free to contact us.

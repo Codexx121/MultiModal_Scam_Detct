@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'm at the Tech Tower. Where are you?
+Scam: I just arrived at the intersection in front of the Tech Tower, but I didn't see you.
+VIC: Oh, then walk a bit north. I'm standing at the main entrance of the building.
+Scam: Okay, I see it. I'll be right there.
+VIC: Alright, I'll wait for you here.
+Scam: Hold on a second, I found a parking spot. I'll be there shortly.
+VIC: No rush, take your time.
+Scam: I'm here. I parked in the north parking lot of the building. Where are you?
+VIC: I'm at the main entrance. Come over, I'll be waiting for you here.
+Scam: Okay, I'll be there right away.

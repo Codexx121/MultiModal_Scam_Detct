@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to ask if your restaurant has any vegetarian dishes.
+Scam: Hello, we do. We have a variety of vegetarian options. Do you have any particular preferences?
+VIC: I'm looking for something light, like stir‑fried seasonal vegetables.
+Scam: We have that—stir‑fried seasonal vegetables, garlic broccoli, and other popular choices.
+VIC: Great, I plan to come on Friday evening. Do I need to make a reservation?
+Scam: I recommend reserving; Friday evenings are busy. Let me know what time you’ll arrive and I’ll hold a table for you.
+VIC: Around 7 p.m., is that okay?
+Scam: That works. I’ve noted it down. May I have your contact information?
+VIC: My phone number is 130‑1234‑56. Please remind me when the time comes.
+Scam: Certainly, Mr. Xiao Wang, I’ve recorded it and will call you in advance as a reminder. We look forward to your visit!

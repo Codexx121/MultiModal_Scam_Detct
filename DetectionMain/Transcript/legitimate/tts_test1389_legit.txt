@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, are you calling to inquire about our newly launched package?
+VIC: Yes, I saw the introduction on your website and would like to learn more about the details.
+Scam: Sure, this is our latest package, which includes all of our services, such as broadband, TV, and phone, and is suitable for family use.
+VIC: Oh, what is the price of this package?
+Scam: The monthly fee for this package is two hundred yuan, but we currently have a promotional offer where new sign-ups can enjoy a 10% discount.
+VIC: What is the internet speed for this package?
+Scam: The internet speed is 200 Mbps, which is sufficient for daily internet needs, including video calls and online gaming.
+VIC: Okay, if I sign up and find that it's not quite suitable, can I cancel it?
+Scam: Of course, we offer a one-month trial period. If you are not satisfied, you can cancel at any time without any charges.

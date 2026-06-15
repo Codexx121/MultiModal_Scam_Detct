@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'm looking to get a new phone. I heard you sell the latest brand phones—Is that true?  
+Scam: It's true, we have the newest phones here. Which model are you interested in?  
+VIC: I'd like to see the latest iPhone. How much does it cost?  
+Scam: We have the newest iPhone in stock. The price is 7,999 yuan, and if you buy now you can get a member discount, which is pretty good.  
+VIC: Oh, what's the member price?  
+Scam: The member discount is 200 yuan, so it would be 7,799 yuan.  
+VIC: Okay, can I come by now to see the actual phone?  
+Scam: Of course, our store is in the Electronics City downtown. Come over and I'll give you a detailed introduction.  
+VIC: Great, I'll be there in about thirty minutes and will contact you then.  
+Scam: Alright, I'll be waiting. See you then.

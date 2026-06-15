@@ -1,0 +1,11 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Yes, who am I speaking with?  
+VIC: Ah, I'm Xiao Wang from a finance company. We’ve just launched a special loan product with low interest and low thresholds—perfect for entrepreneurs like you.  
+Scam: Oh, really? I do need some working capital right now. Could you give me the details?  
+VIC: Of course. As long as you provide a business license, we can offer you a loan up to one million, with same‑day application and same‑day disbursement.  
+Scam: Sounds good, but how do I apply? Do I need to come to your office?  
+VIC: No need at all. Just download our app and follow the prompts—very convenient.  
+Scam: I see. What documents do I need to prepare?  
+VIC: Just have your business license, ID card, and bank statements ready; we’ll take care of the rest.  
+Scam: Okay, I’ll download the app right away.  
+VIC: Great, feel free to contact me with any questions. Wish you a smooth process!

@@ -1,0 +1,7 @@
+VIC: Hello, this is the XX Bank customer service center. My name is Zhang, and I'm your dedicated representative. We have detected unusual activity on your account and need you to cooperate with a security verification to ensure the safety of your funds. Is now a good time for you?
+
+Scam: It's fine, Ms. Zhang. Could you tell me exactly what's going on? I haven't really used this account much lately.
+
+VIC: Thank you for your cooperation. According to our monitoring, there was a large transfer from your account yesterday that may be related to fraudulent activity. For your safety, we need you to provide some information for identity verification, and then we will lift the temporary freeze on your account. Could you give me your full name and ID number? That will allow us to process this quickly.
+
+Scam: Oh, I see... But I don't recall making any large transfers recently. Could you tell me the exact date it happened? Also, doesn't the bank usually send a text message notification? Why didn't I receive one?

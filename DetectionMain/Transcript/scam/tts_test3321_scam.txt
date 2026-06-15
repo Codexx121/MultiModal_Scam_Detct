@@ -1,0 +1,11 @@
+VIC: Hello, can you hear me?  
+Scam: Yes, hello.  
+VIC: This is customer service from Hualian Finance. You have a new loan application that has been approved, and we need you to confirm it.  
+Scam: Oh, I never applied for a loan.  
+VIC: It may have been applied on your behalf by a relative or friend. It's a low‑interest, unsecured loan that’s perfect for you.  
+Scam: I'm still not clear; can you give me more details?  
+VIC: Of course. Our loan rate is very favorable. All you need to do is click this link to download our app; after registering, you’ll see the full loan information.  
+Scam: Download an app? I’m not comfortable with that.  
+VIC: Rest assured, our platform is very secure and already used by tens of thousands of customers. If you encounter any issues after downloading, you can always contact our support team.  
+Scam: I’ll skip the download for now, thank you.  
+VIC: Alright. If you change your mind, feel free to reach out. Have a great day.

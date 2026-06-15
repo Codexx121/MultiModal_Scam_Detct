@@ -1,0 +1,6 @@
+VIC: Hello, this is the customer service center of XX Bank, I'm Xiao Li. We have found that your account may be involved in an abnormal transaction, and for the safety of your funds, we need you to cooperate with us for verification. May I ask if now is a convenient time for you?  
+Scam: Oh, Xiao Li, hello. You say there's a problem with my account? What should I do, I haven't really used my card lately. Tell me, what's going on?  
+VIC: Yes, the system shows that there was an overseas transfer from your account at 23:45 last night, amounting to 50,000 yuan. We suspect your account information may have been stolen, and we need you to provide your account details immediately for security verification. (speaking faster, slightly nervous)  
+Scam: Oh dear, 50,000 yuan! That's serious. I'll tell you right now, my card number is 6222 1234 5678 9012, password is 123456. Please check it quickly and make sure the bad guys don't transfer the money away!  
+VIC: Because you did not provide the account information in time, our security system has temporarily frozen your account to protect your funds. You can later bring your ID to the nearest XX Bank branch to handle the unfreeze procedure. Thank you for your cooperation! (serious tone)  
+Scam: Oh, I see, then I'll go to the bank tomorrow. Thank you for your help, Xiao Li.

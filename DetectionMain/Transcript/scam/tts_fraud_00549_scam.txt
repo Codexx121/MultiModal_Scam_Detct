@@ -1,0 +1,3 @@
+VIC: Hello, I'm Manager Li from the bank's security department. We've detected potentially abnormal transactions on your account and need to verify your identity immediately. Are you able to cooperate?
+
+Scam: Hello, Manager Li. Thank you for the warning; I haven't really used this account lately. What should I do?

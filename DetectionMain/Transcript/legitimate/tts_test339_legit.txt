@@ -1,0 +1,10 @@
+VIC: Hello, where are you right now?  
+Scam: Hi, I just got to the library, how about you?  
+VIC: I'm still at home, about to head out.  
+Scam: Oh, then come over in a bit, we'll meet here.  
+VIC: Okay, I'll be there in about twenty minutes, wait for me.  
+Scam: No problem, I'll wait here.  
+VIC: By the way, did you remember to bring the book you borrowed yesterday?  
+Scam: Yep, I have it, it's in my bag.  
+VIC: Great, see you soon.  
+Scam: See you soon, take care on the way.

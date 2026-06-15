@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative for the e-commerce platform. Your shopping points will be reset at midnight tonight, and you haven't redeemed them yet.
+Scam: Really? Then why didn't I receive any SMS notification?
+VIC: It might be because your phone has message blocking enabled. Let me send it to you again. Please keep an eye out for it.
+Scam: Okay, let me check. What kind of items can I redeem with my points?
+VIC: You can redeem various items on our platform with your points, such as electronics, daily necessities, discount coupons, and more.
+Scam: Oh, I'll go check the website right now.
+VIC: Sure. After logging into your account, go to the points mall, and you can select the items you like to redeem.
+Scam: Can the redeemed items be delivered to my home?
+VIC: Of course. After selecting the items, just fill in your shipping address, and we'll arrange delivery for you.
+Scam: Okay, thanks for the reminder. I'll go take care of it right away.
+VIC: You're welcome. Feel free to contact me if you have any questions. Happy shopping!

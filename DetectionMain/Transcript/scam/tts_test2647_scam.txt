@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello  
+VIC: Good day, I'm Manager Zhang from Fortune Investment Company. We noticed you've shown interest in investment and wealth management lately. Would you like to learn about our high‑return projects?  
+Scam: Oh, really?  
+VIC: Yes, we have an excellent investment program with an annualized return of up to 20% and very low risk. Are you interested in hearing more?  
+Scam: Sounds good, but a return that high—are you sure it's safe?  
+VIC: Absolutely, we're a reputable firm with multiple successful cases. To put your mind at ease, we've prepared a detailed project brochure you can view via a link I’ll send you shortly.  
+Scam: Alright, I'll take a look.  
+VIC: Great, I'm sending the link now. If you have any questions, feel free to contact me directly; my phone number is 130‑1233‑45.  
+Scam: Okay, thank you.

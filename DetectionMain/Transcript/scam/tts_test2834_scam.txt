@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang from Quick Bank. We have a particularly good investment product to recommend to you. Are you interested in learning more?  
+Scam: Hello, I do have some spare cash lately and want to try investing. How is your product?  
+VIC: It's excellent. We promise a return rate far above the market average and very low risk. To make it easy for you to see the details, you can click the link I sent you, which explains the product's advantages.  
+Scam: Okay, I'll take a look.  
+VIC: By the way, to ensure security I need you to provide your bank card number so we can open a dedicated investment account for you directly.  
+Scam: I see, then I'll give you the card number.  
+VIC: Great, you're very straightforward. There's just one more step: to verify your identity, could you tell me the last three digits of your card and its expiration date?  
+Scam: Sure, the last three digits are 123, and the expiration is next month.  
+VIC: Perfect, everything is set. After you click the link and follow the prompts, you can start using our investment product. If you have any questions, feel free to contact me.  
+Scam: Okay, thanks for your help. I'll go ahead and do it now.

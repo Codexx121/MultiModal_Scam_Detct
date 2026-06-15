@@ -1,0 +1,10 @@
+VIC: Hello, I saw your barbershop online and would like to make an appointment.  
+Scam: Hello, happy to assist you. Which time would you like to book?  
+VIC: Is Saturday at 3 p.m. okay?  
+Scam: Saturday at 3 p.m. works; we have an opening then.  
+VIC: How early should I arrive?  
+Scam: We recommend arriving ten minutes early so you can relax, and we’ll have everything ready for you.  
+VIC: Got it, I’ll be there at 2:50 p.m. on Saturday. Also, I’d like a short haircut—any style recommendations?  
+Scam: Absolutely, we have many trendy short‑hair styles. When you arrive, our stylist can suggest options that suit your face shape and style.  
+VIC: Sounds good, that’s settled. Thanks for your help.  
+Scam: You’re welcome. We look forward to seeing you on Saturday.

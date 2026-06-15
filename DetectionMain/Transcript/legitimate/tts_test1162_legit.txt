@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, who's calling?
+VIC: Hi, I'm a server from the Food Court. You previously booked a private room at our restaurant. I was wondering if it would be convenient for me to confirm the time with you.
+Scam: Oh, right, I remember I booked it for tomorrow evening at seven.
+VIC: That's correct, tomorrow evening at seven. We've confirmed on our end that the private room you booked is by the window, with a nice view. Do you have any other special requests?
+Scam: Hmm, nothing else, just could you please help prepare some fruits? It would be best if you could prepare plenty of oranges.
+VIC: Sure, we'll prepare the fruits in advance, especially the oranges — we'll make sure to prepare plenty. Also, do you have any special preferences regarding the dishes?
+Scam: For the dishes, we prefer lighter flavors. It would be great if you could recommend a few signature dishes.
+VIC: Of course. For lighter-flavored signature dishes, we have poached chicken, steamed fish, and garlic broccoli. These are all our restaurant's specialties. What do you think?
+Scam: Those all sound great. Let's go with the dishes you mentioned. Thank you.
+VIC: Alright, I've noted everything down. Tomorrow evening at seven, we'll have everything ready in advance. See you then.
+Scam: Great, thank you. See you then.

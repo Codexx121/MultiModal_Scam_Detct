@@ -1,0 +1,10 @@
+VIC: Hey, where are you?
+Scam: Hey, I'm at Exit C of the subway station.
+VIC: Okay, do you see that orange pub? We're waiting for you there.
+Scam: The orange pub? Which side is it on?
+VIC: It's right across from Exit C. You'll see it as soon as you come out.
+Scam: Okay, I'll be right there.
+VIC: Alright, come quickly then. We'll be waiting for you downstairs at the pub.
+Scam: Got it, I'll be there in about five minutes.
+VIC: Okay, we'll be waiting for you inside.
+Scam: Okay, be careful on your way.

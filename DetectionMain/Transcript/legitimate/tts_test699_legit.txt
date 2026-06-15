@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any new energy vehicles, especially Foton electric cars.
+Scam: Yes, we have Foton electric cars here, and their range performance is pretty good.
+VIC: What's the maximum range?
+Scam: The maximum range is 310 kilometers, with a 50 kWh battery.
+VIC: Do you have any models with a longer range?
+Scam: At the moment, this is the longest‑range model we have. However, a new model is expected to launch in April or May, with a range of up to 400 kilometers and a 60 kWh battery.
+VIC: When will the new model be in the store?
+Scam: The new model is expected to arrive by the end of April. You can come by then to take a look, or schedule a test drive in advance.

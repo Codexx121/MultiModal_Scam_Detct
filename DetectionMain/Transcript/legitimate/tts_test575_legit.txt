@@ -1,0 +1,14 @@
+VIC: Hello, is this Xiao Ming Restaurant?  
+Scam: Hello, yes it is. How can we help you?  
+VIC: I'd like to learn about your menu and see what dishes you recommend today.  
+Scam: Today we have a few specialties, such as the spicy hot pot and steamed sea bass, both very popular.  
+VIC: How much are those dishes?  
+Scam: The spicy hot pot is 50 yuan, and the steamed sea bass is 80 yuan—both very reasonable prices.  
+VIC: Sounds good. I'd like to know your opening hours.  
+Scam: We're open daily from 11 a.m. to 10 p.m., and you're welcome to come any time.  
+VIC: Okay, I'll probably come around 6 p.m. Do I need to reserve a table in advance?  
+Scam: If it's convenient for you, you can book in advance; that would be easier. How many seats should I reserve?  
+VIC: A table for four, please.  
+Scam: All right, I've booked a four‑person table for you at 6 p.m. tonight. See you then.  
+VIC: Great, thank you. See you then.  
+Scam: You're welcome. We look forward to your visit. Goodbye.

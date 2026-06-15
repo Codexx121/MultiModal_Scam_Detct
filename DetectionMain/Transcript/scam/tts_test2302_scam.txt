@@ -1,0 +1,10 @@
+VIC: Hello, this is Hangzhou Bank. I'm client manager Li Hua.  
+Scam: Hello, what's going on?  
+VIC: We noticed that you have a company registered under your name. Do you currently have any working‑capital needs? We can offer unsecured, low‑interest loans that are ideal for small and medium‑sized enterprises.  
+Scam: I don't have any need for that right now.  
+VIC: I understand that the current market environment is a challenge for SMEs. However, if you change your mind, feel free to contact us at any time. By the way, to make it easier for you to learn about our loan products, I have a link here. You can click to download our app, which contains a lot of detailed information.  
+Scam: Okay, I'll take a look.  
+VIC: Great, thank you for your cooperation. If you have any questions while using the app, you can contact me anytime. My phone number is 138xxxx5678.  
+Scam: Okay, thanks.  
+VIC: You're welcome. I hope our service can help you. Bye.  
+Scam: Bye.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm at the gate of the university of science and technology. Could you come pick me up?  
+Scam: Sure, I'll be there right away. Stand on the right side of the entrance; I can see you.  
+VIC: Got it, I see you. You're stopped by the bus stop sign; I'm coming over now.  
+Scam: Okay, I see you. Get in the car.  
+VIC: Thanks. How do you charge for the ride?  
+Scam: To the city center, it's ten yuan. Where are you headed?  
+VIC: I'm going to the train station. How much is that?  
+Scam: To the train station it's fifteen yuan, and I'll drop you off directly.  
+VIC: Alright, thank you for the trouble.  
+Scam: You're welcome. Sit tight, and let's go.

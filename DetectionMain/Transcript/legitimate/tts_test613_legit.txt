@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hello, how can I help you?  
+VIC: I'd like to learn about your housekeeping services, especially the cleaning service.  
+Scam: Of course. Our cleaning service includes regular cleaning, deep cleaning, and pre- and post-move cleaning. Which one do you need specifically?  
+VIC: Mainly regular cleaning. How often can you come?  
+Scam: We usually offer weekly service, but we can adjust to twice a week or once a month based on your needs.  
+VIC: How is the price calculated?  
+Scam: The price is based on the area to be cleaned and the frequency. For example, a 100-square-meter apartment cleaned once a week costs 400 yuan.  
+VIC: Sounds good, I need to make an appointment.  
+Scam: Sure, I can help you book. Please provide your contact information and address.

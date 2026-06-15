@@ -1,0 +1,9 @@
+VIC: Hello, hello, hello.
+Scam: Hello.
+VIC: Hi, your package has arrived. When will you come to pick it up?
+Scam: Oh, I'll probably be there in about twenty minutes. Could you please hold it for me?
+VIC: Sure, sure. Give me a call when you arrive, and I'll help you find it.
+Scam: Okay, thank you.
+VIC: You're welcome. Be careful on the road.
+Scam: Okay, okay, goodbye.
+VIC: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I booked a table at your restaurant for tonight at 6:30 pm for two people.  
+Scam: Hello, Mr. Li. Let me check the reservation. I found it—yes, you booked a two‑person table for 6:30 pm tonight, correct?  
+VIC: Yes, that's right.  
+Scam: Great, no problem. We'll have everything ready for you. Do you have any special requests, such as a window seat or any dietary restrictions?  
+VIC: A window seat would be best. Also, my friend doesn’t eat spicy food, so please don’t add too much chili to the dishes.  
+Scam: Got it, we’ll take care of that. By the way, are you aware that our signature dish is the local braised pork, which is very popular? Would you like to add it?  
+VIC: That sounds good—please add one.  
+Scam: Done, it’s noted. We’ll see you at 6:30 pm tonight.  
+VIC: Thank you, see you then.  
+Scam: You’re welcome. Have a good day. Goodbye.

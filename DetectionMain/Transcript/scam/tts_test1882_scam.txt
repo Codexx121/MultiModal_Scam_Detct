@@ -1,0 +1,12 @@
+VIC: Hello, this is a customer service representative from China Post. One of your parcels has encountered an issue, and we need your cooperation to resolve it.  
+Scam: What happened to my package?  
+VIC: Your parcel was unfortunately lost during transit, but don’t worry—we can process a claim for you.  
+Scam: What do I need to do?  
+VIC: To streamline the process, we need you to click a link and fill out some basic information so we can quickly handle your claim.  
+Scam: Okay, how do I click the link?  
+VIC: I’ll send you a link via text message shortly. Just click it and follow the prompts.  
+Scam: Alright, I’ll wait for your text.  
+VIC: Sure, just a moment. Also, to ensure your information is accurate, please provide your phone number so we can send the text.  
+Scam: My phone number is 13800138000.  
+VIC: Got it. The text will be sent to your phone right away—please keep an eye out. If you have any questions, feel free to contact me.  
+Scam: Thank you.

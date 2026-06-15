@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Zhang. I recently saw a phone in your store and would like to learn more about it.  
+Scam: Hello, I’m customer service Xiao Li. Which phone model are you interested in?  
+VIC: I looked at the latest smartphone in your store, but I’m not clear on the specs and price.  
+Scam: That phone is one of our best‑sellers. Its configuration is among the most advanced on the market, and it costs 3,400 yuan.  
+VIC: That price is a bit above my budget. Do you have any promotions?  
+Scam: We have a promotion this week. If you buy this phone, you’ll get a 10% discount plus a free gift.  
+VIC: Oh, that sounds much better. What’s the gift?  
+Scam: The gift is a pair of Bluetooth earphones and a phone case.  
+VIC: Sounds good. I plan to come to the store this week. What time would be convenient?  
+Scam: You can come between 4:00 p.m. and 6:00 p.m. on Wednesday; it’s less crowded then, and we can give you a detailed introduction.  
+VIC: Okay, I’ll book Wednesday at 4:00 p.m. See you then.  
+Scam: Great, see you Wednesday at 4:00 p.m. Remember to bring your ID so we can process the discount.

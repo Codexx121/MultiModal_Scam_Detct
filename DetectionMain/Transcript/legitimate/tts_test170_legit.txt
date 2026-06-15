@@ -1,0 +1,12 @@
+VIC: Hey, is it convenient for you to talk right now?
+Scam: Sure, sure, go ahead. What's up?
+VIC: I just saw your store's promotion and wanted to ask about the details of that smartwatch.
+Scam: Oh, that smartwatch is a brand-new model. It's pretty fully featured — supports health monitoring, message notifications, and it's also waterproof.
+VIC: Hearing you describe it, I'm quite interested. Is this watch in stock right now?
+Scam: Yes, it's in stock. If you buy now, you can still get a 10% discount.
+VIC: That's great. I'm planning to come by your store this weekend to take a look.
+Scam: Sure, come by on the weekend. I'll set one aside for you.
+VIC: Thanks. I'll come by on Saturday afternoon, around three o'clock.
+Scam: No problem. Saturday afternoon at three — I'll be waiting for you at the store.
+VIC: Great, see you then.
+Scam: See you then. Be safe on the road.

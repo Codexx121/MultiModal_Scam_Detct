@@ -1,0 +1,10 @@
+VIC: Hello, this is Alibaba Customer Service Center, I'm customer service representative Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that a product you recently purchased on our platform may have an issue. To protect your rights, we’d like to offer you a special claim service.  
+Scam: Oh, really? I did buy some things recently.  
+VIC: Yes, to process your claim quickly, we need you to click a link to verify your order information. Is that okay?  
+Scam: Sure, how do I click the link?  
+VIC: Just open our official app, tap the customer service icon on the home page, select the claim service, and enter your order number.  
+Scam: I don’t have your app installed. What should I do?  
+VIC: It’s simple. Search for “Alibaba Assistant” in your phone’s app store, download our official app, install it, and then you can proceed.  
+Scam: Okay, I’ll give it a try.

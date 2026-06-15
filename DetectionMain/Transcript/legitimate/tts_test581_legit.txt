@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I saw the new phone at your store a couple of days ago and would like to learn more about it.  
+Scam: Hello, Mr. Zhang. I’m customer service Xiao Li. What information would you like to know about the phone?  
+VIC: I’d like to know about the battery life and whether there’s any discount on the price.  
+Scam: The phone has a 4,000 mAh battery. Under normal usage it can last more than a day. We’re currently running a promotion: the original price is 3,600 yuan, and you can get a 300 yuan discount if you buy now.  
+VIC: Does this phone support fast charging?  
+Scam: Yes, it supports fast charging. It can reach about 50% in roughly half an hour.  
+VIC: Okay, one more question: if I place an order now, when will it be delivered?  
+Scam: If you order now, we’ll ship within 24 hours. Depending on your location, delivery usually takes three to five business days.  
+VIC: I’ll place the order then. Thank you for the information.  
+Scam: You’re welcome. If you have any other questions, feel free to ask anytime. Have a great day!

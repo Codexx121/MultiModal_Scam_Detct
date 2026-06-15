@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Wang, a client manager from Rural Commercial Bank. Are you Boss Li?  
+Scam: Yes, hello. What can I do for you?  
+VIC: Boss Li, we’ve just launched a very favorable corporate loan product with a low interest rate and fast approval. Would you be interested in learning more?  
+Scam: I’m not interested in loans, thank you.  
+VIC: Oh, I see. Have you considered investment and wealth management? We have a particularly good investment project with high returns and low risk.  
+Scam: I’m not very familiar with investing, and I don’t have extra funds right now.  
+VIC: No problem, Boss Li. You only need to invest a small amount to see noticeable returns. You could try, for example, investing 50,000 yuan first and see how it goes.  
+Scam: I’m still not sure. Could you give me a more detailed introduction?  
+VIC: Of course. You can download our official app, which contains a detailed description of this investment project. After you download it, I can give you a thorough explanation.  
+Scam: Okay, I’ll try downloading it and take a look.  
+VIC: Great, Boss Li. After you download it, remember to add me on WeChat. My WeChat ID is 1 2 3 4 5 6 7 8 9. I’m available anytime to help you. Thank you for your trust!

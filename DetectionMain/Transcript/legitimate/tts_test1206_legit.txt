@@ -1,0 +1,11 @@
+VIC: Hello, hi.
+Scam: Hey, hi.
+VIC: How have you been lately?
+Scam: Not bad, work's been pretty busy recently. How about you?
+VIC: Same here, but it's okay, work's been going fairly smoothly.
+Scam: That's good. Are you free this weekend? How about we go shopping together?
+VIC: Sure, I should be free on the weekend. Where should we go shopping?
+Scam: Let's go to that newly opened shopping mall. I heard it's quite lively.
+VIC: Alright, then let's meet at the entrance of the mall at ten o'clock on Saturday morning.
+Scam: Okay, ten o'clock Saturday morning, see you there. I'll hang up now, see you on the weekend.
+VIC: Alright, see you on the weekend, bye.

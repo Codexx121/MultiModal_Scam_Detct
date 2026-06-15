@@ -1,0 +1,15 @@
+VIC: Hello, I bought a phone from your store and I'd like to know if there's still a warranty service available.
+Scam: Hello, I can help you check. Could you tell me the purchase date and model of your phone?
+VIC: Sure, I bought it last December, and the model is the OnePlus 9.
+Scam: OnePlus 9, okay, let me look it up. Please hold on for a moment.
+VIC: Okay, thank you.
+Scam: I found it. Your phone has a one-year warranty, calculated from the date of purchase. Your warranty has expired, but we do offer some paid repair services here. Would you like to know more about them?
+VIC: My phone has a bit of an issue now—the screen is a little glitchy. I'm wondering if it's because the warranty has expired, so I can't get it repaired for free?
+Scam: Yes, if the screen damage is not covered under warranty, you would need to pay for the repair. However, we can offer you a discount—if you choose to have it repaired here, you can enjoy 20% off.
+VIC: 20% off, huh? I'll have to think about it. How long does the repair usually take at your place?
+Scam: Generally, repairs take three to five business days, depending on the complexity of the repair. You can come in first, and we'll do a preliminary check, then give you an accurate repair time and cost estimate.
+VIC: Okay, can I come by tomorrow afternoon?
+Scam: Sure, we'll be here tomorrow afternoon. You can just come directly. Do you need to make an appointment?
+VIC: No need, I'll just head over.
+Scam: Alright, see you tomorrow. Hope we can help you. Goodbye.
+VIC: Goodbye.

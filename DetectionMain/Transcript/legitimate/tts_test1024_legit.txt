@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, this is Qingyun Restaurant. How may I help you?
+VIC: I'd like to book a private room for about four people, at 6:30 in the evening.
+Scam: Sure. Your private room for four at 6:30 PM is noted. We can hold the reservation for you. We'll need a contact number so we can confirm with you.
+VIC: Sure, my number is 138-0013-8000.
+Scam: Alright, we've recorded your information. We look forward to welcoming you to Qingyun Restaurant at 6:30 this evening.
+VIC: By the way, do you have any recommended dishes?
+Scam: Our signature dishes include Qingyun Roast Duck, Steamed Sea Bass, and Garlic Broccoli. They're all very popular. Would you like to give them a try?
+VIC: I'll try the Qingyun Roast Duck then. I'll decide on the rest when I get there.
+Scam: Great, we'll prepare the Qingyun Roast Duck for you in advance. If you need anything else, feel free to call us anytime. Have a wonderful day. Goodbye.

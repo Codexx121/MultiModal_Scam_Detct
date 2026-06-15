@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Hi, are you looking for information about new homes here?  
+Scam: Yes, I’d like to know about the houses around 600,000 yuan. Can you make them cheaper?  
+VIC: Well, the market has been a bit volatile lately. For 600,000, we could lower it a bit—how about 580,000?  
+Scam: 580,000 is still a bit over my budget. Can you go lower?  
+VIC: Alright, since you’re serious about buying, we can go as low as 568,000. That’s the bottom line.  
+Scam: 568,000—I'll consider it, but I need to see the layout and location. Can I come by today to view the property?  
+VIC: Sure. Are you free at 3 p.m. this afternoon? I’ll arrange a staff member to show you the house.  
+Scam: 3 p.m. works. I’ll come over then.

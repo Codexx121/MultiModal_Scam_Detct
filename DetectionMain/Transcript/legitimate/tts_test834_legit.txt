@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, I’m Xiao Zhang. How have you been lately?  
+Scam: I’m doing pretty well, Xiao Zhang. How about you?  
+VIC: I’m fine too, just a bit busy with work lately.  
+Scam: Yeah, it’s the end of the year—everyone’s pretty busy.  
+VIC: By the way, are you free this weekend? Want to go hiking together?  
+Scam: Sure, I’m actually free this weekend.  
+VIC: Great! Let’s meet at the park entrance at 8 a.m. on Saturday.  
+Scam: Sounds good, see you at 8 on Saturday.

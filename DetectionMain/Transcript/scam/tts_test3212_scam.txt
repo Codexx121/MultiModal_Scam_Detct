@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang, a loan officer from Industrial and Commercial Bank of China.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve just launched a very attractive loan program with an interest rate of only 0.02%. Would you like to learn more?  
+Scam: 0.02% interest? Is that real?  
+VIC: Yes, it’s real. This program is specifically for high‑quality customers. You can start by downloading our dedicated app and filling out some basic information; we’ll review it.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. The app is certified by our bank, so you can use it with confidence. Plus, we can only offer you this discount through the app.  
+Scam: Okay, how do I get the download link?  
+VIC: Just hold on a moment; I’ll send you a text message right away. The message will contain the download link—just click it to install.  
+Scam: Alright, I’ll wait.

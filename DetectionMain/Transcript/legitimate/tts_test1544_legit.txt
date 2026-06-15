@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service from Food Paradise. You reserved a table for Saturday evening on our platform. I'm calling to confirm whether you're still coming.
+Scam: Oh, you mean Food Paradise. There's been a slight change on my end — I might be arriving a bit later.
+VIC: Alright, what time do you think you'll be able to make it? We start serving at 7 PM, and the latest reservation cutoff is 8:30 PM.
+Scam: I'll try to get there by around 8 PM. Is that okay?
+VIC: That works. We'll hold your table until 8 PM, but if you're later than that, we may need to rearrange.
+Scam: Got it, I'll do my best to be on time. Thanks for understanding.
+VIC: No problem. Also, your reservation is for a table of four — do you need to adjust the number of guests?
+Scam: Still four people, no changes.
+VIC: Great, then everything is all set. See you Saturday evening at 8 PM. We hope you have a wonderful dining experience.
+Scam: Thank you, see you then.

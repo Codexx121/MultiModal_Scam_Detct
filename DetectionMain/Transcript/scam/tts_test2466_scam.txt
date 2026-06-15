@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: This is the customer service center. The item you purchased online has encountered a logistics issue, and we’re preparing to process a refund for you. Could you please provide your order number?
+Scam: Sure, let me check the order number. One moment, please.
+VIC: Take your time, we’ll wait.
+Scam: Got it, the order number is 1234567890.
+VIC: Thank you, we’ve located your order. To ensure the refund goes smoothly, please download our official app and process the refund through it. Could you download it now?
+Scam: Okay, how do I download it?
+VIC: You can scan the QR code or click the link to download. This is our official, secure link—just click it.
+Scam: Alright, I’ll give it a try.

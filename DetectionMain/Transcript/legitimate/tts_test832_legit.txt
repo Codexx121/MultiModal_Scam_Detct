@@ -1,0 +1,12 @@
+VIC: Hello, I'm the driver coming to pick you up. Where are you right now?  
+Scam: Hello, I'm at the entrance of Sunshine Plaza. Can you see me?  
+VIC: I see you. You're holding a red bag, right?  
+Scam: Yes, that's me. Let's get in the car.  
+VIC: Alright, sit tight and we'll head out.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Do you have any special plans for this trip?  
+Scam: Planning to watch a movie and then find a restaurant for dinner.  
+VIC: Sounds good. Any movie recommendations?  
+Scam: There's a sci‑fi film that's getting good reviews lately; I want to check it out.  
+VIC: Great, we've arrived at the cinema. Take your time and be careful.  
+Scam: Thanks, goodbye.

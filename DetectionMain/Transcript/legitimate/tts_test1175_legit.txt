@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiaoming. I ordered a takeout from your store. Why hasn't it been delivered yet?
+Scam: Hello, Xiaoming. I'm the delivery guy. I'm on my way right now. It should take about ten more minutes. Please wait a moment.
+VIC: Okay, can you hurry up a bit? I have something urgent going on.
+Scam: I'll do my best. I'll speed up on the road, but I also need to make sure I'm safe. Please be patient a little longer.
+VIC: Okay, thanks. By the way, do you have any vegetarian dishes? My friend doesn't eat meat.
+Scam: Yes, we have a variety of vegetarian dishes to choose from, such as stir-fried three-shredded vegetables and stir-fried seasonal greens. You can select one in the order notes.
+VIC: Then I'll order the stir-fried three-shredded vegetables for my friend. Can you confirm the order?
+Scam: Sure, I've already added the stir-fried three-shredded vegetables to the order. Please confirm the order details. If everything looks good, I'll head out right away.
+VIC: Okay, let me check. Yep, everything looks good. Thank you.
+Scam: Alright, I'll deliver it as soon as possible. Please keep an eye out for it.

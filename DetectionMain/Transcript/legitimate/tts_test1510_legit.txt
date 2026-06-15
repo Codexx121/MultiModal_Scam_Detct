@@ -1,0 +1,11 @@
+VIC: Hello, I'm a customer service representative from a courier company. I'd like to confirm the delivery time for your package tomorrow.
+Scam: Oh, hello. Go ahead, what time can it be delivered tomorrow?
+VIC: We expect to deliver it between 9 and 11 in the morning. Are you available to receive the package during that time?
+Scam: I might not be home then. Could you change it to after 2 PM?
+VIC: No problem. Let's schedule it between 2 and 4 PM. I'll rearrange the delivery time on my end.
+Scam: Alright, 2 to 4 PM works. Remember to call me in advance to notify me.
+VIC: Sure, I'll have the delivery person call you before heading out. Is there anything else I can help with?
+Scam: No, that's it. Just that time. Thank you for your trouble.
+VIC: You're welcome, it's our job. So we've settled on that. If there are any changes, I'll contact you promptly.
+Scam: Alright, thank you for your service. Goodbye.
+VIC: Goodbye, have a wonderful day.

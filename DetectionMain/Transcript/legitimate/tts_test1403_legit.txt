@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello.
+VIC: Wait for me at the east gate of that shopping mall, okay?
+Scam: Sure, I'm right here waiting for you. Are you almost here?
+VIC: Almost, just a few more minutes.
+Scam: Okay, I can see you now, on the left side of the main entrance.
+VIC: Okay, I see you. Are you wearing a red outfit?
+Scam: Yes, I'm wearing red.
+VIC: I'm coming over right now, wait for me.
+Scam: Sure, I'll be right here waiting. Be careful on your way.

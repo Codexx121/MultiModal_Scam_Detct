@@ -1,0 +1,4 @@
+VIC: Congratulations, you have just won a huge lottery prize! I am your lucky messenger, here to inform you of this good news. Could you tell me your name? This will help us confirm your identity.  
+Scam: Really? That's incredible! My name is Li Ming. Is this really my winning? I'm so excited! What do I need to do next?  
+VIC: Of course, Mr. Li Ming, you have indeed won! To ensure the prize can be smoothly disbursed, we need you to provide some basic information, such as your ID number and contact details. This will allow us to complete the final verification steps. This step is very important, and we hope you understand.  
+Scam: Oh, I see. My ID number is 123456789012345678, and my phone number is 13812345678. I hope this information is sufficient. To be honest, I still can't quite believe this is real!

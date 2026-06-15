@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hey, hi there, what can I do for you?
+VIC: This is Xiao Zhang from the property management office of your residential complex. I'm calling to confirm that your water bill for this month hasn't been paid yet. Did you perhaps forget about it?
+Scam: Oh no, I really forgot! What should I do?
+VIC: No problem. You can come to the property management office to pay whenever it's convenient for you, or you can also pay online through our WeChat official account.
+Scam: Is the online payment safe?
+VIC: Of course it's safe. Our payment system is encrypted, so you can use it with confidence.
+Scam: Alright, I'll give it a try tonight.
+VIC: Great. If you have any questions, feel free to contact me anytime.
+Scam: Thanks, I'll get in touch with you again tonight.

@@ -1,0 +1,10 @@
+VIC: Hello, hello  
+Scam: Hello, how can I help you?  
+VIC: Do you offer takeout service?  
+Scam: Yes, we provide takeout service. What would you like to order?  
+VIC: I'd like to order a beef noodle soup and sweet and sour pork ribs. Is that okay?  
+Scam: Sure, we have both. Would you like to add any drinks?  
+VIC: Let's add a bottle of iced black tea.  
+Scam: Okay, that's 35 yuan total. Where do you live so I can deliver it to you?  
+VIC: I live in Dongcheng Community, the specific address is Building 3, Unit 2, Room 402.  
+Scam: Got it, I've recorded your order. It should arrive in about 40 minutes. I'll notify you in advance if there are any changes.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang from XYZ Investment Company.  
+Scam: Hello, who am I speaking with?  
+VIC: I'm Manager Zhang. We understand you have an interest in investing, and we'd like to recommend a high‑return investment project to you.  
+Scam: Oh, really? I am indeed quite interested in investing.  
+VIC: Great, we have an excellent project that can yield up to 10% per month. You just need to download our app, register an account, and you can start investing.  
+Scam: Sounds good. What's the name of the app?  
+VIC: Our app is called “Wealth Express.” You can search for that name in the app store to download it.  
+Scam: Okay, I'll download it in a moment.  
+VIC: Thank you very much. After downloading, be sure to contact me and I can guide you through the process.  
+Scam: Will do. Thank you, Manager Zhang.

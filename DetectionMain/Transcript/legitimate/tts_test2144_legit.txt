@@ -1,0 +1,16 @@
+VIC: Hello, hi.
+Scam: Hello, hi there.
+VIC: I see your store sells electric bikes, right?
+Scam: Yes, we have a variety of electric bikes here.
+VIC: I'd like to know about the blue electric bike you have—how good is its performance?
+Scam: The blue electric bike performs very well; it has a range of up to 80 kilometers and takes only six hours to charge.
+VIC: What’s the price?
+Scam: The bike costs 2,000 yuan, and we’re currently running a promotion—buy it at a 10% discount.
+VIC: How much is it after the discount?
+Scam: After the discount it’s 1,800 yuan.
+VIC: Sounds good. I plan to come by this weekend to test ride it.
+Scam: Sure, we’re open all day this weekend, so feel free to drop by anytime.
+VIC: Can I come at 2 p.m. on Saturday?
+Scam: Yes, we’ll have someone to greet you at 2 p.m. on Saturday. Rest assured.
+VIC: Okay, see you then.
+Scam: See you then. Have a great weekend.

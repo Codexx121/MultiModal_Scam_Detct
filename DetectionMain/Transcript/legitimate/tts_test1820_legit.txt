@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Do you still have tables available at your restaurant?
+Scam: Yes, would you like to make a reservation?
+VIC: Yes, I'm planning to come tonight.
+Scam: Great, what time will you be arriving?
+VIC: Around seven o'clock.
+Scam: Okay, seven o'clock—we’ll hold a table for you.
+VIC: What dishes do you recommend?
+Scam: Our signature dishes are braised pork and steamed fish, both highly praised by guests.
+VIC: Sounds good, I’ll order those two dishes.
+Scam: Sure, we’ll have them ready for you. Anything else I can help with?
+VIC: No, that’s all, thank you.
+Scam: You’re welcome. We look forward to your visit. Goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello, may I speak to Zhang Qiang?  
+Scam: Hello, this is Zhang Qiang.  
+VIC: Hello, this is the HappyBuy Customer Service Center. There's an issue with your order and we need your assistance to resolve it.  
+Scam: What kind of issue?  
+VIC: Your order was lost during delivery, and we’re preparing to process a refund for you.  
+Scam: Oh, how do I get the refund?  
+VIC: To ensure the security of your information and funds, we need you to download our official app and complete the refund process through it.  
+Scam: Download an app?  
+VIC: Yes, that way we can handle your case more quickly; the app contains detailed instructions.  
+Scam: Okay, I’ll give it a try.  
+VIC: Thank you very much for your cooperation. If you have any questions, you can add me on WeChat; my ID is happybuy123. I hope we can resolve this smoothly.  
+Scam: Alright, I’ll add you on WeChat.

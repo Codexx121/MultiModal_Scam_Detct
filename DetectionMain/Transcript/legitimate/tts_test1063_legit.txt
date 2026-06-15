@@ -1,0 +1,12 @@
+VIC: Hello, my name is Xiao Zhang. I booked a haircut appointment at your store and wanted to confirm it.
+Scam: Hello, Xiao Zhang. I'm a customer service representative at the store. When is your appointment?
+VIC: I booked it for 3 PM tomorrow.
+Scam: Okay, let me check. Yes, your 3 PM appointment tomorrow is already recorded in our system.
+VIC: That's great. I've been quite busy with work lately and was worried I might forget.
+Scam: I understand. If there are any changes, you can contact us anytime to modify your appointment.
+VIC: Okay, thank you. By the way, I heard your store has a promotion going on. Could you tell me what it is?
+Scam: Yes, we're currently running a Member's Day promotion. Members who come in for a haircut on Member's Day can enjoy a 20% discount and receive a free gift.
+VIC: That sounds great. Can I participate in this promotion when I come tomorrow?
+Scam: Of course. Just let us know you're a member when you arrive tomorrow, and you'll be eligible for the promotion.
+VIC: Okay, thank you for your help. See you tomorrow.
+Scam: You're welcome. See you tomorrow, and have a great day.

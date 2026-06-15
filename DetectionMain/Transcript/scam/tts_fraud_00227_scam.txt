@@ -1,0 +1,7 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Li Min. We have detected an abnormal transaction on your account and need your cooperation for a security verification. To ensure the safety of your funds, please provide your bank card number and ID card number.
+
+Scam: Hi, Li Min. How do you confirm that this is really me? I haven’t noticed any abnormal transactions recently, but for safety’s sake, I’ll first confirm your identity. Can you tell me the last four digits of my account? That way I can verify it.
+
+VIC: Sir/Madam, for security reasons we cannot disclose your full account information over the phone. My records show a suspicious overseas purchase last month for $5,800. Was this transaction made by you? To prevent further loss, please cooperate with us to complete the identity verification as soon as possible.
+
+Scam: That transaction was definitely not made by me, but I still need to confirm your identity. Can you tell me the last four digits of my account? That way I can be sure you are a bank employee. Otherwise, I might just go to a bank counter to handle this issue.

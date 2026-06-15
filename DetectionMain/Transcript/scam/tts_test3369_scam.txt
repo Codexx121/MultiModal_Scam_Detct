@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?
+Scam: Hello, this is Li Hua.
+VIC: I'm a customer service representative from Huaxin Technology. Our company has just launched a new investment and wealth‑management platform, and there's a special welcome bonus for new registrations. The returns are very high—would you be interested in learning more?
+Scam: Investment and wealth management? I'm a bit tight on cash right now, so it's not convenient.
+VIC: No problem. This platform is especially suitable for people with limited funds. You can start with a small investment, completely risk‑free, and we have a professional team of investment advisors to support you.
+Scam: That sounds good. How do I register?
+VIC: Great! Just click the link I sent you, download our app, and after you register you can start using it right away.
+Scam: Okay, I'll give it a try.
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me. Wishing you successful investing—goodbye!
+Scam: Thank you, goodbye.

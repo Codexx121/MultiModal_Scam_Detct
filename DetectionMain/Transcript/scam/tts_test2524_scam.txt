@@ -1,0 +1,10 @@
+VIC: Hello, this is Manager Zhang from the Guangfa Bank Customer Service Center.  
+Scam: Hi, how can you help me?  
+VIC: We noticed that you have recently used our bank’s credit card. I’d like to ask if you have any short‑term funding needs?  
+Scam: Not at the moment, but you can tell me what it’s about.  
+VIC: We’ve just launched a special loan product with extremely low monthly interest and fast approval—perfect for short‑term cash flow.  
+Scam: Sounds good, but how do I apply?  
+VIC: It’s very simple. Just click the link I’ll send you and fill out the required information.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! The link is https://example.com. Click it, then follow the on‑screen instructions.  
+Scam: Got it, thanks for your help.

@@ -1,0 +1,11 @@
+VIC: Hello, this is a customer service representative from XX Bank. We noticed that your credit card has an overdue payment that needs to be addressed.  
+Scam: Really? How did I not know?  
+VIC: You may have missed our earlier text message. To avoid affecting your credit record, we now need you to provide some information to verify your identity.  
+Scam: What information do you need from me?  
+VIC: Your ID number, the last four digits of your bank card, and the amount of a recent transaction you received. After verification, we’ll send you a code; tell me the code once you get it, and I’ll help resolve the issue.  
+Scam: Okay, I’ll look it up right away.  
+VIC: Great, just let me know once you have it.  
+Scam: I’ve found it. The last four digits of the card are 1‑2‑3‑4, and the recent transaction amount is 567 yuan.  
+VIC: Got it, I’ve recorded that. Hold on, I’ll send you a verification code; let me know when you receive it.  
+Scam: I’ve received it, the code is 7‑7‑8‑8.  
+VIC: Thank you, I’ve confirmed your information. The issue is now resolved. We appreciate your cooperation.

@@ -1,0 +1,11 @@
+VIC: Hello, this is the Industrial and Commercial Bank of China customer service center, I'm customer service manager Zhang Wei.  
+Scam: Hello, what can I help you with?  
+VIC: We have detected suspicious transactions on your credit card and need your cooperation for an investigation.  
+Scam: Oh, really? What should I do?  
+VIC: Don't worry, we've already frozen your card, but to ensure security we need you to provide your card number and verification code.  
+Scam: Okay, the card number is...  
+VIC: Card number received. Now please log in to our secure verification page and enter the verification code.  
+Scam: How do I log in?  
+VIC: You can click this link; we'll send you a text message right away.  
+Scam: Okay, I'll wait for the text.  
+VIC: The text has been sent. Please act quickly to ensure the safety of your funds.

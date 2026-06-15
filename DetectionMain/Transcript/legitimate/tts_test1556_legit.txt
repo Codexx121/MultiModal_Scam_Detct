@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hi, is this Xiao Li?
+VIC: Yes, it's me, Xiao Wang. How have you been lately?
+Scam: Pretty good. I recently switched to a new job, so I've been quite busy. How about you?
+VIC: I'm still at the same company. We've had a lot of projects recently, so I've been working overtime pretty often.
+Scam: You should take care of yourself. Don't overwork too much.
+VIC: Thanks, I will. By the way, are you free this weekend? Let's go out for a meal together.
+Scam: Sure, where should we go?
+VIC: I heard there's a new barbecue place that just opened with great reviews. How about we give it a try?
+Scam: Sounds good. What time?
+VIC: How about 5:30 in the afternoon?
+Scam: That works. I'll head straight there after I get off work at five.

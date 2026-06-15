@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?  
+Scam: Hello, this is me.  
+VIC: Good morning, Mr. Li. I’m Xiao Wang, a client manager from Guangfa Bank. I saw that your company has a sizable funding need recently, so I’m calling to see if you’re interested in a loan.  
+Scam: Oh, a loan. I’m fine with my cash for now, but I’m open to hearing your loan proposal.  
+VIC: Thank you for your understanding and support. We’ve just launched a low‑interest loan product for small and medium‑sized enterprises, with flexible limits and fast approval. If it’s convenient, you can scan the QR code we provide to download our app, where you can apply for a loan in detail.  
+Scam: Download an app? That might be a bit troublesome.  
+VIC: It won’t be. It only takes a few minutes. Our app is very user‑friendly, and it also has professional customer service staff who can provide one‑to‑one assistance. You just need to provide some basic information, and we can review it quickly.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, you’re making a wise choice. Here’s our QR code; you can scan it directly. Also, to ensure your information is secure, we’ve provided a dedicated link that lets you download the app directly.  
+Scam: Okay, I’ll go ahead and do that right now.

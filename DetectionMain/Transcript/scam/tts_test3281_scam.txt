@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from Jiangcheng Bank. I'm Manager Li. We noticed you've been looking for loan services recently. We have a low‑interest credit loan with a monthly rate of just 0.2%. Are you interested in learning more?  
+Scam: Hello, I do need a loan. Could you tell me the details?  
+VIC: Certainly. This loan product is ideal for individuals and small businesses—no collateral, fast disbursement, and a very simple approval process. You only need to provide some basic personal information, and we can process it quickly for you.  
+Scam: Sounds good. How do I apply?  
+VIC: It's very easy. Just click the link we provide, fill in the required information, and our customer service team will review your documents as soon as possible. The link is: [fake link]. You can click it right now—it's very convenient.  
+Scam: Okay, I'll click it now.  
+VIC: Great. After you click the link, just follow the prompts. If you have any questions, feel free to contact our support team. Also, to speed up approval, you'll need to download our app. The download link is here: [fake link]. After installing, register and fill out the application information.  
+Scam: Sure, I'll download it.  
+VIC: Thank you for your cooperation. We'll process your application immediately. If you have any doubts, you can call our hotline at 1234567890 or add our customer service WeChat: abc123456. Wish you all the best.  
+Scam: Okay, thank you.

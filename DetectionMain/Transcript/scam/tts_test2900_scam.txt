@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu, a client manager from Ping An Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We noticed that your company has had an account with our bank for a year. Do you have any need for working‑capital financing?  
+Scam: I don't have that need at the moment.  
+VIC: I understand. However, we currently have a very good opportunity: we can offer unsecured loans at a very favorable rate. Would you consider it?  
+Scam: That sounds good, but I'm not sure.  
+VIC: To make it easier for you to learn more, you can download our bank’s official app. It contains detailed information about our loan products.  
+Scam: Okay, I'll download it.  
+VIC: Great! Once you’ve downloaded it, you can fill out an application inside the app. If you have any questions, feel free to contact me directly.  
+Scam: Okay, thank you.

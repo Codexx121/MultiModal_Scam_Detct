@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, hi  
+VIC: Hello, I'm Manager Zhang from a Shanghai investment consulting firm. We have a particularly good investment opportunity with a very high return and very low risk. Are you interested in learning more?  
+Scam: An investment opportunity? Why haven't I heard of your company before?  
+VIC: We're a newly established company, currently in the project promotion phase, so you might not be familiar with us yet. I can give you a detailed introduction; as long as you invest a certain amount of capital, you'll see returns quickly.  
+Scam: Sounds good, but I'm still a bit worried about safety.  
+VIC: You don't need to worry about that at all. We have a professional team handling risk control, and all investments are transparent. I can send you a link so you can review the project details first; after you read it, feel free to contact me with any questions.  
+Scam: Alright, send me the link.  
+VIC: Sure, I'll send it right away. Also, to ensure the safety of your funds, we recommend you operate directly through our dedicated app, which is more convenient and faster.  
+Scam: You have a dedicated app? That makes me feel much more at ease.

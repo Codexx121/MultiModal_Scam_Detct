@@ -1,0 +1,10 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Has the new restaurant on your side opened yet?  
+Scam: Yeah, it’s already open. We’ve been getting a lot of customers these past few days.  
+VIC: What’s your specialty dish?  
+Scam: We’re best known for our local braised pork, and we also have a fresh seafood platter.  
+VIC: Sounds good. I’m planning to swing by this weekend to try it.  
+Scam: If you’re coming this weekend, we recommend booking in advance—there’s been a lot of people lately.  
+VIC: Okay, I’ll call ahead to reserve a table.  
+Scam: Sure thing. We’ll be waiting for you.

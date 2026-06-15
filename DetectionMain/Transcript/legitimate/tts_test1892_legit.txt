@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'm Xiao Wang. I'd like to inquire about your housekeeping services.
+Scam: Hello, Mr. Wang. How can I help you today?
+VIC: I'd like to know what your cleaning service includes. What exactly is covered?
+Scam: Our cleaning service covers regular cleaning, deep cleaning, and specialized cleaning—such as deep cleaning of the kitchen and bathroom, as well as carpet washing.
+VIC: What are the prices?
+Scam: Prices vary depending on the service and the size of the house. Typically, regular cleaning is 30 yuan per hour, and deep cleaning is 50 yuan per hour.
+VIC: How long would I need to book the service for?
+Scam: For a typical three‑bedroom, one‑living‑room house, regular cleaning takes about three hours, and deep cleaning about five hours.
+VIC: Okay, can I book for next Saturday?
+Scam: Yes, we have availability next Saturday. Would you prefer the morning or the afternoon?
+VIC: Is 2 p.m. okay?
+Scam: 2 p.m. works. We'll arrive on time for the service.
+VIC: Great, thank you.

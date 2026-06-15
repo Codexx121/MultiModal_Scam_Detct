@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from Customer Service at Some Bank. We have a very good loan product that can solve your cash flow problems with a very low interest rate. Would you be interested in learning more?  
+Scam: Oh, what conditions do you need for this loan?  
+VIC: It’s very simple. You just need a stable source of income and some basic personal information. We can complete the entire process online, which is very convenient.  
+Scam: How do I apply?  
+VIC: Just download our app and follow the prompts. After you download it, I’ll give you a special invitation code so you can get an even lower rate.  
+Scam: Okay, what documents do I need to provide?  
+VIC: Just upload your ID card, bank statements, and employment verification in the app.  
+Scam: Is this app secure?  
+VIC: Absolutely secure. We’re a legitimate bank and all data is encrypted. Rest assured—if you have any questions after downloading, just contact me.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great! After you download, remember to use my invitation code: 123456 to get more benefits. If you have any questions, feel free to contact me. Good luck!

@@ -1,0 +1,3 @@
+VIC: Hello, I am a customer service representative from XX Bank. Your account has just had an unusual transaction, and we need your cooperation for a security verification to ensure the safety of your account. Could you provide details of your most recent transaction, please?
+
+Scam: Sure, thank you for the heads‑up. I haven’t made any large transactions recently; could you tell me exactly what’s going on? I’m a bit concerned.

@@ -1,0 +1,10 @@
+VIC: Hello, this is your delivery driver. Your food has arrived.
+Scam: Okay, I'll come down to get it right away.
+VIC: Sure, I'll wait for you at the community entrance.
+Scam: Which entrance is that?
+VIC: It's the west gate, the one near the park.
+Scam: Okay, I know it. I'll be there in a few minutes.
+VIC: Alright, I'll wait for you.
+Scam: Hold on, I just got out of the elevator.
+VIC: No worries, take your time.
+Scam: I'm here, where are you?

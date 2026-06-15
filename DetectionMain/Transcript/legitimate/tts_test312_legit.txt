@@ -1,0 +1,13 @@
+VIC: Hello, hi.
+Scam: Hello, hello.
+VIC: I’m Xiao Zhang. You said you’d come to visit our company, right?
+Scam: Yes, I made the appointment. When would it be convenient for us to come?
+VIC: We’re pretty free this week. When do you have time?
+Scam: Would Wednesday afternoon work?
+VIC: Wednesday afternoon works. What time around?
+Scam: We can get there around two. Is that okay?
+VIC: Two o’clock is fine. When you arrive, just go to the front desk and find me.
+Scam: Okay, thanks. See you on Wednesday then.
+VIC: Sure, see you Wednesday. If anything changes, let me know in advance.
+Scam: Got it, thanks. Bye.
+VIC: Bye.

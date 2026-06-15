@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask, does your restaurant have a private room suitable for five people?
+Scam: Yes, we have private rooms of different sizes that can accommodate five people.
+VIC: What about the price?
+Scam: The cost of the private room varies depending on size and time period, roughly between two hundred and five hundred.
+VIC: Okay, I'm planning to go this weekend, do you require advance reservations?
+Scam: Yes, to ensure availability, we recommend making a reservation in advance.
+VIC: How do I make a reservation?
+Scam: You can make a reservation by phone or through our official website. The phone number is 0532-6668888.
+VIC: Okay, I'll contact you later to make a reservation. Thank you.
+Scam: You're welcome. Feel free to contact us anytime if you have any questions. We look forward to your visit.

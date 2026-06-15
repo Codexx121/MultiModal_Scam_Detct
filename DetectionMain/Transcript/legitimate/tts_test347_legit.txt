@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, yes, hi.
+VIC: I’m the one who booked a haircut service on your platform.
+Scam: Okay, you booked for tomorrow at 10:30 am, right?
+VIC: Yes, I’d like to confirm whether you have the stylist I need.
+Scam: Yes, the stylist you booked is Master Li. He’s very skilled, so don’t worry.
+VIC: That’s great. I also want to ask how long the haircut will take.
+Scam: Usually a haircut takes about an hour. If you have special requests, it might take a bit longer.
+VIC: Okay, I understand. I’ll be there on time tomorrow.
+Scam: Alright, see you tomorrow. Remember to bring a mask when you come.
+VIC: Okay, thanks. Goodbye.
+Scam: Goodbye.

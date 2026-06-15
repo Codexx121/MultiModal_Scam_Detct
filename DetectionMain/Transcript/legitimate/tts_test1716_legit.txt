@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Liu. We're old neighbors. How have you been lately?
+Scam: Oh, Xiao Liu, I'm doing well. How about you? What have you been busy with?
+VIC: Me? I've been busy preparing to move. By the way, do you have time to come help me move some stuff?
+Scam: Moving? Of course I'll help. When exactly is it?
+VIC: Next Saturday, 9 AM. Does that work for you?
+Scam: Sure, I'll be there on time. Do you need me to prepare anything?
+VIC: Mostly furniture and some large items. I'll pack everything in advance. If you could bring a contact number from a moving company, that would be great too.
+Scam: Alright, I have a friend who works at a moving company. I'll ask about the prices and see if they're reasonable.
+VIC: That's wonderful. Thank you so much. See you then.
+Scam: No problem, that's what friends are for. See you Saturday.

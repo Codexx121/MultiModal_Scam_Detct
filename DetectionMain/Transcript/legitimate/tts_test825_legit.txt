@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I can't find your store from here. Could you point me in the right direction?  
+Scam: Hello, where are you right now?  
+VIC: I'm at Yuhua Community, but I can't locate your store.  
+Scam: Oh, just go straight along Yuhua Road, turn left at the second traffic light, and keep going until the end. Our store will be on the right side with a big sign.  
+VIC: Got it, thanks for your help. Is your store open right now?  
+Scam: Yes, we're open. Our hours are from 9 a.m. to 9 p.m.  
+VIC: Great, I'll head over right away. Do you have parking?  
+Scam: Yes, there's a parking lot behind the store where you can park for free.  
+VIC: That's perfect. I'm on my way, thanks for your help.  
+Scam: You're welcome. Drive safely, and give us a call when you arrive—we'll be waiting for you.

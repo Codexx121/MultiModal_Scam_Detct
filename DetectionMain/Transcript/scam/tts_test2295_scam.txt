@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. Who are you?  
+VIC: I'm Xiao Zhang from the customer service of SomeShop. We found an issue with your order and need your cooperation to resolve it.  
+Scam: What kind of issue?  
+VIC: Your order was mistakenly processed as a wholesale order, and we need you to help cancel it, otherwise you'll be charged again.  
+Scam: How do I do that?  
+VIC: You need to download our dedicated processing software so you can safely cancel the order.  
+Scam: Download software?  
+VIC: Yes, it's our customer service-specific app. You can search for “SomeShop Customer Service Assistant” in your phone's app store and download it.  
+Scam: Okay, I'll download it right now.

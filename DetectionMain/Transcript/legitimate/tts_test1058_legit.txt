@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I've been eyeing a pair of sneakers recently and would like to inquire about them.
+Scam: Hello, Xiao Ming. I'm customer service representative Xiao Wang. How can I help you?
+VIC: I'd like to know the specific price and color options for these sneakers.
+Scam: These sneakers are currently available in black and white, and the price is three hundred and ninety-nine yuan.
+VIC: Do you still have the black ones in stock?
+Scam: Yes, we have a fairly ample stock of the black ones. You can place your order with confidence.
+VIC: Great. I'd also like to know — if I don't like them, can I return them?
+Scam: Of course. We support a seven-day no-questions-asked return and exchange policy, as long as the item doesn't affect resale.
+VIC: That puts my mind at ease. Thank you for your help. I'll go ahead and place my order now.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. Happy shopping!

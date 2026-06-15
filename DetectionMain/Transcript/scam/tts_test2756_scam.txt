@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello.  
+VIC: Hi, I'm Xiaozhang from Huaxing Bank. You applied for a loan with us before, and we now have a new loan service with very low interest. Would you be interested in learning more?  
+Scam: Oh, I do need some cash flow right now. Could you give me the details?  
+VIC: Sure. This loan service requires no collateral, and the approval process is very fast. All we need is some basic information from you, and we can pre‑approve a loan amount for you.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click on this link and fill out the required information. Someone from our team will contact you.  
+Scam: Okay, I'll click the link right now.  
+VIC: Great. Once you’ve completed the form, we’ll get back to you as soon as possible. If you have any questions, feel free to add me on WeChat and contact me anytime.  
+Scam: Thanks, I’ll add you on WeChat.

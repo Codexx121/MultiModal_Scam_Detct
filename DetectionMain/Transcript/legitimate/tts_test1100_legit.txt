@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I just placed a food delivery order at your store and wanted to check where it is now.
+Scam: Hello, Xiao Li, this is the delivery guy. Your food has already left the store and is on the way.
+VIC: Okay, thanks. I'm staying at the Hanting Hotel, room 212. Please deliver it here.
+Scam: No problem. I'll call you when I arrive, and you can come down to pick it up, or I can leave it at the front desk.
+VIC: Okay, I might be a bit busy. Just leave it at the front desk and I'll come down to get it later.
+Scam: Sure, I'll let the front desk know. Roughly what time will you be able to come down?
+VIC: In about twenty minutes, is that okay?
+Scam: That works. I'll be there on time, just come down to pick it up then.
+VIC: Okay, thanks for your service. You've worked hard.
+Scam: You're welcome, it's my job. Have a great day.

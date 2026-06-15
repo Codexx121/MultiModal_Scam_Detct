@@ -1,0 +1,14 @@
+VIC: Hello, is this Mr. Zhang?
+Scam: Yes, who is this?
+VIC: I'm Manager Li from the Credit Department at Industrial and Commercial Bank. We noticed you might have a funding need recently, so we’re recommending a low‑interest loan for you.
+Scam: Oh, really? I do have a bit of cash flow trouble lately.
+VIC: Yes, this loan product is perfect for you—no collateral, no guarantee, and funds can be disbursed on the same day as the application.
+Scam: Sounds good. How do I apply?
+VIC: It’s very simple. Just click this link, download our official app, and register with your details.
+Scam: How do you send me the link?
+VIC: I’ll text it to you right away. Keep an eye out.
+Scam: Okay, I’ll wait a moment.
+VIC: Have you received the text?
+Scam: Yes, I got it. I’ll download it now.
+VIC: Great. If you have any questions after downloading, feel free to contact me. My number is 400168168.
+Scam: Thank you, Manager Li.

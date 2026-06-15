@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. Are there any new positions available over there?  
+Scam: Hi, Xiao Li. I’m Xiao Wang from the HR department. We do have a few vacancies. Which types of positions are you interested in?  
+VIC: I used to do software development. I’d like to see if you have any related roles.  
+Scam: Yes, we have a Senior Software Engineer position that requires some project‑management experience. Do you have experience in that area?  
+VIC: I do. I’ve previously led several large‑scale development and management projects, so I think it would be a good fit.  
+Scam: That sounds great. You can send me your résumé, and if it meets the requirements, we can arrange an interview.  
+VIC: Okay, I’ll send it over tonight. By the way, what’s your interview process?  
+Scam: Our process starts with a phone screening, followed by a technical interview, and finally an HR interview. If it’s convenient, we can schedule the phone screening now.  
+VIC: That works. I’m free between 10 a.m. and 12 p.m. tomorrow. Does that time suit you?  
+Scam: Yes, let’s set it for 10 a.m. tomorrow. Have your résumé ready, and we’ll discuss it then.  
+VIC: Alright, that’s settled. Thanks, Xiao Wang. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and best of luck.

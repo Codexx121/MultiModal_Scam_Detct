@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'm looking to buy a new phone. Could you tell me about the phones you have in store?  
+Scam: Hello, Xiao Li, glad to help. We have many brands. Do you have any specific requirements, like budget, brand, or features?  
+VIC: I just want a phone with good value for money, preferably around 5,000 yuan.  
+Scam: Sure, around 5,000 yuan we have a few recommendations. For example, this Huawei Nova series has solid specs, and there's also the Xiaomi 11, which offers excellent value.  
+VIC: Xiaomi 11 sounds good. How's the battery life on that model?  
+Scam: The Xiaomi 11 has a 4,500 mAh battery, which easily lasts a day with normal use, and it supports fast charging, so it charges quickly.  
+VIC: Do you have this phone in stock?  
+Scam: Yes, we have it in stock. If you're interested, you can come to the store directly, or I can reserve one for you.  
+VIC: Okay, I'll come take a look. Where is your store?  
+Scam: Our store is on the third floor of the Digital Plaza in the city center. Just navigate to Digital Plaza, take the elevator to the third floor, and you'll find us.

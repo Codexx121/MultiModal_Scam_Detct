@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I’d like to know if you have any summer‑wear clothing here.
+Scam: Yes, we have a lot of summer styles—short‑sleeve T‑shirts, shorts, and dresses. Do you have any particular preferences?
+VIC: I want a simple‑style short‑sleeve T‑shirt, preferably solid color.
+Scam: Sure, we have a plain white cotton short‑sleeve T‑shirt that’s very simple and elegant. Could you tell me your size?
+VIC: I usually wear a medium. Does this T‑shirt come in M?
+Scam: Yes, it does. If it’s convenient for you now, I can reserve one for you.
+VIC: Okay, I’ll come by soon. Can you hold it until this weekend?
+Scam: Of course, I’ll reserve it for you until the weekend. If you have any other questions, feel free to contact me.

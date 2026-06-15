@@ -1,0 +1,10 @@
+VIC: Hello, are you still hiring waiters/waitresses?
+Scam: Hello, yes, we are still hiring waiters/waitresses.
+VIC: Can I come for an interview tomorrow?
+Scam: Sure, what time would be convenient for you to come tomorrow?
+VIC: I'm free around 3 PM, is that okay?
+Scam: 3 PM works, just come directly.
+VIC: Great, what's the address of your restaurant?
+Scam: Our restaurant is at 100 Xingfu Road, you can just navigate directly when the time comes.
+VIC: Thanks, see you tomorrow then.
+Scam: Sounds good, see you tomorrow, be safe on your way.

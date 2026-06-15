@@ -1,0 +1,12 @@
+VIC: Hello?
+Scam: Hey, hello there.
+VIC: Did you see my message?
+Scam: I saw it. What's up?
+VIC: I was just wondering if you're free tomorrow. How about we go see a movie together?
+Scam: Tomorrow should work. What time were you thinking?
+VIC: How about 7 PM?
+Scam: 7 PM works. Is the cinema the usual spot?
+VIC: Yeah, same place. That cinema just got some new releases — I heard they're pretty good.
+Scam: Alright, it's settled then. See you tomorrow.
+VIC: Mm, see you tomorrow. Be safe on the way.
+Scam: Will do. You take care too. Bye.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I ordered a cake at your store the day before yesterday and would like to pick it up today. Are you still there?  
+Scam: Hello, Xiao Zhang. Just a moment, let me check.  
+VIC: Okay, thank you.  
+Scam: I’ve found it. Your cake is still here, but we have a lot of orders today. When would you like to come by?  
+VIC: I’ll probably be there around 3 p.m. Is that okay?  
+Scam: Yes, it’s not that busy at 3 p.m., so that works.  
+VIC: Great, thanks. By the way, does the cake need to be refrigerated?  
+Scam: Yes, it’s best to keep the cake in the fridge; that will keep the texture better.  
+VIC: Got it, thanks for the reminder.  
+Scam: You’re welcome. If you have any questions, just let me know. See you then.

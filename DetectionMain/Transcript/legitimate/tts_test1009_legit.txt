@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your restaurant's hours. Since it's the weekend today, what time do you close?
+Scam: Our weekend hours are from 10 AM to 10 PM. You can come by anytime.
+VIC: Great, I'll probably come around 6 o'clock. Can I make a reservation in advance?
+Scam: Of course. How many people would you like to reserve for?
+VIC: A table for four, preferably by the window.
+Scam: Alright, I've made the reservation for you — a window table for four at 6 o'clock. Just come by then.
+VIC: Thanks, see you then.
+Scam: You're welcome, see you then. Have a great day.

@@ -1,0 +1,10 @@
+VIC: Hello, may I speak with Boss Li?  
+Scam: Yes, who is this?  
+VIC: Hello, I'm a customer service representative from Huijin Finance. We noticed some recent fluctuations in your investments on our platform and would like to offer you one‑on‑one financial consulting to help you manage your assets better.  
+Scam: Oh, I see. I've actually been taking some losses lately—can you help me?  
+VIC: Absolutely. We have a professional team of financial advisors who have already helped many clients recover their losses. To serve you better, we need you to download our latest app; through the app we can provide more detailed investment advice.  
+Scam: Download an app? Is it safe?  
+VIC: Very safe. Our app has passed national information security certification, and once installed you’ll also enjoy additional promotional services. Just scan the QR code I’ll send you to download it.  
+Scam: Alright, I’ll give it a try.  
+VIC: Great, I’ll send you the QR‑code link right away. Also, to ensure your account’s security, we’ll need a verification code that will be sent to the phone number you registered with. Please keep an eye out for it.  
+Scam: Okay, I’ll wait.

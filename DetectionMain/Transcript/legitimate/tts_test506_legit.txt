@@ -1,0 +1,10 @@
+VIC: Hello, may I ask if this is Xiao Ming?
+Scam: Yes, who are you?
+VIC: I'm a customer service representative from the courier company. Your package has arrived and we need to schedule a delivery time.
+Scam: Okay, when would it be convenient for you to deliver?
+VIC: We can schedule for tomorrow between 9 a.m. and 11 a.m., or between 2 p.m. and 4 p.m. Which time works best for you?
+Scam: I have something this morning, but 2 p.m. to 4 p.m. works for me.
+VIC: Alright, we'll book the slot for tomorrow afternoon from 2 p.m. to 4 p.m. We'll call you in advance to confirm.
+Scam: Okay, thank you. By the way, is the package the books I ordered online?
+VIC: Yes, according to our records, you purchased several literary books this time.
+Scam: Great, thanks for your help.

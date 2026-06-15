@@ -1,0 +1,10 @@
+VIC: Hello, this is a JD customer service representative. The product you recently purchased on our platform has a quality issue, and we will process a refund for you.  
+Scam: Really? That's great, I've been waiting for your response.  
+VIC: Yes, to speed up the refund process, you need to click the link we sent and fill in the required information.  
+Scam: Okay, I'll do it right away.  
+VIC: Please make sure you are using a mobile browser; it's safer that way. Click the link and follow the prompts.  
+Scam: Alright, I'll go now.  
+VIC: If you have any questions, feel free to contact me. The customer service number is 12345678901. Thank you for your cooperation.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Have a pleasant day, goodbye.  
+Scam: Goodbye.

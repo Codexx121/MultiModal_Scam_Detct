@@ -1,0 +1,9 @@
+VIC: Hello, hi.
+Scam: Hi, where are you?
+VIC: I'm at the entrance of the community, how about you?
+Scam: I just arrived at the community, but I can't find your location. Could you give me more details?
+VIC: Did you see that big rock? Next to it there's a small pavilion, and I'll be waiting for you there.
+Scam: I see it, I'll be there right away.
+VIC: Okay, stay safe and take your time.
+Scam: Yeah, be careful over there too. See you in a bit.
+VIC: Got it, see you soon.

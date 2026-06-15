@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, yeah.  
+VIC: Have you reached the agreed location?  
+Scam: Yeah, I'm almost there.  
+VIC: I'll head out right away. How are things on your end?  
+Scam: Everything's fine here; just waiting for you.  
+VIC: It should take about an hour. Is that okay?  
+Scam: Sure, no problem.  
+VIC: Take a short break first; I'll call you when I arrive.  
+Scam: Okay, drive safely.

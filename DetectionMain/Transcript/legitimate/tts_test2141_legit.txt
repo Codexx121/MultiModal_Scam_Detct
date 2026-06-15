@@ -1,0 +1,10 @@
+VIC: Hey, have you arrived yet?  
+Scam: I just got here, waiting for you at the entrance.  
+VIC: Which entrance are you at?  
+Scam: At the main entrance, I didn't see you.  
+VIC: I’m coming out of the parking lot, might be a few minutes.  
+Scam: Okay, I’ll be here waiting for you, stay safe.  
+VIC: The entrance to the parking lot is a bit hard to find, keep an eye on the signs.  
+Scam: Got it, I see the signs, hurry over.  
+VIC: Okay, I’ll be there right away.  
+Scam: Alright, I’ll be here waiting for you.

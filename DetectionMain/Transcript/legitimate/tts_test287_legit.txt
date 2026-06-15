@@ -1,0 +1,10 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: Well, I’d like to ask about your bike rental service.
+Scam: Sure, we offer bike rentals. We have several models; what kind of bike are you looking to rent?
+VIC: I’d like to rent a mountain bike for a weekend outing.
+Scam: Great, we have mountain bikes. How long do you plan to rent it for?
+VIC: About two days, from Saturday morning to Monday morning.
+Scam: The rate for two days is 200 yuan, with a 500‑yuan deposit. You can pick up the bike at 9 a.m. on Saturday.
+VIC: Okay, I’ll come at 9 a.m. Saturday.
+Scam: Sounds good. Just come straight to the shop and find me; I’ll have everything ready.

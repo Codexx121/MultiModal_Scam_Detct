@@ -1,0 +1,14 @@
+VIC: Hello, this is Xiao Li. I saw your company is hiring waitstaff and would like to learn more details.  
+Scam: Hello, Xiao Li. I’m Recruiter Xiao Wang, pleased to receive your call. We are indeed hiring waitstaff. What specifically would you like to know?  
+VIC: I’d like to know how many people you’re looking to hire.  
+Scam: We plan to hire five waitstaff, open to all genders, primarily responsible for restaurant service.  
+VIC: Are there any age requirements?  
+Scam: The age requirement is between eighteen and thirty-five years old, with preference for those who have relevant work experience.  
+VIC: I’m twenty‑two this year and have previously worked at a Western restaurant, so I should meet your requirements.  
+Scam: That’s great; your qualifications fit our needs. You can prepare a résumé, and we can send it to you via email or WeChat.  
+VIC: That’s wonderful. My WeChat ID is Lili123; you can add me.  
+Scam: Sure, I’ll add you as soon as possible. Also, we have an interview tomorrow at 2 p.m.; would you be able to come?  
+VIC: I’m free tomorrow afternoon; 2 p.m. works for me.  
+Scam: Excellent. Our address is No. 1 Huamei Road. Please bring your résumé to the interview, and if you have any work certificates, bring those as well.  
+VIC: Thank you, Xiao Wang. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and best of luck.

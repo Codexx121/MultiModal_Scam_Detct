@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hey, hello.  
+VIC: Hi, I'm Xiaoming. Is this a repair shop?  
+Scam: Yes, are you looking to get a car repaired?  
+VIC: Right, I have a domestic car that needs maintenance. I’m wondering if you can fix it.  
+Scam: Sure, we can work on any brand, including domestic cars.  
+VIC: Great! I think the issue is with the wiring. What are your charges?  
+Scam: For wiring problems, we usually charge by the hour. We’ll need to inspect first to determine the cost. When would it be convenient for you to come by?  
+VIC: I can come around 3 p.m. tomorrow. Can I make an appointment?  
+Scam: Yes, 3 p.m. tomorrow. I’ll reserve a spot for you; just come in.  
+VIC: Okay, thanks. See you tomorrow.  
+Scam: No problem. See you tomorrow.

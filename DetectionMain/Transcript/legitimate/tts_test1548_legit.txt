@@ -1,0 +1,10 @@
+VIC: Hello, could you help me check this month's electricity bill? I think I didn't pay last month. Do I still have any outstanding balance?
+Scam: Sure, let me check that for you. Please wait a moment.
+VIC: Okay. Thank you.
+Scam: I found it. You indeed didn't pay last month's electricity bill. The current outstanding amount is one hundred and fifty-eight yuan.
+VIC: Can I pay it now?
+Scam: Yes, you can pay through our online platform or come to our service hall.
+VIC: How do I use the online platform?
+Scam: You can log in to your account on our official website or mobile app, select electricity bill payment, and follow the instructions.
+VIC: Okay, I'll give it a try. Will I receive a notification after I pay?
+Scam: Yes, once the payment is successful, the system will automatically send you a notification via SMS or email.

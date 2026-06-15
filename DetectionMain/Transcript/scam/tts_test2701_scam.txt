@@ -1,0 +1,10 @@
+VIC: Hello, this is a client manager from Guangfa Bank. We have a promotional offer and I'd like to know if you might be interested.  
+Scam: Hi, what is the offer?  
+VIC: We have a low‑interest loan program with high limits and fast approval—perfect for customers who need funds.  
+Scam: Sounds good. How do I apply?  
+VIC: It’s very simple. Just click this link and fill out a few basic details; our review team will process it quickly.  
+Scam: The link? How do you send it to me?  
+VIC: Add me on WeChat and I’ll send you the link. My WeChat ID is 8888888888.  
+Scam: Okay, I’ll add you.  
+VIC: Great! After you add me, just let me know and I’ll send the link right away.  
+Scam: Got it, thank you.

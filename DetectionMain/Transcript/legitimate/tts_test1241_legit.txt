@@ -1,0 +1,12 @@
+VIC: Hello, I'm calling to inquire about your car rental service.
+Scam: Hello, I'm a customer service representative from the car rental company. How can I help you?
+VIC: I'd like to know — where would I pick up the rental car?
+Scam: We have multiple pickup locations, so you can choose the one closest to you. For example, we have service points at Taiping Airport and downtown.
+VIC: Oh, that's great. I'm planning to pick up the car from Taiping Airport. Do I need to make a reservation in advance?
+Scam: Yes, we recommend booking online in advance so that your vehicle is ready when you arrive.
+VIC: Got it. What information do I need to provide?
+Scam: You'll need to provide a valid driver's license and identification, as well as fill in some basic information such as your contact details and the pickup and return times.
+VIC: I see. What should I do if I run into any issues while using the car?
+Scam: You can call our customer service hotline at any time, and we'll help resolve any issues as quickly as possible.
+VIC: Alright, thanks for the detailed answers. I'll think about it.
+Scam: You're welcome. Feel free to reach out anytime if you have any questions. We hope you have a great car rental experience.

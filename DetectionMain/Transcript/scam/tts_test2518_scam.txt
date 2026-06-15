@@ -1,0 +1,10 @@
+VIC: Hello, this is the Credit Card Center of China Merchants Bank. I'm customer service representative Xiao Zhang. Have you recently used our credit card for a large purchase?  
+Scam: No, why?  
+VIC: We’ve noticed some abnormal activity on your credit card and need you to cooperate with a security verification. Are you available now?  
+Scam: I’m a bit busy at the moment, but can you tell me what’s going on?  
+VIC: Sure. To protect your account, we need you to provide the verification code from your most recent transaction. Is that okay?  
+Scam: Verification code? I didn’t receive anything.  
+VIC: It might be a network delay. Please wait a moment; I’ll resend it. Keep your phone line open, and a customer service representative will send you a text message shortly.  
+Scam: Alright, I’ll wait.  
+VIC: Thank you for your cooperation. Please look out for the text message and tell me the verification code so we can proceed with the next steps.  
+Scam: Okay, got it.

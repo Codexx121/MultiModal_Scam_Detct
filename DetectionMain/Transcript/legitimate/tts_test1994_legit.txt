@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. What are you planning to eat tonight?  
+Scam: Hi, Xiao Wang, I haven't decided yet. Any suggestions?  
+VIC: I just saw a new hot pot place that’s supposed to be pretty good. Want to give it a try?  
+Scam: Sounds nice, but I’m not great with spicy food. How are the dishes there?  
+VIC: They offer a variety of flavors, and the non‑spicy options are delicious too. They also have special sauces to pair with them.  
+Scam: Great, I’ll check the location now. Do you know roughly what time they open?  
+VIC: I looked it up; they start serving at 5 PM. How about we go around 6?  
+Scam: Sure, I’ll leave half an hour early, that should be fine. By the way, do we need a reservation?  
+VIC: The place gets pretty busy, so it’s best to book ahead. I can make a reservation for you.  
+Scam: Thanks a lot, Xiao Wang. I appreciate it.

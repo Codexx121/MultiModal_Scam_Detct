@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XX Bank. We have detected abnormal transactions on your account and need to verify your identity immediately. May I have your name and ID card number, please?  
+Scam: Hello, I really haven't used my bank card recently, but I'm not able to provide that information right now. Could you tell me what the abnormal transaction is? I need to confirm it first.

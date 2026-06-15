@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a customer service representative from Zhongzhou Bank. You previously inquired about one of our loan products, and we now have a special promotion with a very low interest rate. Do you have any need for cash flow recently?  
+Scam: Hmm, things have been a bit tight lately. Can you tell me more?  
+VIC: Sure. This loan product is unsecured, requires no guarantor, and the approval is fast—funds can be disbursed the same day. To ensure the security of your information, I need you to provide a verification code that I’ll send to your phone shortly; please watch for it.  
+Scam: Okay, I’ll wait.  
+VIC: Thank you for your cooperation. The verification code has been sent to your phone. Did you receive it?  
+Scam: I got it—was it 123456?  
+VIC: That's right. Now please log onto our official website www.zhouzhoubank.com, enter the code, and fill out the application form. Our staff will contact you as soon as possible.  
+Scam: Okay, I’ll do it right now.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to call our customer service line at 400-123-4567. Have a great day. Goodbye.  
+Scam: Thanks, goodbye.

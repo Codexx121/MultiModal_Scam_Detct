@@ -1,0 +1,12 @@
+VIC: Hello, I’m Xiaoming’s mother. I’d like to ask if there are any spots left in the art class this weekend?  
+Scam: Hello, Xiaoming’s mom. There are a few spots left for the art class this weekend. Would you like to enroll Xiaoming?  
+VIC: Yes, I’d like to sign him up. When does the class start?  
+Scam: The art class starts at 10 a.m. this Saturday and runs until 12 p.m.  
+VIC: Okay, how early should we arrive?  
+Scam: We recommend arriving fifteen minutes early so there’s time to prepare and settle in.  
+VIC: Got it. What’s the cost?  
+Scam: The fee for one session is 80 yuan.  
+VIC: Can I pay on site?  
+Scam: Yes, you can pay on site. We accept cash or WeChat Pay.  
+VIC: Thank you for your help. See you on Saturday!  
+Scam: You’re welcome. See you Saturday! Wish Xiaoming a fun time.

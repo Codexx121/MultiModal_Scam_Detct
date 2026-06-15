@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the Consumer Credit Department at Huaxia Bank. Do you have any cash flow needs at the moment?  
+Scam: Hi, I don't have that need right now.  
+VIC: Oh, that's a coincidence! We actually have a special promotion going on right now with a very low interest rate and a fast approval process. All you need to do is provide some basic information.  
+Scam: I see. How does this promotion work exactly?  
+VIC: It's simple. Just download our app, fill out a few basic details, and our customer service team will contact you within 24 hours to help you complete the rest of the paperwork.  
+Scam: Download an app? I've never heard of your app.  
+VIC: This is our newest service. To make it easier for customers, we specifically developed this app. Rest assured, if you have any questions after downloading, we have dedicated staff to help.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! Just search for "Huaxia Bank Consumer Loan" in the app store, download and install it. If you run into any issues, feel free to contact me at 12345678901.  
+Scam: Thank you for your help. I'll give it a try.

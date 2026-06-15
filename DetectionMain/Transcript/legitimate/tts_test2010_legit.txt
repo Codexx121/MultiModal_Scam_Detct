@@ -1,0 +1,12 @@
+VIC: Hello, is this the Great Wall Appliance Repair Center?  
+Scam: Hello, this is the Great Wall Appliance Repair Center. How can we help you?  
+VIC: My washing machine is broken. Could you come and fix it?  
+Scam: Of course. Please provide your address and contact number, and we’ll arrange a technician to visit as soon as possible.  
+VIC: Sure, I live in Building 3, Unit 2 of Happy Community. My phone number is 138-1982-6666.  
+Scam: Got it. May I ask what brand and model the washing machine is?  
+VIC: It’s Haier, I’m not sure of the model, but the technician should be able to identify it.  
+Scam: Understood. We usually schedule a technician within 24 hours of receiving the call. Does that work for you?  
+VIC: That works, thank you. Also, roughly how much will the repair cost?  
+Scam: The repair cost will be determined after the technician inspects the machine. If it’s a minor issue, the fee won’t be high.  
+VIC: Okay, thank you for your help.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. Have a great day.

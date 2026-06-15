@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to know about your moving bags. The 6597 size is out of stock—do you have a larger one?
+Scam: Yes, we have a large moving bag that’s 0.82 m × 1.00 m × 1.25 m. Do you need it?
+VIC: Hmm, how much is the large one?
+Scam: The large one is 50 yuan each, a bit more expensive than the 6597.
+VIC: Then I'll order two to try. How do I pay?
+Scam: You can pay via WeChat. Let me add you; you transfer the money to me and I'll place the order.
+VIC: Okay, add me on WeChat. My ID is 1371797.
+Scam: Got it, I'll add you right away. Please confirm the order when you get the notification.

@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hi, what's up?  
+VIC: I'm the customer service rep from the food court. You previously booked a table for Saturday at 6 p.m. Just checking if you’re still coming?  
+Scam: Oh, yeah, I booked it. I’ll be there, but I might be a bit late. Is 7 p.m. okay?  
+VIC: Sure, 7 p.m. works. We’ll hold the table for you.  
+Scam: Great, thanks.  
+VIC: No problem. Just a heads‑up: Saturday is usually busy, so we recommend arriving 15 minutes early so we can seat you.  
+Scam: Got it, I’ll keep that in mind. Thanks for the reminder.  
+VIC: Also, we have some special dishes we recommend. Would you like to hear about them in advance?  
+Scam: Of course—could you tell me a few?

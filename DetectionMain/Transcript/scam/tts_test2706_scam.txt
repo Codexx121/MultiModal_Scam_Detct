@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager from the bank.  
+Scam: Hi, what's going on?  
+VIC: We’ve noticed you might need some cash flow recently, so we have a no‑collateral loan product specifically designed for business owners. It offers high limits, fast approval, and is very convenient.  
+Scam: I don’t need a loan right now.  
+VIC: That’s fine, but if you’re interested, you can learn more. This product is very competitive. I can send you a link that details the loan process and application requirements.  
+Scam: Okay, I’ll take a look.  
+VIC: Great, I’ll send it right away. Also, if you have any questions, you can use the customer‑service feature in the link to contact us, and we’ll respond as soon as possible.  
+Scam: Thanks.  
+VIC: You’re welcome. I hope our service can help you. If you have any questions, feel free to reach out anytime. Wishing you all the best!  
+Scam: Okay, goodbye.

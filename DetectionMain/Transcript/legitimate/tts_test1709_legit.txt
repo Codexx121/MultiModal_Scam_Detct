@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'm calling to talk to Li Hua about something.
+Scam: Hello, this is Li Hua. What can I do for you?
+VIC: Well, our company is organizing a team-building event this weekend, and we'd like to invite you. Are you available?
+Scam: Oh, that sounds nice. When exactly is it?
+VIC: This Saturday at 10 AM, meeting at City Park.
+Scam: Okay, I know that place. How do I get there?
+VIC: You can take Metro Line 2 to Park Station, and after exiting, walk straight for about 500 meters.
+Scam: Got it. Do I need to bring anything?
+VIC: Just bring some water and snacks. The activities are mainly outdoor sports and team games.
+Scam: Alright, thanks for the invitation. I'll be there on time.

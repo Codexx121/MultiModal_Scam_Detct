@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: Did you order takeout?  
+Scam: Yes, I did. What’s up?  
+VIC: Which restaurant did you order from?  
+Scam: It’s that new Sichuan place that just opened. The food tastes pretty good.  
+VIC: Oh, I’ll bring it over to you in a bit.  
+Scam: Okay, I’ll be at home waiting for you.  
+VIC: Your address is in that apartment complex, right?  
+Scam: Yes, that’s the one. There’s a big stone at the entrance—won’t get it wrong.

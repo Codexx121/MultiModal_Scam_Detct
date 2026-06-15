@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Xiaodong, a client manager from Guangzhou Bank.  
+Scam: Hello, what can I help you with?  
+VIC: The thing is, our bank has just launched a low‑interest loan product, and I wanted to see if you have any financing needs.  
+Scam: I don’t need a loan, thank you.  
+VIC: Oh, you’re being very prudent. But if you ever need one in the future, you can consider it. By the way, have you had any cash‑flow problems lately?  
+Scam: Not at the moment.  
+VIC: Alright, then let me recommend another option. We have an investment and wealth‑management plan with very high returns and low risk. You might want to think about it.  
+Scam: Sounds good, but I’m not very familiar with products like that.  
+VIC: No problem, you can add me on WeChat and I’ll give you a detailed introduction. My WeChat ID is guangzhou_bank_01.  
+Scam: Okay, I’ll add you on WeChat to learn more.

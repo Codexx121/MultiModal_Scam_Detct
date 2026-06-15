@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, I'm Xiao Zhang. I saw a job posting on your website and would like to learn more.
+Scam: Hello, I'm Xiao Li from the HR department. Could you tell me which position you're interested in?
+VIC: I saw that you're hiring an Embedded Software Development Engineer, and I'd like to know the specific requirements for that role.
+Scam: Sure, this position mainly involves software development for embedded controllers. It requires relevant development experience, proficiency in C or C++, and an understanding of embedded system architecture.
+VIC: Got it. What is the salary and compensation for this position?
+Scam: Salary is based on individual ability and experience, typically ranging from 8,000 to 12,000 RMB per month, plus performance bonuses and an annual year-end bonus.
+VIC: Sounds good. What materials do I need to prepare to apply?
+Scam: You can prepare a detailed résumé that includes your project experience and personal skills. If you have a portfolio or certificates, you can send those as well.
+VIC: Okay, I'll get everything ready as soon as possible. Thank you, Xiao Li.
+Scam: You're welcome. We look forward to receiving your résumé. If you have any other questions, feel free to contact me. Goodbye.

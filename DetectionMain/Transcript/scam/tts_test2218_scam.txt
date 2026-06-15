@@ -1,0 +1,11 @@
+VIC: Hello, this is Xinxing Financial Customer Service Center, I'm the customer service manager Li Ming.
+Scam: Hello, what can I do for you?
+VIC: We've noticed you have a recent funding need and can offer unsecured, low‑interest loans. Are you interested in learning more?
+Scam: Ah, I actually do need something right now. Can you give me the details?
+VIC: Of course. We have a personal cash‑flow loan that requires only your ID information, no collateral, and can provide up to 100,000 yuan in funding.
+Scam: Sounds good. How do I apply?
+VIC: It's very simple. Just download our official app, fill in some basic information, and we'll assign a specialist to assist you.
+Scam: Download the app? Is it safe?
+VIC: Absolutely safe. Our app has passed national information security certification, so you have nothing to worry about.
+Scam: Okay, I'll give it a try.
+VIC: Great. If you encounter any issues during the download, feel free to contact me anytime. Enjoy using our service!

@@ -1,0 +1,10 @@
+VIC: Hello, I'm outside your store, but I can't find the entrance. Can you help me?  
+Scam: Hi, just keep walking straight ahead. When you reach the end, you'll see a glass door—that's our entrance.  
+VIC: Okay, I see the glass door, but it's closed. How do I get in?  
+Scam: There's a button next to the door. Press it, and the door will open automatically.  
+VIC: Oh, I see it. I pressed the button and the door opened. Thanks.  
+Scam: You're welcome. Once you get in, just go straight ahead; the front desk is right across from the entrance.  
+VIC: Got it. The environment here is really nice.  
+Scam: Thank you for the compliment. Is there anything else I can help you with?  
+VIC: I'd like to learn about the events in your store. Are there any current promotions?  
+Scam: We’re currently running an anniversary celebration. Everything is 20% off, and we have some buy‑one‑get‑one‑free items on selected products. Feel free to take a look.

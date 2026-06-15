@@ -1,0 +1,7 @@
+VIC: Hello, I am Li Hua, a customer service representative from Yingsheng Bank. We have recently detected possible abnormal activity on your account. For the safety of your funds, we need you to cooperate with a brief identity verification. May we take a few minutes of your time?
+
+Scam: Sure, no problem. I haven’t used this account much lately, so there might actually be an issue. What do you need me to do?
+
+VIC: Thank you for your cooperation! To confirm your identity, please provide your full name and date of birth so we can investigate further. Additionally, to ensure transaction security, we also need the amount of your most recent transaction. This won’t affect your account security; it’s just a routine check.
+
+Scam: Oh, okay. My name is Wang Guihua, and my date of birth is May 8, 1962. The most recent transaction… let me think, it was a withdrawal of 500 yuan last month.

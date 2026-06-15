@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hi, what can I help you with?  
+VIC: I'd like to ask if you have any new sports shoes in stock.  
+Scam: Yes, we just received a new shipment and the styles are pretty good.  
+VIC: Can I come by to take a look?  
+Scam: Of course, we're open now. When would be convenient for you to come?  
+VIC: I should be able to get there in about half an hour, is that okay?  
+Scam: No problem, I'll be here waiting for you.  
+VIC: Great, thanks. By the way, where is your store located?  
+Scam: Our store is on the pedestrian street in the city center, near the subway exit. Call me when you arrive and I'll come out to meet you.  
+VIC: Okay, thanks, see you in a bit.  
+Scam: See you soon, take care on the way.

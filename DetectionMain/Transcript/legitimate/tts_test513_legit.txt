@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Ming. I saw your pet shop on the website yesterday and would like to know the prices and breeds of pet cats.  
+Scam: Hello, Li Ming, I'm Xiao Zhang from customer service. I'm happy to help you. We have several breeds such as British Shorthair and American Shorthair, and the prices vary by breed.  
+VIC: How much does a British Shorthair cost?  
+Scam: The price of a British Shorthair depends on the cat's health, pedigree, etc., roughly between 3,000 and 5,000 yuan.  
+VIC: I see. Do you have cats that have already been vaccinated?  
+Scam: Yes, all our cats receive basic vaccinations before sale, so you can choose with confidence.  
+VIC: Can I come by this afternoon to take a look?  
+Scam: Of course, we are open from 3 p.m. to 6 p.m.; you can come during that time.  
+VIC: Okay, I'll be there around 4 p.m.  
+Scam: Great, we'll be waiting for you at 4 p.m. Hope you find the perfect companion. Goodbye!

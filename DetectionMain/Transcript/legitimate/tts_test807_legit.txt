@@ -1,0 +1,11 @@
+VIC: Hello.  
+Scam: Hello, how are you?  
+VIC: This is Xiao Li from the community property management. I wanted to ask if you have paid this month’s water and electricity bill yet. Would it be convenient for you to come over and pay?  
+Scam: Oh, I see. I’ve been a bit busy lately. Would it be okay if I came over later today?  
+VIC: Sure, I’m available from 7 p.m. to 9 p.m. Tonight. Just let me know when it’s convenient for you.  
+Scam: Okay, I’ll probably come around eight.  
+VIC: Great, see you around eight. Don’t forget to bring your payment card.  
+Scam: Got it, thanks for the reminder.  
+VIC: No problem. If you have any questions, feel free to contact me.  
+Scam: Thanks, goodbye.  
+VIC: Goodbye.

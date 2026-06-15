@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express. You have a missing package, and we need to process a refund for you. Is that convenient?
+Scam: Oh, okay, I actually haven't received a package recently.
+VIC: All right, to handle this efficiently, we need you to provide the order number and your bank card information. We will refund the amount to your account within 24 hours.
+Scam: Sure, the order number is 123456, and the bank card number is 6222020123456789.
+VIC: Got it, we have recorded your information. For security reasons, could you click this link to complete identity verification?
+Scam: Okay, I’ll click it right away.
+VIC: Thank you for your cooperation. After clicking the link, there will be a simple verification step; just follow the prompts.
+Scam: All right, I see it and I'm proceeding.
+VIC: Once the verification is complete, we’ll process your refund as soon as possible. Also, would you like to download our official app for easier tracking in the future?
+Scam: Sure, I’ll download it.

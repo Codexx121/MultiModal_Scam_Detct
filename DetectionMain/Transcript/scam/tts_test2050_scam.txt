@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'm a customer service representative from XYZ Bank. We recently launched a very favorable loan product. I was wondering if you have any short-term funding needs at the moment?  
+Scam: Oh, a loan? I do have some cash flow difficulties lately. What exactly is your loan product?  
+VIC: Our loan product is very flexible—no collateral required, fast approval, low interest rates, and you can borrow up to 500,000 yuan. It’s ideal for customers like you. As long as you have a stable income and a good credit history, you can apply.  
+Scam: Sounds good. How do I apply?  
+VIC: To streamline the application process, you can first scan the QR code I’ll send you, download our loan app, and then fill out the required information. We’ll review your application as soon as possible.  
+Scam: Okay, I’ve scanned the QR code and downloaded the app. What do I need to do next?  
+VIC: After downloading the app, register an account, then on the home page click “Apply for Loan,” fill in your personal information and loan request, and submit. We’ll assign a dedicated reviewer. To speed up the review, you can pay a small application fee first; this fee will be refunded after your loan is approved.  
+Scam: What’s the amount of the application fee?  
+VIC: The application fee is 300 yuan. You need to pay it through the app first. Once the payment is successful, we’ll start the review immediately, usually completed within 24 hours.  
+Scam: Got it. I’ll make the payment right away. Thank you for your help.

@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: Hi, I was wondering if you could recommend a restaurant suitable for two people?
+Scam: Of course. What type of cuisine are you interested in? For example, Cantonese, Sichuan, or Western food?
+VIC: We'd like Sichuan food, something a bit spicy.
+Scam: Sure, I recommend "Spicy Palace." The ambiance and service there are excellent, and the Sichuan dishes are very authentic.
+VIC: That sounds great. Do you offer a phone reservation service?
+Scam: Yes, you can call the restaurant directly at 010-12345678, and they will arrange a table for you.
+VIC: Great, thank you. I plan to go around 6:30 PM. How far in advance should I make a reservation?
+Scam: I suggest booking one to two hours ahead to be safe.
+VIC: Alright, thanks for the advice. See you tonight.
+Scam: You're welcome. See you tonight, and enjoy your meal.

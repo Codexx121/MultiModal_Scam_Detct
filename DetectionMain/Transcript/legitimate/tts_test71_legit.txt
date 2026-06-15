@@ -1,0 +1,10 @@
+VIC: Hello, have you eaten yet?  
+Scam: Hi, not yet. I just got off work and I'm about to get something to eat.  
+VIC: How about we go eat together? I'm nearby anyway.  
+Scam: Sure, where are you now?  
+VIC: I'm at the south gate of the park. How about you?  
+Scam: I'm next to the office. Exit the subway station, turn right, and walk two minutes.  
+VIC: I'll come over then. Do you know any good places around here?  
+Scam: There are a few decent noodle shops. How about we get noodles? I heard a newly opened one is especially good.  
+VIC: Sounds good, I'll follow your lead and head over now.  
+Scam: Okay, be careful on the way. I'll be waiting here.

@@ -1,0 +1,10 @@
+VIC: Hello, I'm here to pick up the car I reserved. Do you still have the Cruze?
+Scam: Hello, what time was your reservation for? We need to confirm in advance.
+VIC: I reserved it through your app at 2 PM today.
+Scam: Alright, let me check on that. Please hold on for a moment.
+VIC: Sure, thank you.
+Scam: I found it. The Cruze you reserved is available, but the vehicle is out right now and will take about fifteen minutes to come back.
+VIC: I'll wait then. Fifteen minutes is fine.
+Scam: Great. You can wait in our lounge area. We have free WiFi and drinks there.
+VIC: Okay, I'll head to the lounge then. Thank you for your service.
+Scam: You're welcome. Feel free to come find me if you have any questions. I hope you have a pleasant wait here.

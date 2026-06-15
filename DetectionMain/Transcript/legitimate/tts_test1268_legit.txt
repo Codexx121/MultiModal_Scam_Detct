@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to ask if you have vegetable fried rice here?
+Scam: Hello, we do have vegetable fried rice. Would you like to place an order now?
+VIC: Yes, I'm planning to come by and eat in a bit. Are you open right now?
+Scam: We're open from 9 AM to 9 PM, so you can come by anytime and we'll have food ready.
+VIC: That's great. I also wanted to ask, do you have a set meal with the vegetable fried rice?
+Scam: Yes, we do. The vegetable fried rice set meal includes one serving of vegetable fried rice, a soup, and a side dish. The price is 30 yuan.
+VIC: That sounds good. Can I order half a portion of the fried rice?
+Scam: Of course, we can do half portions of fried rice here. The price would be 15 yuan.
+VIC: Perfect. I'll probably come by around 4 o'clock. Will it be ready by then?
+Scam: No problem at all. It'll definitely be ready by 4 o'clock. We look forward to seeing you.

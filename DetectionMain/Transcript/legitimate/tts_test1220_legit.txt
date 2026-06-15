@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Ming. I saw on your website yesterday that you have a new smartwatch, and I'd like to learn more about it.
+Scam: Hello, Xiao Ming. I'm Customer Service Representative Xiao Zhang. I'm happy to assist you. Which smartwatch would you like to know about?
+VIC: The one with the black strap. What features does it have?
+Scam: That smartwatch is our latest release. It supports heart rate monitoring, sleep analysis, and exercise tracking, as well as Bluetooth calling and message notifications.
+VIC: Oh, and what's the price?
+Scam: The smartwatch is priced at nine hundred and ninety-nine yuan. We currently have a promotion where you can enjoy a two-hundred-yuan discount.
+VIC: Oh, that sounds like a good deal. What about your after-sales service?
+Scam: Our after-sales service is very comprehensive. It comes with nationwide warranty coverage, free repairs for non-human-caused damage within one year, and a seven-day no-questions-asked return policy.
+VIC: Alright, I'll think about it. If I decide to buy it, how do I place an order?
+Scam: You can place an order on our official website or mobile app. Simply select the style and color you want, then follow the prompts to complete the payment. If you have any questions, feel free to contact me anytime.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the client manager from Southern Bank. My name is Zhang Wei. Have you recently applied for a loan online?  
+Scam: Oh, yes, I did apply recently, but I haven’t received a response yet.  
+VIC: I’ve located your application. Your situation meets our loan criteria, so we can disburse funds quickly.  
+Scam: That’s great—I really need some working capital.  
+VIC: No problem. To ensure a smooth loan process, you’ll need to pay a deposit of about 3,000 yuan.  
+Scam: A deposit? What’s that for?  
+VIC: It’s to verify your repayment ability and is standard practice in the industry. The amount will be refunded after the loan is disbursed. You can make the payment through this link, and it will be processed quickly.  
+Scam: Okay, I’ll go pay right away.  
+VIC: Excellent. Once you’ve paid, I’ll handle everything immediately. If you have any questions, add me on WeChat and contact me anytime.  
+Scam: Okay, thank you.

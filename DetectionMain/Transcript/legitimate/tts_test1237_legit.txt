@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hey, hello
+VIC: Hello, is this restaurant open today?
+Scam: Yes, we're open, from 10 AM to 10 PM.
+VIC: Do you have any signature dishes?
+Scam: Yes, our signature dishes are braised pork belly and steamed fish — they come highly recommended by many of our customers.
+VIC: Can I book a private room for four people?
+Scam: Sure, what time would you like to reserve?
+VIC: Is 6:30 PM okay?
+Scam: Alright, 6:30 PM — the private room has been reserved for you.
+VIC: Thank you, so I can just come directly at that time, right?
+Scam: That's right, just come on over and we'll have everything ready for you.
+VIC: Great, thank you, see you then.
+Scam: You're welcome, see you then.

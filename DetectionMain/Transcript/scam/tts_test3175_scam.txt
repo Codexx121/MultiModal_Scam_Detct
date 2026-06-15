@@ -1,0 +1,16 @@
+VIC: Hello, this is Manager Li from China Construction Bank.  
+Scam: Hi, go ahead.  
+VIC: We’ve noticed that your recent transaction history at our bank suggests you might have a need for liquidity.  
+Scam: Oh, I don’t have that need.  
+VIC: That’s fine, but if you ever do need funds, you might consider our loan services—they offer very favorable rates.  
+Scam: Okay.  
+VIC: Also, we’ve just launched a new investment product that offers stable returns with low risk. Would you be interested in learning more?  
+Scam: Investment? Can you give me more details?  
+VIC: Of course. This product is specifically designed for customers like you who have idle funds. You can click the link we’ll send you to learn more.  
+Scam: Send me a link.  
+VIC: Sure, I’ll send it to your phone right away. Also, if you have any questions, feel free to add me on WeChat anytime.  
+Scam: Okay, what’s your WeChat ID?  
+VIC: My WeChat ID is my phone number: 137-123-456.  
+Scam: Got it, I’ll add you.  
+VIC: Thank you. If you have any questions, just let me know. Goodbye.  
+Scam: Okay, goodbye.

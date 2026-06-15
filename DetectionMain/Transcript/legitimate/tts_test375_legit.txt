@@ -1,0 +1,8 @@
+VIC: Hello
+Scam: Hi, what can I do for you?
+VIC: This is Xiao Li. You said last time you’d lend me that book—can I pick it up today?
+Scam: Oh, Xiao Li, I found the book, but I have something at home today. How about you come by tomorrow morning?
+VIC: Tomorrow morning works. What time is convenient?
+Scam: Around ten o’clock, does that work for you?
+VIC: Ten works. I’ll be there at ten tomorrow, thanks!
+Scam: You’re welcome, see you tomorrow!

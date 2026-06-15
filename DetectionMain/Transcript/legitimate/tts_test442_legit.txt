@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food delivery platform. Did you encounter any issues when ordering from our platform earlier?  
+Scam: Ah, yes. I placed an order yesterday and it still hasn't been delivered.  
+VIC: I'm very sorry for the inconvenience. Could you tell me your order number?  
+Scam: Sure, my order number is one two three four five six seven.  
+VIC: Alright, let me check. Sorry to keep you waiting. According to the system, your order is delayed because the restaurant is behind schedule, and it's now being expedited.  
+Scam: I see. How much longer will I have to wait?  
+VIC: It should take about another thirty minutes. We'll urge the courier to deliver it as soon as possible.  
+Scam: Okay, thank you for your help.  
+VIC: You're welcome. If you have any other issues, feel free to contact me. Your satisfaction is our top priority.  
+Scam: Alright, thanks.

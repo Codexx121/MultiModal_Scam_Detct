@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hmm, hi, I just ordered a beef ramen at your shop. Could you deliver it to me as soon as possible?  
+VIC: Sure, where do you live?  
+Scam: I live in Chunhua Community. How long will it take to deliver?  
+VIC: Chunhua Community? It should take about thirty minutes. Are you available to receive it right now?  
+Scam: Thirty minutes? I'm just cooking. Can you deliver a bit later?  
+VIC: Sure, I can deliver in about forty‑five minutes. Does that work for you?  
+Scam: Forty‑five minutes is perfect, thank you.  
+VIC: You're welcome. I'll call you to confirm when I’m on my way.  
+Scam: Okay, thanks for your hard work.

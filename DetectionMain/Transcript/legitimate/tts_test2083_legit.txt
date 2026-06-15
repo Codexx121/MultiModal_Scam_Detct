@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, who are you looking for?
+VIC: I'm Xiao Wang, living in Building 18. Are you the food delivery person?
+Scam: Yes, I am. Your order has been delivered to the lobby; come down to pick it up.
+VIC: Okay, I'll be right down. Just a moment.
+Scam: Sure, I'll wait here for you.
+VIC: It's a bit windy here. Could you keep an eye on things? I might be a little late getting downstairs.
+Scam: No problem, take your time, no rush.
+VIC: Thanks, I'm heading down now.
+Scam: You're welcome. Stay safe, see you.

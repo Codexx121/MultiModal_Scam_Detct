@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Your package has been lost. I’m a customer service representative from the delivery company, and I can help you resolve this issue.  
+Scam: Really? What should I do?  
+VIC: Yes, you can click this link and fill out the required information. We’ll process your refund as soon as possible.  
+Scam: Okay, how do I do that?  
+VIC: Just click the link and follow the prompts to fill in the details. A dedicated agent will contact you to handle the refund.  
+Scam: I’m a bit worried— is this link safe?  
+VIC: Rest assured, it’s our official link and completely safe. If it’s inconvenient, you can also download our official app for a more convenient experience.  
+Scam: Can I download the app instead?  
+VIC: Of course. After downloading the app, register and log in, then click “Package Claim” on the home page to apply for a refund directly.  
+Scam: Alright, I’ll give it a try. Thank you.

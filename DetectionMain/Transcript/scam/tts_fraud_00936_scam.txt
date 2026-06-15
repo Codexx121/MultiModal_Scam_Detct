@@ -1,0 +1,11 @@
+VIC: Hello, I am a customer service representative from XX Bank. We have recently detected some abnormal activity on your account and need your cooperation for a security verification. For the safety of your account, may I ask if you are available to take this call right now?
+
+Scam: Hi, I’m at home and can take the call. But I haven’t noticed any abnormal activity on my account recently. How did you find out? Are you sure you’re from XX Bank? I don’t want to fall for a scam.
+
+VIC: I completely understand your concern. We are indeed the customer service department of XX Bank. You can check the phone number we are calling from – it’s the official customer service hotline. Our backend system flagged a few suspicious login attempts, and to ensure your funds are safe, we’d like to verify your identity as soon as possible. Could you please provide your name and ID number so we can confirm your information?
+
+Scam: Okay, I understand your concerns. However, I’ve never encountered this before. Can you first tell me which department you’re from? I need to confirm your identity. Scams are rampant these days.
+
+VIC: Your caution is very reasonable. I am Ms. Li from the XX Bank Security Center, responsible for customer account security. We can arrange a video call so you can see my ID badge, or you can give us a convenient time and we’ll send a staff member to your location. However, to secure your account quickly, verifying information over the phone is the fastest method. Which option would be more convenient for you?
+
+Scam: I don’t need a video call; I’m not very tech‑savvy at my age. I remember banks never ask for ID information over the phone. I’ll log into my mobile banking app now to check my account. If there’s a real issue, I’ll contact you again. By the way, can you tell me exactly which transactions are abnormal?

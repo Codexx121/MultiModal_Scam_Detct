@@ -1,0 +1,12 @@
+VIC: Hello, hi.  
+Scam: Hello, how can I help you?  
+VIC: I’d like to ask if you have any suitable haircut appointment times available.  
+Scam: Yes, what time slot would you like to book?  
+VIC: Ideally tomorrow afternoon at 4 p.m., is that possible?  
+Scam: 4 p.m. tomorrow works. How long of a service would you like to book?  
+VIC: About an hour, I think.  
+Scam: Okay, I’ve scheduled a haircut for you from 4 p.m. to 5 p.m. tomorrow.  
+VIC: Great, thank you. Also, how early should I arrive?  
+Scam: We recommend arriving ten minutes early to get everything ready.  
+VIC: Got it, I’ll be on time. Thanks for your help.  
+Scam: You’re welcome. We look forward to seeing you. Goodbye!

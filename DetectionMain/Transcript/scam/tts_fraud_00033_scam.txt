@@ -1,0 +1,6 @@
+VIC: Hello, I’m a customer service representative from a certain bank, my surname is Wang. We have recently noticed some abnormal transactions on your bank account and need your cooperation to verify them. For the safety of your account, may I ask if you are available to take a call now?  
+Scam: Hello, Officer Wang, could you verify my identity information? I have no idea about the abnormal transactions you mentioned. I haven’t really used my bank card lately.  
+VIC: Okay, to ensure your account’s security, I need to confirm your personal information. May I have your name and ID number? Also, to speed up the process, could you provide your bank card number? That way we can check it immediately.  
+Scam: Sure, my name is Zhang Hua, my ID number is 621101199001010101. My bank card number is 6211000010101010. What exactly is this abnormal transaction you’re talking about? I’m a bit worried.  
+VIC: Thank you very much for your cooperation. We will verify the information as soon as possible and ensure your account’s safety. If we need further details, we will contact you again. Goodbye.  
+Scam: Okay, thank you for your help. I’ll wait for your news. Goodbye.

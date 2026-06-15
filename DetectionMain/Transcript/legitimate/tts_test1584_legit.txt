@@ -1,0 +1,11 @@
+VIC: Hello, hi there.
+Scam: Hi, have you arrived yet?
+VIC: I just got here. Are you waiting for me at the entrance?
+Scam: Yes, I'm waiting for you at the main gate.
+VIC: Alright, I'll be right down. It should take about five minutes.
+Scam: No problem, I'll wait for you here.
+VIC: Thanks for waiting. The weather's nice today — just getting out and about really lifts your mood.
+Scam: Yeah, good weather really does put you in a good mood.
+VIC: By the way, where are we going to eat?
+Scam: I was thinking of that new Sichuan restaurant that just opened. I heard the food is great.
+VIC: Sure, I've heard about it too. Let's give it a try.

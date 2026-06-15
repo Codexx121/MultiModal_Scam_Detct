@@ -1,0 +1,11 @@
+VIC: Hello, this is Happiness Street Barber Shop. You booked a haircut at 3 p.m. today, correct?  
+Scam: Yes, that’s right. I made the reservation.  
+VIC: Is this your first time coming to our shop? Do you need to arrive fifteen minutes early?  
+Scam: It’s my first time, so I’ll come fifteen minutes early.  
+VIC: Great! When you arrive, just tell the front desk your name and we’ll have everything ready for you.  
+Scam: Okay, see you then.  
+VIC: By the way, do you have any special requests? For example, a preferred stylist style or specific haircut instructions?  
+Scam: I like a more natural look, nothing too flashy.  
+VIC: Got it. We’ll assign the stylist who best suits your preferences.  
+Scam: Thank you, that’ll be fine. See you in the afternoon.  
+VIC: Alright, see you then. Have a great day.

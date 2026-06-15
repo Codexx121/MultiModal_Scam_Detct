@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a client manager from the Agricultural Bank's Tianhe branch. We have a very good loan program—no collateral required and the interest rate is low. Do you have any need for cash flow recently?  
+Scam: Oh, really? I actually do need some money right now.  
+VIC: Great, I can recommend a loan product that's perfect for you, but you'll need to download our bank's official app first. I'll send you a link; just click to download, and then I'll guide you through the process.  
+Scam: Sure, send it to me and I'll take a look.  
+VIC: Okay, just a moment. I'll send the link to the phone number you called from. Once you receive it, click to download, open the app, and I'll walk you through the steps.  
+Scam: Alright, I'm waiting.  
+VIC: The link has been sent; please check and make sure you have a stable internet connection so the download goes smoothly.  
+Scam: Got it, downloading now.  
+VIC: Excellent. After it's downloaded, open the app and I'll walk you through registration and the loan application step by step.  
+Scam: Okay, I'll do as you say.

@@ -1,0 +1,14 @@
+VIC: Hello, are you Li Hua?  
+Scam: Hello, I am Li Hua. Who are you?  
+VIC: I'm Zhang Ming, the one we had dinner with last time. How have you been?  
+Scam: Oh, Zhang Ming, hello! I've been doing well, just a bit busy with work. How about you?  
+VIC: Same here, work has been pretty busy. By the way, I heard you recently got a new phone. How is it?  
+Scam: Yes, I got a new phone. It feels pretty good—fast, and the camera works well.  
+VIC: That's great. I'm thinking about getting one too. Where did you buy it?  
+Scam: I bought it online; it was cheaper than in a physical store.  
+VIC: Oh, an online store. I'll check it out. Do you have a recommendation?  
+Scam: There's a store called "Home of Electronics." It has a good reputation; you might want to take a look.  
+VIC: Thanks for the recommendation. Let's grab dinner together another time.  
+Scam: Sure, how about this weekend?  
+VIC: Weekend works. I'll contact you then. Goodbye!  
+Scam: Okay, goodbye!

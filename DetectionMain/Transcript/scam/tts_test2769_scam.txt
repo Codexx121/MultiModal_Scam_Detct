@@ -1,0 +1,18 @@
+VIC: Hello, this is TaoTao Customer Service Center, I'm customer service representative Xiao Li. May I ask if you are Zhang Ming?
+Scam: Yes, that's me. What's this about?
+VIC: We have detected a possible issue with your order and need your cooperation to resolve it, to ensure the safety of your funds.
+Scam: Oh, an order problem? How should I cooperate?
+VIC: To verify your identity, we need you to provide the order number and the last four digits of your ID number. We will also send a verification code to your phone; please check it and tell me.
+Scam: Okay, my order number is 20230415, the last four digits of my ID are 1234. I'll check my phone in a moment.
+VIC: All right, the verification code has been sent. Please check.
+Scam: Got it, the code is 6789.
+VIC: Thank you for your cooperation. We have confirmed your information. Now please click the link we sent to proceed to the next step.
+Scam: Okay, I'll click it right away.
+VIC: Please be sure to follow the instructions on the new page. If you encounter any problems, you can contact me at any time.
+Scam: Got it, thank you.
+VIC: You're welcome. Wish you all the best. If you have any other questions, you can add me on WeChat; my ID is ttkefu123.
+Scam: Okay, I'll add you.
+VIC: Great, after adding, please note your name in the remarks, and I will process it as soon as possible.
+Scam: Sure, will do.
+VIC: Thank you very much for your cooperation. Have a pleasant day. Goodbye.
+Scam: Goodbye.

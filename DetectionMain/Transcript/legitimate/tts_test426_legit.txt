@@ -1,0 +1,12 @@
+VIC: Hello, this is Chejia Media team. How can we help you?
+Scam: Hi, I'd like to ask if you have any Volkswagen Passat available for rent right now.
+VIC: Yes, we do have a Volkswagen Passat. When would you like to pick it up?
+Scam: I’d like to pick it up at 10 a.m. tomorrow.
+VIC: Got it, 10 a.m. tomorrow. Will you be coming to pick it up yourself, or do you need us to deliver it?
+Scam: I’ll come and pick it up myself.
+VIC: Okay, when you arrive tomorrow, just go straight to the exit of our parking lot and you’ll see the pickup point.
+Scam: All right, I’ll head straight there tomorrow.
+VIC: Also, please remember to bring your driver’s license and ID card; we need to verify your information.
+Scam: Sure, I’ll bring them. Thanks.
+VIC: You’re welcome. If you have any other questions, feel free to contact us. See you tomorrow.
+Scam: Okay, see you tomorrow. Goodbye.

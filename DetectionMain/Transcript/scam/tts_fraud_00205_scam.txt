@@ -1,0 +1,2 @@
+VIC: Hello, this is the bank's customer service center. We have noticed suspicious transactions on your account and need to verify your identity immediately. May I have your full name and ID number?  
+Scam: Hello, I've heard this could be a scam, so I need to confirm your identity first. Could you tell me the bank's customer service phone number? I'll call to verify.

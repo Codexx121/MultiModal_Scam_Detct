@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Wang. How's that new smart wristband that came out at your store recently?
+Scam: Hello, I'm customer service specialist Xiao Li. Our newly launched smart wristband has been very popular. It not only looks stylish but is also packed with powerful features, such as heart rate monitoring, step counting, and the ability to connect to your phone to receive notifications.
+VIC: Oh, how long does the battery last on this wristband?
+Scam: The battery life of this wristband is approximately one week, though the exact duration may vary depending on usage.
+VIC: Does this wristband have any water resistance?
+Scam: This wristband has everyday water resistance, so washing your hands or getting caught in the rain won't be a problem, but we don't recommend wearing it while swimming or diving.
+VIC: Okay, when can I come by the store to take a look?
+Scam: Our store is open every day from 10 a.m. to 9 p.m. You can come by at whatever time is convenient for you.
+VIC: Can I come by tomorrow at 2 p.m.?
+Scam: Of course. See you tomorrow at 2 p.m. We'll have everything ready for you to try out.

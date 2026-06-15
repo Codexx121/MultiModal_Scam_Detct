@@ -1,0 +1,16 @@
+VIC: Hello, can you hear me?
+Scam: Hello, I can hear you. Where are you calling from?
+VIC: Oh, I'm customer service from the Food Court. You booked a dinner reservation with us for tonight, and I need to confirm the details of your reservation.
+Scam: Oh, right, I remember now. You're from the Food Court.
+VIC: Right, you booked a table for five o'clock, correct?
+Scam: Yes, I booked it for five o'clock.
+VIC: Great, let me confirm — your reservation is for a table for four, is that right?
+Scam: Yes, it's a table for four.
+VIC: Do you have any special requests, like a window seat or a quiet corner?
+Scam: A window seat would be best if available, but a quiet corner would be fine too.
+VIC: Alright, I'll do my best to accommodate your request. Also, do you have any food allergies?
+Scam: No, I don't have any food allergies.
+VIC: That's great. When you come tonight, just tell the host at the door the name your reservation is under, and they'll take you to your table.
+Scam: Okay, thanks for the reminder. I'll just head over tonight then.
+VIC: Yes, see you tonight. I hope you have a wonderful dining experience.
+Scam: Alright, good night.

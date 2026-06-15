@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello
+VIC: Are you free tomorrow?
+Scam: I'm free, what's up?
+VIC: I'd like to invite you to see a movie. What kind of movies do you like?
+Scam: How about an action movie?
+VIC: Sure, I know a cinema that's been showing "Return of the Warrior" recently, and it's gotten great reviews. Would you like to see it?
+Scam: Sure, what time should we go?
+VIC: The movie starts at 3 PM. How about we meet at 2?
+Scam: Sounds good. Should we meet at the entrance of the cinema?
+VIC: Yes, let's meet right at the cinema entrance. Don't forget to bring a mask. See you at the cinema!
+Scam: Alright, see you at the cinema!

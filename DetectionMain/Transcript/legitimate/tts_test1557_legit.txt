@@ -1,0 +1,10 @@
+VIC: Hello  
+Scam: Hello, hi there  
+VIC: Hi, I’m a customer service representative from the Points Mall. I noticed you still have quite a few points in your account. Did you know these points can be redeemed for goods? They’re going to expire tonight.  
+Scam: Oh, really? I hadn’t noticed that.  
+VIC: Yes, your points can be directly used to offset cash. For example, you can redeem them for items like premium liquor gift sets, branded four-piece bedding sets, or even HD TVs and smartwatches.  
+Scam: I see. Let me check what I can redeem.  
+VIC: Sure! You can pick the items you like first, and I’ll apply for a special privilege for you. Any remaining points after redemption will be preserved, and you’ll also receive a complimentary after-sales gift package.  
+Scam: That’s great, thank you!  
+VIC: You’re welcome. Hurry up and make your selection—you must complete the redemption before midnight.  
+Scam: Okay, I’ll go choose right now. Thanks for the reminder!

@@ -1,0 +1,10 @@
+VIC: Hello, this is the community property customer service representative. I'd like to confirm the water and electricity repair appointment at your home.  
+Scam: Sure, go ahead. When is the water and electricity repair appointment?  
+VIC: Your appointment is scheduled for tomorrow from 10 a.m. to 12 p.m.; the technician will come to inspect.  
+Scam: Oh, I remember that time. How many technicians will come?  
+VIC: Usually two technicians will come. They’ll bring all the necessary tools to ensure the problem can be resolved promptly.  
+Scam: Okay, I’ll stay home early tomorrow to wait for them. Do I need to prepare anything?  
+VIC: You don’t need to prepare anything; the technicians will bring everything required. If it’s convenient, you can tidy up the area that needs repair in advance.  
+Scam: Alright, I’ll tidy up beforehand. If parts need to be replaced during the repair, how will the cost be calculated?  
+VIC: For small parts, the cost is minimal, and we’ll inform you of the exact price beforehand; for larger parts that need replacement, we’ll give you a quote first, and you can confirm before we proceed.  
+Scam: Got it, thank you for the detailed explanation.

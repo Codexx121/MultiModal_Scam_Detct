@@ -1,0 +1,2 @@
+VIC: Hello, I'm your bank's customer service representative. We have noticed unusual activity on your account. Please provide your account information so we can verify it.  
+Scam: Oh really? What should I do? I haven't noticed anything recently. Can you help me resolve this? What information do you need from me?

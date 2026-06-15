@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Hua, a client manager at Guangzhou Bank Tianhe Branch.  
+Scam: Hello, what can I do for you?  
+VIC: The thing is, our bank has just launched a new loan product—zero interest, no collateral. If you have any funding needs, you might want to consider it.  
+Scam: Oh, that sounds good, but I don’t have any funding needs at the moment.  
+VIC: That’s a pity. Still, if you ever need it in the future, you can add me on WeChat and get in touch anytime.  
+Scam: Add me on WeChat? Alright, tell me your WeChat ID.  
+VIC: My WeChat ID is LHBankManager. Add me as a friend, and you can contact me directly whenever you need.  
+Scam: Okay, I’ll add you. Anything else?  
+VIC: That’s all. Thank you for your cooperation; you can reach me via WeChat if you have any questions.  
+Scam: Okay, thanks, goodbye.

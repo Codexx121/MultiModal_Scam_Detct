@@ -1,0 +1,12 @@
+VIC: Hello, this is Xiao Li. Can you hear me on your end?
+Scam: I can hear you. Hello, who is this?
+VIC: It's Xiao Li. We met at the park last week. Don't you remember?
+Scam: Oh, I remember now. You even took photos for me that day. How have you been lately?
+VIC: Pretty good. Work's been a bit busy recently. How about you? Are you free these days?
+Scam: Not bad, just have to work overtime on the weekend. What's up? Why are you calling?
+VIC: Well, my friend just opened a new restaurant. The atmosphere is quite nice. Would you like to go check it out together?
+Scam: Sounds good, but I have to work overtime this weekend. How about next week?
+VIC: Next week works. Let's set it for next Saturday at 6 PM. Does that work for you?
+Scam: Sure, next Saturday at 6 PM. What's the name of the restaurant?
+VIC: It's called "Meishi Shishang." The address is No. 33, Happiness Street, in the city center.
+Scam: Got it, I'll write it down. See you then.

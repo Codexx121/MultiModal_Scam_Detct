@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from JD Finance. I’m Xiao Li, a service representative.  
+Scam: Hi, what’s going on?  
+VIC: We’ve detected an unusual transaction on your account and need your cooperation to verify it.  
+Scam: Really? What should I do?  
+VIC: To ensure the safety of your funds, we need you to provide some information, such as your bank card number and verification code.  
+Scam: Okay, how do I provide that?  
+VIC: You can click this link and fill in the required details.  
+Scam: A link? How do I know it’s legitimate?  
+VIC: This is our official link, completely safe. After you click it, you’ll see the JD Finance interface; once you submit the information, we’ll process it promptly.  
+Scam: Alright, I’ll give it a try.  
+VIC: Thank you for your cooperation. If you have any questions, feel free to contact us.

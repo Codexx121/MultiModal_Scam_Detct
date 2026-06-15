@@ -1,0 +1,22 @@
+VIC: Hello  
+Scam: Hello, hi  
+VIC: Hi, I'm Xiao Li. Have you recently purchased a product on our platform?  
+Scam: Yes, is there a problem?  
+VIC: We've found an issue with your order and need your cooperation to resolve it.  
+Scam: What kind of issue?  
+VIC: Your order shows a successful payment, but the funds haven't actually arrived. We need some information from you to confirm.  
+Scam: What should I do?  
+VIC: Please provide your bank card number and verification code; we can handle it from the back end.  
+Scam: Is that safe?  
+VIC: Absolutely safe. We're a legitimate platform, and this procedure is very common.  
+Scam: Alright, how do I give you the verification code?  
+VIC: You can tell me over the phone, or we have a link you can click and follow the prompts.  
+Scam: A link?  
+VIC: Yes, the link will be sent to your phone. Click it and follow the on‑screen instructions—it's very simple.  
+Scam: Okay, I'll check in a moment.  
+VIC: Sure, just a moment, I'll send you the link now.  
+Scam: I got the text message and clicked it.  
+VIC: Great, now follow the page prompts and enter the verification code; we'll take care of it.  
+Scam: Okay, I'll give it a try.  
+VIC: If you encounter any issues, feel free to contact me.  
+Scam: Thanks, I'll keep an eye on it.

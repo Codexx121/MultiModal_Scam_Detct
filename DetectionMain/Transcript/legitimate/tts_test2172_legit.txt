@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Wang. I just booked a vehicle maintenance for tomorrow online and would like to confirm the time.  
+Scam: Hello, Mr. Wang. I’m a customer service representative from Car Manager. Your scheduled maintenance is at 4 p.m. tomorrow, correct?  
+VIC: Yes, that’s the time.  
+Scam: Great, we have it all set for you. Please arrive promptly at 4 p.m. tomorrow.  
+VIC: Okay, I’ll be there on time. Also, do I need to bring any documents?  
+Scam: Just bring the vehicle registration and your ID card; we’ll take care of everything else.  
+VIC: Got it. How long will the maintenance take?  
+Scam: Typically it takes about an hour and a half. If there are no special issues, it won’t exceed two hours.  
+VIC: That’s reassuring. Thank you for your help.  
+Scam: You’re welcome. If you have any other questions, feel free to call us anytime. Have a great day.  
+VIC: Same to you. Goodbye.

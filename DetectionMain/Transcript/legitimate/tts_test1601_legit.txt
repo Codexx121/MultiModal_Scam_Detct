@@ -1,0 +1,13 @@
+VIC: Hello?
+Scam: Hello.
+VIC: Hi, I'm from the property management office of your residential complex. I'd like to confirm whether there are any outstanding water bills for your household.
+Scam: Oh, go ahead. How much exactly is owed?
+VIC: According to our records, your water bill from last month still has fifty yuan that hasn't been paid.
+Scam: Fifty yuan? I'll go pay it when I get home tonight.
+VIC: Sure. You can come directly to the property management office to pay, or you can make the payment through our online platform.
+Scam: How do I pay through the online platform?
+VIC: You can find the payment portal on our official website or mobile app. Just enter your room number and the payment amount, then follow the prompts to complete the payment.
+Scam: Alright, I got it. Thank you.
+VIC: You're welcome. If you have any other questions, feel free to contact us anytime.
+Scam: Okay, goodbye.
+VIC: Goodbye.

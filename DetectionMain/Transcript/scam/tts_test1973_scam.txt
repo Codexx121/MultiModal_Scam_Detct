@@ -1,0 +1,10 @@
+VIC: Hello, how are you?  
+Scam: Hi, who are you?  
+VIC: Oh, hello, I'm a customer service representative from Dongsheng Bank. You previously applied for a credit card with us, and there may be a plan that's more suitable for you. Are you interested in learning more?  
+Scam: Sure, are there any promotions?  
+VIC: Here's the deal: we have a special promotion right now. If you apply through our exclusive link, you can enjoy zero‑interest installment payments and extra reward points.  
+Scam: Sounds good, how do I apply?  
+VIC: Great, just click this link and you can apply directly. The link is http://example.com.  
+Scam: Okay, I'll give it a try.  
+VIC: All right, if you have any questions, feel free to contact me. By the way, to process your application faster, could you provide your ID number and bank account number?  
+Scam: Sure, my ID number is 123456789012345678 and my bank account number is 6222081234567890123.

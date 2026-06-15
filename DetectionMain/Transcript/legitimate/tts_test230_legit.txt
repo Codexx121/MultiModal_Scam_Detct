@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'd like to learn about your haircut services.  
+Scam: Hello, Xiao Ming, I'm Xiao Wang from customer service. How can I help you?  
+VIC: I'd like to know roughly how much a haircut costs here.  
+Scam: Our haircut prices vary by stylist. A regular stylist charges 30 yuan, while a senior stylist charges 50 yuan.  
+VIC: If I want to book a senior stylist, how far in advance do I need to make the appointment?  
+Scam: Appointments with senior stylists usually need to be made one to two days ahead, and it's even tighter on weekends.  
+VIC: Okay, I'm planning to come this Saturday at 2 p.m. Can I book that slot?  
+Scam: Yes, we still have availability at 2 p.m. on Saturday, and I can book it for you.  
+VIC: Great, thank you! Also, how early should I arrive?  
+Scam: We recommend arriving ten minutes early so you have time to relax and get ready for the haircut.

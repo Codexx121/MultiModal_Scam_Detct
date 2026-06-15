@@ -1,0 +1,10 @@
+VIC: Hello, my name is Xiao Ming. My air conditioner has been having some issues lately, and I was wondering if you could come take a look and fix it?
+Scam: Hello, Xiao Ming. I'm Xiao Wang from the repair center. Sure, could you tell me what exactly the problem is?
+VIC: The cooling isn't working very well, and it's also leaking a bit of water.
+Scam: I see. This could be due to a clogged filter or a blocked drain pipe. How about I come by this afternoon to check it out?
+VIC: Sure, I'll be home all afternoon. Whenever is convenient for you.
+Scam: Then I'll head over to your place around three o'clock, is that okay?
+VIC: Three o'clock works. I'm in Building 3, Unit 2, Happiness Community. Give me a call when you're on your way.
+Scam: Got it, Building 3, Unit 2, Happiness Community. I've noted it down. I'll contact you then.
+VIC: Great, thank you, Xiao Wang.
+Scam: No problem, it's my job. See you this afternoon.

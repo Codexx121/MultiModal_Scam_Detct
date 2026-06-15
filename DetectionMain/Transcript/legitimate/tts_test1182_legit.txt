@@ -1,0 +1,11 @@
+VIC: Hello, this is customer service from Meituan Waimai. You've ordered food on our platform before, and we have a small promotion we'd like to confirm with you.
+Scam: Oh, hello. What kind of promotion is it?
+VIC: We have a points redemption activity. Your account has accumulated quite a few points, and now you can redeem them for some coupons. They're valid until midnight tonight.
+Scam: Points for coupons? I didn't receive any text message notification about this.
+VIC: It might have been missed. I'll resend one for you right away. But the points are real — you can check them on our platform.
+Scam: Okay, thanks. How do I check my points?
+VIC: Log in to your Meituan Waimai account, go to the "My" page, and tap on the Points Center to see how many points you have.
+Scam: Got it. What kind of coupons can these points be redeemed for?
+VIC: You can redeem them for discount coupons, delivery fee reduction coupons, and some coupons from partner merchants.
+Scam: That sounds great. I'll go check it out in a bit. Thanks for the reminder.
+VIC: You're welcome. Feel free to contact me if you have any questions. Enjoy your meals!

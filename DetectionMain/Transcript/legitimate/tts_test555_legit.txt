@@ -1,0 +1,11 @@
+VIC: Hello, I just arrived at the place you mentioned.  
+Scam: Oh, okay, I'll come down right away.  
+VIC: Alright, I'll wait for you here.  
+Scam: Did you see that blue sign? I'm underneath it.  
+VIC: I saw it, I'm coming over now.  
+Scam: Okay, come over, I'll be waiting.  
+VIC: How's the weather over there? It's a bit cold here.  
+Scam: It's fine over here, a bit windy, but not too cold.  
+VIC: That's good. I brought some extra warm clothes just in case.  
+Scam: By the way, did you bring an umbrella? It might rain today.  
+VIC: I did, it's in the car.

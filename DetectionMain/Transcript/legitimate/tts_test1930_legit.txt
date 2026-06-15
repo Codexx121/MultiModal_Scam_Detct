@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'd like to ask what the specialty dishes at your restaurant are.  
+Scam: Hello, our specialty dishes include Kung Pao chicken, Sichuan boiled fish, and roast duck, all very popular.  
+VIC: Sounds great. How much do these dishes cost?  
+Scam: Kung Pao chicken is 38 yuan, Sichuan boiled fish is 68 yuan, and roast duck is a bit pricier, 108 yuan per portion.  
+VIC: Okay, I'd like to book a private room for four people tomorrow evening at 7 p.m., is that possible?  
+Scam: Yes, a four‑person private room is available tomorrow at 7 p.m. Do you need to pay a deposit in advance?  
+VIC: Do I need to pay a deposit?  
+Scam: To secure your reservation, we recommend a 50‑yuan deposit, which can be deducted from your bill after dining.  
+VIC: Okay, I'll pay the deposit via WeChat Pay shortly, is that fine?  
+Scam: Sure, after you complete the payment, please send a screenshot of the transaction to our customer service, and we will confirm your reservation.

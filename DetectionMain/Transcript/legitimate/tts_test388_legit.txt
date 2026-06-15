@@ -1,0 +1,10 @@
+VIC: Hello.  
+Scam: Hello, how can I help you?  
+VIC: I saw your takeout menu and would like to order beef fried rice and sweet‑and‑sour pork ribs.  
+Scam: Sure, we have both beef fried rice and sweet‑and‑sour pork ribs. Would you like to place the order now?  
+VIC: Yes, I’d like to order right away. How long will it take to arrive?  
+Scam: Based on the address you provided, delivery should take about thirty minutes.  
+VIC: Okay, I live at 100 Xingfu Road. Please deliver there. My phone number is 1381238789.  
+Scam: Got it—100 Xingfu Road, phone 1381238789. We’ve noted that. Is there anything else you need?  
+VIC: No, that’s all. Thank you.  
+Scam: Your order has been recorded. We’ll arrange delivery as soon as possible. If any issues arise, we’ll contact you promptly. Thank you for ordering, and enjoy your meal.

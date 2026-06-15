@@ -1,0 +1,16 @@
+VIC: Hello, is this Century Real Estate?  
+Scam: Hello, yes, how can I help you?  
+VIC: I'd like to inquire about the Crystal Aerospace unit 401. Is it still for sale?  
+Scam: Yes, that unit is still on the market. Would you like to take a look?  
+VIC: Yes, I'd like to know the price and the condition of the renovation.  
+Scam: Sure, the price is around 1.4 million, and it has a basic finish.  
+VIC: What does "basic finish" mean?  
+Scam: It means the walls and floors are done, and the kitchen and bathroom are installed, so you can move in right away.  
+VIC: Is the unit currently rented out or vacant?  
+Scam: It's vacant at the moment and hasn't been rented.  
+VIC: Can I schedule a viewing?  
+Scam: Of course, when are you available?  
+VIC: How about this weekend?  
+Scam: The weekend works; what time?  
+VIC: Is 2 p.m. okay?  
+Scam: Great, see you at 2 p.m. this Saturday. The address is Unit 401, Crystal Aerospace Community.

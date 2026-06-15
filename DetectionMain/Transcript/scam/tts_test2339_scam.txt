@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello.
+VIC: Hello, I'm Manager Li from Rural Commercial Bank. We have a special loan product with a very low rate—just 0.2% per month. Do you have any funding needs right now?
+Scam: Oh, I don't have that need at the moment.
+VIC: That's a pity. However, if you have other needs, such as a credit card or wealth management products, we also have very favorable promotions.
+Scam: Hmm, I could look into a credit card.
+VIC: Sure, we have a credit card with no annual fee and points that can be redeemed for gifts. If you're interested, you can click the link I send you and fill out the information.
+Scam: Send the link? How do you send it?
+VIC: Yes, I'll send it right away. Please check your text messages; the link will take you directly to the application page.
+Scam: Okay, I'll take a look in a moment.

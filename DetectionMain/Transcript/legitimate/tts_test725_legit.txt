@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I was just passing by your house and noticed the door was left open. Are you home?  
+Scam: Oh, hello, Xiao Zhang. Yes, I'm home. I must have forgotten to close the door. Thanks for letting me know.  
+VIC: No problem. Are you alone at home? Do you need me to bring anything for you?  
+Scam: No, that's fine. I'll be going out soon. If you're free, how about we go grocery shopping together?  
+VIC: Sure, I was planning to buy some groceries anyway. Is there a good market near your place?  
+Scam: Yes, there's one just ahead. Turn left at the second intersection, walk about 200 meters and you'll be there. They have a wide variety of produce.  
+VIC: Great, I'll swing by and pick you up in about ten minutes.  
+Scam: Okay, take care on the way. I'll be waiting.  
+VIC: Got it, see you in a bit.  
+Scam: See you soon.

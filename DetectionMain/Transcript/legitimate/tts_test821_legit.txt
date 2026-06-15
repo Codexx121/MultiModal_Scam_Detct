@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the e-commerce platform. You have a shopping points balance that will expire at midnight tonight, and you haven’t used it yet.  
+Scam: Oh, really? I didn’t notice.  
+VIC: Yes, you’ve accumulated 268,000 points, which can be redeemed for almost $4,000 in cash.  
+Scam: Wow, that’s a lot. How do I use these points?  
+VIC: You can use them to purchase items on our platform—such as tobacco, alcohol, general merchandise, mobile phones, and digital products. I’ve already sent you a free redemption text message; just open it and check it out.  
+Scam: Okay, I’ll look at it right away.  
+VIC: Hurry up and take care of it, otherwise the points will be cleared after midnight.  
+Scam: Got it, thanks for the reminder.  
+VIC: No problem. If you have any other questions, feel free to contact me anytime. Have a pleasant shopping experience!  
+Scam: Okay, thank you. Goodbye.

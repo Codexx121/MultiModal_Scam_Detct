@@ -1,0 +1,2 @@
+VIC: Hello, I am a customer service representative from XYZ Express. Your package encountered an issue during transit and we need your assistance. To ensure your package can be delivered smoothly, please provide your contact information and ID number so we can verify the details.  
+Scam: Hi, what’s wrong with my package? Can you first give me the tracking number? I need to confirm whether it’s actually my package.

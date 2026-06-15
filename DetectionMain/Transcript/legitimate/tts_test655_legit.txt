@@ -1,0 +1,19 @@
+VIC: Hello, this is Xiao Li from the points mall customer service. We noticed that you have a substantial amount of points in your account that haven't been used. These points will expire by midnight tonight.
+
+Scam: Oh, I see. I hadn't noticed. What can I do with these points?
+
+VIC: You can redeem them for products such as electronics, home goods, or even cosmetics from well-known brands. They can also be used to offset cash.
+
+Scam: Sounds good. What do I need to do?
+
+VIC: Just log into our app, go to the points mall, select the item you want, and click redeem.
+
+Scam: Okay, I'll check it out now. By the way, this is my first time using this feature—will it be complicated?
+
+VIC: No, it's very simple. If you run into any problems during the process, feel free to contact our customer service and we'll help you out.
+
+Scam: Thank you for your help. I'll take care of it as soon as possible.
+
+VIC: You're welcome. Enjoy your redemption. If you have any questions, just let us know. Goodbye!
+
+Scam: Okay, goodbye!

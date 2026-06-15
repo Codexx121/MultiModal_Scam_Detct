@@ -1,0 +1,13 @@
+VIC: Hello, this is Manager Li from Guangshen Bank.  
+Scam: Hello, Manager Li.  
+VIC: We’ve reviewed your company’s business license and found that your electronics factory meets our bank’s criteria for small‑business loans. You could apply for a 500,000‑yuan unsecured loan—would that be useful?  
+Scam: Five hundred thousand? That’s a high amount.  
+VIC: Yes, our bank is offering this special loan for small businesses with very low interest rates, between 0.3% and 0.5%, and no collateral required.  
+Scam: Sounds good, but my cash flow is fine right now.  
+VIC: I understand. If you ever need it, I can send you a link so you can apply online—very convenient.  
+Scam: Send a link? How?  
+VIC: Just wait a moment; I’ll text you a link. Click it, fill in the details, and you can apply.  
+Scam: Okay, I’ll wait for the text.  
+VIC: When you receive it, click the link promptly. If you have any questions, feel free to contact me. I can also add you on WeChat for easier follow‑up.  
+Scam: Sure, add me on WeChat.  
+VIC: I’ll send you a WeChat request shortly. If any good investment opportunities arise, you can also reach out to me.

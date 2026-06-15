@@ -1,0 +1,9 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. We have a special loan service for premium customers—would you like to hear about it?  
+Scam: Hmm, a loan service, I'm a bit short on cash right now. What does it involve?  
+VIC: Sure, this service is unsecured, low‑interest, and fast‑disbursing, perfect for customers who need money urgently. If you're interested, you can add me on WeChat and I'll give you the details.  
+Scam: WeChat, huh? What will you send me after I add you?  
+VIC: Once you add me, I'll send you an application form. Fill it out and return it to me, and once it's approved you'll receive the loan quickly.  
+Scam: Alright, I'll give it a try. What's your WeChat ID?  
+VIC: Great, my WeChat ID is abcd123456. Add me.  
+Scam: Okay, I've added you. Wait for my message.  
+VIC: Sure, looking forward to working with you. If you have any questions, feel free to contact me.

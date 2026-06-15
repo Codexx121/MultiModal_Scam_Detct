@@ -1,0 +1,19 @@
+VIC: Hello, I am a customer service representative from the National Postal Service Center. Our records show that your package had some issues during the latest inspection, and we need you to confirm some information. Have you recently received a package?
+
+Scam: Oh, hi. I did receive a package recently, and I already signed for it. What do you mean by this issue?
+
+VIC: Thank you for your cooperation. According to our records, your package may contain items that require special handling. To protect your rights, we need you to provide some personal information so we can verify it. Could you give us your full name and phone number?
+
+Scam: That sounds a bit odd. Why do you need my full name and phone number? Is there no problem with that?
+
+VIC: I completely understand your concerns. We need to confirm that the items in the package truly belong to you, and our system requires identity verification to prevent any improper activity. Rest assured, this information is used only for this verification and will not be used for any other purpose. If you don’t mind, we can proceed immediately to avoid any unnecessary trouble.
+
+Scam: I see. But I’m still a little worried. I’ve never encountered this before. Can you tell me more specifics about the package? Like where it was sent from and what it contains?
+
+VIC: Of course, I understand your worry. According to our records, the package was sent from abroad, and the sender’s information is still being verified. It may contain items that require special handling, such as electronics or high‑value goods; the details are still being confirmed. To ensure your safety, we first need to verify your identity. Please provide your full name and phone number so we can resolve this quickly. If it’s inconvenient to give the number over the phone, we can also confirm it via email.
+
+Scam: Alright, let me think about it. Can you at least give me the exact tracking number so I can look it up myself and confirm whether there really is a problem?
+
+VIC: Sure, I understand your caution. Your tracking number is 123456789012345678. You can verify it using the package tracking feature on our official website. However, to speed up the process, we still hope you can provide some basic information so we can resolve the issue as soon as possible. Please understand that if this matter is not addressed promptly, it could lead to unnecessary complications.
+
+Scam: Okay, I’ll check that number right away. But I’m still a bit uneasy. Can you tell me what I would need to do if there really is an issue? I’m worried this might be a scam.

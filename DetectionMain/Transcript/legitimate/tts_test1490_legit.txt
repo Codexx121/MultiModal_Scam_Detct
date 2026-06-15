@@ -1,0 +1,10 @@
+VIC: Hello, I'm from the property management office. It seems there might be an electrical issue at your home. Would you like us to send someone to check it out?
+Scam: Oh, really? I have been noticing some unusual behavior with my appliances lately. Please send someone over to inspect it.
+VIC: Sure, we'll send someone within an hour. Please keep your phone on, as our maintenance technician will contact you.
+Scam: Alright, I understand. Thank you.
+VIC: You're welcome, it's our job. Is there anything else we can help you with?
+Scam: Not at the moment, but I'll reach out if I need anything.
+VIC: Sure, feel free to contact us anytime. Once the technician arrives, they'll first check the wiring to ensure there are no safety hazards.
+Scam: Alright, thank you.
+VIC: You're welcome. If you have any questions, feel free to call our service hotline anytime.
+Scam: Alright, I will. Goodbye.

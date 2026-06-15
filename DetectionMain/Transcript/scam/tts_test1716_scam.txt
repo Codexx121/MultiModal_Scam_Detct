@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Li?
+Scam: Hmm, yes, who are you?
+VIC: I’m a customer service representative from Happy Express. You have a package that was returned because the address was incomplete, and we need you to confirm it.
+Scam: Really? What should I do then?
+VIC: Don’t worry. We have a solution, but first you need to download our latest tracking app so you can check the package status anytime.
+Scam: Download the app? Okay, how do I do that?
+VIC: Just click this link and you can download it directly.
+Scam: Alright, I’ll give it a try.
+VIC: Great. After downloading, please register and log in, then contact our online support. We’ll help you resolve the issue.
+Scam: Okay, I’ll do that right away.

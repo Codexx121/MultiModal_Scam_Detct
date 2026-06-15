@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, I'm looking to buy a house recently, and I saw online that you have a house for sale, is that right?
+Scam: Yes, we do have a house on the market. Are you interested?
+VIC: I'm quite interested and would like to know the details and price.
+Scam: The house is in the city center, 120 square meters, three bedrooms and two living rooms, fully renovated, priced at 6,500 per square meter.
+VIC: Sounds good. What are the surrounding amenities like?
+Scam: There’s a large shopping mall, a hospital, schools nearby, and convenient transportation—everything you need for daily life.
+VIC: Can I schedule a time to view the property?
+Scam: Of course, just let me know when you’re available and we’ll arrange a viewing.
+VIC: Is this weekend okay?
+Scam: This weekend works. What time suits you?
+VIC: Around 3 p.m., maybe.
+Scam: Great, let’s meet this Saturday at 3 p.m. – see you then.

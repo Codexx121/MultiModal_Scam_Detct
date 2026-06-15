@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to learn about your car rental services, particularly regarding vehicle models and pricing.
+Scam: Sure, we have a variety of models to choose from, such as economy, comfort, and luxury. If you could let me know your specific needs, like the number of rental days and the purpose, I can give you a more accurate quote.
+VIC: I'm planning to rent for a week, mainly for a family trip.
+Scam: I see. For a family trip, I'd recommend our comfort model — it's spacious and comfortable. The weekly rental price is 2,400 yuan, which includes basic insurance.
+VIC: That price sounds reasonable. Do I pick up and return the car at the same location?
+Scam: Yes, both pickup and return are at our downtown branch. If you need a different location, we can also offer a door-to-door service, though there may be an additional fee.
+VIC: Then I'll go to your downtown branch. Also, do I need to make a reservation in advance?
+Scam: I'd recommend booking in advance to ensure vehicle availability. You can do it on our official website or call our customer service hotline directly.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center. The product you purchased on our platform has a quality issue, and we need to process a refund for you. Are you available to take a call now?  
+Scam: Sure, go ahead. What's the problem?  
+VIC: To process your refund, we need you to download a dedicated refund app. This ensures the safety of your funds. Can you download it now?  
+Scam: Download an app? That doesn't sound good; I'm worried it might not be safe.  
+VIC: Rest assured, this app is our company's official software and is very secure. You can download it and try it out; if you encounter any issues, you can contact us at any time.  
+Scam: Alright, I'll give it a try.  
+VIC: Okay, after you download it, please open the app and enter the verification code 123456, and we can process your refund.  
+Scam: Okay, I'll try it.  
+VIC: If you encounter any problems during the process, feel free to contact our customer service, and we will resolve it for you.  
+Scam: Thank you, I will.

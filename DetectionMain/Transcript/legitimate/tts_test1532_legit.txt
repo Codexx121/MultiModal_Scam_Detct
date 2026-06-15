@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Ming. I'm right outside your shop.
+Scam: Oh, hello Xiao Ming. I'm a bit busy at the moment. Wait just a moment, I'll be right over.
+VIC: Okay, please hurry up. I'll be waiting for you at the entrance.
+Scam: Alright, I'm coming right now.
+VIC: By the way, I brought the computer that needs fixing. Take a look and see how serious the problem is.
+Scam: No problem. I'll take a look at it in a bit and give you a rough estimate.
+VIC: Sounds good. I'll wait for you then. Oh, and by the way, how long does it usually take to fix a computer here?
+Scam: Generally, if it's a minor issue, we can fix it the same day. If it's a motherboard issue or requires replacing parts, it might take a few days.
+VIC: That's good to hear. I really need my computer these days, so I hope it won't take too long.
+Scam: Don't worry, I'll take care of it as quickly as I can. See you in a bit.

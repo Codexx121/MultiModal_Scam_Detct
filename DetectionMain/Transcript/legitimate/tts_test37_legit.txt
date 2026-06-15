@@ -1,0 +1,12 @@
+VIC: Hello, this is customer service from Food at Home. You previously placed a takeout order on our platform, and I’d like to confirm the status of your order.  
+Scam: Hi, are you from Food at Home?  
+VIC: Yes, I’m from Food at Home. You placed an order yesterday; the order number is 20230412.  
+Scam: Oh, I remember now. I think I haven’t paid for that order yet.  
+VIC: That’s correct; your order hasn’t been paid for yet. Would you like me to cancel it?  
+Scam: No, no, I’ll pay right now.  
+VIC: Okay, once you’ve paid, we’ll arrange delivery for you as soon as possible.  
+Scam: Thank you. By the way, how long does delivery from that restaurant usually take?  
+VIC: Typically, from the time you place the order to delivery takes about 30 to 45 minutes, though the exact time may vary depending on the volume of orders.  
+Scam: Got it, thanks for your help.  
+VIC: You’re welcome. If you have any other questions, feel free to contact our customer service. Have a pleasant meal, goodbye.  
+Scam: Thank you, goodbye.

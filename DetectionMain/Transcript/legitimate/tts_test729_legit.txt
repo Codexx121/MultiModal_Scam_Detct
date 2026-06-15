@@ -1,0 +1,11 @@
+VIC: Hello?
+Scam: Hello, I'm looking for Xiao Zhang.
+VIC: Xiao Zhang? He just went out. Is there something you need?
+Scam: Oh, it's this: I called him yesterday to arrange a meeting today, but he hasn't replied. I wanted to confirm if he still remembers.
+VIC: Yeah, he should remember. He said he'll be back this afternoon. What time will you come?
+Scam: I'll be there around three o'clock. Is that okay?
+VIC: Three works. He should be back by then. Just come over.
+Scam: Okay, is the address still the same place as last time?
+VIC: Yes, same address as before. You know the way, right?
+Scam: I know, I know. Thanks, see you then.
+VIC: See you then, take care on the way.

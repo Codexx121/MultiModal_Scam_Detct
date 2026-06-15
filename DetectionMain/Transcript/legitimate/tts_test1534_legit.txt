@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming's mother. Xiao Ming didn't go to school today. Do you know where he is?
+Scam: Hello, Auntie. Xiao Ming came to school this morning, but he said he wasn't feeling well and went home.
+VIC: Oh, I see. Did he mention what was wrong?
+Scam: He said his stomach was a bit sore. I told him to go to the school clinic, but he insisted on going home to rest.
+VIC: Okay, thank you for your help. I understand. I'll give him a call to check on him.
+Scam: You're welcome, Auntie. If Xiao Ming needs any help, he can come to me anytime.
+VIC: Okay, thank you so much. One more thing, does Xiao Ming have any homework today?
+Scam: Yes, there's a math worksheet and a reading assignment for Chinese class. But the teacher said if he's not feeling well, he can hand it in a bit later.
+VIC: That's great. We'll keep an eye on Xiao Ming's condition. Thank you again. Goodbye.
+Scam: Okay, Auntie. I hope Xiao Ming feels better soon. Goodbye.

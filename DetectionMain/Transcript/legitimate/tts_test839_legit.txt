@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative. The item you purchased on our platform has been shipped. I just wanted to confirm whether you have received it.  
+Scam: Hello, I haven’t received it yet. Could you check the shipping information?  
+VIC: Sure, let me look it up for you. Please hold on a moment.  
+Scam: Okay, thank you.  
+VIC: I’ve found it. Your package arrived at the logistics center in your city yesterday and is expected to be delivered to you either today or tomorrow.  
+Scam: That’s great, thanks for your help.  
+VIC: You’re welcome. If you have any other questions, feel free to contact us at any time.  
+Scam: Okay, I understand. Thank you.  
+VIC: By the way, we’re running a promotion right now where you can redeem points for useful items. Are you interested in learning more?  
+Scam: Points redemption sounds good. Could you give me a brief overview?

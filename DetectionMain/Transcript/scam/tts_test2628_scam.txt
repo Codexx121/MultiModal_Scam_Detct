@@ -1,0 +1,10 @@
+VIC: Hello, this is Zhang Hua, a client manager from the Agricultural Bank. I have a special loan service for business owners. Would you be interested in learning more?  
+Scam: Oh, a loan service. I’m currently in a decent financial position, but you can give me a brief overview?  
+VIC: Of course. This loan is unsecured, has a low interest rate, and the approval process is fast—perfect for working‑capital needs. All you need to do is provide some basic information, and we can start the application.  
+Scam: Sounds good. What do I need to do?  
+VIC: Just click the link I’ll send you, fill out a few details, and our system will automatically review your application. Once approved, I’ll contact you for the next steps.  
+Scam: Okay, I’ll give it a try. Is the link safe?  
+VIC: Absolutely safe. It’s the official link from the Agricultural Bank, so you can fill it out with confidence.  
+Scam: Alright, I trust you. I’ll fill it out right away.  
+VIC: Great! If you have any questions, feel free to reach out. My number is 400-123-345.  
+Scam: Got it, thank you for your help.

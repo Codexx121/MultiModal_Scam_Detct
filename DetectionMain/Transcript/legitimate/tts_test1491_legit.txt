@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hi
+VIC: Are you waiting at the subway station?
+Scam: Yes, I'm waiting for you at Exit 3.
+VIC: Alright, I'm driving to pick you up. Do you see a black sedan?
+Scam: I see it. Is it the one parked in front of the police booth?
+VIC: Yes, that's the one. Can you come over now?
+Scam: Sure, I'm heading over right now.
+VIC: Great, I'll be waiting here for you.
+Scam: Thanks, see you in a bit.

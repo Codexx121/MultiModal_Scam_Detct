@@ -1,0 +1,10 @@
+VIC: Hello, this is Customer Service at China Sea Bank. I'm customer service specialist Xiao Zhang.  
+Scam: Hi, what's going on?  
+VIC: We noticed that you recently applied for a loan with our bank, but the final approval step hasn't been completed yet.  
+Scam: Oh, really? Why haven't I received any notification?  
+VIC: It might have been flagged as spam. To speed up the approval process, I suggest you download our official app so you can complete the verification online.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe. Our app is officially certified and very secure. Just search for “China Sea Bank” in your phone’s app store to download it.  
+Scam: Okay, I'll give it a try. What do I do after downloading?  
+VIC: After downloading, just register and log in, then follow the prompts to complete identity verification and loan approval. If you have any questions, feel free to contact our customer service at any time.  
+Scam: Thanks for your help.

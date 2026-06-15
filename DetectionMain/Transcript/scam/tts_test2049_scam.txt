@@ -1,0 +1,10 @@
+VIC: Hello, this is the Shunxin Express Customer Service Center. I'm customer service specialist Xiao Zhang.  
+Scam: Hi, what can I do for you?  
+VIC: We’ve discovered that one of your packages was unfortunately lost during transit. We sincerely apologize.  
+Scam: Oh? What should I do?  
+VIC: Please don’t worry. To compensate for your loss, we will refund your shipping fee and additionally give you a gift worth 100 yuan.  
+Scam: How do I proceed?  
+VIC: Click the link in the text message we sent you, follow the instructions to fill in the required information, and we’ll process your refund and gift within three business days.  
+Scam: Okay, I’ll wait a moment and check the text.  
+VIC: Sure. To speed up the process, you can add our customer service WeChat first; the account is in the text message. If you have any questions, feel free to contact me directly.  
+Scam: Got it. I’ll check the text and add WeChat, then get in touch.

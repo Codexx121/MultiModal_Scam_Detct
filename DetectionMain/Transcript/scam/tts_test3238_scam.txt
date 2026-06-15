@@ -1,0 +1,15 @@
+VIC: Hello, I'm Manager Li, a client manager at Bank of Communications.  
+Scam: Hello, Manager Li.  
+VIC: We noticed you've been looking for loan opportunities recently. We have a product that's perfect for you—no collateral, low interest, fast disbursement.  
+Scam: Really? I do need some cash flow right now.  
+VIC: Yes, this product is ideal for small and medium-sized business owners. You can start by downloading our app, registering, and filling in some basic information.  
+Scam: Okay, downloading the app sounds good.  
+VIC: Thank you for your cooperation. After downloading, you can view detailed loan product information in the app, and you can contact me anytime if you have questions.  
+Scam: Alright, I'll download it as soon as possible.  
+VIC: Also, to speed up the approval process, you need to pay a small service fee first.  
+Scam: Service fee? How much is it?  
+VIC: Only 500 yuan; this will ensure your application gets priority handling.  
+Scam: Okay, how should I pay?  
+VIC: You can pay directly through our app, or I can send you a payment link.  
+Scam: Then please send me the payment link.  
+VIC: Sure, I'll send it right away. Once the payment is successful, we'll start processing your application immediately.

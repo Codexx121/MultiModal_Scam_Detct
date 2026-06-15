@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. Are you Boss Li?  
+Scam: Hello, I am. What can I do for you?  
+VIC: Boss Li, I'm Xiao Zhang, working at an investment firm. We have a very attractive investment opportunity with a high return rate, and I'd like to know if you're interested.  
+Scam: An investment opportunity? What is it exactly?  
+VIC: It's a project in an emerging industry with great prospects. Many of our clients have already earned high returns through it. If you're interested, I can send you a link with detailed information.  
+Scam: Send a link? Sure, go ahead.  
+VIC: Okay, just a moment, I'll send it now. Click the link, download our app, and after registering you can view the details.  
+Scam: Alright, I'll wait.  
+VIC: Boss Li, the link has been sent. Please click it, download our app, and after registering you can see the detailed investment project.  
+Scam: Got it, I'll check it out right away. Thanks.

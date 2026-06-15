@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhang?  
+Scam: Yes, who am I speaking with?  
+VIC: I'm Li Hua, a client manager at Huatai Bank. We noticed you’ve been having some difficulty with credit‑card repayments lately, so I’m calling to learn more about your situation.  
+Scam: Oh, really? I have been a bit short on cash recently.  
+VIC: We have a low‑interest loan product specifically for premium customers that can help you with short‑term cash flow.  
+Scam: That sounds good, but I’m not very familiar with loans.  
+VIC: No problem, I can give you a detailed explanation. To make it easier, I’ll add you on WeChat and send you the product information so you can review it.  
+Scam: Sure, you can add me. What’s your WeChat ID?  
+VIC: My WeChat ID is 13712345678. Once you add me, I’ll send the materials, and you can contact me anytime with questions.  
+Scam: Okay, I’ve added you.

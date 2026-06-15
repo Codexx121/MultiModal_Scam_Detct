@@ -1,0 +1,11 @@
+VIC: Hello, I am a customer service representative from SF Express. We have a package for you, but due to some special circumstances, you need to pay a small handling fee to complete the delivery. Please provide your contact information and the tracking number so we can verify the details.
+
+Scam: Hi, I did recently order some items online, so it might be one of those packages. I don’t remember the tracking number, can you tell me roughly when it was shipped?
+
+VIC: Of course. That package was shipped about a week ago and should be from your online purchase. For your safety, I need your name and phone number so I can further verify the package information.
+
+Scam: Okay, my name is Li Ming, and my phone number is 13812345678. Please check it for me.
+
+VIC: Alright, I will look up the relevant information on my end first. If further confirmation is needed, I will contact you as soon as possible. Thank you for your cooperation, and have a pleasant day. Goodbye.
+
+Scam: Okay, thank you for your help. Goodbye.

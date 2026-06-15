@@ -1,0 +1,12 @@
+VIC: Hello, this is Alibaba AliExpress Customer Service Center, I'm customer service representative Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: You previously purchased an item on our platform, but there was an issue with the logistics, and we need to process a refund for you.  
+Scam: Oh, really? How do I apply for the refund?  
+VIC: To make it easier, you need to download our dedicated app first, then follow the prompts.  
+Scam: Okay, I'll download the app.  
+VIC: After downloading, enter the verification code 1666 and click confirm.  
+Scam: Got it, I've entered it.  
+VIC: Great, next you need to provide your bank card number and verification code, and we will transfer the refund directly to your card.  
+Scam: Sure, my bank card number is 12345, and the verification code is 1234.  
+VIC: Thank you for your cooperation. The refund will be credited within an hour. If you have any issues, feel free to contact me.  
+Scam: Okay, thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, this is customer service from the food court. You previously booked dinner with us, and I'd like to confirm your reservation details.  
+Scam: Hi, I'm the person who booked dinner. Did I book for 6 p.m. tonight?  
+VIC: Yes, you booked a table for 6 p.m. Do you have any special requests, such as a window seat or a child’s chair?  
+Scam: A window seat would be best; the kids like to look at the scenery outside.  
+VIC: Alright, I'll arrange a window seat for you. Also, we have a promotion—customers who book dinner can enjoy a 10% discount. Would you like to take advantage of it?  
+Scam: That’s great, it’s a good way to save a bit of money.  
+VIC: No problem. When you arrive, just let us know you have a reservation, and we’ll have everything ready for you.  
+Scam: Okay, thanks for your help. See you then.  
+VIC: You're welcome. We look forward to your visit and wish you a pleasant day.  
+Scam: Same to you. Goodbye.

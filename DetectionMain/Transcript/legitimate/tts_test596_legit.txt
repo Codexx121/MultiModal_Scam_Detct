@@ -1,0 +1,9 @@
+VIC: Hello, this is customer service from the delivery company. Your package has arrived at a nearby pickup point. When would be convenient for you to collect it?
+Scam: Hello, I'm at home but need to go out for a while. Could I pick it up around 4 p.m. in the afternoon?
+VIC: That's fine. We have staff on duty at 4 p.m., so just come by then. Would you like me to hold it for you until tomorrow?
+Scam: If possible, it'd be better to keep it until tomorrow morning. I'll come early then.
+VIC: Sure, no problem. We'll hold it until tomorrow morning. Please remember to bring your ID so we can verify your information.
+Scam: Okay, thank you. I'll bring it tomorrow.
+VIC: You're welcome. If you have any other questions, feel free to contact us. Have a great day.
+Scam: Thanks, you all work hard too. Goodbye!
+VIC: Goodbye!

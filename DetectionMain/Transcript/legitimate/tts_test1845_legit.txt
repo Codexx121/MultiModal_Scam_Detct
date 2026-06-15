@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, I'd like to ask if you have that new model of sports shoes?
+Scam: Hello, we do have the new sports shoes. Which model are you interested in?
+VIC: The blue one that’s been trending online.
+Scam: We have the blue model in stock, though the size range might not be complete. Would you like to come take a look?
+VIC: Sure, I'm at a mall near you. How long will it take to get there?
+Scam: If you're coming from the mall, it should be about ten minutes. I'll wait for you at the entrance.
+VIC: Okay, I'll head over right now, thanks.
+Scam: You're welcome, see you soon.

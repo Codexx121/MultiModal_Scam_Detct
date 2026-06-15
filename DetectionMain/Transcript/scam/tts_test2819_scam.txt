@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li from Huaxin Technology. Our company specializes in consulting and sales of the latest tech products.  
+Scam: Hello, how can I help you?  
+VIC: We've just launched a very popular smart wristband. It not only monitors your health but also offers many other useful features.  
+Scam: Sounds good, but I already have one.  
+VIC: This wristband has a special feature: it connects to a dedicated app that helps you manage your health data better and lets you join our health challenge events to win prizes.  
+Scam: Really? How can I take part?  
+VIC: It's simple—just click the link I send you, download our app, register, and purchase the wristband, and you can start enjoying our services.  
+Scam: Okay, I'll think about it.  
+VIC: Great, I'll send you the link right away. Once you receive it, be sure to check it promptly. If you have any questions, feel free to contact me.  
+Scam: Sure, thanks.

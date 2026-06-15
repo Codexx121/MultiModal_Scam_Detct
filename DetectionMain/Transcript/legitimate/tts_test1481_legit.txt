@@ -1,0 +1,15 @@
+VIC: Hello
+Scam: Hi, hello
+VIC: Are you Xiao Li?
+Scam: Yes, are you Xiao Wang?
+VIC: Yes, I'm Xiao Wang. Are you free tonight?
+Scam: I'm free, what's up?
+VIC: I'd like to treat you to dinner to celebrate the successful completion of our project.
+Scam: Sure, that's very kind of you. Where shall we go?
+VIC: Do you have any preference? Sichuan cuisine or Cantonese cuisine?
+Scam: Either is fine, let's go for Sichuan food then, I haven't had anything spicy in a long time.
+VIC: Then let's go to Old Sichuan, the food there is really good.
+Scam: Okay, what time shall we go?
+VIC: How about six thirty?
+Scam: Six thirty works perfectly, see you there then.
+VIC: See you there, see you later.

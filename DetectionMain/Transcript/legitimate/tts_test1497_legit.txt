@@ -1,0 +1,13 @@
+VIC: Hello, hi.
+Scam: Hello, hi.
+VIC: Is this Li Ming?
+Scam: Yes, who's calling?
+VIC: I'm a customer service representative from the residential property management office. I'd like to inform you that there will be maintenance work on the water, electricity, and internet in the community tomorrow. There may be brief power and water outages, so please make preparations in advance.
+Scam: Oh, okay, thanks for letting me know. How long will the outage last?
+VIC: Probably from 9 a.m. to 3 p.m., but we'll try to finish as early as possible.
+Scam: I need to work from home tomorrow. What should I do?
+VIC: I'm really sorry, but there's nothing we can do about that. If you have urgent work, I'd suggest heading to a nearby café or somewhere with power in advance.
+Scam: Alright, I'll think about it. Thanks for the suggestion.
+VIC: You're welcome. If you have any other questions, feel free to contact the property management office. We'll do our best to help.
+Scam: Okay, thanks again. Goodbye.
+VIC: Goodbye.

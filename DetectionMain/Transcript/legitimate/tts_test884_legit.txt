@@ -1,0 +1,10 @@
+VIC: Hello, I'm at Xinjiekou. Where are you?  
+Scam: I just got off the subway. Which exit are you at?  
+VIC: I'm at Exit 3. When you come out, you'll see a big billboard; turn left and you'll be there.  
+Scam: Okay, I'll be there shortly.  
+VIC: Come out first, I'll wait for you over here.  
+Scam: Sure, I'll be out in about five minutes.  
+VIC: Great, send me a message when you get out; I'll be waiting.  
+Scam: Got it.  
+VIC: By the way, remember to bring an umbrella; it might rain today.  
+Scam: Okay, noted. Thanks for the reminder.

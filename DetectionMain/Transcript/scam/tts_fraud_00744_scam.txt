@@ -1,0 +1,11 @@
+VIC: Hello, this is the XX Bank Customer Service Center, I'm customer service representative Xiao Li. We have detected unusual activity on your account, and to protect your funds we need you to cooperate with us for verification. Are you available now?
+
+Scam: Hello, Xiao Li. I did receive some messages saying there’s something wrong with my account. But I haven’t used online banking much lately, so I’m not sure what’s going on. Can you tell me exactly what’s happening? I’m a bit worried.
+
+VIC: According to our system, there were multiple login attempts on your account early this morning, and several suspicious transfer transactions. To prevent further loss, we need to place a protective freeze on your account immediately. Please provide the mobile number linked to your account so we can proceed with the next steps.
+
+Scam: Hold on, I need to think about it. That phone number is the one I usually use, but you saying you’ll freeze the account makes me uneasy. Are you really from XX Bank? I remember banks always verify customer information first when they call. Can you at least tell me my account name and recent transaction details?
+
+VIC: I completely understand your concerns. To confirm your identity, we can start with a few simple questions. Could you tell me the name under which the account was opened and the amount of the most recent transaction? That will allow us to verify you and resolve the issue quickly. Rest assured, this is very urgent and we need to act fast to protect your funds.
+
+Scam: I get what you’re saying, but I also need to protect my own information. I need to verify these things first. Could you send me a text message, or should I go directly to a bank branch? That would feel safer to me.

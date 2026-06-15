@@ -1,0 +1,2 @@
+VIC: Hello, this is the bank's security department. We've detected suspicious activity on your account and need to verify your identity immediately to ensure the safety of your funds. Are you able to cooperate with us for identity verification right now?  
+Scam: Hi, I haven't really used my bank account lately, so if there truly is suspicious activity, that's concerning. What information do you need from me?

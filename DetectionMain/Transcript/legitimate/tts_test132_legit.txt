@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'm a customer service representative from a food delivery platform. I noticed that you recently ordered food on our platform, and I'd like to know about your experience.
+Scam: The experience is okay, but sometimes the delivery takes a bit long.
+VIC: Thank you very much for your feedback. We will work on improving delivery efficiency. Do you have any favorite dishes or restaurant recommendations?
+Scam: I prefer Sichuan cuisine, especially Mapo tofu, which tastes really good.
+VIC: Sichuan cuisine is indeed great. We have a few restaurants on our platform that do Sichuan food really well. You can try them next time.
+Scam: Okay, thanks for the suggestion.
+VIC: You're welcome. If you have any other questions or suggestions, feel free to contact us anytime.
+Scam: Okay, thank you.

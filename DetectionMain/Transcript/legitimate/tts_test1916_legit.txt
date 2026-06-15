@@ -1,0 +1,12 @@
+VIC: Hello there
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have any new phone models.
+Scam: Yes, we just received a fresh batch of phones with a lot of styles. Which one are you interested in?
+VIC: Do you have that popular Xingchen phone?
+Scam: Yes, we have the Xingchen phone in stock. What details would you like to know?
+VIC: I want to know its price and approximate battery life.
+Scam: The Xingchen phone costs 3,500 yuan. Its battery life is strong—it can last about two days on a full charge, which is very convenient.
+VIC: Do you give any freebies when buying a phone at your store?
+Scam: Yes, when you purchase a phone we include a case, a screen protector, and a three‑month extended warranty.
+VIC: Okay, I'll stop by this weekend to take a look. Thanks.
+Scam: You're welcome. We're open on weekends, so feel free to come by anytime. Goodbye!

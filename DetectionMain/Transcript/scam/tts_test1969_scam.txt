@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from Industrial and Commercial Bank of China. Have you received any text messages from our bank recently?  
+Scam: Text messages? I don't remember. Is something wrong?  
+VIC: We have detected potentially abnormal activity on your account. To protect your account security, we need you to cooperate with a simple security verification.  
+Scam: Really? What should I do?  
+VIC: Just click the link in the text message and fill out some information. That will ensure your account stays safe.  
+Scam: Okay, let me look for the message. Found it, I’ll click the link right away.  
+VIC: Great! After you fill out the information, remember to call back and let me know. We’ll take care of it from here.  
+Scam: Sure, I’ll fill it out immediately.  
+VIC: Thank you for your cooperation. If you encounter any problems while filling out the form, feel free to contact me at any time.  
+Scam: Okay, I understand. Thanks.

@@ -1,0 +1,15 @@
+VIC: Hello, this is Xiao Li, a customer service representative from the platform.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that you recently purchased an item on our site, but unfortunately it was lost in transit.  
+Scam: Really? What should we do?  
+VIC: Don't worry, to compensate you we can offer a fast refund service. Just click the link we send you, fill in the required information, and you'll receive the refund immediately.  
+Scam: Okay, what do I need to do?  
+VIC: Just click the link and follow the prompts to enter your bank account details, and we'll process your refund right away.  
+Scam: A link? Alright, I'll check it in a moment.  
+VIC: The link has been sent to your phone; please look for it. Also, to ensure the transaction is secure, we need you to provide the verification code we sent you so we can confirm your identity.  
+Scam: The verification code was sent to me too?  
+VIC: Yes, the code has also been sent to your phone; please check your messages.  
+Scam: Got it, I received it— the code is 123456.  
+VIC: Thank you for your cooperation; we’ll process your refund immediately. Is there anything else I can help you with?  
+Scam: No, that's all, thank you.  
+VIC: You're welcome. Have a great day, goodbye.

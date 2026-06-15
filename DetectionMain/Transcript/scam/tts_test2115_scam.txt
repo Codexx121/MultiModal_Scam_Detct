@@ -1,0 +1,10 @@
+VIC: Hello, this is the Ping An Bank Credit Card Center.  
+Scam: Hi, what's going on?  
+VIC: We've noticed that your credit card usage has been very active recently. To thank you for your support, we've prepared a small gift for you. You just need to click the link to claim it.  
+Scam: Really? How do I claim it?  
+VIC: Yes, just click this link, enter your credit card number and verification code, and you can receive it.  
+Scam: Got it, I'll try it right away.  
+VIC: Okay, good luck. If you have any questions, feel free to contact us.  
+Scam: Okay, thank you.  
+VIC: You're welcome. Thanks again for your support, have a great day.  
+Scam: Thank you, goodbye.

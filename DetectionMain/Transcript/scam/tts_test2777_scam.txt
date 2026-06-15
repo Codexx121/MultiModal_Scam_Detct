@@ -1,0 +1,10 @@
+VIC: Hello, hello, this is Xiao Li, a loan officer from CITIC Bank. You’re Mr. Zhang, right?  
+Scam: Hello, I’m Mr. Zhang. What can I do for you?  
+VIC: Mr. Zhang, we’ve launched a special loan product with a low interest rate, fast disbursement, and no collateral—perfect for small‑to‑medium business owners like you.  
+Scam: Oh, really? I actually need some working capital right now. Could you give me more details?  
+VIC: Of course, Mr. Zhang. To better understand your needs, I’ll need some basic information, such as your ID number and bank card number.  
+Scam: Okay, how should I provide that to you?  
+VIC: Mr. Zhang, you can scan the QR code I’ll send you and fill in the required details; our system will process it immediately.  
+Scam: A QR code? How do I get it?  
+VIC: Mr. Zhang, please hold on a moment. I’ll send you a link via SMS, and once you click it you’ll see the QR code.  
+Scam: Alright, I’ll check it in a bit.

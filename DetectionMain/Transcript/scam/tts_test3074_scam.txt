@@ -1,0 +1,10 @@
+VIC: Hello, this is a client manager from Shenzhen Rural Commercial Bank. We noticed that your company account has some funding needs, and we can offer you an unsecured corporate line of credit. Are you interested in learning more?  
+Scam: Hello, I'm Mr. Li. We do have a funding need recently. Could you give me more details?  
+VIC: Of course, Mr. Li. This time we can provide a line of credit up to one million, and the process is very simple. You only need to provide some basic company information, and we can quickly review and disburse the funds.  
+Scam: Sounds good. What do I need to do?  
+VIC: First, you need to click the link we sent you, fill in some basic information, and then our customer service will contact you for further confirmation.  
+Scam: Okay, I’ll take a look. But is the link safe?  
+VIC: Absolutely safe, Mr. Li. We are a legitimate bank, and the link is to our official website. You can click it with confidence.  
+Scam: Then I’ll give it a try.  
+VIC: Great, Mr. Li. The link will be sent to your phone shortly; please watch for it. Our customer service will also contact you within an hour, and you can ask any questions directly.  
+Scam: Okay, thank you for your help.

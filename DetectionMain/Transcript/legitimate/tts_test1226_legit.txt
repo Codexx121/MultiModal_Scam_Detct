@@ -1,0 +1,10 @@
+VIC: Hello, I'd like to inquire about your haircut services.
+Scam: Hello, I'm happy to help you. We offer a variety of haircut services here. What specifically would you like to know?
+VIC: I'd like to know the price and time for a regular haircut.
+Scam: A regular haircut costs sixty yuan and takes about thirty minutes.
+VIC: If I'd like to make an appointment, how should I go about it?
+Scam: You can simply let me know a time that works for you, and I'll arrange the appointment for you.
+VIC: Then I'm planning to come by at 3:30 PM the day after tomorrow. Would that work?
+Scam: 3:30 PM the day after tomorrow works. I'll reserve that time slot for you. May I have your name and contact number?
+VIC: My name is Zhang Ming, and my phone number is 13800138000.
+Scam: Alright, Mr. Zhang Ming, your appointment has been confirmed. We'll be expecting you at 3:30 PM the day after tomorrow.

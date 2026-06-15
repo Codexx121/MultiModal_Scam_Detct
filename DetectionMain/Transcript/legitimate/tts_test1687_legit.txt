@@ -1,0 +1,10 @@
+VIC: Hello, are you home?
+Scam: Yeah, what's up?
+VIC: I just arrived at the entrance of your neighborhood. The package you ordered has arrived.
+Scam: Okay, I'll come down to get it right away.
+VIC: Alright, I'll wait for you at the gate.
+Scam: Hold on, I'll grab a mask and head down.
+VIC: Mm, the weather forecast says it might rain today. Remember to bring an umbrella.
+Scam: Got it, thanks for the reminder.
+VIC: No problem. Come down quickly then.
+Scam: Okay, I'll be right there.

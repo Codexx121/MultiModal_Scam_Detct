@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Wang. I'd like to reach Xiao Li.  
+Scam: Hello, Xiao Wang. I'm a friend of Xiao Li; he's out right now. Is there something you need?  
+VIC: Oh, could you let him know we have a meeting in the company conference room tomorrow at 10 a.m.? Please don't forget.  
+Scam: Sure, I'll tell him. Around what time will he be back?  
+VIC: He said he might not be back until about 2 p.m. Do you have his phone number? I can text him directly.  
+Scam: I do. His number is 000‑0000‑0000.  
+VIC: Great, thanks. I'll send him a message as a reminder.  
+Scam: You're welcome. Go ahead, and let me know if you need anything else.  
+VIC: Okay, goodbye, thanks a lot.  
+Scam: Goodbye, take care on the road.

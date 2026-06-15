@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello, how can I help you?  
+VIC: I saw a rice cooker on your website and would like to know more about it.  
+Scam: Sure, this rice cooker has multiple functions such as cooking rice, making porridge, steaming vegetables, etc., and it's very easy to operate.  
+VIC: How much does this rice cooker cost?  
+Scam: The price is 398 yuan.  
+VIC: Is there any discount for members?  
+Scam: Yes, members get a 5% discount and can also redeem gifts with points.  
+VIC: How do I purchase it?  
+Scam: You can place an order on our website or buy it directly at our physical store; we offer various payment methods.  
+VIC: Okay, thank you for your help. I’ll think about it.  
+Scam: You're welcome. If you have any other questions, feel free to ask. Have a great day!

@@ -1,0 +1,10 @@
+VIC: Hello, my name is Li Hua. I'd like to ask about your computer assembly service.
+Scam: Hello, Li Hua. I'm Customer Service Representative Wang. Our computer assembly service is currently running a promotional offer. What specific information would you like to know?
+VIC: I need a new computer recently, and I saw some recommended configurations on your website. Could you give me more details?
+Scam: Of course. The configuration we recommend features an i7 processor, 16GB of RAM, a 512GB solid-state drive, and an NVIDIA GTX 1660 Super graphics card. It's great for gaming and professional software.
+VIC: That sounds good. What about the price?
+Scam: The promotional price for this configuration is 6,800 yuan. If you place an order now, you can also enjoy an additional 5% discount.
+VIC: Okay, I'll think about it. Also, do you offer on-site installation service?
+Scam: We do offer on-site installation. The service fee is 100 yuan, but if you purchase a computer from us, this service is free of charge.
+VIC: That's great. I've decided to place an order. When can you deliver it?
+Scam: Typically, we complete assembly and ship within 3 to 5 business days after the order is placed. If you choose express delivery, it usually takes 2 to 3 days to arrive. If you opt for on-site installation, we can schedule a convenient time for you.

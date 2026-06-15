@@ -1,0 +1,9 @@
+VIC: Hello, this is Xiao Wang from the courier customer service center. One of your packages was unfortunately lost during transit, and we are processing compensation. May I explain the situation to you?  
+Scam: Sure, go ahead. What happened?  
+VIC: We found that your package was lost in transit. To compensate you, we need you to complete a refund process. You only need to provide your bank card number and verification code, and we can transfer the compensation directly to your account.  
+Scam: How can you prove that you’re a legitimate courier company?  
+VIC: You can check our official website or call the official customer service line to verify. We are a legitimate courier company and there is no risk at all.  
+Scam: Alright, what should I do?  
+VIC: You can click the link in the text message we sent you, follow the prompts on the page, and enter your bank card number and verification code. We will process it as soon as possible.  
+Scam: Okay, I’ll do it right away. Thank you.  
+VIC: You’re welcome. If you have any questions, feel free to contact me. We hope you’re satisfied.

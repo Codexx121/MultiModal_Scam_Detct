@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: I've been thinking about buying a new phone recently. Do you have any recommendations?
+Scam: What do you mainly use your phone for? For example, gaming, watching videos, or work?
+VIC: Mainly watching videos and occasionally playing games. I'd like one with good battery life.
+Scam: Then you might want to consider this brand's flagship model. It has a large battery capacity and excellent screen display quality.
+VIC: What's the approximate price of this phone?
+Scam: This phone is currently on promotion for 3,500 yuan, and it comes with a free pair of earphones.
+VIC: That sounds good, but I'm out of town right now. Can you ship it to me?
+Scam: Of course. We offer nationwide shipping, delivered to your door free of charge.
+VIC: Then I'll place an order. How is your after-sales service?
+Scam: Our after-sales service is excellent, with nationwide warranty coverage. You can contact us anytime if you have any issues.
+VIC: Alright, thanks for the recommendation. I'll go ahead and place my order.
+Scam: You're welcome. If you have any other questions, feel free to contact me anytime. Happy shopping!

@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Ming. I recently bought a phone from your store and have a question I'd like to ask.
+Scam: Hello, Xiao Ming. I'm customer service rep Xiao Zhang. Feel free to tell me what the issue is.
+VIC: The thing is, the phone sometimes restarts on its own. I'm not sure if it's a quality issue.
+Scam: In that case, you could first check whether it's caused by a software conflict or a system update.
+VIC: I've already checked — both the software and the system are up to date, but the problem still happens.
+Scam: In that case, you can bring the phone to our store and we'll help you check the hardware.
+VIC: Sure, so where exactly is your store located?
+Scam: Our store is on the third floor of Starlight Plaza in the city center, near the elevators.
+VIC: Starlight Plaza — I know the place. Would it be okay if I come by tomorrow morning?
+Scam: Of course. Tomorrow morning from nine to twelve, we'll have staff available.

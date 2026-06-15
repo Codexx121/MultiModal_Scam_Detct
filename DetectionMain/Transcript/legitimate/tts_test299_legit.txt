@@ -1,0 +1,13 @@
+VIC: Hello, is this Wang Qiang?  
+Scam: Yes, this is me. Hello, who are you?  
+VIC: I'm Xiao Li. A few days ago you inquired about a smart wristband on our website. Would you like to learn more?  
+Scam: Oh, right, that wristband. I'm pretty interested. Do you have any in stock?  
+VIC: Yes, we have it in our warehouse. You can either come by the store to see it in person, or I can ship it to you.  
+Scam: If I ship it, how long will it take?  
+VIC: Typically, after placing an order it takes two to three days to arrive, depending on the logistics.  
+Scam: Are there any discounts on the price?  
+VIC: We’re currently running a promotion. You can get 10% off on this wristband and we’ll also include a protective case for free.  
+Scam: Sounds good. I’ll go ahead and buy one. Do you accept online payment?  
+VIC: Yes, you can complete the payment through our official website or app—it's very convenient.  
+Scam: Great, I’ll place the order shortly. Thanks for your help.  
+VIC: You’re welcome. If you have any questions, feel free to contact us anytime. Happy shopping!

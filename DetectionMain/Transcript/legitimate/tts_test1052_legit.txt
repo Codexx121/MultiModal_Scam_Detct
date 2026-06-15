@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. Do you offer on-site computer repair services?
+Scam: Hello, Xiao Li, we do offer on-site service. Would you like to schedule an appointment?
+VIC: Sure. My computer at home suddenly won't turn on today. Could you come this afternoon?
+Scam: That works. We have availability this afternoon. What time would be convenient for you?
+VIC: Would around three o'clock work?
+Scam: Three o'clock is fine. We'll be there on time. Is there anything you need to prepare in advance?
+VIC: The computer just won't turn on. It was working fine before, and I haven't touched anything inside.
+Scam: Understood. We'll bring all the necessary tools and take a look at what the issue is. If any parts need to be replaced, we'll discuss it with you on site after confirming.
+VIC: Great, thank you. I'll be waiting for you then.
+Scam: You're welcome. Feel free to contact us if you have any questions. We'll be there on time. Goodbye.

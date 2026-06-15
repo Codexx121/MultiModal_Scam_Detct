@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?
+Scam: Hello, yes, this is Li Hua. Who is this?
+VIC: Hi, I'm Xiao Wang from the Tmall customer service center. We noticed that a recent purchase you made on our platform may have an issue, and we need your help to resolve it.
+Scam: Oh, really? What should I do?
+VIC: We have already applied for a full refund on your behalf, but we need you to complete a simple verification step.
+Scam: Okay, what do I need to do?
+VIC: Just click the link we sent you in the text message and enter the verification code as prompted.
+Scam: Alright, I'll check the message later.
+VIC: The text should already have been sent. If you have any questions, feel free to contact me at 13512345678.
+Scam: Okay, thanks.

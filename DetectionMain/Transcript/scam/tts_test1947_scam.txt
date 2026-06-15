@@ -1,0 +1,10 @@
+VIC: Hello, this is Tianan Express customer service. I'm Xiao Zhang.  
+Scam: Hi, what's going on?  
+VIC: Well, we discovered that your package was unfortunately lost during transit. The company has decided to offer you a full refund.  
+Scam: Oh, really? How will the compensation be processed?  
+VIC: To ensure the compensation reaches you smoothly, you need to first download our official app, then enter your bank card information. We will transfer the compensation directly to you through the app.  
+Scam: Okay, how do I download the app?  
+VIC: You can scan the QR code I send you, or simply click this link. That will let you download it quickly.  
+Scam: Alright, I'll download it right away.  
+VIC: Once downloaded, just follow the prompts. If you have any questions, feel free to contact me anytime.  
+Scam: Thank you, I'll take care of it as soon as possible.

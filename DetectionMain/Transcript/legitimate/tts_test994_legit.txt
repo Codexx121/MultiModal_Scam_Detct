@@ -1,0 +1,12 @@
+VIC: Hello, is this Xiao Wang?  
+Scam: Hello, I am Xiao Wang. Who am I speaking to?  
+VIC: I'm Xiao Li. How have you been lately?  
+Scam: Not bad, just a bit busy with work. How about you?  
+VIC: Same here. I'm preparing to move soon, so I'm a bit flustered.  
+Scam: Ah, moving is indeed a hassle. Do you need any help?  
+VIC: Thanks. If it's convenient, could you come over this weekend to help me pack?  
+Scam: No problem, I'm free this weekend. What time works for you?  
+VIC: How about 3 p.m.?  
+Scam: Okay, I'll be there at 3 p.m. Don't forget to have some water and snacks ready.  
+VIC: Haha, don't worry, I'll have everything prepared. See you then!  
+Scam: See you then, and good luck with the move!

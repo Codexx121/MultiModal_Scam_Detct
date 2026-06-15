@@ -1,0 +1,17 @@
+VIC: Hello, I am a customer service representative from SF Express. We have one of your packages here, and during customs clearance we discovered some issues that require you to pay a small customs fee in order to continue delivery. Would it be convenient for you to handle this?
+
+Scam: Oh, really? I did recently purchase some items, so that might be it. How much do I need to pay?
+
+VIC: The fee is 150 yuan, a small customs handling charge. If you can pay it as soon as possible, we can ensure your package is delivered promptly. You can pay via Alipay or WeChat Pay, which is very convenient.
+
+Scam: Okay, so how do I pay? Can you tell me the exact steps?
+
+VIC: Please open Alipay or WeChat, scan the QR code I provide here, and the payment will be completed. After you pay, please tell me the transaction number and I will immediately arrange the delivery of your package.
+
+Scam: Oh, okay. Let me look for it on my phone… (searching the phone)… found it. Where is that QR code?
+
+VIC: Hold on, I will send it to you right now. (sends a fake QR code) Please complete the payment as soon as possible, and after you pay, be sure to give me the transaction number so I can ensure your package clears customs smoothly.
+
+Scam: Okay, I’ll scan and pay now. Wait, how much do I need to enter?
+
+VIC: Sorry, the QR code I sent earlier might have had a problem. Please wait while I resend a new one. My system is a bit slow, maybe a network issue. Please be patient; once I sort it out, I will contact you immediately.

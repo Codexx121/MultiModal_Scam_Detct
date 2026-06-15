@@ -1,0 +1,5 @@
+VIC: Hello, this is Li Hua from the bank's customer service. Your account just had an unusual transaction. To confirm your account's security, could you please provide your card number and ID number so we can verify it?
+
+Scam: Oh, really? I just received a text message on my phone saying there was an anomaly with my account. I need to confirm it quickly. Li Hua, could you give me a phone number so I can call back to verify? I'm worried that giving information directly here might not be safe.
+
+VIC: I understand your concerns, but for your financial safety we usually handle things immediately after confirming your identity. You can tell me the content of the text you received, and I can verify it quickly. If that's inconvenient, I can record your situation and report it, but that may delay the processing time.

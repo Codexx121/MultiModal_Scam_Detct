@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I saw your rental listing on the local life website, right?
+Scam: Yes, yes, that's right. How can I help you?
+VIC: I'd like to learn more about the details of this place, like the rent, and whether it's one month's deposit with three months' rent upfront, or one month's deposit with one month's rent?
+Scam: This place is one month's deposit with one month's rent. The rent is 1,500 yuan per month, including utilities.
+VIC: Sounds good. I might be living with two friends. Is that okay?
+Scam: Of course. This four-bedroom, two-bathroom layout is perfect for three or four people.
+VIC: I'll come by to take a look in a bit. Are you available?
+Scam: I'll be here from 2 PM to 6 PM today. You can come anytime.
+VIC: Okay, I'll probably arrive around 3 PM. What's the address?
+Scam: The address is Room 1203, Unit 1, Building 3, Xingfu Residential Community. Call me when you arrive, and I'll come down to meet you.

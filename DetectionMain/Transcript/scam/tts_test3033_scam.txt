@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager at Bank of China.  
+Scam: Hi, how can I help you?  
+VIC: We’ve just launched a special investment product with very high returns and very low risk. Would you like to learn more?  
+Scam: Sounds good. What’s it about?  
+VIC: This product is a joint venture with a well‑known investment firm, tailored for our clients. It offers an annualized return of up to 10%, and the investment period is flexible—you can choose three months, six months, or one year.  
+Scam: 10%? That’s a huge return. Is it real?  
+VIC: Absolutely. Many clients have already purchased it and are very satisfied. To ensure your funds are safe, we recommend downloading our official app, where you can easily view the product details and make a purchase.  
+Scam: Download the app? Is that safe?  
+VIC: Very safe. Our app is officially certified, so you can download it with confidence. Plus, there’s a new‑user gift pack that includes extra coupons and rewards.  
+Scam: Alright, I’ll give it a try.

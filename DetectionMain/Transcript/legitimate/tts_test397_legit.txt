@@ -1,0 +1,14 @@
+VIC: Hello  
+Scam: Hey, hello  
+VIC: I just saw on your store’s website that you’re selling a new model of headphones, is that right?  
+Scam: Yes, we’ve just added several new headphones. Which one are you interested in?  
+VIC: I saw a blue one that sounds good. Is this model waterproof?  
+Scam: The blue headphones are indeed waterproof; they meet the IPX7 rating, so you can wear them while sweating during exercise or in light rain without any problem.  
+VIC: That’s great, I need a waterproof pair. How’s the sound quality?  
+Scam: In terms of sound, these headphones use the latest audio technology and support high‑definition audio, delivering an excellent experience whether you’re listening to music or watching movies.  
+VIC: Sounds really good. How much does it cost?  
+Scam: The price is 399 yuan. We’re currently running a promotion, so you can enjoy a 10% discount on the purchase.  
+VIC: Then I’ll go ahead and buy one. Do you support online payment?  
+Scam: Of course, you can place and pay for your order directly through our official website or mobile app.  
+VIC: Okay, I’ll order it right now. Thanks for your help.  
+Scam: You’re welcome. If you encounter any issues during the purchase, feel free to contact our customer service. Happy shopping, goodbye.

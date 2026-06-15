@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Zhao?
+Scam: Yes, hello.
+VIC: Mr. Zhao, this is Xiao Zhang from SuDai Finance. We have a very good loan product here—high limits, low interest rates, quick approval. I was wondering if you have any recent funding needs?
+Scam: I do have a bit of a need for cash lately.
+VIC: Great! I can help you get started. First, download our app, register, and fill in the required information. We'll review it as soon as possible.
+Scam: Okay, I'll download it right away.
+VIC: Excellent. When you register, remember to enter the referral code ABCD1234 to receive an extra discount.
+Scam: Got it.
+VIC: Once your application is approved, if you have any questions, feel free to contact me directly. My WeChat is zhangxiaokefu—always happy to help.
+Scam: Thank you for your help.

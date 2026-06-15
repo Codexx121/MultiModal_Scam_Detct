@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Wei, a client manager from Agricultural Bank. May I speak with Mr. Zhang?  
+Scam: Yes, that's me. What can I do for you?  
+VIC: Mr. Zhang, our bank has just launched a low‑interest loan product for customers with stable income, with a monthly rate as low as 0.5%. Would you be interested in learning more?  
+Scam: Oh, I have enough cash on hand right now, so I don’t need a loan at the moment.  
+VIC: Mr. Zhang, opportunities like this don’t come around often. Could you leave a phone number or add me on WeChat so I can contact you whenever you need? I’m here to serve you.  
+Scam: Alright, send me your WeChat business card and I’ll get in touch if I need anything.  
+VIC: Sure, Mr. Zhang, I’ll send you my WeChat card right away. Also, we have a promotion where new users receive a red‑packet upon registration—a ¥100 bonus instantly. Are you interested in joining?  
+Scam: Sounds good. How do I take part?  
+VIC: Just scan the QR code I’ll send you on WeChat, download our app, and register. You’ll get the red‑packet immediately.  
+Scam: Okay, I’ll give it a try.

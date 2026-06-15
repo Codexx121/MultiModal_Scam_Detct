@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Do you still have any vacancies?
+Scam: Hello Xiao Li, I'm customer service Xiao Zhang. We have several different service options— which one would you like to learn about?
+VIC: I'd like to know about your fitness classes; I'm looking to start working out soon.
+Scam: Sure, our fitness classes are very popular, with yoga, Pilates, aerobics, and more. Which one interests you most?
+VIC: I'm pretty interested in yoga. Could you tell me more about the yoga classes?
+Scam: Of course. Our yoga classes start at 7 p.m. on Monday, Wednesday, and Friday, lasting about an hour each session. They’re suitable for all ages and can help relax the mind and body while improving flexibility and balance.
+VIC: Sounds good. How do I sign up?
+Scam: You can register directly at our front desk or make an online reservation through our website. If you decide to sign up now, I can reserve a spot for you.
+VIC: I'd like to visit your place first to see the environment and try a class.
+Scam: Great choice. Give us a call before you come so we can make sure someone is ready to welcome you. We look forward to your visit!

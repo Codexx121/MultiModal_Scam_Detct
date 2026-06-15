@@ -1,0 +1,10 @@
+VIC: Hello, this is Li Wenbo, a customer service representative from Huaxia Bank.  
+Scam: Hello, what can I do for you?  
+VIC: We found that you previously applied for a loan with us. We now have a new loan product with a very low interest rate—would you be interested in learning more?  
+Scam: Oh, I don't have any immediate funding needs.  
+VIC: That's fine. I also have good news: our bank is partnering with a well-known investment platform that offers a high‑yield investment product—safe, reliable, and with stable returns.  
+Scam: That sounds good. Can I get more information?  
+VIC: Of course. To make it easier for you, you can click this link to download our partner platform’s app, which contains detailed descriptions of many investment projects.  
+Scam: Okay, I'll give it a try.  
+VIC: Great! After you download it, if you have any questions, feel free to contact me directly. My phone number is 13800138000.  
+Scam: Thank you.

@@ -1,0 +1,10 @@
+VIC: Hello, may I speak with Miss Li?  
+Scam: Yes, who is this?  
+VIC: I'm Xiao Zhang from the Personal Loans Department of Industrial and Commercial Bank of China. We’ve just launched a low‑interest loan product that’s perfect for your needs.  
+Scam: Oh, I don’t need a loan right now.  
+VIC: I understand your concern, but this product offers a very favorable rate, quick approval, and a high limit. You might want to consider it—maybe you’ll need it in the future.  
+Scam: How can I learn more about it?  
+VIC: You can click the link I sent you, download our app, and after registering you’ll see all the details.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, if you have any questions after downloading, feel free to contact me. My phone number is 13800138000.  
+Scam: Thank you, I’ll get in touch.

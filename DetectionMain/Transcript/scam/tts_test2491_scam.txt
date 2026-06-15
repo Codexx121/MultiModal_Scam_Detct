@@ -1,0 +1,12 @@
+VIC: Hello, is this Mr. Wang?
+Scam: Yes, who are you?
+VIC: I’m Manager Li from Huitong Bank, specializing in financial services for high‑net‑worth clients.
+Scam: Oh? What’s this about?
+VIC: We’ve noticed your transaction volume is very high and would like to know if you’re looking to expand your investments or take out a loan.
+Scam: A loan, actually I’m a bit interested right now.
+VIC: Great! We have a special loan program—no collateral, fast approval, and a low interest rate.
+Scam: Sounds good. How do I apply?
+VIC: Just download our bank’s official app, fill in some basic information, upload a photo of your ID, and we’ll assign a specialist to follow up.
+Scam: The official app? When can I download it?
+VIC: You can download it directly from this link I’ll send you.
+Scam: Okay, I’ll try it right away.

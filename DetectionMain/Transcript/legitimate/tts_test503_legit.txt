@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to ask if you have seafood fried rice.
+Scam: Yes, we do. Our seafood fried rice is very popular and includes fresh shrimp, squid, and scallops.
+VIC: Sounds good. How much does it cost?
+Scam: The seafood fried rice is 30 yuan per serving.
+VIC: Okay, I'd like to reserve a spot. When can I come?
+Scam: What time are you planning to come? Our peak hours are from 6 p.m. to 9 p.m., so there might be a wait.
+VIC: I'm thinking around 7 p.m. Do I need to book in advance?
+Scam: We recommend booking ahead to guarantee a table. I can reserve a table for two, is that okay?
+VIC: Yes, please reserve a table for two, thank you.
+Scam: You're welcome, the reservation is confirmed. Please arrive ten minutes early to avoid missing your table. Enjoy your meal!

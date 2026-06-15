@@ -1,0 +1,10 @@
+VIC: Hello, I've been waiting for you at the train station exit for a long time now.
+Scam: Hello, sorry about that, there's some traffic on the road. I'm almost there. Wait for me a little longer.
+VIC: Okay, okay, hurry up and get here. I'm waiting for you over here.
+Scam: I see you. You're standing under the streetlight on the right side of the exit, right?
+VIC: Yes, this is the spot. I see you now. Come this way.
+Scam: Alright, I'm almost there. Just wait a moment.
+VIC: Okay, hurry up. It's a bit cold here.
+Scam: Got it, I'll try to get there as fast as I can.
+VIC: Okay, thank you. Be careful on the road.
+Scam: Alright, see you in a bit.

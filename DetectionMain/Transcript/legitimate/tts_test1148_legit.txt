@@ -1,0 +1,10 @@
+VIC: Hello?
+Scam: Hello, how can I help you?
+VIC: This is Xiao Li. Is this the Hongshunda Auto Repair Shop?
+Scam: Yes, that's right. How can I help you?
+VIC: My car has been having some starting issues recently, and I'd like to bring it in for an inspection.
+Scam: Sure, can you come by now? We'll take a look and see what the issue is.
+VIC: I can come now. Do I need to bring anything?
+Scam: No need, just drive the car over.
+VIC: Alright, I'll be there in about twenty minutes.
+Scam: Sounds good, we'll be waiting for you. Drive safely on the way.

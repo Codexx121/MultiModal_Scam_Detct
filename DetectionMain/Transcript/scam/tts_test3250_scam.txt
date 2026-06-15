@@ -1,0 +1,11 @@
+VIC: Hello, this is the customer manager from Guangfa Bank, Manager Li speaking.  
+Scam: Hi, how did you get my phone number?  
+VIC: Our bank has been updating customer information and we noticed you have a loan need, so I called you.  
+Scam: Oh, I do have a bit of cash flow trouble lately.  
+VIC: Great, we’re currently offering a low‑interest loan product with a monthly rate of only 5%, which is perfect for you.  
+Scam: Sounds good, how do I apply?  
+VIC: It’s very simple—you just need to download our official app, fill in some basic information, and you can apply.  
+Scam: Download the app? Where do I get it?  
+VIC: You can click the link I sent you to download our official app directly.  
+Scam: Okay, I’ll give it a try.  
+VIC: Sure, if you have any questions, feel free to contact me anytime. Manager Li.

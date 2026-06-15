@@ -1,0 +1,10 @@
+VIC: Hello, I'm Li Qiang, a loan officer from Agricultural Bank.  
+Scam: Hello, are you from Agricultural Bank?  
+VIC: Yes, we have a very favorable corporate loan program. I wonder if your company has any financing needs?  
+Scam: We do, but how does it work?  
+VIC: It's very simple. You just need to download our dedicated app, register, and follow the prompts to apply.  
+Scam: An app? Where can I download it?  
+VIC: Just click this link; we've prepared it for you. After installing, there will be a detailed user guide.  
+Scam: A link? Is it safe?  
+VIC: Absolutely safe. We're a legitimate bank, no problem. Download it with confidence; once installed, one of our specialists will guide you through the process.  
+Scam: Okay, I'll give it a try.

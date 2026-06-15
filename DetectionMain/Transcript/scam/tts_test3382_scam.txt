@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from the Tianhe branch of the Agricultural Bank. The loan you applied for with us has been approved, and we need to confirm your information now.  
+Scam: Oh, really? That's great, I do need some funds for a cash flow issue.  
+VIC: Yes, we can offer you a 500,000 yuan owner’s loan. All you need to do is provide some basic information.  
+Scam: What do I need to do?  
+VIC: First, you need to click this link and fill out some basic details. Then we will assign a specialist to review your application.  
+Scam: Okay, I’ll click the link right away.  
+VIC: Thank you for your cooperation. If you encounter any problems, feel free to contact me directly. My phone number is 4001234567.  
+Scam: Got it, I’ll keep that in mind. One more question: what is the interest rate on this loan?  
+VIC: Our rate is very favorable—currently 3% annualized—and we also offer several repayment options for you to choose from.  
+Scam: Sounds good, I’ll fill out the information now.

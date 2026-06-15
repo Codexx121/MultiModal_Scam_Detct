@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, who are you looking for?
+VIC: I'm looking for Li Ming. Is he at home?
+Scam: Oh, you're his friend, right? He's just left. Is there anything I can pass on for you?
+VIC: That's a coincidence—I actually have a gathering I want to invite him to. If he comes back, could you ask him to call me back?
+Scam: Sure, no problem. I'll make sure he calls you back. What's your phone number, so I can write it down?
+VIC: Okay, my number is 138000138000.
+Scam: Got it. I'll have Li Ming contact you as soon as he returns.
+VIC: Thanks, sorry for the trouble.
+Scam: You're welcome, that's what I'm here for. Anything else I can help with?
+VIC: No, thanks. Goodbye.
+Scam: Goodbye, and I hope Li Ming can join your gathering.

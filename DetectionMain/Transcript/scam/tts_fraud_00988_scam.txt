@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. We have detected unusual activity on your account and need to perform a security verification. Please provide your ID number and bank card number so we can process this for you.  
+Scam: Hello, Xiao Li. I’m a doctor and I often deal with personal information protection issues. Why do you need me to provide my ID number and bank card number? This information is very sensitive, and I need to verify your identity first.

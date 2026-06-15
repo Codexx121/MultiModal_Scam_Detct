@@ -1,0 +1,10 @@
+VIC: Hello, I just booked a massage service on your website and would like to confirm the time.  
+Scam: Hello, I’m a customer service representative. What time did you book?  
+VIC: I booked for tomorrow from 3 p.m. to 5 p.m. Could you confirm that?  
+Scam: Sure, let me check. Did you book a single or a double massage?  
+VIC: It’s a single massage.  
+Scam: I’ve found it. Your single massage from 3 p.m. to 5 p.m. tomorrow has been successfully booked. Our masseur will arrive on time.  
+VIC: Great, thanks. By the way, is there anything I need to prepare in advance?  
+Scam: No special preparation is needed. Just keep your phone available at the scheduled time; our masseur will contact you beforehand.  
+VIC: Okay, thanks for your help.  
+Scam: You’re welcome. If you have any questions, feel free to contact us. Have a pleasant day.

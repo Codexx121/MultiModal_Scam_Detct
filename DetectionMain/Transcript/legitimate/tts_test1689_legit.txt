@@ -1,0 +1,14 @@
+VIC: Hello?
+Scam: Hello, hi.
+VIC: Hi, I'm Xiao Li. I'd like to inquire about your haircut appointment service.
+Scam: Hi, Xiao Li. I'm customer service rep Xiao Zhang. Of course! What time would you like to book?
+VIC: I'd like to book this weekend. Is Saturday at 9 AM available?
+Scam: Let me check. Yes, Saturday at 9 AM is available. We still have openings at that time.
+VIC: That's great. How early should I arrive?
+Scam: We suggest arriving 15 minutes early, so you'll have time to settle in and get ready.
+VIC: Okay, I've noted that. Do you have any special services or recommended stylists?
+Scam: We have a senior stylist, Xiao Wang. He's very skilled and highly recommended by many customers. You can choose him, but you'll need to book in advance.
+VIC: Sounds good. I'll book with Teacher Wang, then.
+Scam: Alright, I've booked you with Teacher Wang for Saturday at 9 AM. See you then!
+VIC: Thanks, see you then. Goodbye!
+Scam: You're welcome, goodbye!

@@ -1,0 +1,5 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. We have found a potential security issue with your account and need your cooperation to verify your identity to ensure the safety of your funds. Is it convenient for you right now?  
+Scam: Oh, hello. I’m available now. Is there a problem with my account? What do I need to do?  
+VIC: Thank you for your cooperation. To ensure the security of your account, we need to verify some information. Please provide your name, ID card number, and the mobile number registered with the bank. We will verify it in the background.  
+Scam: Okay, I understand. My name is Zhang Hua, my ID card number is 123456789012345678, and the mobile number registered with the bank is 13800138000. Is that okay?  
+VIC: Thank you for your cooperation. We have recorded your information and a specialist will contact you shortly for further processing. If you have any questions, you can call our official customer service hotline at any time. Have a pleasant day!

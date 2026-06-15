@@ -1,0 +1,10 @@
+VIC: Hello, I'm the plumber. I've arrived at the entrance of your community.  
+Scam: Hello, you're here. I'm upstairs right now; just wait a moment, I'll come down to meet you.  
+VIC: Okay, please come down quickly; I'll wait here.  
+Scam: Sure, I'm heading down now. Call me when you see me.  
+VIC: Got it, I'll call you as soon as I see you. What's your phone number? I’ll write it down.  
+Scam: Sure, write this down: 137-0000-0000.  
+VIC: 137-0000-0000, got it. I'll call you when I see you.  
+Scam: Okay, just wait a moment, I'm coming down.  
+VIC: Alright, I'll wait here.  
+Scam: See you in a bit.

@@ -1,0 +1,6 @@
+VIC: Hello, this is the customer service center of XX Bank. I am customer service representative Xiao Li. We have detected abnormal activity on your account. Have you recently used your bank card for a large transaction?  
+Scam: Huh? Abnormal activity? I haven't used my bank card recently. Is something wrong?  
+VIC: We apologize for the inconvenience. According to the system, your account had a transfer of 50,000 yuan overseas last night. We need to verify your identity immediately to ensure account security. Could you please provide your name and ID number now?  
+Scam: Oh, I see. Then I need to cooperate quickly. My name is Zhang Wei, and my ID number is 310110198801010012. What is going on? I've been staying at home, I haven't left the country at all.  
+VIC: Thank you very much for your cooperation. We have confirmed your identity. A dedicated security department will contact you shortly to handle this matter. Please keep your phone line open; we will resolve this issue as soon as possible. Goodbye.  
+Scam: Okay, thank you for your help. I hope the problem can be resolved soon.

@@ -1,0 +1,12 @@
+VIC: Hello, is this the Volkswagen Service Center?
+Scam: Hello, yes. How can I help you?
+VIC: I recently saw that you have a promotion going on, and I'd like to know more details.
+Scam: Of course. Our current promotion includes cash discounts on selected models, as well as complimentary maintenance services.
+VIC: Which specific models are included?
+Scam: Mainly the Volkswagen Polo, Jetta, and Passat.
+VIC: Oh, I'm quite interested in the Jetta. Could you tell me more about the promotional offer for the Jetta?
+Scam: For the Jetta, you can currently enjoy a cash discount of 10,000 yuan, along with three complimentary basic maintenance services.
+VIC: That sounds good. Can I schedule a test drive?
+Scam: Of course. Let me know a time that works for you, and I can arrange a test drive.
+VIC: Would Saturday at 3 PM work?
+Scam: Saturday at 3 PM works perfectly. See you here then.

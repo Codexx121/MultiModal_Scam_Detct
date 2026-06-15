@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to inquire about the new phones in your store.  
+Scam: Hello, pleased to assist you. Which model are you interested in?  
+VIC: The latest one—I’ve heard it has great performance.  
+Scam: You’re probably referring to our flagship model. It’s indeed packed with high-end specs and powerful performance.  
+VIC: I’ve taken a look, but I have some questions about the price.  
+Scam: The list price is 5,999 yuan. We’re currently running a promotion that gives you a 300‑yuan discount.  
+VIC: So the final price would be 5,699 yuan?  
+Scam: That’s correct. If you place an order now, you’ll also receive a small gift.  
+VIC: Sounds good. Do I need to decide right away?  
+Scam: No rush. You can think it over. The promotion runs until this weekend. Whenever you’re ready, just let us know.

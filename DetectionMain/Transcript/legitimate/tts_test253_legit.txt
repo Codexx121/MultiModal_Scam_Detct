@@ -1,0 +1,14 @@
+VIC: Hello
+Scam: Hello, how can I help you?
+VIC: The electric kettle I bought from your store yesterday has a problem today.
+Scam: Oh dear, I'm really sorry to hear that. What exactly is the issue?
+VIC: It heats up very slowly, and it feels like there's a slight electric leak.
+Scam: In that case, don't worry—we can inspect it first, and if it turns out to be a quality defect, we’ll replace it for you.
+VIC: Okay, how should I send the kettle back to you?
+Scam: You can bring it directly to our store, or if that's inconvenient, we can arrange for someone to pick it up.
+VIC: I’m free this afternoon. Will anyone be at the store then?
+Scam: Yes, we’re open from 9 a.m. to 6 p.m., so coming in the afternoon is fine.
+VIC: Great, I’ll come by around three o’clock this afternoon.
+Scam: Alright, three o’clock—we’ll be waiting. If you have any other questions, feel free to call me.
+VIC: Will do, thanks, goodbye.
+Scam: You’re welcome, goodbye.

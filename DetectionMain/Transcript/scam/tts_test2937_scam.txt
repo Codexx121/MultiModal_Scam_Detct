@@ -1,0 +1,13 @@
+VIC: Hello, this is a customer service representative from Beijing Financial Consulting Services. My name is Li Ming. May I ask if you are Mr. Zhao?  
+Scam: Yes, I am. What can I help you with?  
+VIC: Mr. Zhao, we have noticed that your credit record is excellent, so we would like to recommend a no‑collateral, low‑interest loan service specifically for you. Are you interested in learning more?  
+Scam: A loan? I’m doing fine for now, but I’m willing to listen. What’s special about your loan?  
+VIC: Our loan product has a fast approval process—apply and receive funds on the same day. The interest rate is very favorable, and you only need to provide some basic information to quickly obtain a credit limit.  
+Scam: Sounds good. How do I apply?  
+VIC: It’s very simple. Just download our official app, follow the prompts, submit the required documents, and we’ll have a dedicated agent handle your application.  
+Scam: Download an app? What’s the name of your app?  
+VIC: Our app is called “Financial Quick Loan.” You can find it in your phone’s app store, or I can send you a download link that you can click to install directly.  
+Scam: Okay, can you send me the link?  
+VIC: Of course. To ensure your information is secure, I’ll send the download link via text message to your phone. Please keep an eye out.  
+Scam: Alright, I’ll wait for the text.  
+VIC: The text has already been sent. Please check your messages. If you have any questions, feel free to call our customer service hotline. Thank you for your trust, and have a pleasant day!

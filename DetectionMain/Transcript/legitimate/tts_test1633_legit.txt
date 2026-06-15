@@ -1,0 +1,13 @@
+VIC: Hello, this is Huahua Housekeeping Services. How can I help you?
+Scam: Hello, I'd like to book a home cleaning service. Do you offer this kind of service?
+VIC: Yes, we do. We have professional housekeeping staff who can provide comprehensive home cleaning services. What's the approximate size of your home?
+Scam: My home is about 120 square meters.
+VIC: Alright, for 120 square meters, we recommend booking a half-day service, which costs 300 yuan. Does that sound good to you?
+Scam: That price is acceptable. When can you arrange for the service to come to my home?
+VIC: We have availability every day this week. You can choose a time that's convenient for you.
+Scam: Then I'll choose this Saturday morning.
+VIC: Alright, Saturday morning is noted. The service staff will arrive between 9 and 10 in the morning. Please be home and wait at that time.
+Scam: Alright, I understand. Thank you.
+VIC: You're welcome. Is there anything else you'd like to inquire about?
+Scam: Nothing for now. If I have any questions, I'll contact you again. Goodbye.
+VIC: Alright. We look forward to serving you again. Goodbye.

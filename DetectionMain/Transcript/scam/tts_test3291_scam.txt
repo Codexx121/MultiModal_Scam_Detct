@@ -1,0 +1,11 @@
+VIC: Hello
+Scam: Hello
+VIC: Hi, are you Xiao Wang? I'm a customer service manager in the credit department of Construction Bank, and I have a particularly good loan product I'd like to introduce to you.
+Scam: Hello, a loan product?
+VIC: Yes, the loan product we're launching this time has a very favorable interest rate, simple procedures, and fast approval. If you have a funding need, you might consider it.
+Scam: Sounds good, but I still have some concerns about loans.
+VIC: I understand your concerns, but this product is indeed well suited for short‑term cash flow. You can first download our bank's official app, which contains a lot of detailed information; after you read it, you'll feel more confident.
+Scam: Download the app?
+VIC: Right, after downloading the app you can apply for the loan directly on it—it's very convenient. If you have any questions, you can also contact our customer service through the app, and they'll answer you.
+Scam: I'll give it a try, thank you.
+VIC: You're welcome, wish you a smooth application. If you have any issues, feel free to contact me; my phone number is 13812345678.

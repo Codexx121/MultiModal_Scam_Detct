@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiao Li from the Credit Center of China Construction Bank. According to our system's assessment, you qualify for a personal consumer loan of 300,000 yuan with a very favorable interest rate. Do you have any funding needs at the moment?  
+Scam: Hello, I have sufficient funds right now and don’t need a loan.  
+VIC: Understood. If you need one in the future, feel free to contact me. It’s a great opportunity, and you might also consider investing or expanding your business.  
+Scam: Hmm, thanks for the suggestion, I’ll think about it.  
+VIC: Great, and another good news: we’ve just launched a wealth‑management app specifically for small and medium enterprises, with a very high and safe return rate. Are you interested in learning more?  
+Scam: Sounds good, I’d like to learn more.  
+VIC: Excellent, just scan this QR code, download our app, and after registering you can view the details.  
+Scam: Okay, I’ll give it a try.  
+VIC: Very good. If you have any questions, feel free to contact me. Wish you successful investments and abundant profits!  
+Scam: Thanks, I’ll keep that in mind. Goodbye.  
+VIC: Goodbye, and best wishes.

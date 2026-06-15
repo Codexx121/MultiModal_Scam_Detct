@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I just placed a food delivery order, why hasn't it arrived yet?
+Scam: Which platform did you order from, and what's the order number? I can look it up for you.
+VIC: I ordered on the big delivery platform, the order number is 1234567.
+Scam: Okay, let me check. The restaurant might be a bit slow with preparation, and the delivery driver is on the way. It should take about another twenty minutes.
+VIC: Twenty minutes is a bit long—could it be traffic congestion?
+Scam: That's possible, especially at this time of day when there are more cars on the road. You could do something else for now and check the delivery status later.
+VIC: Alright, I'll check back later. What should I do if there are still issues?
+Scam: You can contact me anytime, and I'll help coordinate a solution. We'll do our best to resolve any problems you have.

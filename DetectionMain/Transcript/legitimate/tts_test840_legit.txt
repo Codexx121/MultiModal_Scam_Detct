@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Zhang. I bought something on your platform recently, but I still haven't received it.  
+Scam: Hello, Xiao Zhang, I'm customer service Xiao Li. Your purchased item is in delivery and should arrive within three to five business days under normal circumstances.  
+VIC: Can I return that electronic product I bought last time?  
+Scam: If your order is an unopened item purchased within seven days, you can apply for a no‑reason return or exchange. Just log into your account, go to the order details page, and click “Apply for Return.”  
+VIC: Okay, I'll try that. By the way, what's your after‑sales service phone number?  
+Scam: Our customer service hotline is 400‑123‑345; you can call this number with any questions.  
+VIC: If I run into a problem, should I contact your customer service directly or deal with the delivery person?  
+Scam: We recommend you contact our customer service directly; we’ll coordinate a solution for you. If it’s a delivery issue, we’ll also get in touch with the courier on your behalf.  
+VIC: Got it, thanks for your help, Xiao Li.  
+Scam: You're welcome, Xiao Zhang. If you have any other questions, feel free to reach out. Have a great day.

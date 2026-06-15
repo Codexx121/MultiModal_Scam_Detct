@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. A friend recommended your barber shop, and I'd like to book a haircut for tomorrow afternoon.  
+Scam: Hi, Xiao Zhang. I'm a customer service representative here, pleased to assist you. What time would be convenient for you?  
+VIC: I'm free around 3 p.m. in the afternoon. Do you have any openings then?  
+Scam: We do have a slot at 3 p.m. You’re all set. Would you like me to confirm the appointment?  
+VIC: Yes, please. My hair is a bit long, so it might take a bit more time. Is that okay?  
+Scam: No problem. We usually schedule the haircut based on each client’s needs, so you don’t have to worry about timing.  
+VIC: Great, thanks for your help.  
+Scam: You’re welcome. The appointment is now confirmed for 3 p.m. tomorrow. If anything changes, just let us know in advance.  
+VIC: Will do. Thank you again, goodbye.  
+Scam: Goodbye, have a nice day.

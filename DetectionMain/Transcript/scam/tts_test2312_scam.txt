@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, you there?
+VIC: Hello, I'm a customer service representative from Industrial and Commercial Bank of China. The loan application you submitted with us has been approved and is ready for disbursement.
+Scam: Really? That's great; I do need some cash flow right now.
+VIC: Yes, but to ensure security we need you to pay a deposit first, which will be refunded after the loan is issued.
+Scam: A deposit? How much?
+VIC: Only 3,000 yuan. This is to guarantee the loan's safety and will be fully refunded once the loan is disbursed.
+Scam: Okay, how do I pay?
+VIC: You can scan the QR code I send you to make the payment. Once the payment is successful, we will immediately process the loan.
+Scam: Okay, I'll pay right away.

@@ -1,0 +1,10 @@
+VIC: Hello, are you a recent buyer on Taobao?
+Scam: Yes, I did buy a piece of clothing a few days ago.
+VIC: I’m a customer‑service representative from the Taobao platform. We’ve noticed an issue with your order and need your cooperation to resolve it.
+Scam: What’s the problem?
+VIC: Our system experienced a glitch that caused your order status to display incorrectly. We need you to scan a QR code so we can investigate further.
+Scam: How do I do that?
+VIC: Just open WeChat, scan the QR code I’ll send you, and follow the prompts.
+Scam: Okay, I’ll get that ready right away.
+VIC: Hold on a moment—I’ll send the QR code to you now.
+Scam: Thanks, I’ll wait.

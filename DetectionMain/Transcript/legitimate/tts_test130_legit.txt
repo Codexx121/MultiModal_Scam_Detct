@@ -1,0 +1,12 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your restaurant's business hours.
+Scam: Our restaurant is open every day from 10 AM to 10 PM, with no break in between.
+VIC: Can I come by tonight at 7 PM?
+Scam: Of course, 7 PM is well within our business hours. You're welcome to visit.
+VIC: I'd like to reserve a table for four, is that possible?
+Scam: Certainly, we still have tables for four available. Do you have any special requests?
+VIC: No special requests, just hoping for a quieter spot.
+Scam: Alright, I'll reserve a quiet table for you. You can come directly when you arrive.
+VIC: Thank you, I'll be there shortly.
+Scam: You're welcome. We look forward to your visit and wish you a pleasant dining experience.

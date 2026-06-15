@@ -1,0 +1,10 @@
+VIC: Hello, may I speak to Miss Li?  
+Scam: Hello, I am Miss Li.  
+VIC: I'm a client manager at Agricultural Bank. We’ve just launched a special loan product that can give you a credit line of 500,000. Do you have any funding needs right now?  
+Scam: Actually, I do need some funds recently.  
+VIC: Great, this product not only has a low interest rate but also fast approval. You just need to provide some basic personal information and property proof, and we can process it quickly.  
+Scam: Sounds good. What do I need to do?  
+VIC: You can click this link first and fill out the application form; we’ll review it as soon as possible.  
+Scam: Okay, I’ll click it right away.  
+VIC: Thank you very much for your cooperation. If you have any questions, feel free to contact me. Also, to make future consultations easier, you can add me on WeChat; we can communicate directly there.  
+Scam: Sure, I’ll add you on WeChat.

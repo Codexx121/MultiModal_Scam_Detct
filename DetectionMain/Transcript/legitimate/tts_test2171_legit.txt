@@ -1,0 +1,12 @@
+VIC: Hello  
+Scam: Hello  
+VIC: How's the weather lately? Is it good for going out?  
+Scam: The weather's pretty good, just a bit windy, but it's fine for a short trip.  
+VIC: I'm planning to go hiking this weekend. Any route recommendations?  
+Scam: You could try the Qīngyún Mountain trail. The scenery is nice and the difficulty is moderate.  
+VIC: Sounds good. Is the area easy to get to?  
+Scam: You can take a bus straight there, or hail a taxi. The taxi ride takes about thirty minutes.  
+VIC: Okay, I'll leave at 9 a.m. on Saturday. That shouldn't be too early, right?  
+Scam: Leaving at 9 a.m. is perfect. It avoids the morning rush and isn't too late.  
+VIC: Thanks. See you Saturday.  
+Scam: Alright, have a great weekend. Goodbye!

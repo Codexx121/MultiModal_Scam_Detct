@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Liu?  
+Scam: Yes, which bank are you from?  
+VIC: I'm Xiao Wang from the Bank of China. Mr. Liu, you previously inquired about some of our loan products. I was wondering if you have any current funding needs?  
+Scam: Oh, I do have a bit of cash flow need at the moment.  
+VIC: Great, Mr. Liu. We have a very good opportunity here that can provide you with a no‑collateral, low‑interest loan. All you need to do is download our dedicated app, fill in some basic information, and you can get a quick approval.  
+Scam: Download an app? Is that safe?  
+VIC: Absolutely safe, Mr. Liu. This is a legitimate financial app that many customers use. You can download it from this link: [link provided over the phone]. Once you’ve downloaded it, let me know and we’ll get started right away.  
+Scam: Okay, I’ll give it a try.  
+VIC: Excellent, Mr. Liu. If you run into any problems during the download, feel free to contact me. After you finish downloading, remember to open the app and follow the prompts. If anything is unclear, just ask me.  
+Scam: Okay, thank you.

@@ -1,0 +1,11 @@
+VIC: Hello?  
+Scam: Hello, how are you?  
+VIC: Hi, this is the Alibaba Customer Service Center. I’m Xiao Zhang. There’s an issue with a recent purchase you made on our platform, and we need to process a refund for you.  
+Scam: Oh, really? I did buy something recently.  
+VIC: Yes, we’ve verified it. To make the process easier, we need you to click the link we’ll provide and fill in some information.  
+Scam: Okay, how do I click the link?  
+VIC: Open your phone’s text messages. You’ll see a message from us; just tap the link inside it.  
+Scam: I received the text and clicked the link. What information do I need to enter now?  
+VIC: Please enter your bank card number and the verification code so we can confirm your identity.  
+Scam: Alright, I’ve entered it. How long will it take?  
+VIC: Thank you for your cooperation. We’ll complete the process within 24 hours. If you have any questions, feel free to contact our customer service.

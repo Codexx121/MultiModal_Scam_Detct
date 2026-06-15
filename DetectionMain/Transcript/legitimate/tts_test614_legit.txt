@@ -1,0 +1,12 @@
+VIC: Hello, I saw your restaurant's takeout menu and wanted to ask what your business hours are.  
+Scam: Hello, we are open from 11 a.m. to 9 p.m., and the takeout service is available during the same hours.  
+VIC: Okay, do you have any recommended dishes?  
+Scam: Our signature dishes are Kung Pao chicken and fish‑fragrant shredded pork, both highly rated by customers.  
+VIC: Sounds good. How much are those dishes?  
+Scam: Kung Pao chicken is 35 yuan per serving, and fish‑fragrant shredded pork is 30 yuan per serving.  
+VIC: Got it. I'd like to order one serving of Kung Pao chicken and one serving of fish‑fragrant shredded pork. Can you deliver to my home?  
+Scam: Of course, please provide your detailed address and contact phone number.  
+VIC: Sure, the address is No. 33, Xingfu Road, Community, and the phone number is 135‑0000‑0000.  
+Scam: All right, your order has been recorded. It should arrive in about 40 minutes; we’ll contact you in advance if anything changes.  
+VIC: Okay, thank you, I’ll wait for your delivery. Goodbye.  
+Scam: You’re welcome, enjoy your meal. Goodbye.

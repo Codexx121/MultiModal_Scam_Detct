@@ -1,0 +1,19 @@
+VIC: Hello, this is a customer service representative from the e‑commerce platform. You have a batch of points on your account that are about to expire. Would you like to hear about it?
+
+Scam: Sure, go ahead. What points?
+
+VIC: These are the points you’ve earned from shopping on our platform. You currently have over 15,000 points, which can be exchanged for a lot of items.
+
+Scam: Really? Why haven’t I seen them?
+
+VIC: You might not have checked yet. I’ve already sent you a redemption text message—please take a look.
+
+Scam: Oh, okay. I’ll check it.
+
+VIC: Those points will be cleared if not used by midnight tonight, so remember to redeem them in time.
+
+Scam: Got it. What can I redeem them for?
+
+VIC: The range is wide—electronics, home goods, everyday essentials, and more. Just go into the points mall and you’ll see the options.
+
+Scam: Okay, thanks for the reminder. I’ll check it out as soon as possible.

@@ -1,0 +1,11 @@
+VIC: Hello, this is Shenzhen Bank, I’m Wang Wei, manager of the credit department.  
+Scam: Hello.  
+VIC: We’ve noticed that your store’s recent performance has been good, so we’ve prepared a 300,000‑yuan startup loan for you. Do you need cash flow support?  
+Scam: Really? I am indeed having some cash‑flow difficulties right now.  
+VIC: Yes, we place great importance on premium customers. To ensure your information is accurate, I need you to provide some personal details, including your ID number and bank card number.  
+Scam: Okay, I can provide them, but is this for the loan?  
+VIC: Yes, it’s to verify your identity and ensure the safety of the funds. In addition, we need you to download our app to complete the loan application.  
+Scam: Download the app? How do I do that?  
+VIC: You can click the link https://example.com to download our official app; the process is very simple.  
+Scam: Alright, I’ll download it right away.  
+VIC: Great, after downloading, please follow the prompts to complete registration and the application process. If you have any questions, feel free to contact me.

@@ -1,0 +1,10 @@
+VIC: Hello, this is the supermarket you just ordered from. The chips you ordered are temporarily out of stock.
+Scam: Out of stock? What should I do then?
+VIC: You can switch to a different flavor. We have the original flavor in stock. The price is the same, and the taste is pretty similar.
+Scam: Is the original flavor okay?
+VIC: Sure, the original flavor tastes great too. Would you like to give it a try?
+Scam: Alright then, I'll switch to the original flavor.
+VIC: Great, we'll arrange the shipment of the original flavor right away.
+Scam: Thanks. By the way, how long will it take to deliver?
+VIC: It should take about thirty minutes. Is the delivery address still the same as last time?
+Scam: Yes, same address as last time.

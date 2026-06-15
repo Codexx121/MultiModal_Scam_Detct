@@ -1,0 +1,13 @@
+VIC: Hello, may I speak with you?
+Scam: Oh, hello.
+VIC: I'm a customer service representative from Xiao Ming Home Services. You previously contacted us to schedule a housekeeping cleaning service, right?
+Scam: Yes, that's correct.
+VIC: Okay, you booked the service for tomorrow at 2 p.m. Does that time still work for you?
+Scam: It works, but I have a meeting in the morning and might get home a bit later.
+VIC: In that case, could we move the appointment to 3 p.m.? That way you'll be home on time.
+Scam: 3 p.m. is fine; that's more convenient.
+VIC: Great, we'll change the appointment to 3 p.m. Is your address still the same as last time?
+Scam: Yes, the address hasn't changed.
+VIC: All right, see you tomorrow. If you have any questions, feel free to contact us.
+Scam: Okay, thank you. Goodbye.
+VIC: Goodbye, and have a wonderful day.

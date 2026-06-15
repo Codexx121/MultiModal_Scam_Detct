@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hi there, how can I help you?
+VIC: I bought a phone case at your store yesterday, but I noticed a problem today.
+Scam: Oh, I see. What’s the issue? Could you tell me the details?
+VIC: There’s a small crack on the edge of the case—it seems like a quality defect.
+Scam: I’m very sorry for the unpleasant shopping experience.
+VIC: Can I return or exchange this case?
+Scam: Of course. Just bring the receipt and the defective case to our store, and we’ll process a return or exchange for you.
+VIC: Okay, I’ll come by tomorrow when I’m free.
+Scam: Great, see you tomorrow. If you have any other questions, feel free to contact us.

@@ -1,0 +1,10 @@
+VIC: Hello, this is a customer service representative from SF Express. Your package was unfortunately lost during transit, and we will handle the compensation for you.  
+Scam: Oh, really? What should I do?  
+VIC: Yes, to expedite the process, you need to provide some information, including your name, ID number, and bank card number, so we can issue a refund.  
+Scam: Okay, how do I provide that information?  
+VIC: You can click the link we sent you and fill in the relevant details; we will process it as soon as possible.  
+Scam: Alright, I'll do that right away.  
+VIC: Thank you very much for your cooperation. Once the processing is complete, we will notify you by text message. Do you have any other questions?  
+Scam: No, thank you.  
+VIC: You're welcome. Wishing you all the best. Goodbye.  
+Scam: Goodbye.

@@ -1,0 +1,10 @@
+VIC: Hello, I’d like to inquire about the availability of rooms for rent at your place.  
+Scam: Hello, we do have rooms available. What specific information would you like to know?  
+VIC: I’d like to know the rent and whether there’s a kitchen I can use.  
+Scam: The rent is 2,500 yuan per month. The room comes with a private bathroom, but the kitchen is shared with two other tenants.  
+VIC: How is the kitchen usage scheduled?  
+Scam: There are no strict limits on kitchen hours, but we recommend finishing cooking before 10 p.m. to avoid disturbing other tenants.  
+VIC: I’ve seen the photos of your rooms and they look good. Could you show me the room?  
+Scam: Of course. When would it be convenient for you to come by?  
+VIC: I’m free around 3 p.m. tomorrow. Is that okay?  
+Scam: Sure, I’ll be waiting in the room at 3 p.m. tomorrow. Remember to bring your ID and some deposit.

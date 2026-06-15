@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li, a client manager from Industrial and Commercial Bank of China. Have you ever considered taking out a credit loan before?  
+Scam: Ah, a credit loan? I don't really need one right now. What are your loan conditions?  
+VIC: This loan is specifically prepared for high‑quality clients—no collateral, low interest rate, fast approval. If you’re interested, you can click the link I sent you; it contains a detailed explanation of the loan process and requirements.  
+Scam: A link? I don’t see any link you sent.  
+VIC: It might be a network issue. How about I send you a text message instead? You can click the link in the message to view it.  
+Scam: Okay, so what’s special about this loan you’re offering?  
+VIC: The special part is that we not only offer low interest rates, but also provide professional financial advisors who will tailor a financial plan for you, helping your money work more efficiently.  
+Scam: Sounds good. After I click the link, what do I need to do?  
+VIC: After clicking the link, you just need to fill in some basic information, and our staff will contact you as soon as possible to give you a detailed introduction and help you complete the application process.  
+Scam: Alright, I’ll wait for your text.

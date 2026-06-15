@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang. I'm currently looking for a place to rent, and I heard you have some rental listings. Could you please tell me about them?
+Scam: Hello, Xiao Zhang. Yes, I do have a few apartments available for rent. What specific information would you like to know?
+VIC: I'd like to know about the rent prices and the locations of the apartments. Preferably somewhere with convenient transportation.
+Scam: Sure. I have three apartments. One is in the city center with very convenient transportation, and the rent is 2,500 yuan per month. The other two are on the east side of the city, and the rent is relatively cheaper at 1,800 yuan per month.
+VIC: Where exactly is the apartment in the city center? What about the surrounding facilities?
+Scam: The city center apartment is located on Xingfu Road. There are supermarkets and parks nearby, making daily life very convenient. Plus, it's only 500 meters from the subway station, so getting around is very easy.
+VIC: That sounds great. I'm free this weekend. Could I come take a look?
+Scam: Of course. I'm free on the weekend too. How about we set it for Saturday at 10 a.m.?
+VIC: Saturday at 10 a.m. works perfectly. Let's meet at the Xingfu Road subway station, and you can show me the apartment.
+Scam: Great. Saturday at 10 a.m. at the Xingfu Road subway station. I'll get in touch with you then.

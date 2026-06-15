@@ -1,0 +1,10 @@
+VIC: Hello, is this the car you called?
+Scam: Yeah, it was me who called.
+VIC: I'm at the entrance of the community now, come out.
+Scam: Okay, I'll be down in a moment. Wait for me.
+VIC: Alright, I'll be here waiting.
+Scam: I can see you, right at the entrance?
+VIC: Yes, I'm just waiting for you here.
+Scam: I'm on my way, just a moment.
+VIC: Okay, take your time.
+Scam: Thanks, I'll be there right away.

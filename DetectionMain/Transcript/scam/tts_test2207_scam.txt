@@ -1,0 +1,11 @@
+VIC: Hello, this is a delivery customer service representative. You have a package that couldn't be delivered due to an address issue, and we need you to confirm some details.  
+Scam: Oh, really? Why didn't I receive a text notification?  
+VIC: It might be that your phone is blocking the message. I can help you from here, but I’ll need your order number and the recipient’s phone number.  
+Scam: Okay, the order number is 1234-56, and the phone number is 0000000000.  
+VIC: Got it. We’ve recorded that. To make things easier, I need you to download our latest delivery service app. Just click this link to download it.  
+Scam: Sure, I’ll download it right away.  
+VIC: Once the download is complete, you can enter the verification code in the app. The code is 6666, which will complete the identity verification.  
+Scam: Okay, I see it and have entered the code.  
+VIC: Great! Now you can check your package status directly in the app. If you have any questions, feel free to contact our customer service at any time.  
+Scam: Thanks, I’ll hang up now.  
+VIC: You’re welcome. Have a pleasant day, goodbye.

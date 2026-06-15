@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hey, hello.
+VIC: I'm Xiao Li, customer service from the neighborhood property management. Recently, we've added some new convenience services in our community, and I'd like to find out if you're interested.
+Scam: Oh, what kind of services are they?
+VIC: We've added a package pickup service, housekeeping and cleaning, and repair services. If you need any of these, you can contact us directly to make a reservation.
+Scam: How much does the housekeeping and cleaning service cost?
+VIC: The housekeeping and cleaning service has different rates depending on the specific needs. For example, regular home cleaning is one hundred yuan per session, and deep cleaning is two hundred yuan per session.
+Scam: What about the repair service?
+VIC: The repair service is charged based on the specific repair item. For example, changing a light bulb is twenty yuan, and fixing a water pipe starts at fifty yuan. The exact price will be assessed by our professional repair technician after they come to your home.
+Scam: Okay, thanks for the introduction. I'll contact you when I need it.

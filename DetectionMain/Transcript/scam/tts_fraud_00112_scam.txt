@@ -1,0 +1,2 @@
+VIC: Hello, this is the customer service center of XX Bank, and I am Xiao Li. We have found that there may be a security risk with your account, and we need your cooperation to verify your identity to ensure the safety of your funds. Is it convenient for you right now?  
+Scam: Oh, hello. I don't think I've received any abnormal text messages recently. How do you verify identity? I use mobile banking a lot.

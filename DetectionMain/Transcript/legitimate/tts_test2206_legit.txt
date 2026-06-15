@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. Is there a problem with the phone case you bought from our store last time?  
+Scam: Oh, Xiao Li, hello. Yes, the phone case is a bit loose and doesn’t fit well.  
+VIC: I see. We can replace it with a size that fits you better. When would it be convenient for you to come to the store?  
+Scam: Can I come this Sunday?  
+VIC: Sunday works. Would you prefer the morning or the afternoon?  
+Scam: The afternoon, around three o’clock.  
+VIC: Alright, we’ll meet at 3 p.m. on Sunday. The address is Xiao Li Phone Accessories Store next to City Center Square.  
+Scam: Okay, thank you, Xiao Li. See you then.  
+VIC: You're welcome. Just find me when you arrive. Goodbye.  
+Scam: Goodbye.

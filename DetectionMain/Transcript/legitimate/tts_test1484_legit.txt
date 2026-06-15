@@ -1,0 +1,10 @@
+VIC: Hello, I'm Xiao Li. I'd like to ask if your restaurant has any available seats?
+Scam: Hello, Xiao Li. I'm Xiao Zhang, a waiter. We still a few seats available. What time are you planning to come?
+VIC: We're planning to arrive around 6:30. There are four of us. Do you have a table?
+Scam: For four people at 6:30, no problem. We can reserve a table for you. Please remember to arrive ten minutes early.
+VIC: Great. Do you have any dish recommendations?
+Scam: Our signature dishes are braised pork belly and steamed sea bass, both very popular. We also have fresh vegetables. You should give them a try.
+VIC: Sounds good. How long would we need to wait for these dishes?
+Scam: These dishes take at most about twenty minutes, but we'll try to get them out as quickly as possible.
+VIC: Great, thanks. See you then.
+Scam: You're welcome. See you then. We look forward to your visit.

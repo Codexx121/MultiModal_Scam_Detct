@@ -1,0 +1,14 @@
+VIC: Hello, this is HSBC Credit Card Center. Have you considered increasing your credit limit recently?  
+Scam: Oh, really? I actually need that right now. How do you do the increase?  
+VIC: We have a special promotion—just provide some basic information and we can process it quickly for you.  
+Scam: What do I need to do?  
+VIC: Just click the link I’m sending you and fill in the required details.  
+Scam: Okay, I’ll give it a try.  
+VIC: Great, you’ll receive a text message shortly with a link. Click it and follow the prompts.  
+Scam: Got the text, I’ll open it.  
+VIC: Go ahead, and if you have any questions, feel free to contact me.  
+Scam: It’s asking me to enter my bank card number and a verification code. Is it safe?  
+VIC: Rest assured, it’s only for identity verification. Our system is very secure.  
+Scam: Alright, I’ll try it.  
+VIC: Thank you for your cooperation. Once you finish, we’ll process it as soon as possible.  
+Scam: Okay, thank you.

@@ -1,0 +1,12 @@
+VIC: Hello, hi there.
+Scam: Hello, how can I help you?
+VIC: I'd like to know if you have any birthday gifts suitable for a friend?
+Scam: Of course we do. We have all kinds of gifts, such as beautiful photo albums, custom music boxes, personalized keychains, and more. Does your friend have any particular hobbies?
+VIC: He likes listening to music and collecting unique little items.
+Scam: Then a music box would be a great choice. We have a variety of styles, and you can pick one based on his preferences.
+VIC: That sounds nice. Do you have any recommendations?
+Scam: We recently got a new forest-themed music box that's very popular. When you open the lid, it plays gentle forest music — perfect for a friend who loves music.
+VIC: How much does that music box cost?
+Scam: The price is one hundred and eighty yuan. If you buy now, you can also enjoy a 10% discount.
+VIC: Great, I've decided to buy that one.
+Scam: Wonderful. You can place an order through our online platform, or come to the store to pick it out in person. Would you like me to note down your selection?

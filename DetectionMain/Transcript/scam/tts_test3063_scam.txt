@@ -1,0 +1,10 @@
+VIC: Hello, is this Li Hua?
+Scam: Yes, who is this?
+VIC: I’m a customer service representative from Industrial and Commercial Bank, employee number 12345. We noticed you’ve recently viewed some of our loan products and would like to know if you have any funding needs.
+Scam: Oh, that’s right. I do need some funds recently.
+VIC: Great! We actually have a low‑interest loan product that’s perfect for you. To serve you better, could you please download our official app? It will speed up the application process.
+Scam: Sure, I’ll download it right away.
+VIC: Thank you very much for your cooperation. After downloading, open the app, click the “Quick Loan” button on the home page, and then enter the referral code 123456 to enjoy additional discounts.
+Scam: Got it, I’ll do that now.
+VIC: If you encounter any problems during the process, feel free to contact me. My phone number is 13812345678, and you can also add my WeChat for assistance at any time.
+Scam: Okay, thank you for your help.

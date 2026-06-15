@@ -1,0 +1,17 @@
+VIC: Hello, this is a Meituan delivery person. Your meal has arrived. Would you be able to come down to pick it up?
+
+Scam: I'm still in a meeting. Could you leave it at the security office in the community instead?
+
+VIC: Sure, I know the security office. Just give me the meal card number, and I'll leave it there and send you a message when it's ready.
+
+Scam: Okay, the meal card number is 1234567. Thanks.
+
+VIC: No problem. Rest assured, I'll get it there as soon as possible. You can pick it up after your meeting.
+
+Scam: Thank you, I really appreciate it.
+
+VIC: It's nothing—this is my job. Just come to the security office after your meeting to get your meal.
+
+Scam: Okay, thanks again. Goodbye.
+
+VIC: Goodbye, and good luck with your meeting.

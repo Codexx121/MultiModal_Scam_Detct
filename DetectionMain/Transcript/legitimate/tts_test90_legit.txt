@@ -1,0 +1,12 @@
+VIC: Hello, I saw that your store is hiring waitstaff and would like to learn more about the position.  
+Scam: Hello, yes, we are indeed hiring waitstaff. Are you interested in the position?  
+VIC: Yes, I'm quite interested. Could you tell me about the working hours and pay?  
+Scam: Of course. The shift is from 10 a.m. to 8 p.m. each day, with two days off per week. The salary is a base pay plus commission—base is 3,000, and the commission depends on individual performance.  
+VIC: That sounds good. I have some experience in food service; does that meet your requirements?  
+Scam: Relevant experience is definitely a plus. You can come in for an interview, and we can learn more about your background on the spot.  
+VIC: Okay, when can I come for the interview?  
+Scam: You can come tomorrow at 2 p.m. Does that time work for you?  
+VIC: 2 p.m. tomorrow works. I’ve noted it. The location is at your store, right?  
+Scam: Yes, the address is XX Road, No. XX. A staff member will greet you then. If you have any questions, feel free to call us ahead of time.  
+VIC: Thank you for the detailed information. I’ll be there on time.  
+Scam: You're welcome. We look forward to meeting you. Safe travels.

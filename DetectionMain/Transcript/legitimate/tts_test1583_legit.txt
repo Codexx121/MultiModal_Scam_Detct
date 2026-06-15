@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, hi there
+VIC: Hi, I'd like to ask, have there been any new sneakers released recently?
+Scam: Yes, we just got a new batch in recently, with a variety of colors and styles to choose from.
+VIC: How are the prices?
+Scam: Prices range from two hundred to five hundred, depending on the style and brand.
+VIC: Can I come take a look in person?
+Scam: Of course, our store is right on the downtown pedestrian street, you're welcome to come by anytime.
+VIC: Alright then, I'll be there in about half an hour. Could you set aside a few samples for me to look at?
+Scam: Sure, no problem. Just come find me at the counter when you arrive, and I'll have them ready for you.

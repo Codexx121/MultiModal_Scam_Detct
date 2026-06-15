@@ -1,0 +1,10 @@
+VIC: Hello, can you hear me?  
+Scam: I can hear you. What's going on?  
+VIC: I'm a customer service representative from an e‑commerce platform. Your accumulated shopping points will be reset to zero at midnight tonight. Why haven't you used them yet?  
+Scam: Oh, really? I hadn't noticed. What can I do with those points?  
+VIC: Those points can offset a substantial amount of money. For example, the 268,000 points on your account are equivalent to about 4,000 yuan, which you can use directly for purchases on our platform.  
+Scam: I see. I better check it out right away. How do I use the points?  
+VIC: The text message you received contains a link. Click it, choose the items you like, and then pay with your points.  
+Scam: Okay, I'll look into it right now. Thanks for the reminder.  
+VIC: You're welcome. If you have any questions, feel free to contact me. Happy shopping!  
+Scam: Okay, thank you.

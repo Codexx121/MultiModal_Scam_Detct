@@ -1,0 +1,10 @@
+VIC: Hello, is this Miss Li?
+Scam: Yes, this is me. What can I do for you?
+VIC: I’m a loan advisor from HSBC. We’ve noticed that you may have a recent need for funds.
+Scam: Oh, really? I do have a bit of a cash need lately.
+VIC: Great! We have a low‑interest loan product that’s perfect for you. All you need to do is provide some basic information and you can apply quickly.
+Scam: Sounds good. What do I need to do?
+VIC: First, you’ll need to download our official app, register, and fill out the application details.
+Scam: Okay, how do I download the app?
+VIC: Just click the link I’ll send you, and you can download the app directly.
+Scam: Alright, I’ll do that right away. Thanks for your help.

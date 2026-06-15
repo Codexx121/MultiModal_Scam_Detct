@@ -1,0 +1,10 @@
+VIC: Hello, this is the Shenzhen Bank Loan Service Center, I'm customer service representative Xiao Li.  
+Scam: Hello, do you offer any loan services?  
+VIC: Yes, we currently have a special loan promotion. You just need to provide some basic personal information to get a loan quickly.  
+Scam: Sounds good, but I've been scammed by loan companies before. Are you legitimate?  
+VIC: Rest assured, we are a reputable bank and there’s no risk at all. If you’re interested, you can click the link I sent you and fill out the information.  
+Scam: Okay, how do I know the link is safe?  
+VIC: This is our official link, completely secure. You can also download our official app directly for more convenience.  
+Scam: How do I download your app?  
+VIC: It’s very simple—just click the link I sent you and you can download the official app right away. If you have any issues after downloading, feel free to contact me; I’m online all the time.  
+Scam: Alright, I’ll give it a try.

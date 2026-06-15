@@ -1,0 +1,16 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Hi, I'd like to ask if you're still hiring?
+Scam: We are. We're currently looking for customer service representatives.
+VIC: Customer service reps? What about the salary and benefits?
+Scam: The base salary is 3,500, plus commission. If you perform well, you can earn about an extra 1,000 per month.
+VIC: How is the commission calculated?
+Scam: Commission is based on the number of orders you handle and customer satisfaction. It's 10 yuan per order, with additional rewards for positive customer feedback.
+VIC: Sounds good. What are the working hours?
+Scam: The schedule is 9 a.m. to 6 p.m., with a one‑hour lunch break, and weekends off.
+VIC: Can I come in for an interview?
+Scam: Sure, when would be convenient for you?
+VIC: I can be there around 10 a.m. tomorrow.
+Scam: Okay, we'll meet you at the office at 10 a.m. tomorrow. The address is No. XX, XX Road, XX Building.
+VIC: Got it, thanks. See you tomorrow.
+Scam: See you tomorrow. Goodbye.

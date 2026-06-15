@@ -1,0 +1,10 @@
+VIC: Hello, I'm the user with the last four digits 1123. I'd like to ask how to get to your place?
+Scam: Hello, are you coming to our store? Our store is on the third floor of West City Plaza. When you come out of the subway station, go straight, and turn right at the second traffic light. You'll be there.
+VIC: Come out of the subway station, go straight, turn right at the second traffic light, and then what?
+Scam: Right, after turning right, keep going straight. You'll see a large billboard, and our store is right next to the billboard.
+VIC: Okay, how long will it take me to get there?
+Scam: It takes about fifteen minutes on foot from the subway station. During peak hours, it might take a little longer.
+VIC: I'll probably be there in about half an hour. Will someone be there to receive me?
+Scam: Yes, when you arrive, just go up to the third floor. We'll have someone there to receive you.
+VIC: Okay, thank you for your help. See you in a bit.
+Scam: You're welcome. Be safe on the road. See you soon.

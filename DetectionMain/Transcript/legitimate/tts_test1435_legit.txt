@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, who are you looking for?
+VIC: I'm looking for the manager of your restaurant. I came to eat yesterday and found a problem with the bill.
+Scam: Oh, please hold on a moment, I'll get the manager for you.
+VIC: Okay, thank you.
+Scam: Manager, there's a guest looking for you.
+VIC: Hello, Manager. I was a customer who dined here yesterday, and there was a dish on the bill that I didn't order.
+Scam: Hello, could you tell me which specific dish it was?
+VIC: It was the sweet and sour spare ribs. I remember I didn't order that dish.
+Scam: Okay, let me check yesterday's billing records.
+VIC: Okay, sorry to trouble you.
+Scam: I found it. It's true that this dish wasn't ordered. We sincerely apologize, and we'll take care of it for you.

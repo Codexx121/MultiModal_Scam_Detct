@@ -1,0 +1,10 @@
+VIC: Hey, are you off work yet?
+Scam: Just got off. I was about to head home. What's up?
+VIC: I'm working overtime today and haven't had dinner yet. Could you grab some food for me?
+Scam: Sure, what do you feel like eating?
+VIC: Just the beef rice from that Chinese fast food place. Sorry to trouble you.
+Scam: Alright, I'll head over and grab it. Should be there in about half an hour.
+VIC: Great, thanks so much. I'll wait for you at the office.
+Scam: No problem. Be careful on the road. See you soon.
+VIC: Yeah, drive safe.
+Scam: Will do. See you in a bit.

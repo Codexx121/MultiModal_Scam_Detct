@@ -1,0 +1,10 @@
+VIC: Hello, this is Sujie Finance. I'm Xiao Li, in charge of loan services.  
+Scam: Hi, what's up?  
+VIC: According to our system, you previously inquired about our loan services. I was wondering if you have any current funding needs?  
+Scam: Oh, I have been considering it, but I'm not very familiar with the loan process.  
+VIC: No problem. We have a very convenient process—just provide some basic information and you can get a loan approval quickly.  
+Scam: What specific information do I need to provide?  
+VIC: You only need to provide your ID number, employment verification, and bank statements. We have a special link; once you click it, you can fill out the form directly.  
+Scam: Is that link safe? How do I know this isn’t a scam?  
+VIC: Rest assured, we are a legitimate financial institution and the link is absolutely secure. You can click to see for yourself; if you’re not satisfied, you can choose not to submit any information.  
+Scam: Okay, I’ll give it a try.

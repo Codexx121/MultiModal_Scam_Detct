@@ -1,0 +1,11 @@
+VIC: Hello, this is Xiaoqiao Bookstore. Are you the customer who pre-ordered the book *One Hundred Years of Solitude*?
+Scam: Hello, yes, I am the customer who pre-ordered that book.
+VIC: Great, the book has arrived. You can either come to the store to pick it up, or we can have it delivered to you by courier.
+Scam: That's wonderful. I'm quite busy this week and probably won't have time to pick it up, so having it delivered to my home would be more convenient.
+VIC: Sure, let me register that. What is your address?
+Scam: My address is 15 Xinyue Road. Thank you.
+VIC: Got it, 15 Xinyue Road. I'll arrange the delivery right away. It should arrive by tomorrow afternoon. Feel free to contact me if you have any questions.
+Scam: Alright, thank you for your help. I'll keep an eye out for the delivery tomorrow.
+VIC: You're welcome. If you have any questions, don't hesitate to reach out. I hope you enjoy the book.
+Scam: I'm sure I will. Thanks again. Goodbye.
+VIC: Goodbye, and have a wonderful day.

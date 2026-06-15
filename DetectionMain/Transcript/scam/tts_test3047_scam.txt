@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello
+VIC: Hello, this is the Happiness Bank Customer Service Center. I'm Customer Service Manager Zhang Wei. We noticed that your credit card reward points are about to expire, and you can now redeem a fine gift for just a one‑yuan shipping fee. Are you interested?
+Scam: Really? What’s the gift?
+VIC: It’s a set of high‑quality kitchen knives, very practical. If you’re interested, I can handle the process for you; you just need to click the link I’ll send and fill out a short form.
+Scam: Okay, I’ll give it a try.
+VIC: Great, you’ll receive an SMS link in a moment. Open it on your phone and follow the instructions. If you have any questions, feel free to contact me.
+Scam: Okay, thank you.
+VIC: You’re welcome, hope the redemption goes smoothly. If you have any other issues, you can also reach me at this number. Goodbye!
+Scam: Goodbye.

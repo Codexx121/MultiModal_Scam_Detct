@@ -1,0 +1,10 @@
+VIC: Hello, this is a loan officer from XX Bank. We noticed you previously inquired about personal loans.  
+Scam: Oh, really?  
+VIC: Yes, we currently have a special loan offer with a very low interest rate—just 0.2%, no collateral required. Are you interested in learning more?  
+Scam: Sounds good, how do I apply?  
+VIC: Great, you just need to download our bank’s official app and register an account. The application process is simple and can be completed quickly.  
+Scam: What documents do I need to provide?  
+VIC: Just your ID information and some basic personal details—very convenient. If you download now, you can also enjoy an extra bonus.  
+Scam: Okay, I’ll download it right away.  
+VIC: Excellent. After downloading, if you have any questions, feel free to contact me. My phone number is 13800138000.  
+Scam: Alright, thank you.

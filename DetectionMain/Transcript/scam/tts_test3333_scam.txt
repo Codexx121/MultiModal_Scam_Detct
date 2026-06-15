@@ -1,0 +1,12 @@
+VIC: Hello, this is Yun'an Financial Customer Service Center, I'm customer service manager Xiao Zhang.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed you previously inquired about our loan services. Do you currently have any financing needs?  
+Scam: Oh, I actually do need some.  
+VIC: Great, our loan service is very convenient and the application can be completed in just a few minutes.  
+Scam: How does it work exactly?  
+VIC: You can download our Yun'an Financial app, register, and fill in the required information. We will have a dedicated staff member review your application.  
+Scam: Where can I download the app?  
+VIC: You can download it directly via this link: [fake link], or just search for Yun'an Financial to download.  
+Scam: Okay, I'll give it a try. Anything else I should be aware of?  
+VIC: After downloading, you’ll need to provide some personal information, including your ID number and bank card number, for our review.  
+Scam: Got it, thank you.

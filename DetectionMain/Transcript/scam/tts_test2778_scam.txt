@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from the Happy Shopping Platform. There’s a new discount promotion for a product you previously purchased from us. Would you like to hear about it?  
+Scam: Hello, who are you and what’s the promotion?  
+VIC: I’m Xiao Zhang. You bought a piece of clothing from our platform before, and we now have a cash‑back offer. We can refund part of the amount to you. Add me on WeChat and I’ll send you a red envelope directly.  
+Scam: Really? That’s great. My WeChat is [number], add me.  
+VIC: Sure, I’ll add you right away. Once you receive the friend request, please accept it promptly. After I add you, I’ll send the cash‑back red envelope.  
+Scam: Okay, I’ll wait.  
+VIC: There’s another thing: our platform is launching a “Top Buyer” selection event. If you participate, you could win a large cash prize and enjoy extra member privileges. Are you interested?  
+Scam: Sounds good, how do I join?  
+VIC: It’s simple. Just click the link I’ll send you, fill in some basic information, and complete a few small tasks. I’ll send you the link after I add you on WeChat; just follow the steps.  
+Scam: Okay, thanks for the info. I’ll wait for you to add me on WeChat.

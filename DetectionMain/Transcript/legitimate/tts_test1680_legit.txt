@@ -1,0 +1,20 @@
+VIC: Hello, hello.
+Scam: Hey.
+VIC: Hi, I'm from the Hongqi store on South Xingfu Road. I saw you were inquiring about a car, right?
+Scam: Yeah, that's right. I'd like to learn more about the Hongqi H9.
+VIC: Sure. The Hongqi H9 has a model priced at 236,600 yuan, and after discounts, the bare vehicle price is 232,800 yuan.
+Scam: Oh, the bare vehicle price is 232,800 yuan. Is the 369,800 yuan model still available?
+VIC: Yes, the 369,800 yuan model is also available for you to come and take a look at and test drive. When would it be convenient for you to come by?
+Scam: I'll think about it more. I haven't decided on a specific time yet.
+VIC: Okay. Do you have any plans for the first half of the year?
+Scam: Not yet. I'll decide later.
+VIC: Alright. There are a lot of subsidies available right now, including national trade-in subsidies and provincial subsidies.
+Scam: I don't have a car, and I don't have an old one to trade in either.
+VIC: If you don't have an old car, there are additional discounts for key client groups, such as teachers, doctors, nurses, and civil servants.
+Scam: I see. I'll think about it some more.
+VIC: Okay. How about this—I'll add you on WeChat. If you have any questions about pricing or anything else, you can contact me anytime.
+Scam: My phone number is my WeChat.
+VIC: Alright, I'll add you on WeChat. Please accept the request.
+Scam: Okay, okay.
+VIC: Alright, take care. Have a great day. Goodbye.
+Scam: Goodbye, goodbye.

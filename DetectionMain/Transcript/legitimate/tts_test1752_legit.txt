@@ -1,0 +1,10 @@
+VIC: Hello, hi there.
+Scam: Hi, who is this?
+VIC: This is Xiao Li. I made an appointment for a haircut at your shop the day before yesterday, and I'd like to confirm the appointment time.
+Scam: Sure, hold on a moment, let me look up your appointment record.
+VIC: Okay, thank you.
+Scam: Found it. You're scheduled for this Friday at 3 PM, correct?
+VIC: That's right. I just wanted to confirm because I suddenly have a meeting today and might arrive a bit late.
+Scam: No problem, you can come a bit later. We'll hold your spot for you.
+VIC: That's great, thank you for understanding.
+Scam: You're welcome. Feel free to contact us if anything changes. See you on Friday!

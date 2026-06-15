@@ -1,0 +1,10 @@
+VIC: Hello, this is the customer service center of Zhongxing Bank, I'm customer service manager Xiao Li.  
+Scam: Hello, what can I help you with?  
+VIC: We noticed that you've been using your credit card with us a lot lately, and to thank you for your support, we've prepared a special benefit for you.  
+Scam: Oh, really? What kind of benefit?  
+VIC: We have a brand‑new investment plan with a very high return rate and it's extremely safe. You can start by investing a small amount to see how it works.  
+Scam: Sounds good, how do I join?  
+VIC: It's very simple. Just click the link I’ll send you, download our exclusive app, and after you register you can start investing.  
+Scam: Okay, how will I receive the link?  
+VIC: I’ll text it to you right away. Please check your messages, download the app as soon as you get it, register, and complete real‑name verification so we can provide you with the service.  
+Scam: Alright, thanks for the recommendation, I’ll take a look.

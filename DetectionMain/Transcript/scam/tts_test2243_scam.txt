@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li from the Industrial and Commercial Bank's loan department. We currently have a special loan promotion with a very low interest rate. Do you have any financing needs?  
+Scam: Yes, I actually need some funds for cash flow right now.  
+VIC: Great, this loan program is perfect for you. However, to ensure your information is accurate, I need you to provide some personal details.  
+Scam: Sure, what information do you need?  
+VIC: You only need to give your ID number and mobile phone number; we’ll handle the verification on our end.  
+Scam: How should I send that to you?  
+VIC: You can just tell me directly, or add me on WeChat—it’s more convenient that way.  
+Scam: How do I add you on WeChat?  
+VIC: My WeChat ID is gyl12345. Add me as a friend and then send me the information.  
+Scam: Okay, I’ll add you on WeChat right away.

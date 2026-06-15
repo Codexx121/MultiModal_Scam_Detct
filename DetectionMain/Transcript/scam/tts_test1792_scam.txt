@@ -1,0 +1,11 @@
+VIC: Hello.
+Scam: Hello.
+VIC: I'm Manager Li from China Merchants Bank. We have a special service for premium customers—would you be interested in learning more?
+Scam: What service is that?
+VIC: We offer an unsecured loan product with high limits and fast disbursement, plus a special promotion that can provide up to 8 million yuan as a standby fund. Do you have any financing needs at the moment?
+Scam: That sounds good, but I don't have any particular funding needs right now.
+VIC: No problem, you can still learn about it. We also have professional investment advisors who can give you wealth‑management advice and help you manage your funds better.
+Scam: Investment advisors? How do I contact them?
+VIC: You can download our official app; after registering, a professional advisor will reach out to you. You can also click the link I sent you to register directly.
+Scam: Okay, I'll give it a try. Thank you.
+VIC: You're welcome. If you have any questions, feel free to contact me anytime. Enjoy using our services!

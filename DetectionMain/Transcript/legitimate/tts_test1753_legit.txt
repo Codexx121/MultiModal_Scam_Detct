@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, hi, I just placed a food delivery order. Can you deliver it as soon as possible?
+VIC: Sure, I'll help you with that right away.
+Scam: Thanks, I'm in a bit of a hurry. It's almost eleven now, and I have a meeting soon.
+VIC: Understood. I'll notify the delivery driver to prioritize your order.
+Scam: Okay, thanks for your help.
+VIC: You're welcome. Is there anything else I can help you with?
+Scam: Not for now. I'll contact you again if I have any issues.
+VIC: Alright. Hope your meeting goes well. Goodbye.
+Scam: Thanks, goodbye.

@@ -1,0 +1,12 @@
+VIC: Hello
+Scam: Hello, how are you?
+VIC: Is your store still hiring?
+Scam: Yes, we're actually short-staffed right now.
+VIC: What’s the monthly salary?
+Scam: The monthly salary is 3,000, with meals and accommodation included.
+VIC: What are the dorm conditions like if housing is provided?
+Scam: The dorms are four-person rooms with private bathrooms, pretty clean.
+VIC: Can I come for an interview tomorrow?
+Scam: Sure, come by at 9 a.m. tomorrow morning. Remember to bring your ID and résumé.
+VIC: Okay, thanks. See you tomorrow.
+Scam: You’re welcome, see you tomorrow.

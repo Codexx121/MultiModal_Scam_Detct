@@ -1,0 +1,10 @@
+VIC: Hello, is that marble table still available at your store?  
+Scam: Hello, yes, that marble table is still in stock. Would you like to learn more about it?  
+VIC: I’d like to ask about the price of that table and whether there are any promotions right now.  
+Scam: The price of the marble table is 3,200 yuan. We’re currently running a promotion: spend 3,000 yuan and get 500 yuan off. If you place an order now, you’ll also receive free home delivery.  
+VIC: Oh, I see. Can you deliver to Tianyang Community?  
+Scam: Yes, we deliver to Tianyang Community, but you need to book a day in advance.  
+VIC: Okay, I’ll place the order tomorrow. When can you deliver?  
+Scam: Typically, we arrange delivery within two to three business days after the order is placed. I’ll confirm the exact time with you after you place the order.  
+VIC: Alright, thank you for your patience. See you tomorrow.  
+Scam: You’re welcome. See you tomorrow, and have a pleasant day.

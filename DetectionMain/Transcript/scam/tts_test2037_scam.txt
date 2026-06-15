@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Zhang, a customer service representative from Shenzhen Telecom. The system shows you have an important parcel, but it’s being held up due to incomplete information. We need your cooperation to complete the details. Are you available?
+Scam: Sure, go ahead. What do you need me to do?
+VIC: Okay, to ensure the parcel can be delivered smoothly, please click the link we’ll send you and follow the prompts to fill in the required information.
+Scam: Alright, I’ll wait for the link.
+VIC: The link has been sent to your phone; please check it.
+Scam: Got it, I’ll fill it out right away.
+VIC: Thank you very much for your cooperation. If you have any questions, you can contact me directly and I’ll resolve them promptly.
+Scam: Okay, thank you.
+VIC: You’re welcome; all our services are aimed at customer satisfaction. After you finish the form, please give me a call to confirm.
+Scam: Got it, thanks.

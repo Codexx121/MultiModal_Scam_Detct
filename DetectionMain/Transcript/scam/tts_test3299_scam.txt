@@ -1,0 +1,10 @@
+VIC: Hello, this is the Taobao Customer Service Center. I'm customer service specialist Xiao Wang.  
+Scam: Hi, what can I help you with?  
+VIC: We noticed that one of your recent orders has an issue—the package was lost. We need to process a refund for you.  
+Scam: Oh, really? How do I get the refund?  
+VIC: To prevent any further loss, we need you to download our official app to handle this issue.  
+Scam: Download an app? That’s a bit inconvenient.  
+VIC: Don’t worry, the app download is very simple—just click the link and you can download it quickly.  
+Scam: Is that link safe?  
+VIC: Absolutely safe. We are official customer service, and the link is provided by the official channel, so you can trust it.  
+Scam: Okay, I’ll give it a try.

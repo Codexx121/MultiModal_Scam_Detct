@@ -1,0 +1,12 @@
+VIC: Hello?  
+Scam: Hello?  
+VIC: Hi, this is Xiao Li. Can I book a haircut appointment here?  
+Scam: Yes, I’m Xiao Zhang, the customer service rep. What time would you like to book?  
+VIC: I’d like to book next Friday at 3 p.m., is that possible?  
+Scam: 3 p.m. next Friday is available, but that slot is already taken by another customer. Could you shift it half an hour earlier or later?  
+VIC: Could I move it to 2:45 p.m.?  
+Scam: 2:45 p.m. works. I’ll reserve that time for you. May I have a contact number?  
+VIC: Sure, my phone number is 13800138000.  
+Scam: Got it, 13800138000. We’ve recorded it. See you next Friday at 2:45 p.m.  
+VIC: Okay, thanks. Goodbye.  
+Scam: You’re welcome. Goodbye.

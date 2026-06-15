@@ -1,0 +1,10 @@
+VIC: Hello, is this Mr. Lin?
+Scam: Hmm, yes, this is me. Who are you?
+VIC: Hi, I'm Xiao Zhang, a client manager at Industrial and Commercial Bank. We’ve noticed you might have some cash flow needs lately, and we can offer you an unsecured loan. Do you have any funding needs at the moment?
+Scam: Oh, I don’t need anything like that right now, thanks.
+VIC: Alright, but if you ever do, feel free to add me on WeChat for any questions. My WeChat ID is 12344321.
+Scam: Okay, I’ll consider it.
+VIC: Also, we have a special promotion: if you apply for a loan through our app, you’ll get a month of zero interest. Would you like to learn more?
+Scam: That sounds good. How do I download the app?
+VIC: It’s very simple. Just click this link to download our app: http://www.loanapp.com. After installing, register and fill out your information, and you’ll see your loan limit.
+Scam: Okay, I’ll give it a try.

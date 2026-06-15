@@ -1,0 +1,10 @@
+VIC: Hello, I’m Xiao Zhang, customer service from Happy Shopping Platform. You recently had an issue with an order on our platform that needs to be addressed.  
+Scam: What’s the problem?  
+VIC: Your order number is 123123. We found that there may have been a problem during shipping, and we need your cooperation to resolve it.  
+Scam: What should I do?  
+VIC: To protect your rights, we need you to click a link that will direct you to our official processing page. Please fill in some information, and we’ll handle it as soon as possible.  
+Scam: Okay, how do I click it?  
+VIC: Use the SMS feature on your phone to send the number 8 to 1001000. We’ll immediately send a link to your phone.  
+Scam: Alright, I’ll send it right away.  
+VIC: After you send it, please wait patiently. Our system will process automatically. Once the link is sent, click it promptly so you don’t miss the processing window.  
+Scam: Got it, thank you.

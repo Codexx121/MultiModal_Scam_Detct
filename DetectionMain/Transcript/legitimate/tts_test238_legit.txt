@@ -1,0 +1,12 @@
+VIC: Hello, hi.
+Scam: Hello, how can I help you?
+VIC: I'd like to book a haircut appointment for tomorrow at noon, is that possible?
+Scam: Of course, we have an opening at 12:00. Which service would you like to book?
+VIC: I'd like a short haircut and a shampoo.
+Scam: Okay, short haircut plus shampoo is 80 yuan total. Just to confirm, your phone number is?
+VIC: My phone number is 130123456.
+Scam: Got it, I've recorded it. We'll be ready ten minutes early for your appointment at noon tomorrow.
+VIC: Thank you. One more question—do you have free parking?
+Scam: Yes, we have a free parking lot. You can drive straight in.
+VIC: That's great, thanks for your help.
+Scam: You're welcome. If you have any questions, feel free to contact us. See you tomorrow!

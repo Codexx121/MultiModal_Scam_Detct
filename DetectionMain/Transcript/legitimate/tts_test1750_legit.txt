@@ -1,0 +1,10 @@
+VIC: Hello.
+Scam: Hello, how can I help you?
+VIC: I'd like to inquire about your haircut services. Can I make an appointment?
+Scam: Of course. We offer a variety of haircut services. What time would you like to book?
+VIC: I'd like to book next Friday at 10 AM. Is that available?
+Scam: Next Friday at 10 AM is available. Is this your first time visiting us?
+VIC: Yes, it's my first time. Is your place easy to find?
+Scam: Our shop is in a very convenient location, right next to the downtown square. When you come, you can navigate to the square, and our shop is in the second building on the right side of the square.
+VIC: Okay, thank you. Is the appointment confirmed?
+Scam: Your appointment is confirmed for next Friday at 10 AM. See you then.

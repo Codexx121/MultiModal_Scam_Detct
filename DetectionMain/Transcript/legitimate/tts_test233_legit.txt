@@ -1,0 +1,10 @@
+VIC: Hello
+Scam: Hello, I'm Xiao Zhang from the community property management. Your electricity bill has been a bit abnormal lately, and it may need a circuit check.
+VIC: Oh, really? I have indeed felt something off with the appliances at home recently.
+Scam: Well, we can arrange for an electrician to come by and inspect whether there's an issue with the wiring.
+VIC: Okay, could you please arrange that? When would be convenient?
+Scam: How about around 10 a.m. tomorrow? Will you be home at that time?
+VIC: That works, I should be home then.
+Scam: Great, I'll schedule it. The electrician will arrive promptly at 10 a.m. tomorrow. If you have any issues, feel free to contact me.
+VIC: Thank you, Xiao Zhang, I appreciate it.
+Scam: You're welcome, that's what we're here for. Contact us anytime if you have any problems, and have a pleasant day.

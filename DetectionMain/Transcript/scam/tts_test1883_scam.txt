@@ -1,0 +1,11 @@
+VIC: Hello, may I ask if you are Li Hua?  
+Scam: Yes, who am I speaking with?  
+VIC: I'm a customer service representative from SF Express. One of your packages was unfortunately lost during transit, and we need to verify some information to process your compensation.  
+Scam: Really? My package is actually lost?  
+VIC: Yes, we’re very sorry. To handle this quickly, we need your ID number and bank card details so we can transfer the compensation directly to your account.  
+Scam: Okay, what do I need to do?  
+VIC: Just click this link, fill in the required information, and we can take care of it.  
+Scam: A link? How do I click it?  
+VIC: Add me on WeChat first, and I’ll send you the link—that’ll be easier.  
+Scam: Alright, I’ll add you on WeChat.  
+VIC: Great, this is my WeChat ID; please add me.

@@ -1,0 +1,10 @@
+VIC: Hello, this is Xiao Li. I’d like to ask if your restaurant has vegetarian set menus?  
+Scam: Hello, Xiao Li. We have a variety of vegetarian set menus. You can choose based on your taste. Would you like me to give you a detailed introduction?  
+VIC: Sure, thank you.  
+Scam: No problem. We have a selected vegetarian set that includes four‑season beans, tofu, stir‑fried greens, and a soup for 60 yuan. We also have a deluxe vegetarian set for 100 yuan, which includes several specialty side dishes and a dessert.  
+VIC: That sounds good. I’d like to order the deluxe vegetarian set for the evening after tomorrow at 6:30 p.m., is that possible?  
+Scam: Yes, we can reserve a table for you at 6:30 p.m. the day after tomorrow. Would you like me to send you a confirmation text?  
+VIC: Okay, thanks. My phone number is 1‑3‑5‑0‑0‑0‑0‑0‑0‑0.  
+Scam: Got it. I’ll note that down. See you the day after tomorrow.  
+VIC: Thank you, goodbye.  
+Scam: Goodbye, and welcome back anytime.

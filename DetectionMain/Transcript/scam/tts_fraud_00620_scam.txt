@@ -1,0 +1,5 @@
+VIC: Hello, I am a customer service representative from your bank. We have just detected a potential security risk with your account and need your cooperation for identity verification. To ensure the safety of your funds, please provide your ID number and bank card number, okay?
+
+Scam: Oh, really? I have indeed received some strange messages. However, I need to confirm your identity first, as this kind of matter requires caution. Could you tell me the specific details of my account? For example, recent transaction records or account balance.
+
+VIC: I understand your concerns, but to protect your account security, we cannot provide specific account information over the phone. Please provide your ID number and bank card number so we can further verify your identity. If you have any questions, we can also confirm through other means. Please cooperate, okay?
