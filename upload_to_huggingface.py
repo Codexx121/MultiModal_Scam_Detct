@@ -81,18 +81,42 @@ def main():
         print(f"     To:   {HF_REPO_NAME}/{remote_path}")
 
         try:
-            api.upload_folder(
-                repo_id=HF_REPO_NAME,
-                folder_path=str(local_path),
-                path_in_repo=remote_path,
-                repo_type=REPO_TYPE,
-                ignore_patterns=["*.json", "*.csv"],
-            )
+            if local_path.is_file():
+                api.upload_file(
+                    repo_id=HF_REPO_NAME,
+                    path_or_fileobj=str(local_path),
+                    path_in_repo=remote_path,
+                    repo_type=REPO_TYPE,
+                )
+            else:
+                api.upload_folder(
+                    repo_id=HF_REPO_NAME,
+                    folder_path=str(local_path),
+                    path_in_repo=remote_path,
+                    repo_type=REPO_TYPE,
+                    ignore_patterns=["*.json", "*.csv"],
+                )
             print(f"     ✓  Done")
         except Exception as e:
             print(f"     ✗  Error: {e}")
 
     print("\n✓ All uploads complete!")
+
+    # ── Upload HF_README.md as repo card ─────────────────────────────
+    hf_readme = root / "HF_README.md"
+    if hf_readme.exists():
+        print(f"\n  ▶  Uploading repo card (README)...")
+        try:
+            api.upload_file(
+                repo_id=HF_REPO_NAME,
+                path_or_fileobj=str(hf_readme),
+                path_in_repo="README.md",
+                repo_type=REPO_TYPE,
+            )
+            print(f"     ✓  Done")
+        except Exception as e:
+            print(f"     ✗  Error: {e}")
+
     print(f"\nNext steps:")
     print(f"  1. To download these assets later, users can run:")
     print(f"     from huggingface_hub import snapshot_download")
